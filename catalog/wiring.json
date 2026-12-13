@@ -1,0 +1,1175 @@
+[
+ {
+  "slug": "wiring-receptacle-5-15r-duplex",
+  "name": "NEMA 5-15R duplex receptacle (15 A 125 V)",
+  "family": "Wiring devices",
+  "standard": "NEMA WD 6 5-15R / UL 498",
+  "category": "Electrical",
+  "key": "Two 5-15R outlets on 1.531 in centres · 4.20 in strap · 6-32 screws 3-9/32 in",
+  "keywords": "outlet receptacle duplex 5-15r 15 amp 125v wall socket us",
+  "summary": "Standard US duplex grounding receptacle: two round 5-15R faces (wide neutral slot left, ground hole down), steel strap with plaster ears, captive 6-32 mounting screws, brass line and silver neutral side terminals, back-wire holes and a green ground screw.",
+  "specs": [
+   [
+    "Configuration",
+    "NEMA 5-15R ×2"
+   ],
+   [
+    "Rating",
+    "15 A, 125 V"
+   ],
+   [
+    "Strap length",
+    "4.20 in (106.7 mm)"
+   ],
+   [
+    "Mounting screws",
+    "6-32 on 3-9/32 in (83.3 mm)"
+   ],
+   [
+    "Face",
+    "Ø1.32 in clipped to 1.10 in, on 1.531 in centres"
+   ],
+   [
+    "Body",
+    "1.35 × 2.77 in, 1.20 in behind strap"
+   ],
+   [
+    "Slots",
+    "line 0.29 in, neutral 0.35 in, 1/2 in apart; ground 15/32 in below"
+   ]
+  ],
+  "tris": 6118,
+  "glb": "models/wiring-receptacle-5-15r-duplex.glb",
+  "thumb": "thumbs/wiring-receptacle-5-15r-duplex.jpg",
+  "orbit": "20deg 75deg auto",
+  "sources": [
+   {
+    "label": "Wikipedia — NEMA connector (1-15/5-15 blade & pin dimensions, 5-20 T-slot)",
+    "url": "https://en.wikipedia.org/wiki/NEMA_connector"
+   },
+   {
+    "label": "Leviton W5820 (5-20R) dimensional drawing — 4.20 in strap, 3.27 in mounting, 1.74 in ears, 1.20 in body depth",
+    "url": "https://leviton.com/content/dam/leviton/residential/product_documents/dimensional_drawing/w5820-dimensional-drawing-RS-en-leviton.pdf"
+   },
+   {
+    "label": "Leviton 16292 decorator duplex drawing — 1.53 in outlet spacing, 3.81 in plate screws, 1.29 × 2.61 in face",
+    "url": "https://www.leviton.com/content/dam/leviton/commercial-industrial/product_documents/dimensional_drawing/CATSTD-16292-00X-D01.pdf"
+   }
+  ],
+  "reference": "Slot layout from NEMA WD 6 5-15 blade geometry (via Wikipedia) plus clearance; strap/body from Leviton W5820 drawing; outlet spacing 1.531 in."
+ },
+ {
+  "slug": "wiring-receptacle-5-20r-duplex",
+  "name": "NEMA 5-20R duplex receptacle (20 A 125 V)",
+  "family": "Wiring devices",
+  "standard": "NEMA WD 6 5-20R / UL 498",
+  "category": "Electrical",
+  "key": "T-slot neutral accepts 5-15P and 5-20P · 4.20 in strap · 1.20 in deep",
+  "keywords": "outlet receptacle duplex 5-20r 20 amp t slot kitchen",
+  "summary": "20 A duplex receptacle: as the 5-15R but each neutral slot is a sideways T so it accepts the 5-20P's turned neutral blade as well as 15 A plugs.",
+  "specs": [
+   [
+    "Configuration",
+    "NEMA 5-20R ×2"
+   ],
+   [
+    "Rating",
+    "20 A, 125 V"
+   ],
+   [
+    "Strap length",
+    "4.20 in (106.7 mm)"
+   ],
+   [
+    "Ear width",
+    "1.74 in (44.1 mm)"
+   ],
+   [
+    "Mounting screws",
+    "6-32 on 3-9/32 in"
+   ],
+   [
+    "Body depth",
+    "1.20 in behind strap"
+   ],
+   [
+    "T-slot arm",
+    "reaches 0.58 in outboard of neutral slot (5-20P blade 1/2 in from line blade)"
+   ]
+  ],
+  "tris": 6296,
+  "glb": "models/wiring-receptacle-5-20r-duplex.glb",
+  "thumb": "thumbs/wiring-receptacle-5-20r-duplex.jpg",
+  "orbit": "20deg 75deg auto",
+  "sources": [
+   {
+    "label": "Leviton W5820 (5-20R) dimensional drawing — 4.20 in strap, 3.27 in mounting, 1.74 in ears, 1.20 in body depth",
+    "url": "https://leviton.com/content/dam/leviton/residential/product_documents/dimensional_drawing/w5820-dimensional-drawing-RS-en-leviton.pdf"
+   },
+   {
+    "label": "Wikipedia — NEMA connector (1-15/5-15 blade & pin dimensions, 5-20 T-slot)",
+    "url": "https://en.wikipedia.org/wiki/NEMA_connector"
+   },
+   {
+    "label": "Leviton 16292 decorator duplex drawing — 1.53 in outlet spacing, 3.81 in plate screws, 1.29 × 2.61 in face",
+    "url": "https://www.leviton.com/content/dam/leviton/commercial-industrial/product_documents/dimensional_drawing/CATSTD-16292-00X-D01.pdf"
+   }
+  ],
+  "reference": "Leviton W5820 (5-20R) drawing for strap, ears and body; T-slot from WD 6 5-20P blade position (Wikipedia)."
+ },
+ {
+  "slug": "wiring-receptacle-5-15r-decorator",
+  "name": "Decorator (rectangular face) 5-15R duplex receptacle",
+  "family": "Wiring devices",
+  "standard": "NEMA WD 6 5-15R / NEMA WD 1 decorator opening",
+  "category": "Electrical",
+  "key": "1.29 × 2.61 in face · outlets 1.53 in apart · plate screws 3.81 in",
+  "keywords": "decora decorator receptacle rectangular outlet 5-15r",
+  "summary": "Duplex receptacle with the rectangular decorator face that fits the 1.31 × 2.63 in plate opening; tapped plate-screw holes in the strap ends at 3.81 in.",
+  "specs": [
+   [
+    "Face",
+    "1.29 × 2.61 in (32.8 × 66.3 mm)"
+   ],
+   [
+    "Outlet spacing",
+    "1.53 in"
+   ],
+   [
+    "Plate screws",
+    "6-32 tapped, 3.81 in"
+   ],
+   [
+    "Mounting screws",
+    "6-32 on 3-9/32 in"
+   ],
+   [
+    "Body",
+    "1.35 × 2.80 in, 1.00 in behind strap"
+   ]
+  ],
+  "tris": 4730,
+  "glb": "models/wiring-receptacle-5-15r-decorator.glb",
+  "thumb": "thumbs/wiring-receptacle-5-15r-decorator.jpg",
+  "orbit": "20deg 75deg auto",
+  "sources": [
+   {
+    "label": "Leviton 16292 decorator duplex drawing — 1.53 in outlet spacing, 3.81 in plate screws, 1.29 × 2.61 in face",
+    "url": "https://www.leviton.com/content/dam/leviton/commercial-industrial/product_documents/dimensional_drawing/CATSTD-16292-00X-D01.pdf"
+   },
+   {
+    "label": "Leviton W5325 decorator receptacle drawing",
+    "url": "https://frpublish.leviton.com/content/dam/leviton/residential/product_documents/dimensional_drawing/Leviton%20W5325%20Dimension%20Data.pdf"
+   },
+   {
+    "label": "Wikipedia — NEMA connector (1-15/5-15 blade & pin dimensions, 5-20 T-slot)",
+    "url": "https://en.wikipedia.org/wiki/NEMA_connector"
+   }
+  ],
+  "reference": "Leviton 16292 / W5325 decorator receptacle drawings; slots per WD 6 5-15."
+ },
+ {
+  "slug": "wiring-receptacle-gfci-5-15r",
+  "name": "GFCI receptacle, 15 A decorator face",
+  "family": "Wiring devices",
+  "standard": "UL 943 / NEMA WD 6 5-15R",
+  "category": "Electrical",
+  "key": "1.28 × 2.60 in face · 1.43 in body · TEST / RESET buttons · LED",
+  "keywords": "gfci gfi ground fault receptacle outlet bathroom kitchen test reset",
+  "summary": "Ground-fault circuit-interrupter receptacle body: decorator face with two 5-15R outlets, TEST and RESET buttons and a status LED; wider, deeper body than a plain receptacle, line/load side terminals.",
+  "specs": [
+   [
+    "Face",
+    "1.28 × 2.60 in"
+   ],
+   [
+    "Body",
+    "1.43 × 2.71 in, 1.07 in behind strap"
+   ],
+   [
+    "Strap length",
+    "4.21 in"
+   ],
+   [
+    "Ear width",
+    "1.69 in"
+   ],
+   [
+    "Plate screws",
+    "3.81 in"
+   ],
+   [
+    "Mounting screws",
+    "6-32 on 3.27 in"
+   ]
+  ],
+  "tris": 5368,
+  "glb": "models/wiring-receptacle-gfci-5-15r.glb",
+  "thumb": "thumbs/wiring-receptacle-gfci-5-15r.jpg",
+  "orbit": "20deg 75deg auto",
+  "sources": [
+   {
+    "label": "Leviton GFTA2 GFCI dimensional drawing",
+    "url": "https://leviton.com/content/dam/leviton/residential/product_documents/dimensional_drawing/GFTA2_dimensional_drawing.pdf"
+   },
+   {
+    "label": "Eaton GF15V GFCI receptacle — 4.19 × 1.69 in",
+    "url": "https://www.eaton.com/us/en-us/skuPage.GF15V.html"
+   },
+   {
+    "label": "Wikipedia — NEMA connector (1-15/5-15 blade & pin dimensions, 5-20 T-slot)",
+    "url": "https://en.wikipedia.org/wiki/NEMA_connector"
+   }
+  ],
+  "reference": "Leviton GFTA2 GFCI drawing (face, body, strap) and Eaton GF15V (4.19 × 1.69 in). Internal electronics not modelled."
+ },
+ {
+  "slug": "wiring-switch-toggle-single-pole",
+  "name": "Single-pole toggle switch, 15 A",
+  "family": "Wiring devices",
+  "standard": "UL 20 / NEMA WD 1",
+  "category": "Electrical",
+  "key": "4.05 in strap · 0.63 in toggle · plate screws 2.375 in",
+  "keywords": "light switch toggle single pole 15a 120v",
+  "summary": "Standard toggle light switch shown ON: oval bushing collar, tapered lever, steel strap with tapped plate-screw holes 2-3/8 in apart, two brass terminal screws and a green ground screw.",
+  "specs": [
+   [
+    "Strap length",
+    "4.05 in (102.9 mm)"
+   ],
+   [
+    "Ear width",
+    "1.31 in"
+   ],
+   [
+    "Body",
+    "0.95 × 2.19 in, 0.90 in deep"
+   ],
+   [
+    "Toggle",
+    "0.63 in above strap"
+   ],
+   [
+    "Plate screws",
+    "6-32 on 2.375 in"
+   ],
+   [
+    "Mounting screws",
+    "6-32 on 3-9/32 in"
+   ]
+  ],
+  "tris": 3270,
+  "glb": "models/wiring-switch-toggle-single-pole.glb",
+  "thumb": "thumbs/wiring-switch-toggle-single-pole.jpg",
+  "orbit": "20deg 75deg auto",
+  "sources": [
+   {
+    "label": "Leviton 1224 toggle switch drawing — 4.05 in strap, 2.37 in plate screws, 0.63 in toggle",
+    "url": "https://leviton.com/content/dam/leviton/commercial-industrial/product_documents/dimensional_drawing/CATSTD-01224-000-D01.PDF"
+   },
+   {
+    "label": "Archtoolbox — faceplate sizes and openings (toggle 0.401 × 0.925, duplex 1.343 × 1.125, decorator 1.310 × 2.630 in)",
+    "url": "https://archtoolbox.com/electrical-faceplate-types-and-dimensions"
+   }
+  ],
+  "reference": "Leviton 1224 toggle switch drawing; plate opening 0.401 × 0.925 in from Archtoolbox."
+ },
+ {
+  "slug": "wiring-switch-rocker-decorator",
+  "name": "Decorator rocker switch, single pole",
+  "family": "Wiring devices",
+  "standard": "UL 20 / NEMA WD 1 decorator opening",
+  "category": "Electrical",
+  "key": "1.29 × 2.61 in paddle frame · 4.06 in strap · plate screws 3.81 in",
+  "keywords": "rocker switch decora paddle light switch",
+  "summary": "Rocker (paddle) light switch in the decorator format, paddle rocked to ON; frame fits the 1.31 × 2.63 in decorator opening.",
+  "specs": [
+   [
+    "Face frame",
+    "1.29 × 2.61 in"
+   ],
+   [
+    "Strap",
+    "4.06 in long, 1.31 in ears"
+   ],
+   [
+    "Body",
+    "0.94 in wide, 1.14 in deep"
+   ],
+   [
+    "Plate screws",
+    "3.81 in"
+   ],
+   [
+    "Mounting screws",
+    "6-32 on 3-9/32 in"
+   ]
+  ],
+  "tris": 3180,
+  "glb": "models/wiring-switch-rocker-decorator.glb",
+  "thumb": "thumbs/wiring-switch-rocker-decorator.jpg",
+  "orbit": "20deg 75deg auto",
+  "sources": [
+   {
+    "label": "Leviton W5601 decorator switch drawing — 1.29 × 2.61 in paddle frame, 3.28 in mounting",
+    "url": "https://www.leviton.com/content/dam/leviton/residential/product_documents/none/Leviton-W5601-Decora-Weather-Resistant-Switches-Dimensional-Drawing.pdf"
+   },
+   {
+    "label": "Leviton 16292 decorator duplex drawing — 1.53 in outlet spacing, 3.81 in plate screws, 1.29 × 2.61 in face",
+    "url": "https://www.leviton.com/content/dam/leviton/commercial-industrial/product_documents/dimensional_drawing/CATSTD-16292-00X-D01.pdf"
+   }
+  ],
+  "reference": "Leviton W5601 and 16292 decorator drawings."
+ },
+ {
+  "slug": "wiring-plug-5-15p-molded",
+  "name": "NEMA 5-15P molded cord plug with cord stub",
+  "family": "Wiring devices",
+  "standard": "NEMA WD 6 5-15P / UL 817",
+  "category": "Electrical",
+  "key": "Blades 0.06 × 1/4 & 5/16 in, 5/8 in long, 1/2 in apart · Ø3/16 in ground pin",
+  "keywords": "plug cord end 5-15p three prong grounded power cord",
+  "summary": "Molded grounding plug on a short SJT 16/3 cord stub: polarized blades (wide neutral), round ground pin 1/8 in longer than the blades, flexing strain relief. Blade geometry is the WD 6 standard; the molded body shape is representative (it is not standardized).",
+  "specs": [
+   [
+    "Line blade",
+    "0.250 × 0.060 in"
+   ],
+   [
+    "Neutral blade",
+    "0.312 × 0.060 in"
+   ],
+   [
+    "Blade length",
+    "5/8 in"
+   ],
+   [
+    "Blade spacing",
+    "1/2 in centres"
+   ],
+   [
+    "Ground pin",
+    "Ø3/16 in, 15/32 in from blade line, 3/4 in long"
+   ],
+   [
+    "Cord",
+    "OD 8.5 mm (SJT 16/3)"
+   ]
+  ],
+  "tris": 3388,
+  "glb": "models/wiring-plug-5-15p-molded.glb",
+  "thumb": "thumbs/wiring-plug-5-15p-molded.jpg",
+  "orbit": "30deg 60deg auto",
+  "sources": [
+   {
+    "label": "Wikipedia — NEMA connector (1-15/5-15 blade & pin dimensions, 5-20 T-slot)",
+    "url": "https://en.wikipedia.org/wiki/NEMA_connector"
+   }
+  ],
+  "reference": "Blade and pin geometry from NEMA WD 6 (Wikipedia NEMA connector). Body envelope is a typical molded cord end, not a standard dimension."
+ },
+ {
+  "slug": "wiring-plate-1g-std-duplex",
+  "name": "1-gang duplex receptacle wall plate, standard size",
+  "family": "Wall plates",
+  "standard": "NEMA WD 6 wallplate dimensions",
+  "category": "Electrical",
+  "key": "2.75 × 4.50 × 0.215 in · 1-gang duplex receptacle",
+  "keywords": "wall plate cover switch plate outlet cover duplex receptacle 1 gang standard thermoplastic nylon",
+  "summary": "Standard 1-gang thermoplastic wall plate, white: two 1.343 × 1.125 in duplex openings on 1.531 in centres, centre screw, countersunk for 6-32 oval-head screws, hollow back with 0.07 in wall.",
+  "specs": [
+   [
+    "Size",
+    "2.75 × 4.50 in (69.8 × 114.3 mm)"
+   ],
+   [
+    "Depth",
+    "0.215 in"
+   ],
+   [
+    "Gangs",
+    "1"
+   ],
+   [
+    "Openings",
+    "two 1.343 × 1.125 in duplex openings on 1.531 in centres, centre screw"
+   ],
+   [
+    "Wall",
+    "0.07 in nominal"
+   ]
+  ],
+  "tris": 1112,
+  "glb": "models/wiring-plate-1g-std-duplex.glb",
+  "thumb": "thumbs/wiring-plate-1g-std-duplex.jpg",
+  "orbit": "20deg 75deg auto",
+  "sources": [
+   {
+    "label": "Archtoolbox — faceplate sizes and openings (toggle 0.401 × 0.925, duplex 1.343 × 1.125, decorator 1.310 × 2.630 in)",
+    "url": "https://archtoolbox.com/electrical-faceplate-types-and-dimensions"
+   },
+   {
+    "label": "Leviton wallplate size guide Q-1289 (standard / midway depth, +1.81 in per gang)",
+    "url": "https://frpublish.leviton.com/content/dam/leviton/commercial-industrial/product_documents/solution_sheets/Wallplate%20Size%20Guide%20Q-1289.pdf"
+   },
+   {
+    "label": "Standard duplex plate listing — 2.750 × 4.500 × 0.215 in, 1.343 × 1.125 in cutout",
+    "url": "https://www.stoneway.com/LEVITON-WIRING-DEVICES-80703-W-Leviton-80703-W-1-Gang-Standard-Size-Duplex-Receptacle-Wallplate-Device-Mount-Thermoplastic-Nylon-White/p2292530"
+   }
+  ],
+  "reference": "Archtoolbox opening sizes; Leviton Q-1289 sizes/depths (midway = standard + 0.375 in, +1.81 in per gang); plate listings."
+ },
+ {
+  "slug": "wiring-plate-1g-std-toggle",
+  "name": "1-gang toggle switch wall plate, standard size",
+  "family": "Wall plates",
+  "standard": "NEMA WD 6 wallplate dimensions",
+  "category": "Electrical",
+  "key": "2.75 × 4.50 × 0.215 in · 1-gang toggle switch",
+  "keywords": "wall plate cover switch plate outlet cover toggle switch 1 gang standard thermoplastic nylon",
+  "summary": "Standard 1-gang thermoplastic wall plate, white: 0.401 × 0.925 in toggle opening, screws 2-3/8 in apart, countersunk for 6-32 oval-head screws, hollow back with 0.07 in wall.",
+  "specs": [
+   [
+    "Size",
+    "2.75 × 4.50 in (69.8 × 114.3 mm)"
+   ],
+   [
+    "Depth",
+    "0.215 in"
+   ],
+   [
+    "Gangs",
+    "1"
+   ],
+   [
+    "Openings",
+    "0.401 × 0.925 in toggle opening, screws 2-3/8 in apart"
+   ],
+   [
+    "Wall",
+    "0.07 in nominal"
+   ]
+  ],
+  "tris": 792,
+  "glb": "models/wiring-plate-1g-std-toggle.glb",
+  "thumb": "thumbs/wiring-plate-1g-std-toggle.jpg",
+  "orbit": "20deg 75deg auto",
+  "sources": [
+   {
+    "label": "Archtoolbox — faceplate sizes and openings (toggle 0.401 × 0.925, duplex 1.343 × 1.125, decorator 1.310 × 2.630 in)",
+    "url": "https://archtoolbox.com/electrical-faceplate-types-and-dimensions"
+   },
+   {
+    "label": "Leviton wallplate size guide Q-1289 (standard / midway depth, +1.81 in per gang)",
+    "url": "https://frpublish.leviton.com/content/dam/leviton/commercial-industrial/product_documents/solution_sheets/Wallplate%20Size%20Guide%20Q-1289.pdf"
+   },
+   {
+    "label": "Standard duplex plate listing — 2.750 × 4.500 × 0.215 in, 1.343 × 1.125 in cutout",
+    "url": "https://www.stoneway.com/LEVITON-WIRING-DEVICES-80703-W-Leviton-80703-W-1-Gang-Standard-Size-Duplex-Receptacle-Wallplate-Device-Mount-Thermoplastic-Nylon-White/p2292530"
+   }
+  ],
+  "reference": "Archtoolbox opening sizes; Leviton Q-1289 sizes/depths (midway = standard + 0.375 in, +1.81 in per gang); plate listings."
+ },
+ {
+  "slug": "wiring-plate-1g-std-decorator",
+  "name": "1-gang decorator / rocker wall plate, standard size",
+  "family": "Wall plates",
+  "standard": "NEMA WD 6 wallplate dimensions",
+  "category": "Electrical",
+  "key": "2.75 × 4.50 × 0.215 in · 1-gang decorator / rocker",
+  "keywords": "wall plate cover switch plate outlet cover decorator / rocker 1 gang standard thermoplastic nylon",
+  "summary": "Standard 1-gang thermoplastic wall plate, white: 1.31 × 2.63 in decorator opening, screws 3.81 in apart, countersunk for 6-32 oval-head screws, hollow back with 0.07 in wall.",
+  "specs": [
+   [
+    "Size",
+    "2.75 × 4.50 in (69.8 × 114.3 mm)"
+   ],
+   [
+    "Depth",
+    "0.215 in"
+   ],
+   [
+    "Gangs",
+    "1"
+   ],
+   [
+    "Openings",
+    "1.31 × 2.63 in decorator opening, screws 3.81 in apart"
+   ],
+   [
+    "Wall",
+    "0.07 in nominal"
+   ]
+  ],
+  "tris": 792,
+  "glb": "models/wiring-plate-1g-std-decorator.glb",
+  "thumb": "thumbs/wiring-plate-1g-std-decorator.jpg",
+  "orbit": "20deg 75deg auto",
+  "sources": [
+   {
+    "label": "Archtoolbox — faceplate sizes and openings (toggle 0.401 × 0.925, duplex 1.343 × 1.125, decorator 1.310 × 2.630 in)",
+    "url": "https://archtoolbox.com/electrical-faceplate-types-and-dimensions"
+   },
+   {
+    "label": "Leviton wallplate size guide Q-1289 (standard / midway depth, +1.81 in per gang)",
+    "url": "https://frpublish.leviton.com/content/dam/leviton/commercial-industrial/product_documents/solution_sheets/Wallplate%20Size%20Guide%20Q-1289.pdf"
+   },
+   {
+    "label": "Standard duplex plate listing — 2.750 × 4.500 × 0.215 in, 1.343 × 1.125 in cutout",
+    "url": "https://www.stoneway.com/LEVITON-WIRING-DEVICES-80703-W-Leviton-80703-W-1-Gang-Standard-Size-Duplex-Receptacle-Wallplate-Device-Mount-Thermoplastic-Nylon-White/p2292530"
+   }
+  ],
+  "reference": "Archtoolbox opening sizes; Leviton Q-1289 sizes/depths (midway = standard + 0.375 in, +1.81 in per gang); plate listings."
+ },
+ {
+  "slug": "wiring-plate-1g-std-blank",
+  "name": "1-gang blank wall plate, standard size",
+  "family": "Wall plates",
+  "standard": "NEMA WD 6 wallplate dimensions",
+  "category": "Electrical",
+  "key": "2.75 × 4.50 × 0.215 in · 1-gang blank",
+  "keywords": "wall plate cover switch plate outlet cover blank 1 gang standard thermoplastic nylon",
+  "summary": "Standard 1-gang thermoplastic wall plate, white: no opening; screws to the box ears at 3-9/32 in, countersunk for 6-32 oval-head screws, hollow back with 0.07 in wall.",
+  "specs": [
+   [
+    "Size",
+    "2.75 × 4.50 in (69.8 × 114.3 mm)"
+   ],
+   [
+    "Depth",
+    "0.215 in"
+   ],
+   [
+    "Gangs",
+    "1"
+   ],
+   [
+    "Openings",
+    "no opening; screws to the box ears at 3-9/32 in"
+   ],
+   [
+    "Wall",
+    "0.07 in nominal"
+   ]
+  ],
+  "tris": 708,
+  "glb": "models/wiring-plate-1g-std-blank.glb",
+  "thumb": "thumbs/wiring-plate-1g-std-blank.jpg",
+  "orbit": "20deg 75deg auto",
+  "sources": [
+   {
+    "label": "Archtoolbox — faceplate sizes and openings (toggle 0.401 × 0.925, duplex 1.343 × 1.125, decorator 1.310 × 2.630 in)",
+    "url": "https://archtoolbox.com/electrical-faceplate-types-and-dimensions"
+   },
+   {
+    "label": "Leviton wallplate size guide Q-1289 (standard / midway depth, +1.81 in per gang)",
+    "url": "https://frpublish.leviton.com/content/dam/leviton/commercial-industrial/product_documents/solution_sheets/Wallplate%20Size%20Guide%20Q-1289.pdf"
+   },
+   {
+    "label": "Standard duplex plate listing — 2.750 × 4.500 × 0.215 in, 1.343 × 1.125 in cutout",
+    "url": "https://www.stoneway.com/LEVITON-WIRING-DEVICES-80703-W-Leviton-80703-W-1-Gang-Standard-Size-Duplex-Receptacle-Wallplate-Device-Mount-Thermoplastic-Nylon-White/p2292530"
+   }
+  ],
+  "reference": "Archtoolbox opening sizes; Leviton Q-1289 sizes/depths (midway = standard + 0.375 in, +1.81 in per gang); plate listings."
+ },
+ {
+  "slug": "wiring-plate-1g-midway-duplex",
+  "name": "1-gang duplex receptacle wall plate, midway (preferred) size",
+  "family": "Wall plates",
+  "standard": "NEMA WD 6 wallplate dimensions",
+  "category": "Electrical",
+  "key": "3.13 × 4.88 × 0.260 in · 1-gang duplex receptacle",
+  "keywords": "wall plate cover switch plate outlet cover duplex receptacle 1 gang midway (preferred) thermoplastic nylon",
+  "summary": "Midway (preferred) 1-gang thermoplastic wall plate, ivory: two 1.343 × 1.125 in duplex openings on 1.531 in centres, centre screw, countersunk for 6-32 oval-head screws, hollow back with 0.07 in wall.",
+  "specs": [
+   [
+    "Size",
+    "3.13 × 4.88 in (79.5 × 124.0 mm)"
+   ],
+   [
+    "Depth",
+    "0.260 in"
+   ],
+   [
+    "Gangs",
+    "1"
+   ],
+   [
+    "Openings",
+    "two 1.343 × 1.125 in duplex openings on 1.531 in centres, centre screw"
+   ],
+   [
+    "Wall",
+    "0.07 in nominal"
+   ]
+  ],
+  "tris": 1108,
+  "glb": "models/wiring-plate-1g-midway-duplex.glb",
+  "thumb": "thumbs/wiring-plate-1g-midway-duplex.jpg",
+  "orbit": "20deg 75deg auto",
+  "sources": [
+   {
+    "label": "Archtoolbox — faceplate sizes and openings (toggle 0.401 × 0.925, duplex 1.343 × 1.125, decorator 1.310 × 2.630 in)",
+    "url": "https://archtoolbox.com/electrical-faceplate-types-and-dimensions"
+   },
+   {
+    "label": "Leviton wallplate size guide Q-1289 (standard / midway depth, +1.81 in per gang)",
+    "url": "https://frpublish.leviton.com/content/dam/leviton/commercial-industrial/product_documents/solution_sheets/Wallplate%20Size%20Guide%20Q-1289.pdf"
+   },
+   {
+    "label": "Standard duplex plate listing — 2.750 × 4.500 × 0.215 in, 1.343 × 1.125 in cutout",
+    "url": "https://www.stoneway.com/LEVITON-WIRING-DEVICES-80703-W-Leviton-80703-W-1-Gang-Standard-Size-Duplex-Receptacle-Wallplate-Device-Mount-Thermoplastic-Nylon-White/p2292530"
+   }
+  ],
+  "reference": "Archtoolbox opening sizes; Leviton Q-1289 sizes/depths (midway = standard + 0.375 in, +1.81 in per gang); plate listings."
+ },
+ {
+  "slug": "wiring-plate-1g-midway-toggle",
+  "name": "1-gang toggle switch wall plate, midway (preferred) size",
+  "family": "Wall plates",
+  "standard": "NEMA WD 6 wallplate dimensions",
+  "category": "Electrical",
+  "key": "3.13 × 4.88 × 0.260 in · 1-gang toggle switch",
+  "keywords": "wall plate cover switch plate outlet cover toggle switch 1 gang midway (preferred) thermoplastic nylon",
+  "summary": "Midway (preferred) 1-gang thermoplastic wall plate, ivory: 0.401 × 0.925 in toggle opening, screws 2-3/8 in apart, countersunk for 6-32 oval-head screws, hollow back with 0.07 in wall.",
+  "specs": [
+   [
+    "Size",
+    "3.13 × 4.88 in (79.5 × 124.0 mm)"
+   ],
+   [
+    "Depth",
+    "0.260 in"
+   ],
+   [
+    "Gangs",
+    "1"
+   ],
+   [
+    "Openings",
+    "0.401 × 0.925 in toggle opening, screws 2-3/8 in apart"
+   ],
+   [
+    "Wall",
+    "0.07 in nominal"
+   ]
+  ],
+  "tris": 792,
+  "glb": "models/wiring-plate-1g-midway-toggle.glb",
+  "thumb": "thumbs/wiring-plate-1g-midway-toggle.jpg",
+  "orbit": "20deg 75deg auto",
+  "sources": [
+   {
+    "label": "Archtoolbox — faceplate sizes and openings (toggle 0.401 × 0.925, duplex 1.343 × 1.125, decorator 1.310 × 2.630 in)",
+    "url": "https://archtoolbox.com/electrical-faceplate-types-and-dimensions"
+   },
+   {
+    "label": "Leviton wallplate size guide Q-1289 (standard / midway depth, +1.81 in per gang)",
+    "url": "https://frpublish.leviton.com/content/dam/leviton/commercial-industrial/product_documents/solution_sheets/Wallplate%20Size%20Guide%20Q-1289.pdf"
+   },
+   {
+    "label": "Standard duplex plate listing — 2.750 × 4.500 × 0.215 in, 1.343 × 1.125 in cutout",
+    "url": "https://www.stoneway.com/LEVITON-WIRING-DEVICES-80703-W-Leviton-80703-W-1-Gang-Standard-Size-Duplex-Receptacle-Wallplate-Device-Mount-Thermoplastic-Nylon-White/p2292530"
+   }
+  ],
+  "reference": "Archtoolbox opening sizes; Leviton Q-1289 sizes/depths (midway = standard + 0.375 in, +1.81 in per gang); plate listings."
+ },
+ {
+  "slug": "wiring-plate-1g-midway-decorator",
+  "name": "1-gang decorator / rocker wall plate, midway (preferred) size",
+  "family": "Wall plates",
+  "standard": "NEMA WD 6 wallplate dimensions",
+  "category": "Electrical",
+  "key": "3.13 × 4.88 × 0.260 in · 1-gang decorator / rocker",
+  "keywords": "wall plate cover switch plate outlet cover decorator / rocker 1 gang midway (preferred) thermoplastic nylon",
+  "summary": "Midway (preferred) 1-gang thermoplastic wall plate, ivory: 1.31 × 2.63 in decorator opening, screws 3.81 in apart, countersunk for 6-32 oval-head screws, hollow back with 0.07 in wall.",
+  "specs": [
+   [
+    "Size",
+    "3.13 × 4.88 in (79.5 × 124.0 mm)"
+   ],
+   [
+    "Depth",
+    "0.260 in"
+   ],
+   [
+    "Gangs",
+    "1"
+   ],
+   [
+    "Openings",
+    "1.31 × 2.63 in decorator opening, screws 3.81 in apart"
+   ],
+   [
+    "Wall",
+    "0.07 in nominal"
+   ]
+  ],
+  "tris": 794,
+  "glb": "models/wiring-plate-1g-midway-decorator.glb",
+  "thumb": "thumbs/wiring-plate-1g-midway-decorator.jpg",
+  "orbit": "20deg 75deg auto",
+  "sources": [
+   {
+    "label": "Archtoolbox — faceplate sizes and openings (toggle 0.401 × 0.925, duplex 1.343 × 1.125, decorator 1.310 × 2.630 in)",
+    "url": "https://archtoolbox.com/electrical-faceplate-types-and-dimensions"
+   },
+   {
+    "label": "Leviton wallplate size guide Q-1289 (standard / midway depth, +1.81 in per gang)",
+    "url": "https://frpublish.leviton.com/content/dam/leviton/commercial-industrial/product_documents/solution_sheets/Wallplate%20Size%20Guide%20Q-1289.pdf"
+   },
+   {
+    "label": "Standard duplex plate listing — 2.750 × 4.500 × 0.215 in, 1.343 × 1.125 in cutout",
+    "url": "https://www.stoneway.com/LEVITON-WIRING-DEVICES-80703-W-Leviton-80703-W-1-Gang-Standard-Size-Duplex-Receptacle-Wallplate-Device-Mount-Thermoplastic-Nylon-White/p2292530"
+   }
+  ],
+  "reference": "Archtoolbox opening sizes; Leviton Q-1289 sizes/depths (midway = standard + 0.375 in, +1.81 in per gang); plate listings."
+ },
+ {
+  "slug": "wiring-plate-1g-midway-blank",
+  "name": "1-gang blank wall plate, midway (preferred) size",
+  "family": "Wall plates",
+  "standard": "NEMA WD 6 wallplate dimensions",
+  "category": "Electrical",
+  "key": "3.13 × 4.88 × 0.260 in · 1-gang blank",
+  "keywords": "wall plate cover switch plate outlet cover blank 1 gang midway (preferred) thermoplastic nylon",
+  "summary": "Midway (preferred) 1-gang thermoplastic wall plate, ivory: no opening; screws to the box ears at 3-9/32 in, countersunk for 6-32 oval-head screws, hollow back with 0.07 in wall.",
+  "specs": [
+   [
+    "Size",
+    "3.13 × 4.88 in (79.5 × 124.0 mm)"
+   ],
+   [
+    "Depth",
+    "0.260 in"
+   ],
+   [
+    "Gangs",
+    "1"
+   ],
+   [
+    "Openings",
+    "no opening; screws to the box ears at 3-9/32 in"
+   ],
+   [
+    "Wall",
+    "0.07 in nominal"
+   ]
+  ],
+  "tris": 708,
+  "glb": "models/wiring-plate-1g-midway-blank.glb",
+  "thumb": "thumbs/wiring-plate-1g-midway-blank.jpg",
+  "orbit": "20deg 75deg auto",
+  "sources": [
+   {
+    "label": "Archtoolbox — faceplate sizes and openings (toggle 0.401 × 0.925, duplex 1.343 × 1.125, decorator 1.310 × 2.630 in)",
+    "url": "https://archtoolbox.com/electrical-faceplate-types-and-dimensions"
+   },
+   {
+    "label": "Leviton wallplate size guide Q-1289 (standard / midway depth, +1.81 in per gang)",
+    "url": "https://frpublish.leviton.com/content/dam/leviton/commercial-industrial/product_documents/solution_sheets/Wallplate%20Size%20Guide%20Q-1289.pdf"
+   },
+   {
+    "label": "Standard duplex plate listing — 2.750 × 4.500 × 0.215 in, 1.343 × 1.125 in cutout",
+    "url": "https://www.stoneway.com/LEVITON-WIRING-DEVICES-80703-W-Leviton-80703-W-1-Gang-Standard-Size-Duplex-Receptacle-Wallplate-Device-Mount-Thermoplastic-Nylon-White/p2292530"
+   }
+  ],
+  "reference": "Archtoolbox opening sizes; Leviton Q-1289 sizes/depths (midway = standard + 0.375 in, +1.81 in per gang); plate listings."
+ },
+ {
+  "slug": "wiring-plate-2g-std-duplex",
+  "name": "2-gang duplex receptacle wall plate, standard size",
+  "family": "Wall plates",
+  "standard": "NEMA WD 6 wallplate dimensions",
+  "category": "Electrical",
+  "key": "4.56 × 4.50 × 0.215 in · 2-gang duplex receptacle",
+  "keywords": "wall plate cover switch plate outlet cover duplex receptacle 2 gang standard thermoplastic nylon",
+  "summary": "Standard 2-gang thermoplastic wall plate, white: two 1.343 × 1.125 in duplex openings on 1.531 in centres, centre screw, countersunk for 6-32 oval-head screws, hollow back with 0.07 in wall.",
+  "specs": [
+   [
+    "Size",
+    "4.56 × 4.50 in (115.8 × 114.3 mm)"
+   ],
+   [
+    "Depth",
+    "0.215 in"
+   ],
+   [
+    "Gang spacing",
+    "1.81 in"
+   ],
+   [
+    "Openings",
+    "two 1.343 × 1.125 in duplex openings on 1.531 in centres, centre screw"
+   ],
+   [
+    "Wall",
+    "0.07 in nominal"
+   ]
+  ],
+  "tris": 1900,
+  "glb": "models/wiring-plate-2g-std-duplex.glb",
+  "thumb": "thumbs/wiring-plate-2g-std-duplex.jpg",
+  "orbit": "20deg 75deg auto",
+  "sources": [
+   {
+    "label": "Archtoolbox — faceplate sizes and openings (toggle 0.401 × 0.925, duplex 1.343 × 1.125, decorator 1.310 × 2.630 in)",
+    "url": "https://archtoolbox.com/electrical-faceplate-types-and-dimensions"
+   },
+   {
+    "label": "Leviton wallplate size guide Q-1289 (standard / midway depth, +1.81 in per gang)",
+    "url": "https://frpublish.leviton.com/content/dam/leviton/commercial-industrial/product_documents/solution_sheets/Wallplate%20Size%20Guide%20Q-1289.pdf"
+   },
+   {
+    "label": "2-gang plate SP826W — 4.56 × 4.5 in, 0.07 in wall",
+    "url": "https://www.legrand.us/p/print/SP826W.pdf"
+   }
+  ],
+  "reference": "Archtoolbox opening sizes; Leviton Q-1289 sizes/depths (midway = standard + 0.375 in, +1.81 in per gang); plate listings."
+ },
+ {
+  "slug": "wiring-plate-2g-std-toggle",
+  "name": "2-gang toggle switch wall plate, standard size",
+  "family": "Wall plates",
+  "standard": "NEMA WD 6 wallplate dimensions",
+  "category": "Electrical",
+  "key": "4.56 × 4.50 × 0.215 in · 2-gang toggle switch",
+  "keywords": "wall plate cover switch plate outlet cover toggle switch 2 gang standard thermoplastic nylon",
+  "summary": "Standard 2-gang thermoplastic wall plate, white: 0.401 × 0.925 in toggle opening, screws 2-3/8 in apart, countersunk for 6-32 oval-head screws, hollow back with 0.07 in wall.",
+  "specs": [
+   [
+    "Size",
+    "4.56 × 4.50 in (115.8 × 114.3 mm)"
+   ],
+   [
+    "Depth",
+    "0.215 in"
+   ],
+   [
+    "Gang spacing",
+    "1.81 in"
+   ],
+   [
+    "Openings",
+    "0.401 × 0.925 in toggle opening, screws 2-3/8 in apart"
+   ],
+   [
+    "Wall",
+    "0.07 in nominal"
+   ]
+  ],
+  "tris": 1268,
+  "glb": "models/wiring-plate-2g-std-toggle.glb",
+  "thumb": "thumbs/wiring-plate-2g-std-toggle.jpg",
+  "orbit": "20deg 75deg auto",
+  "sources": [
+   {
+    "label": "Archtoolbox — faceplate sizes and openings (toggle 0.401 × 0.925, duplex 1.343 × 1.125, decorator 1.310 × 2.630 in)",
+    "url": "https://archtoolbox.com/electrical-faceplate-types-and-dimensions"
+   },
+   {
+    "label": "Leviton wallplate size guide Q-1289 (standard / midway depth, +1.81 in per gang)",
+    "url": "https://frpublish.leviton.com/content/dam/leviton/commercial-industrial/product_documents/solution_sheets/Wallplate%20Size%20Guide%20Q-1289.pdf"
+   },
+   {
+    "label": "2-gang plate SP826W — 4.56 × 4.5 in, 0.07 in wall",
+    "url": "https://www.legrand.us/p/print/SP826W.pdf"
+   }
+  ],
+  "reference": "Archtoolbox opening sizes; Leviton Q-1289 sizes/depths (midway = standard + 0.375 in, +1.81 in per gang); plate listings."
+ },
+ {
+  "slug": "wiring-plate-2g-std-decorator",
+  "name": "2-gang decorator / rocker wall plate, standard size",
+  "family": "Wall plates",
+  "standard": "NEMA WD 6 wallplate dimensions",
+  "category": "Electrical",
+  "key": "4.56 × 4.50 × 0.215 in · 2-gang decorator / rocker",
+  "keywords": "wall plate cover switch plate outlet cover decorator / rocker 2 gang standard thermoplastic nylon",
+  "summary": "Standard 2-gang thermoplastic wall plate, white: 1.31 × 2.63 in decorator opening, screws 3.81 in apart, countersunk for 6-32 oval-head screws, hollow back with 0.07 in wall.",
+  "specs": [
+   [
+    "Size",
+    "4.56 × 4.50 in (115.8 × 114.3 mm)"
+   ],
+   [
+    "Depth",
+    "0.215 in"
+   ],
+   [
+    "Gang spacing",
+    "1.81 in"
+   ],
+   [
+    "Openings",
+    "1.31 × 2.63 in decorator opening, screws 3.81 in apart"
+   ],
+   [
+    "Wall",
+    "0.07 in nominal"
+   ]
+  ],
+  "tris": 1268,
+  "glb": "models/wiring-plate-2g-std-decorator.glb",
+  "thumb": "thumbs/wiring-plate-2g-std-decorator.jpg",
+  "orbit": "20deg 75deg auto",
+  "sources": [
+   {
+    "label": "Archtoolbox — faceplate sizes and openings (toggle 0.401 × 0.925, duplex 1.343 × 1.125, decorator 1.310 × 2.630 in)",
+    "url": "https://archtoolbox.com/electrical-faceplate-types-and-dimensions"
+   },
+   {
+    "label": "Leviton wallplate size guide Q-1289 (standard / midway depth, +1.81 in per gang)",
+    "url": "https://frpublish.leviton.com/content/dam/leviton/commercial-industrial/product_documents/solution_sheets/Wallplate%20Size%20Guide%20Q-1289.pdf"
+   },
+   {
+    "label": "2-gang plate SP826W — 4.56 × 4.5 in, 0.07 in wall",
+    "url": "https://www.legrand.us/p/print/SP826W.pdf"
+   }
+  ],
+  "reference": "Archtoolbox opening sizes; Leviton Q-1289 sizes/depths (midway = standard + 0.375 in, +1.81 in per gang); plate listings."
+ },
+ {
+  "slug": "wiring-plate-2g-std-blank",
+  "name": "2-gang blank wall plate, standard size",
+  "family": "Wall plates",
+  "standard": "NEMA WD 6 wallplate dimensions",
+  "category": "Electrical",
+  "key": "4.56 × 4.50 × 0.215 in · 2-gang blank",
+  "keywords": "wall plate cover switch plate outlet cover blank 2 gang standard thermoplastic nylon",
+  "summary": "Standard 2-gang thermoplastic wall plate, white: no opening; screws to the box ears at 3-9/32 in, countersunk for 6-32 oval-head screws, hollow back with 0.07 in wall.",
+  "specs": [
+   [
+    "Size",
+    "4.56 × 4.50 in (115.8 × 114.3 mm)"
+   ],
+   [
+    "Depth",
+    "0.215 in"
+   ],
+   [
+    "Gang spacing",
+    "1.81 in"
+   ],
+   [
+    "Openings",
+    "no opening; screws to the box ears at 3-9/32 in"
+   ],
+   [
+    "Wall",
+    "0.07 in nominal"
+   ]
+  ],
+  "tris": 1100,
+  "glb": "models/wiring-plate-2g-std-blank.glb",
+  "thumb": "thumbs/wiring-plate-2g-std-blank.jpg",
+  "orbit": "20deg 75deg auto",
+  "sources": [
+   {
+    "label": "Archtoolbox — faceplate sizes and openings (toggle 0.401 × 0.925, duplex 1.343 × 1.125, decorator 1.310 × 2.630 in)",
+    "url": "https://archtoolbox.com/electrical-faceplate-types-and-dimensions"
+   },
+   {
+    "label": "Leviton wallplate size guide Q-1289 (standard / midway depth, +1.81 in per gang)",
+    "url": "https://frpublish.leviton.com/content/dam/leviton/commercial-industrial/product_documents/solution_sheets/Wallplate%20Size%20Guide%20Q-1289.pdf"
+   },
+   {
+    "label": "2-gang plate SP826W — 4.56 × 4.5 in, 0.07 in wall",
+    "url": "https://www.legrand.us/p/print/SP826W.pdf"
+   }
+  ],
+  "reference": "Archtoolbox opening sizes; Leviton Q-1289 sizes/depths (midway = standard + 0.375 in, +1.81 in per gang); plate listings."
+ },
+ {
+  "slug": "wiring-box-pvc-1g-18cuin",
+  "name": "1-gang PVC new-work box, 18 cu in",
+  "family": "Electrical boxes",
+  "standard": "UL 514C / NEC 314",
+  "category": "Electrical",
+  "key": "2-1/4 × 3-3/4 × 2-7/8 in · 18 cu in · captive nails",
+  "keywords": "electrical box outlet box switch box single gang new work pvc nail on 18 cubic inch",
+  "summary": "Nail-on non-metallic device box for new construction: tapered body, 6-32 device-screw bosses at 3-9/32 in, push-out wire-entry tabs and two captive nails in sleeves set 1/2 in back for drywall.",
+  "specs": [
+   [
+    "Size",
+    "2.25 × 3.75 in, 2.875 in deep"
+   ],
+   [
+    "Volume",
+    "18 cu in (rated)"
+   ],
+   [
+    "Device screws",
+    "6-32 on 3-9/32 in"
+   ],
+   [
+    "Mounting",
+    "2 captive 8d nails, 1/2 in setback"
+   ],
+   [
+    "Material",
+    "PVC"
+   ]
+  ],
+  "tris": 1274,
+  "glb": "models/wiring-box-pvc-1g-18cuin.glb",
+  "thumb": "thumbs/wiring-box-pvc-1g-18cuin.jpg",
+  "orbit": "25deg 70deg auto",
+  "sources": [
+   {
+    "label": "Gexpro — 1-gang nail-on PVC box, 18 cu in, 2-7/8 in deep",
+    "url": "https://www.gexpro.com/p/17349/carlon/switch-outlet-box-with-captive-nails-1-gang-2-7-8-deep-non-metallic/034481100256/b118a"
+   },
+   {
+    "label": "1-gang 18 cu in new-work PVC box listing",
+    "url": "https://www.gardnerbender.com/en/p/BOX-NS18N"
+   }
+  ],
+  "reference": "Box dimensions from 18 cu in nail-on box listings (2-1/4 × 3-3/4 × 2-7/8 in)."
+ },
+ {
+  "slug": "wiring-box-pvc-2g-32cuin",
+  "name": "2-gang PVC new-work box, 32 cu in",
+  "family": "Electrical boxes",
+  "standard": "UL 514C / NEC 314",
+  "category": "Electrical",
+  "key": "4 × 3-3/4 × 3 in · 32 cu in · gangs 1.81 in apart",
+  "keywords": "electrical box two gang double new work pvc nail on 32 cubic inch",
+  "summary": "Two-gang nail-on PVC device box: four 6-32 device bosses (gangs 1.81 in apart), push-out wire-entry tabs and captive nails.",
+  "specs": [
+   [
+    "Size",
+    "4.00 × 3.75 in, 3.00 in deep"
+   ],
+   [
+    "Volume",
+    "32 cu in (rated)"
+   ],
+   [
+    "Device screws",
+    "6-32 on 3-9/32 in, gangs 1.81 in"
+   ],
+   [
+    "Mounting",
+    "2 captive 8d nails"
+   ],
+   [
+    "Material",
+    "PVC"
+   ]
+  ],
+  "tris": 1892,
+  "glb": "models/wiring-box-pvc-2g-32cuin.glb",
+  "thumb": "thumbs/wiring-box-pvc-2g-32cuin.jpg",
+  "orbit": "25deg 70deg auto",
+  "sources": [
+   {
+    "label": "Crescent — 2-gang new-work PVC box, 32 cu in, 3-3/4 × 4 × 3 in",
+    "url": "https://www.crescentelectric.com/product/162666/two-gang-nail-on-new-work-outlet-box-volume-32-cubic-inches-length-3-34-inches-width-4-inches-d-25655f73"
+   },
+   {
+    "label": "Leviton wallplate size guide Q-1289 (standard / midway depth, +1.81 in per gang)",
+    "url": "https://frpublish.leviton.com/content/dam/leviton/commercial-industrial/product_documents/solution_sheets/Wallplate%20Size%20Guide%20Q-1289.pdf"
+   }
+  ],
+  "reference": "Crescent listing for 2-gang 32 cu in box (3-3/4 × 4 × 3 in)."
+ },
+ {
+  "slug": "wiring-box-steel-4sq-1-5in",
+  "name": "4 in square steel box, 1-1/2 in deep",
+  "family": "Electrical boxes",
+  "standard": "UL 514A / NEC 314.16 (21.0 cu in)",
+  "category": "Electrical",
+  "key": "4 × 4 × 1-1/2 in · 21 cu in · 8 × 3/4 side KOs",
+  "keywords": "4 inch square box junction box steel galvanized 1900 box knockouts",
+  "summary": "Drawn galvanized steel junction box: rounded corners, eight 3/4 in side knockouts, two 1/2 and two 3/4 in bottom knockouts (score rings shown), 8-32 cover ears, 10-32 ground hole on a raised boss.",
+  "specs": [
+   [
+    "Size",
+    "4.00 × 4.00 × 1.50 in"
+   ],
+   [
+    "Volume",
+    "21.0 cu in"
+   ],
+   [
+    "Side KOs",
+    "8 × 3/4 in (Ø1.109 in)"
+   ],
+   [
+    "Bottom KOs",
+    "2 × 1/2 in (Ø0.875) + 2 × 3/4 in"
+   ],
+   [
+    "Wall",
+    "1.6 mm (16 ga)"
+   ]
+  ],
+  "tris": 5565,
+  "glb": "models/wiring-box-steel-4sq-1-5in.glb",
+  "thumb": "thumbs/wiring-box-steel-4sq-1-5in.jpg",
+  "orbit": "20deg 40deg auto",
+  "sources": [
+   {
+    "label": "Gexpro — 4 in square box 1-1/2 in deep, 21 cu in, 8 × 3/4 side + 2 × 1/2 & 2 × 3/4 bottom KOs",
+    "url": "https://gexpro.com/p/22749/appleton/4-square-box-drawn-1-1-2-depth-1-2-and-3-4-knockouts-steel/687855500963/4s3-4-dr"
+   },
+   {
+    "label": "NEMA Bulletin 71 — knockout diameters (1/2 trade 0.875 in, 3/4 trade 1.109 in nominal)",
+    "url": "https://www.nema.org/Technical/Documents/Bull_71_reaffirmed_12_15_11.pdf"
+   }
+  ],
+  "reference": "Gexpro/Appleton 4S3/4-DR listing for KO layout and volume; KO diameters per NEMA Bulletin 71."
+ },
+ {
+  "slug": "wiring-box-steel-4oct-1-5in",
+  "name": "4 in octagon steel ceiling box, 1-1/2 in deep",
+  "family": "Electrical boxes",
+  "standard": "UL 514A / NEC 314.16 (15.5 cu in)",
+  "category": "Electrical",
+  "key": "4 in octagon × 1-1/2 in · 15.5 cu in · fixture ears 3-1/2 in",
+  "keywords": "octagon box ceiling box light fixture box steel galvanized",
+  "summary": "Drawn galvanized steel octagon box for ceiling fixtures: two 8-32 tapped fixture ears 3-1/2 in on centre, four 3/4 in side knockouts on the diagonal flats, three 1/2 and two 3/4 in bottom knockouts.",
+  "specs": [
+   [
+    "Size",
+    "4 in across flats × 1.50 in"
+   ],
+   [
+    "Volume",
+    "15.5 cu in (NEC rating)"
+   ],
+   [
+    "Fixture ears",
+    "8-32, 3-1/2 in O.C."
+   ],
+   [
+    "Side KOs",
+    "4 × 3/4 in"
+   ],
+   [
+    "Bottom KOs",
+    "3 × 1/2 + 2 × 3/4 in"
+   ]
+  ],
+  "tris": 4176,
+  "glb": "models/wiring-box-steel-4oct-1-5in.glb",
+  "thumb": "thumbs/wiring-box-steel-4oct-1-5in.jpg",
+  "orbit": "20deg 40deg auto",
+  "sources": [
+   {
+    "label": "Gexpro — 4 in octagon box 1-1/2 in deep, 15.5 cu in, 4 × 3/4 side + 3 × 1/2 & 2 × 3/4 bottom KOs",
+    "url": "https://gexpro.com/p/21710/appleton/4-octagon-box-1-1-2-deep-3-4-kos-steel/687855750108/4o-3-4"
+   },
+   {
+    "label": "Octagon box with fixture ears 3-1/2 in O.C.",
+    "url": "https://www.southwire.com/electrical-components/steel-boxes-covers-accessories/4-octagon-box-3-1-2-deep-drawn-w-t-bar-slots-and-fixture-ears3-1-2-o-c-/p/54181-TBAR"
+   },
+   {
+    "label": "NEMA Bulletin 71 — knockout diameters (1/2 trade 0.875 in, 3/4 trade 1.109 in nominal)",
+    "url": "https://www.nema.org/Technical/Documents/Bull_71_reaffirmed_12_15_11.pdf"
+   }
+  ],
+  "reference": "Gexpro/Appleton 4O-3/4 listing; Southwire fixture ears 3-1/2 in O.C.; KO diameters per NEMA Bulletin 71."
+ }
+]
