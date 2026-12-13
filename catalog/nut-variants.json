@@ -1,0 +1,2592 @@
+[
+ {
+  "slug": "nutvar-nylock-m3",
+  "name": "M3 nylon-insert lock nut",
+  "family": "Nylon-insert lock nuts",
+  "standard": "DIN 985 (ISO 10511 successor)",
+  "category": "Hardware",
+  "key": "M3×0.5 · 5.5 mm AF · h 4 mm",
+  "keywords": "m3 nyloc nylock lock nut locknut prevailing torque nylon insert din 985 iso 10511 self-locking",
+  "summary": "Prevailing-torque hex lock nut, M3 coarse thread, with the natural nylon ring held by a crimped collar above the hex; the ring bore is slightly under the thread minor diameter so the bolt forms its own thread. True ISO 68-1 helical thread through the steel hex. Zinc-plated steel (class 8).",
+  "specs": [
+   [
+    "Thread",
+    "M3 × 0.5 (coarse)"
+   ],
+   [
+    "Width across flats s",
+    "5.5 mm"
+   ],
+   [
+    "Width across corners",
+    "6.35 mm"
+   ],
+   [
+    "Overall height h",
+    "4 mm"
+   ],
+   [
+    "Hex (metal) height m min",
+    "2.4 mm"
+   ],
+   [
+    "Nylon insert height (modelled)",
+    "1.23 mm"
+   ],
+   [
+    "Wrench size",
+    "5.5 mm"
+   ],
+   [
+    "ISO 10511 thin equivalent",
+    "s 5.5 mm, h 3.9 mm max"
+   ],
+   [
+    "Origin",
+    "Centre of bearing face"
+   ]
+  ],
+  "tris": 3760,
+  "glb": "models/nutvar-nylock-m3.glb",
+  "thumb": "thumbs/nutvar-nylock-m3.jpg",
+  "orbit": "20deg 55deg auto",
+  "sources": [
+   {
+    "label": "Westfield Fasteners - DIN 985 nylon insert nut table",
+    "url": "https://westfieldfasteners.co.uk/Standards/Nut-HexNy-M.html"
+   },
+   {
+    "label": "ISO 10511:1997 sample (Table 1, thin nylon-insert nuts)",
+    "url": "https://cdn.standards.iteh.ai/samples/18580/3c6637cfdcd44b2d82aaa7e9dd0beecc/ISO-10511-1997.pdf"
+   },
+   {
+    "label": "fasten.it - DIN EN ISO 10511 table",
+    "url": "https://fasten.it/Norms/Norm/DIN_EN_ISO_10511"
+   }
+  ],
+  "reference": "DIN 985 s, h, m (Westfield table); ISO 10511 thin values listed for comparison; collar diameter ~0.92 s is not standardised."
+ },
+ {
+  "slug": "nutvar-nylock-m4",
+  "name": "M4 nylon-insert lock nut",
+  "family": "Nylon-insert lock nuts",
+  "standard": "DIN 985 (ISO 10511 successor)",
+  "category": "Hardware",
+  "key": "M4×0.7 · 7 mm AF · h 5 mm",
+  "keywords": "m4 nyloc nylock lock nut locknut prevailing torque nylon insert din 985 iso 10511 self-locking",
+  "summary": "Prevailing-torque hex lock nut, M4 coarse thread, with the natural nylon ring held by a crimped collar above the hex; the ring bore is slightly under the thread minor diameter so the bolt forms its own thread. True ISO 68-1 helical thread through the steel hex. Zinc-plated steel (class 8).",
+  "specs": [
+   [
+    "Thread",
+    "M4 × 0.7 (coarse)"
+   ],
+   [
+    "Width across flats s",
+    "7 mm"
+   ],
+   [
+    "Width across corners",
+    "8.08 mm"
+   ],
+   [
+    "Overall height h",
+    "5 mm"
+   ],
+   [
+    "Hex (metal) height m min",
+    "2.9 mm"
+   ],
+   [
+    "Nylon insert height (modelled)",
+    "1.66 mm"
+   ],
+   [
+    "Wrench size",
+    "7 mm"
+   ],
+   [
+    "ISO 10511 thin equivalent",
+    "s 7 mm, h 5 mm max"
+   ],
+   [
+    "Origin",
+    "Centre of bearing face"
+   ]
+  ],
+  "tris": 3504,
+  "glb": "models/nutvar-nylock-m4.glb",
+  "thumb": "thumbs/nutvar-nylock-m4.jpg",
+  "orbit": "20deg 55deg auto",
+  "sources": [
+   {
+    "label": "Westfield Fasteners - DIN 985 nylon insert nut table",
+    "url": "https://westfieldfasteners.co.uk/Standards/Nut-HexNy-M.html"
+   },
+   {
+    "label": "ISO 10511:1997 sample (Table 1, thin nylon-insert nuts)",
+    "url": "https://cdn.standards.iteh.ai/samples/18580/3c6637cfdcd44b2d82aaa7e9dd0beecc/ISO-10511-1997.pdf"
+   },
+   {
+    "label": "fasten.it - DIN EN ISO 10511 table",
+    "url": "https://fasten.it/Norms/Norm/DIN_EN_ISO_10511"
+   }
+  ],
+  "reference": "DIN 985 s, h, m (Westfield table); ISO 10511 thin values listed for comparison; collar diameter ~0.92 s is not standardised."
+ },
+ {
+  "slug": "nutvar-nylock-m5",
+  "name": "M5 nylon-insert lock nut",
+  "family": "Nylon-insert lock nuts",
+  "standard": "DIN 985 (ISO 10511 successor)",
+  "category": "Hardware",
+  "key": "M5×0.8 · 8 mm AF · h 5 mm",
+  "keywords": "m5 nyloc nylock lock nut locknut prevailing torque nylon insert din 985 iso 10511 self-locking",
+  "summary": "Prevailing-torque hex lock nut, M5 coarse thread, with the natural nylon ring held by a crimped collar above the hex; the ring bore is slightly under the thread minor diameter so the bolt forms its own thread. True ISO 68-1 helical thread through the steel hex. Zinc-plated steel (class 8).",
+  "specs": [
+   [
+    "Thread",
+    "M5 × 0.8 (coarse)"
+   ],
+   [
+    "Width across flats s",
+    "8 mm"
+   ],
+   [
+    "Width across corners",
+    "9.24 mm"
+   ],
+   [
+    "Overall height h",
+    "5 mm"
+   ],
+   [
+    "Hex (metal) height m min",
+    "3.2 mm"
+   ],
+   [
+    "Nylon insert height (modelled)",
+    "1.3 mm"
+   ],
+   [
+    "Wrench size",
+    "8 mm"
+   ],
+   [
+    "ISO 10511 thin equivalent",
+    "s 8 mm, h 5 mm max"
+   ],
+   [
+    "Origin",
+    "Centre of bearing face"
+   ]
+  ],
+  "tris": 3448,
+  "glb": "models/nutvar-nylock-m5.glb",
+  "thumb": "thumbs/nutvar-nylock-m5.jpg",
+  "orbit": "20deg 55deg auto",
+  "sources": [
+   {
+    "label": "Westfield Fasteners - DIN 985 nylon insert nut table",
+    "url": "https://westfieldfasteners.co.uk/Standards/Nut-HexNy-M.html"
+   },
+   {
+    "label": "ISO 10511:1997 sample (Table 1, thin nylon-insert nuts)",
+    "url": "https://cdn.standards.iteh.ai/samples/18580/3c6637cfdcd44b2d82aaa7e9dd0beecc/ISO-10511-1997.pdf"
+   },
+   {
+    "label": "fasten.it - DIN EN ISO 10511 table",
+    "url": "https://fasten.it/Norms/Norm/DIN_EN_ISO_10511"
+   }
+  ],
+  "reference": "DIN 985 s, h, m (Westfield table); ISO 10511 thin values listed for comparison; collar diameter ~0.92 s is not standardised."
+ },
+ {
+  "slug": "nutvar-nylock-m6",
+  "name": "M6 nylon-insert lock nut",
+  "family": "Nylon-insert lock nuts",
+  "standard": "DIN 985 (ISO 10511 successor)",
+  "category": "Hardware",
+  "key": "M6×1 · 10 mm AF · h 6 mm",
+  "keywords": "m6 nyloc nylock lock nut locknut prevailing torque nylon insert din 985 iso 10511 self-locking",
+  "summary": "Prevailing-torque hex lock nut, M6 coarse thread, with the natural nylon ring held by a crimped collar above the hex; the ring bore is slightly under the thread minor diameter so the bolt forms its own thread. True ISO 68-1 helical thread through the steel hex. Zinc-plated steel (class 8).",
+  "specs": [
+   [
+    "Thread",
+    "M6 × 1 (coarse)"
+   ],
+   [
+    "Width across flats s",
+    "10 mm"
+   ],
+   [
+    "Width across corners",
+    "11.55 mm"
+   ],
+   [
+    "Overall height h",
+    "6 mm"
+   ],
+   [
+    "Hex (metal) height m min",
+    "4 mm"
+   ],
+   [
+    "Nylon insert height (modelled)",
+    "1.38 mm"
+   ],
+   [
+    "Wrench size",
+    "10 mm"
+   ],
+   [
+    "ISO 10511 thin equivalent",
+    "s 10 mm, h 6 mm max"
+   ],
+   [
+    "Origin",
+    "Centre of bearing face"
+   ]
+  ],
+  "tris": 5180,
+  "glb": "models/nutvar-nylock-m6.glb",
+  "thumb": "thumbs/nutvar-nylock-m6.jpg",
+  "orbit": "20deg 55deg auto",
+  "sources": [
+   {
+    "label": "Westfield Fasteners - DIN 985 nylon insert nut table",
+    "url": "https://westfieldfasteners.co.uk/Standards/Nut-HexNy-M.html"
+   },
+   {
+    "label": "ISO 10511:1997 sample (Table 1, thin nylon-insert nuts)",
+    "url": "https://cdn.standards.iteh.ai/samples/18580/3c6637cfdcd44b2d82aaa7e9dd0beecc/ISO-10511-1997.pdf"
+   },
+   {
+    "label": "fasten.it - DIN EN ISO 10511 table",
+    "url": "https://fasten.it/Norms/Norm/DIN_EN_ISO_10511"
+   }
+  ],
+  "reference": "DIN 985 s, h, m (Westfield table); ISO 10511 thin values listed for comparison; collar diameter ~0.92 s is not standardised."
+ },
+ {
+  "slug": "nutvar-nylock-m8",
+  "name": "M8 nylon-insert lock nut",
+  "family": "Nylon-insert lock nuts",
+  "standard": "DIN 985 (ISO 10511 successor)",
+  "category": "Hardware",
+  "key": "M8×1.25 · 13 mm AF · h 8 mm",
+  "keywords": "m8 nyloc nylock lock nut locknut prevailing torque nylon insert din 985 iso 10511 self-locking",
+  "summary": "Prevailing-torque hex lock nut, M8 coarse thread, with the natural nylon ring held by a crimped collar above the hex; the ring bore is slightly under the thread minor diameter so the bolt forms its own thread. True ISO 68-1 helical thread through the steel hex. Zinc-plated steel (class 8).",
+  "specs": [
+   [
+    "Thread",
+    "M8 × 1.25 (coarse)"
+   ],
+   [
+    "Width across flats s",
+    "13 mm"
+   ],
+   [
+    "Width across corners",
+    "15.01 mm"
+   ],
+   [
+    "Overall height h",
+    "8 mm"
+   ],
+   [
+    "Hex (metal) height m min",
+    "5.5 mm"
+   ],
+   [
+    "Nylon insert height (modelled)",
+    "1.7 mm"
+   ],
+   [
+    "Wrench size",
+    "13 mm"
+   ],
+   [
+    "ISO 10511 thin equivalent",
+    "s 13 mm, h 6.76 mm max"
+   ],
+   [
+    "Origin",
+    "Centre of bearing face"
+   ]
+  ],
+  "tris": 5412,
+  "glb": "models/nutvar-nylock-m8.glb",
+  "thumb": "thumbs/nutvar-nylock-m8.jpg",
+  "orbit": "20deg 55deg auto",
+  "sources": [
+   {
+    "label": "Westfield Fasteners - DIN 985 nylon insert nut table",
+    "url": "https://westfieldfasteners.co.uk/Standards/Nut-HexNy-M.html"
+   },
+   {
+    "label": "ISO 10511:1997 sample (Table 1, thin nylon-insert nuts)",
+    "url": "https://cdn.standards.iteh.ai/samples/18580/3c6637cfdcd44b2d82aaa7e9dd0beecc/ISO-10511-1997.pdf"
+   },
+   {
+    "label": "fasten.it - DIN EN ISO 10511 table",
+    "url": "https://fasten.it/Norms/Norm/DIN_EN_ISO_10511"
+   }
+  ],
+  "reference": "DIN 985 s, h, m (Westfield table); ISO 10511 thin values listed for comparison; collar diameter ~0.92 s is not standardised."
+ },
+ {
+  "slug": "nutvar-nylock-m10",
+  "name": "M10 nylon-insert lock nut",
+  "family": "Nylon-insert lock nuts",
+  "standard": "DIN 985 (ISO 10511 successor)",
+  "category": "Hardware",
+  "key": "M10×1.5 · 17 mm AF · h 10 mm",
+  "keywords": "m10 nyloc nylock lock nut locknut prevailing torque nylon insert din 985 iso 10511 self-locking",
+  "summary": "Prevailing-torque hex lock nut, M10 coarse thread, with the natural nylon ring held by a crimped collar above the hex; the ring bore is slightly under the thread minor diameter so the bolt forms its own thread. True ISO 68-1 helical thread through the steel hex. Zinc-plated steel (class 8).",
+  "specs": [
+   [
+    "Thread",
+    "M10 × 1.5 (coarse)"
+   ],
+   [
+    "Width across flats s",
+    "17 mm"
+   ],
+   [
+    "Width across corners",
+    "19.63 mm"
+   ],
+   [
+    "Overall height h",
+    "10 mm"
+   ],
+   [
+    "Hex (metal) height m min",
+    "6.5 mm"
+   ],
+   [
+    "Nylon insert height (modelled)",
+    "2.46 mm"
+   ],
+   [
+    "Wrench size",
+    "17 mm"
+   ],
+   [
+    "ISO 10511 thin equivalent",
+    "s 16 mm, h 8.56 mm max"
+   ],
+   [
+    "Origin",
+    "Centre of bearing face"
+   ]
+  ],
+  "tris": 5372,
+  "glb": "models/nutvar-nylock-m10.glb",
+  "thumb": "thumbs/nutvar-nylock-m10.jpg",
+  "orbit": "20deg 55deg auto",
+  "sources": [
+   {
+    "label": "Westfield Fasteners - DIN 985 nylon insert nut table",
+    "url": "https://westfieldfasteners.co.uk/Standards/Nut-HexNy-M.html"
+   },
+   {
+    "label": "ISO 10511:1997 sample (Table 1, thin nylon-insert nuts)",
+    "url": "https://cdn.standards.iteh.ai/samples/18580/3c6637cfdcd44b2d82aaa7e9dd0beecc/ISO-10511-1997.pdf"
+   },
+   {
+    "label": "fasten.it - DIN EN ISO 10511 table",
+    "url": "https://fasten.it/Norms/Norm/DIN_EN_ISO_10511"
+   }
+  ],
+  "reference": "DIN 985 s, h, m (Westfield table); ISO 10511 thin values listed for comparison; collar diameter ~0.92 s is not standardised."
+ },
+ {
+  "slug": "nutvar-nylock-m12",
+  "name": "M12 nylon-insert lock nut",
+  "family": "Nylon-insert lock nuts",
+  "standard": "DIN 985 (ISO 10511 successor)",
+  "category": "Hardware",
+  "key": "M12×1.75 · 19 mm AF · h 12 mm",
+  "keywords": "m12 nyloc nylock lock nut locknut prevailing torque nylon insert din 985 iso 10511 self-locking",
+  "summary": "Prevailing-torque hex lock nut, M12 coarse thread, with the natural nylon ring held by a crimped collar above the hex; the ring bore is slightly under the thread minor diameter so the bolt forms its own thread. True ISO 68-1 helical thread through the steel hex. Zinc-plated steel (class 8).",
+  "specs": [
+   [
+    "Thread",
+    "M12 × 1.75 (coarse)"
+   ],
+   [
+    "Width across flats s",
+    "19 mm"
+   ],
+   [
+    "Width across corners",
+    "21.94 mm"
+   ],
+   [
+    "Overall height h",
+    "12 mm"
+   ],
+   [
+    "Hex (metal) height m min",
+    "8 mm"
+   ],
+   [
+    "Nylon insert height (modelled)",
+    "2.84 mm"
+   ],
+   [
+    "Wrench size",
+    "19 mm"
+   ],
+   [
+    "ISO 10511 thin equivalent",
+    "s 18 mm, h 10.23 mm max"
+   ],
+   [
+    "Origin",
+    "Centre of bearing face"
+   ]
+  ],
+  "tris": 5512,
+  "glb": "models/nutvar-nylock-m12.glb",
+  "thumb": "thumbs/nutvar-nylock-m12.jpg",
+  "orbit": "20deg 55deg auto",
+  "sources": [
+   {
+    "label": "Westfield Fasteners - DIN 985 nylon insert nut table",
+    "url": "https://westfieldfasteners.co.uk/Standards/Nut-HexNy-M.html"
+   },
+   {
+    "label": "ISO 10511:1997 sample (Table 1, thin nylon-insert nuts)",
+    "url": "https://cdn.standards.iteh.ai/samples/18580/3c6637cfdcd44b2d82aaa7e9dd0beecc/ISO-10511-1997.pdf"
+   },
+   {
+    "label": "fasten.it - DIN EN ISO 10511 table",
+    "url": "https://fasten.it/Norms/Norm/DIN_EN_ISO_10511"
+   }
+  ],
+  "reference": "DIN 985 s, h, m (Westfield table); ISO 10511 thin values listed for comparison; collar diameter ~0.92 s is not standardised."
+ },
+ {
+  "slug": "nutvar-nylock-m14",
+  "name": "M14 nylon-insert lock nut",
+  "family": "Nylon-insert lock nuts",
+  "standard": "DIN 985 (ISO 10511 successor)",
+  "category": "Hardware",
+  "key": "M14×2 · 22 mm AF · h 14 mm",
+  "keywords": "m14 nyloc nylock lock nut locknut prevailing torque nylon insert din 985 iso 10511 self-locking",
+  "summary": "Prevailing-torque hex lock nut, M14 coarse thread, with the natural nylon ring held by a crimped collar above the hex; the ring bore is slightly under the thread minor diameter so the bolt forms its own thread. True ISO 68-1 helical thread through the steel hex. Zinc-plated steel (class 8).",
+  "specs": [
+   [
+    "Thread",
+    "M14 × 2 (coarse)"
+   ],
+   [
+    "Width across flats s",
+    "22 mm"
+   ],
+   [
+    "Width across corners",
+    "25.40 mm"
+   ],
+   [
+    "Overall height h",
+    "14 mm"
+   ],
+   [
+    "Hex (metal) height m min",
+    "9.5 mm"
+   ],
+   [
+    "Nylon insert height (modelled)",
+    "3.16 mm"
+   ],
+   [
+    "Wrench size",
+    "22 mm"
+   ],
+   [
+    "ISO 10511 thin equivalent",
+    "s 21 mm, h 11.32 mm max"
+   ],
+   [
+    "Origin",
+    "Centre of bearing face"
+   ]
+  ],
+  "tris": 5612,
+  "glb": "models/nutvar-nylock-m14.glb",
+  "thumb": "thumbs/nutvar-nylock-m14.jpg",
+  "orbit": "20deg 55deg auto",
+  "sources": [
+   {
+    "label": "Westfield Fasteners - DIN 985 nylon insert nut table",
+    "url": "https://westfieldfasteners.co.uk/Standards/Nut-HexNy-M.html"
+   },
+   {
+    "label": "ISO 10511:1997 sample (Table 1, thin nylon-insert nuts)",
+    "url": "https://cdn.standards.iteh.ai/samples/18580/3c6637cfdcd44b2d82aaa7e9dd0beecc/ISO-10511-1997.pdf"
+   },
+   {
+    "label": "fasten.it - DIN EN ISO 10511 table",
+    "url": "https://fasten.it/Norms/Norm/DIN_EN_ISO_10511"
+   }
+  ],
+  "reference": "DIN 985 s, h, m (Westfield table); ISO 10511 thin values listed for comparison; collar diameter ~0.92 s is not standardised."
+ },
+ {
+  "slug": "nutvar-nylock-m16",
+  "name": "M16 nylon-insert lock nut",
+  "family": "Nylon-insert lock nuts",
+  "standard": "DIN 985 (ISO 10511 successor)",
+  "category": "Hardware",
+  "key": "M16×2 · 24 mm AF · h 16 mm",
+  "keywords": "m16 nyloc nylock lock nut locknut prevailing torque nylon insert din 985 iso 10511 self-locking",
+  "summary": "Prevailing-torque hex lock nut, M16 coarse thread, with the natural nylon ring held by a crimped collar above the hex; the ring bore is slightly under the thread minor diameter so the bolt forms its own thread. True ISO 68-1 helical thread through the steel hex. Zinc-plated steel (class 8).",
+  "specs": [
+   [
+    "Thread",
+    "M16 × 2 (coarse)"
+   ],
+   [
+    "Width across flats s",
+    "24 mm"
+   ],
+   [
+    "Width across corners",
+    "27.71 mm"
+   ],
+   [
+    "Overall height h",
+    "16 mm"
+   ],
+   [
+    "Hex (metal) height m min",
+    "10.5 mm"
+   ],
+   [
+    "Nylon insert height (modelled)",
+    "4.04 mm"
+   ],
+   [
+    "Wrench size",
+    "24 mm"
+   ],
+   [
+    "ISO 10511 thin equivalent",
+    "s 24 mm, h 12.42 mm max"
+   ],
+   [
+    "Origin",
+    "Centre of bearing face"
+   ]
+  ],
+  "tris": 5900,
+  "glb": "models/nutvar-nylock-m16.glb",
+  "thumb": "thumbs/nutvar-nylock-m16.jpg",
+  "orbit": "20deg 55deg auto",
+  "sources": [
+   {
+    "label": "Westfield Fasteners - DIN 985 nylon insert nut table",
+    "url": "https://westfieldfasteners.co.uk/Standards/Nut-HexNy-M.html"
+   },
+   {
+    "label": "ISO 10511:1997 sample (Table 1, thin nylon-insert nuts)",
+    "url": "https://cdn.standards.iteh.ai/samples/18580/3c6637cfdcd44b2d82aaa7e9dd0beecc/ISO-10511-1997.pdf"
+   },
+   {
+    "label": "fasten.it - DIN EN ISO 10511 table",
+    "url": "https://fasten.it/Norms/Norm/DIN_EN_ISO_10511"
+   }
+  ],
+  "reference": "DIN 985 s, h, m (Westfield table); ISO 10511 thin values listed for comparison; collar diameter ~0.92 s is not standardised."
+ },
+ {
+  "slug": "nutvar-nylock-m18",
+  "name": "M18 nylon-insert lock nut",
+  "family": "Nylon-insert lock nuts",
+  "standard": "DIN 985 (ISO 10511 successor)",
+  "category": "Hardware",
+  "key": "M18×2.5 · 27 mm AF · h 18.5 mm",
+  "keywords": "m18 nyloc nylock lock nut locknut prevailing torque nylon insert din 985 iso 10511 self-locking",
+  "summary": "Prevailing-torque hex lock nut, M18 coarse thread, with the natural nylon ring held by a crimped collar above the hex; the ring bore is slightly under the thread minor diameter so the bolt forms its own thread. True ISO 68-1 helical thread through the steel hex. Zinc-plated steel (class 8).",
+  "specs": [
+   [
+    "Thread",
+    "M18 × 2.5 (coarse)"
+   ],
+   [
+    "Width across flats s",
+    "27 mm"
+   ],
+   [
+    "Width across corners",
+    "31.18 mm"
+   ],
+   [
+    "Overall height h",
+    "18.5 mm"
+   ],
+   [
+    "Hex (metal) height m min",
+    "13 mm"
+   ],
+   [
+    "Nylon insert height (modelled)",
+    "3.86 mm"
+   ],
+   [
+    "Wrench size",
+    "27 mm"
+   ],
+   [
+    "Origin",
+    "Centre of bearing face"
+   ]
+  ],
+  "tris": 5872,
+  "glb": "models/nutvar-nylock-m18.glb",
+  "thumb": "thumbs/nutvar-nylock-m18.jpg",
+  "orbit": "20deg 55deg auto",
+  "sources": [
+   {
+    "label": "Westfield Fasteners - DIN 985 nylon insert nut table",
+    "url": "https://westfieldfasteners.co.uk/Standards/Nut-HexNy-M.html"
+   },
+   {
+    "label": "ISO 10511:1997 sample (Table 1, thin nylon-insert nuts)",
+    "url": "https://cdn.standards.iteh.ai/samples/18580/3c6637cfdcd44b2d82aaa7e9dd0beecc/ISO-10511-1997.pdf"
+   },
+   {
+    "label": "fasten.it - DIN EN ISO 10511 table",
+    "url": "https://fasten.it/Norms/Norm/DIN_EN_ISO_10511"
+   }
+  ],
+  "reference": "DIN 985 s, h, m (Westfield table); ISO 10511 thin values listed for comparison; collar diameter ~0.92 s is not standardised."
+ },
+ {
+  "slug": "nutvar-nylock-m20",
+  "name": "M20 nylon-insert lock nut",
+  "family": "Nylon-insert lock nuts",
+  "standard": "DIN 985 (ISO 10511 successor)",
+  "category": "Hardware",
+  "key": "M20×2.5 · 30 mm AF · h 20 mm",
+  "keywords": "m20 nyloc nylock lock nut locknut prevailing torque nylon insert din 985 iso 10511 self-locking",
+  "summary": "Prevailing-torque hex lock nut, M20 coarse thread, with the natural nylon ring held by a crimped collar above the hex; the ring bore is slightly under the thread minor diameter so the bolt forms its own thread. True ISO 68-1 helical thread through the steel hex. Zinc-plated steel (class 8).",
+  "specs": [
+   [
+    "Thread",
+    "M20 × 2.5 (coarse)"
+   ],
+   [
+    "Width across flats s",
+    "30 mm"
+   ],
+   [
+    "Width across corners",
+    "34.64 mm"
+   ],
+   [
+    "Overall height h",
+    "20 mm"
+   ],
+   [
+    "Hex (metal) height m min",
+    "14 mm"
+   ],
+   [
+    "Nylon insert height (modelled)",
+    "4.18 mm"
+   ],
+   [
+    "Wrench size",
+    "30 mm"
+   ],
+   [
+    "ISO 10511 thin equivalent",
+    "s 30 mm, h 14.9 mm max"
+   ],
+   [
+    "Origin",
+    "Centre of bearing face"
+   ]
+  ],
+  "tris": 6104,
+  "glb": "models/nutvar-nylock-m20.glb",
+  "thumb": "thumbs/nutvar-nylock-m20.jpg",
+  "orbit": "20deg 55deg auto",
+  "sources": [
+   {
+    "label": "Westfield Fasteners - DIN 985 nylon insert nut table",
+    "url": "https://westfieldfasteners.co.uk/Standards/Nut-HexNy-M.html"
+   },
+   {
+    "label": "ISO 10511:1997 sample (Table 1, thin nylon-insert nuts)",
+    "url": "https://cdn.standards.iteh.ai/samples/18580/3c6637cfdcd44b2d82aaa7e9dd0beecc/ISO-10511-1997.pdf"
+   },
+   {
+    "label": "fasten.it - DIN EN ISO 10511 table",
+    "url": "https://fasten.it/Norms/Norm/DIN_EN_ISO_10511"
+   }
+  ],
+  "reference": "DIN 985 s, h, m (Westfield table); ISO 10511 thin values listed for comparison; collar diameter ~0.92 s is not standardised."
+ },
+ {
+  "slug": "nutvar-nylock-m22",
+  "name": "M22 nylon-insert lock nut",
+  "family": "Nylon-insert lock nuts",
+  "standard": "DIN 985 (ISO 10511 successor)",
+  "category": "Hardware",
+  "key": "M22×2.5 · 32 mm AF · h 22 mm",
+  "keywords": "m22 nyloc nylock lock nut locknut prevailing torque nylon insert din 985 iso 10511 self-locking",
+  "summary": "Prevailing-torque hex lock nut, M22 coarse thread, with the natural nylon ring held by a crimped collar above the hex; the ring bore is slightly under the thread minor diameter so the bolt forms its own thread. True ISO 68-1 helical thread through the steel hex. Zinc-plated steel (class 8).",
+  "specs": [
+   [
+    "Thread",
+    "M22 × 2.5 (coarse)"
+   ],
+   [
+    "Width across flats s",
+    "32 mm"
+   ],
+   [
+    "Width across corners",
+    "36.95 mm"
+   ],
+   [
+    "Overall height h",
+    "22 mm"
+   ],
+   [
+    "Hex (metal) height m min",
+    "15 mm"
+   ],
+   [
+    "Nylon insert height (modelled)",
+    "5.06 mm"
+   ],
+   [
+    "Wrench size",
+    "32 mm"
+   ],
+   [
+    "Origin",
+    "Centre of bearing face"
+   ]
+  ],
+  "tris": 6332,
+  "glb": "models/nutvar-nylock-m22.glb",
+  "thumb": "thumbs/nutvar-nylock-m22.jpg",
+  "orbit": "20deg 55deg auto",
+  "sources": [
+   {
+    "label": "Westfield Fasteners - DIN 985 nylon insert nut table",
+    "url": "https://westfieldfasteners.co.uk/Standards/Nut-HexNy-M.html"
+   },
+   {
+    "label": "ISO 10511:1997 sample (Table 1, thin nylon-insert nuts)",
+    "url": "https://cdn.standards.iteh.ai/samples/18580/3c6637cfdcd44b2d82aaa7e9dd0beecc/ISO-10511-1997.pdf"
+   },
+   {
+    "label": "fasten.it - DIN EN ISO 10511 table",
+    "url": "https://fasten.it/Norms/Norm/DIN_EN_ISO_10511"
+   }
+  ],
+  "reference": "DIN 985 s, h, m (Westfield table); ISO 10511 thin values listed for comparison; collar diameter ~0.92 s is not standardised."
+ },
+ {
+  "slug": "nutvar-nylock-m24",
+  "name": "M24 nylon-insert lock nut",
+  "family": "Nylon-insert lock nuts",
+  "standard": "DIN 985 (ISO 10511 successor)",
+  "category": "Hardware",
+  "key": "M24×3 · 36 mm AF · h 24 mm",
+  "keywords": "m24 nyloc nylock lock nut locknut prevailing torque nylon insert din 985 iso 10511 self-locking",
+  "summary": "Prevailing-torque hex lock nut, M24 coarse thread, with the natural nylon ring held by a crimped collar above the hex; the ring bore is slightly under the thread minor diameter so the bolt forms its own thread. True ISO 68-1 helical thread through the steel hex. Zinc-plated steel (class 8).",
+  "specs": [
+   [
+    "Thread",
+    "M24 × 3 (coarse)"
+   ],
+   [
+    "Width across flats s",
+    "36 mm"
+   ],
+   [
+    "Width across corners",
+    "41.57 mm"
+   ],
+   [
+    "Overall height h",
+    "24 mm"
+   ],
+   [
+    "Hex (metal) height m min",
+    "15 mm"
+   ],
+   [
+    "Nylon insert height (modelled)",
+    "6.82 mm"
+   ],
+   [
+    "Wrench size",
+    "36 mm"
+   ],
+   [
+    "ISO 10511 thin equivalent",
+    "s 36 mm, h 17.8 mm max"
+   ],
+   [
+    "Origin",
+    "Centre of bearing face"
+   ]
+  ],
+  "tris": 5756,
+  "glb": "models/nutvar-nylock-m24.glb",
+  "thumb": "thumbs/nutvar-nylock-m24.jpg",
+  "orbit": "20deg 55deg auto",
+  "sources": [
+   {
+    "label": "Westfield Fasteners - DIN 985 nylon insert nut table",
+    "url": "https://westfieldfasteners.co.uk/Standards/Nut-HexNy-M.html"
+   },
+   {
+    "label": "ISO 10511:1997 sample (Table 1, thin nylon-insert nuts)",
+    "url": "https://cdn.standards.iteh.ai/samples/18580/3c6637cfdcd44b2d82aaa7e9dd0beecc/ISO-10511-1997.pdf"
+   },
+   {
+    "label": "fasten.it - DIN EN ISO 10511 table",
+    "url": "https://fasten.it/Norms/Norm/DIN_EN_ISO_10511"
+   }
+  ],
+  "reference": "DIN 985 s, h, m (Westfield table); ISO 10511 thin values listed for comparison; collar diameter ~0.92 s is not standardised."
+ },
+ {
+  "slug": "nutvar-jam-m3",
+  "name": "M3 thin jam nut",
+  "family": "Thin jam nuts",
+  "standard": "ISO 4035 / DIN 439-B",
+  "category": "Hardware",
+  "key": "M3×0.5 · 5.5 mm AF · 1.8 mm thin",
+  "keywords": "m3 jam nut thin nut lock nut check nut iso 4035 din 439 half nut",
+  "summary": "Thin (jam) hexagon nut, M3 coarse thread, about half the height of a regular nut; used to lock a full nut or on adjusters. True ISO 68-1 helical thread, 30° chamfers and 120° countersinks on both faces. Zinc-plated steel (class 04).",
+  "specs": [
+   [
+    "Thread",
+    "M3 × 0.5 (coarse)"
+   ],
+   [
+    "Width across flats s",
+    "5.5 mm"
+   ],
+   [
+    "Width across corners",
+    "6.35 mm"
+   ],
+   [
+    "Height m",
+    "1.8 mm"
+   ],
+   [
+    "Wrench size",
+    "5.5 mm"
+   ],
+   [
+    "Origin",
+    "Centre of bearing face"
+   ]
+  ],
+  "tris": 1952,
+  "glb": "models/nutvar-jam-m3.glb",
+  "thumb": "thumbs/nutvar-jam-m3.jpg",
+  "orbit": "20deg 55deg auto",
+  "sources": [
+   {
+    "label": "fasten.it - DIN EN ISO 4035 thin nut table",
+    "url": "https://fasten.it/Norms/Norm/DIN_EN_ISO_4035"
+   }
+  ],
+  "reference": "ISO 4035 nominal s and m (max); thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "nutvar-jam-m4",
+  "name": "M4 thin jam nut",
+  "family": "Thin jam nuts",
+  "standard": "ISO 4035 / DIN 439-B",
+  "category": "Hardware",
+  "key": "M4×0.7 · 7 mm AF · 2.2 mm thin",
+  "keywords": "m4 jam nut thin nut lock nut check nut iso 4035 din 439 half nut",
+  "summary": "Thin (jam) hexagon nut, M4 coarse thread, about half the height of a regular nut; used to lock a full nut or on adjusters. True ISO 68-1 helical thread, 30° chamfers and 120° countersinks on both faces. Zinc-plated steel (class 04).",
+  "specs": [
+   [
+    "Thread",
+    "M4 × 0.7 (coarse)"
+   ],
+   [
+    "Width across flats s",
+    "7 mm"
+   ],
+   [
+    "Width across corners",
+    "8.08 mm"
+   ],
+   [
+    "Height m",
+    "2.2 mm"
+   ],
+   [
+    "Wrench size",
+    "7 mm"
+   ],
+   [
+    "Origin",
+    "Centre of bearing face"
+   ]
+  ],
+  "tris": 1776,
+  "glb": "models/nutvar-jam-m4.glb",
+  "thumb": "thumbs/nutvar-jam-m4.jpg",
+  "orbit": "20deg 55deg auto",
+  "sources": [
+   {
+    "label": "fasten.it - DIN EN ISO 4035 thin nut table",
+    "url": "https://fasten.it/Norms/Norm/DIN_EN_ISO_4035"
+   }
+  ],
+  "reference": "ISO 4035 nominal s and m (max); thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "nutvar-jam-m5",
+  "name": "M5 thin jam nut",
+  "family": "Thin jam nuts",
+  "standard": "ISO 4035 / DIN 439-B",
+  "category": "Hardware",
+  "key": "M5×0.8 · 8 mm AF · 2.7 mm thin",
+  "keywords": "m5 jam nut thin nut lock nut check nut iso 4035 din 439 half nut",
+  "summary": "Thin (jam) hexagon nut, M5 coarse thread, about half the height of a regular nut; used to lock a full nut or on adjusters. True ISO 68-1 helical thread, 30° chamfers and 120° countersinks on both faces. Zinc-plated steel (class 04).",
+  "specs": [
+   [
+    "Thread",
+    "M5 × 0.8 (coarse)"
+   ],
+   [
+    "Width across flats s",
+    "8 mm"
+   ],
+   [
+    "Width across corners",
+    "9.24 mm"
+   ],
+   [
+    "Height m",
+    "2.7 mm"
+   ],
+   [
+    "Wrench size",
+    "8 mm"
+   ],
+   [
+    "Origin",
+    "Centre of bearing face"
+   ]
+  ],
+  "tris": 1864,
+  "glb": "models/nutvar-jam-m5.glb",
+  "thumb": "thumbs/nutvar-jam-m5.jpg",
+  "orbit": "20deg 55deg auto",
+  "sources": [
+   {
+    "label": "fasten.it - DIN EN ISO 4035 thin nut table",
+    "url": "https://fasten.it/Norms/Norm/DIN_EN_ISO_4035"
+   }
+  ],
+  "reference": "ISO 4035 nominal s and m (max); thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "nutvar-jam-m6",
+  "name": "M6 thin jam nut",
+  "family": "Thin jam nuts",
+  "standard": "ISO 4035 / DIN 439-B",
+  "category": "Hardware",
+  "key": "M6×1 · 10 mm AF · 3.2 mm thin",
+  "keywords": "m6 jam nut thin nut lock nut check nut iso 4035 din 439 half nut",
+  "summary": "Thin (jam) hexagon nut, M6 coarse thread, about half the height of a regular nut; used to lock a full nut or on adjusters. True ISO 68-1 helical thread, 30° chamfers and 120° countersinks on both faces. Zinc-plated steel (class 04).",
+  "specs": [
+   [
+    "Thread",
+    "M6 × 1 (coarse)"
+   ],
+   [
+    "Width across flats s",
+    "10 mm"
+   ],
+   [
+    "Width across corners",
+    "11.55 mm"
+   ],
+   [
+    "Height m",
+    "3.2 mm"
+   ],
+   [
+    "Wrench size",
+    "10 mm"
+   ],
+   [
+    "Origin",
+    "Centre of bearing face"
+   ]
+  ],
+  "tris": 2704,
+  "glb": "models/nutvar-jam-m6.glb",
+  "thumb": "thumbs/nutvar-jam-m6.jpg",
+  "orbit": "20deg 55deg auto",
+  "sources": [
+   {
+    "label": "fasten.it - DIN EN ISO 4035 thin nut table",
+    "url": "https://fasten.it/Norms/Norm/DIN_EN_ISO_4035"
+   }
+  ],
+  "reference": "ISO 4035 nominal s and m (max); thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "nutvar-jam-m8",
+  "name": "M8 thin jam nut",
+  "family": "Thin jam nuts",
+  "standard": "ISO 4035 / DIN 439-B",
+  "category": "Hardware",
+  "key": "M8×1.25 · 13 mm AF · 4 mm thin",
+  "keywords": "m8 jam nut thin nut lock nut check nut iso 4035 din 439 half nut",
+  "summary": "Thin (jam) hexagon nut, M8 coarse thread, about half the height of a regular nut; used to lock a full nut or on adjusters. True ISO 68-1 helical thread, 30° chamfers and 120° countersinks on both faces. Zinc-plated steel (class 04).",
+  "specs": [
+   [
+    "Thread",
+    "M8 × 1.25 (coarse)"
+   ],
+   [
+    "Width across flats s",
+    "13 mm"
+   ],
+   [
+    "Width across corners",
+    "15.01 mm"
+   ],
+   [
+    "Height m",
+    "4 mm"
+   ],
+   [
+    "Wrench size",
+    "13 mm"
+   ],
+   [
+    "Origin",
+    "Centre of bearing face"
+   ]
+  ],
+  "tris": 2704,
+  "glb": "models/nutvar-jam-m8.glb",
+  "thumb": "thumbs/nutvar-jam-m8.jpg",
+  "orbit": "20deg 55deg auto",
+  "sources": [
+   {
+    "label": "fasten.it - DIN EN ISO 4035 thin nut table",
+    "url": "https://fasten.it/Norms/Norm/DIN_EN_ISO_4035"
+   }
+  ],
+  "reference": "ISO 4035 nominal s and m (max); thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "nutvar-jam-m10",
+  "name": "M10 thin jam nut",
+  "family": "Thin jam nuts",
+  "standard": "ISO 4035 / DIN 439-B",
+  "category": "Hardware",
+  "key": "M10×1.5 · 16 mm AF · 5 mm thin",
+  "keywords": "m10 jam nut thin nut lock nut check nut iso 4035 din 439 half nut",
+  "summary": "Thin (jam) hexagon nut, M10 coarse thread, about half the height of a regular nut; used to lock a full nut or on adjusters. True ISO 68-1 helical thread, 30° chamfers and 120° countersinks on both faces. Zinc-plated steel (class 04).",
+  "specs": [
+   [
+    "Thread",
+    "M10 × 1.5 (coarse)"
+   ],
+   [
+    "Width across flats s",
+    "16 mm"
+   ],
+   [
+    "Width across corners",
+    "18.48 mm"
+   ],
+   [
+    "Height m",
+    "5 mm"
+   ],
+   [
+    "Wrench size",
+    "16 mm"
+   ],
+   [
+    "DIN 439 (old) wrench size",
+    "17 mm"
+   ],
+   [
+    "Origin",
+    "Centre of bearing face"
+   ]
+  ],
+  "tris": 2780,
+  "glb": "models/nutvar-jam-m10.glb",
+  "thumb": "thumbs/nutvar-jam-m10.jpg",
+  "orbit": "20deg 55deg auto",
+  "sources": [
+   {
+    "label": "fasten.it - DIN EN ISO 4035 thin nut table",
+    "url": "https://fasten.it/Norms/Norm/DIN_EN_ISO_4035"
+   }
+  ],
+  "reference": "ISO 4035 nominal s and m (max); thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "nutvar-jam-m12",
+  "name": "M12 thin jam nut",
+  "family": "Thin jam nuts",
+  "standard": "ISO 4035 / DIN 439-B",
+  "category": "Hardware",
+  "key": "M12×1.75 · 18 mm AF · 6 mm thin",
+  "keywords": "m12 jam nut thin nut lock nut check nut iso 4035 din 439 half nut",
+  "summary": "Thin (jam) hexagon nut, M12 coarse thread, about half the height of a regular nut; used to lock a full nut or on adjusters. True ISO 68-1 helical thread, 30° chamfers and 120° countersinks on both faces. Zinc-plated steel (class 04).",
+  "specs": [
+   [
+    "Thread",
+    "M12 × 1.75 (coarse)"
+   ],
+   [
+    "Width across flats s",
+    "18 mm"
+   ],
+   [
+    "Width across corners",
+    "20.78 mm"
+   ],
+   [
+    "Height m",
+    "6 mm"
+   ],
+   [
+    "Wrench size",
+    "18 mm"
+   ],
+   [
+    "DIN 439 (old) wrench size",
+    "19 mm"
+   ],
+   [
+    "Origin",
+    "Centre of bearing face"
+   ]
+  ],
+  "tris": 2836,
+  "glb": "models/nutvar-jam-m12.glb",
+  "thumb": "thumbs/nutvar-jam-m12.jpg",
+  "orbit": "20deg 55deg auto",
+  "sources": [
+   {
+    "label": "fasten.it - DIN EN ISO 4035 thin nut table",
+    "url": "https://fasten.it/Norms/Norm/DIN_EN_ISO_4035"
+   }
+  ],
+  "reference": "ISO 4035 nominal s and m (max); thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "nutvar-jam-m14",
+  "name": "M14 thin jam nut",
+  "family": "Thin jam nuts",
+  "standard": "ISO 4035 / DIN 439-B",
+  "category": "Hardware",
+  "key": "M14×2 · 21 mm AF · 7 mm thin",
+  "keywords": "m14 jam nut thin nut lock nut check nut iso 4035 din 439 half nut",
+  "summary": "Thin (jam) hexagon nut, M14 coarse thread, about half the height of a regular nut; used to lock a full nut or on adjusters. True ISO 68-1 helical thread, 30° chamfers and 120° countersinks on both faces. Zinc-plated steel (class 04).",
+  "specs": [
+   [
+    "Thread",
+    "M14 × 2 (coarse)"
+   ],
+   [
+    "Width across flats s",
+    "21 mm"
+   ],
+   [
+    "Width across corners",
+    "24.25 mm"
+   ],
+   [
+    "Height m",
+    "7 mm"
+   ],
+   [
+    "Wrench size",
+    "21 mm"
+   ],
+   [
+    "DIN 439 (old) wrench size",
+    "22 mm"
+   ],
+   [
+    "Origin",
+    "Centre of bearing face"
+   ]
+  ],
+  "tris": 2876,
+  "glb": "models/nutvar-jam-m14.glb",
+  "thumb": "thumbs/nutvar-jam-m14.jpg",
+  "orbit": "20deg 55deg auto",
+  "sources": [
+   {
+    "label": "fasten.it - DIN EN ISO 4035 thin nut table",
+    "url": "https://fasten.it/Norms/Norm/DIN_EN_ISO_4035"
+   }
+  ],
+  "reference": "ISO 4035 nominal s and m (max); thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "nutvar-jam-m16",
+  "name": "M16 thin jam nut",
+  "family": "Thin jam nuts",
+  "standard": "ISO 4035 / DIN 439-B",
+  "category": "Hardware",
+  "key": "M16×2 · 24 mm AF · 8 mm thin",
+  "keywords": "m16 jam nut thin nut lock nut check nut iso 4035 din 439 half nut",
+  "summary": "Thin (jam) hexagon nut, M16 coarse thread, about half the height of a regular nut; used to lock a full nut or on adjusters. True ISO 68-1 helical thread, 30° chamfers and 120° countersinks on both faces. Zinc-plated steel (class 04).",
+  "specs": [
+   [
+    "Thread",
+    "M16 × 2 (coarse)"
+   ],
+   [
+    "Width across flats s",
+    "24 mm"
+   ],
+   [
+    "Width across corners",
+    "27.71 mm"
+   ],
+   [
+    "Height m",
+    "8 mm"
+   ],
+   [
+    "Wrench size",
+    "24 mm"
+   ],
+   [
+    "Origin",
+    "Centre of bearing face"
+   ]
+  ],
+  "tris": 3164,
+  "glb": "models/nutvar-jam-m16.glb",
+  "thumb": "thumbs/nutvar-jam-m16.jpg",
+  "orbit": "20deg 55deg auto",
+  "sources": [
+   {
+    "label": "fasten.it - DIN EN ISO 4035 thin nut table",
+    "url": "https://fasten.it/Norms/Norm/DIN_EN_ISO_4035"
+   }
+  ],
+  "reference": "ISO 4035 nominal s and m (max); thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "nutvar-jam-m18",
+  "name": "M18 thin jam nut",
+  "family": "Thin jam nuts",
+  "standard": "ISO 4035 / DIN 439-B",
+  "category": "Hardware",
+  "key": "M18×2.5 · 27 mm AF · 9 mm thin",
+  "keywords": "m18 jam nut thin nut lock nut check nut iso 4035 din 439 half nut",
+  "summary": "Thin (jam) hexagon nut, M18 coarse thread, about half the height of a regular nut; used to lock a full nut or on adjusters. True ISO 68-1 helical thread, 30° chamfers and 120° countersinks on both faces. Zinc-plated steel (class 04).",
+  "specs": [
+   [
+    "Thread",
+    "M18 × 2.5 (coarse)"
+   ],
+   [
+    "Width across flats s",
+    "27 mm"
+   ],
+   [
+    "Width across corners",
+    "31.18 mm"
+   ],
+   [
+    "Height m",
+    "9 mm"
+   ],
+   [
+    "Wrench size",
+    "27 mm"
+   ],
+   [
+    "Origin",
+    "Centre of bearing face"
+   ]
+  ],
+  "tris": 2936,
+  "glb": "models/nutvar-jam-m18.glb",
+  "thumb": "thumbs/nutvar-jam-m18.jpg",
+  "orbit": "20deg 55deg auto",
+  "sources": [
+   {
+    "label": "fasten.it - DIN EN ISO 4035 thin nut table",
+    "url": "https://fasten.it/Norms/Norm/DIN_EN_ISO_4035"
+   }
+  ],
+  "reference": "ISO 4035 nominal s and m (max); thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "nutvar-jam-m20",
+  "name": "M20 thin jam nut",
+  "family": "Thin jam nuts",
+  "standard": "ISO 4035 / DIN 439-B",
+  "category": "Hardware",
+  "key": "M20×2.5 · 30 mm AF · 10 mm thin",
+  "keywords": "m20 jam nut thin nut lock nut check nut iso 4035 din 439 half nut",
+  "summary": "Thin (jam) hexagon nut, M20 coarse thread, about half the height of a regular nut; used to lock a full nut or on adjusters. True ISO 68-1 helical thread, 30° chamfers and 120° countersinks on both faces. Zinc-plated steel (class 04).",
+  "specs": [
+   [
+    "Thread",
+    "M20 × 2.5 (coarse)"
+   ],
+   [
+    "Width across flats s",
+    "30 mm"
+   ],
+   [
+    "Width across corners",
+    "34.64 mm"
+   ],
+   [
+    "Height m",
+    "10 mm"
+   ],
+   [
+    "Wrench size",
+    "30 mm"
+   ],
+   [
+    "Origin",
+    "Centre of bearing face"
+   ]
+  ],
+  "tris": 3164,
+  "glb": "models/nutvar-jam-m20.glb",
+  "thumb": "thumbs/nutvar-jam-m20.jpg",
+  "orbit": "20deg 55deg auto",
+  "sources": [
+   {
+    "label": "fasten.it - DIN EN ISO 4035 thin nut table",
+    "url": "https://fasten.it/Norms/Norm/DIN_EN_ISO_4035"
+   }
+  ],
+  "reference": "ISO 4035 nominal s and m (max); thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "nutvar-jam-m22",
+  "name": "M22 thin jam nut",
+  "family": "Thin jam nuts",
+  "standard": "ISO 4035 / DIN 439-B",
+  "category": "Hardware",
+  "key": "M22×2.5 · 34 mm AF · 11 mm thin",
+  "keywords": "m22 jam nut thin nut lock nut check nut iso 4035 din 439 half nut",
+  "summary": "Thin (jam) hexagon nut, M22 coarse thread, about half the height of a regular nut; used to lock a full nut or on adjusters. True ISO 68-1 helical thread, 30° chamfers and 120° countersinks on both faces. Zinc-plated steel (class 04).",
+  "specs": [
+   [
+    "Thread",
+    "M22 × 2.5 (coarse)"
+   ],
+   [
+    "Width across flats s",
+    "34 mm"
+   ],
+   [
+    "Width across corners",
+    "39.26 mm"
+   ],
+   [
+    "Height m",
+    "11 mm"
+   ],
+   [
+    "Wrench size",
+    "34 mm"
+   ],
+   [
+    "DIN 439 (old) wrench size",
+    "32 mm"
+   ],
+   [
+    "Origin",
+    "Centre of bearing face"
+   ]
+  ],
+  "tris": 3396,
+  "glb": "models/nutvar-jam-m22.glb",
+  "thumb": "thumbs/nutvar-jam-m22.jpg",
+  "orbit": "20deg 55deg auto",
+  "sources": [
+   {
+    "label": "fasten.it - DIN EN ISO 4035 thin nut table",
+    "url": "https://fasten.it/Norms/Norm/DIN_EN_ISO_4035"
+   }
+  ],
+  "reference": "ISO 4035 nominal s and m (max); thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "nutvar-jam-m24",
+  "name": "M24 thin jam nut",
+  "family": "Thin jam nuts",
+  "standard": "ISO 4035 / DIN 439-B",
+  "category": "Hardware",
+  "key": "M24×3 · 36 mm AF · 12 mm thin",
+  "keywords": "m24 jam nut thin nut lock nut check nut iso 4035 din 439 half nut",
+  "summary": "Thin (jam) hexagon nut, M24 coarse thread, about half the height of a regular nut; used to lock a full nut or on adjusters. True ISO 68-1 helical thread, 30° chamfers and 120° countersinks on both faces. Zinc-plated steel (class 04).",
+  "specs": [
+   [
+    "Thread",
+    "M24 × 3 (coarse)"
+   ],
+   [
+    "Width across flats s",
+    "36 mm"
+   ],
+   [
+    "Width across corners",
+    "41.57 mm"
+   ],
+   [
+    "Height m",
+    "12 mm"
+   ],
+   [
+    "Wrench size",
+    "36 mm"
+   ],
+   [
+    "Origin",
+    "Centre of bearing face"
+   ]
+  ],
+  "tris": 3164,
+  "glb": "models/nutvar-jam-m24.glb",
+  "thumb": "thumbs/nutvar-jam-m24.jpg",
+  "orbit": "20deg 55deg auto",
+  "sources": [
+   {
+    "label": "fasten.it - DIN EN ISO 4035 thin nut table",
+    "url": "https://fasten.it/Norms/Norm/DIN_EN_ISO_4035"
+   }
+  ],
+  "reference": "ISO 4035 nominal s and m (max); thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "nutvar-acorn-m4",
+  "name": "M4 domed cap (acorn) nut",
+  "family": "Acorn cap nuts",
+  "standard": "DIN 1587",
+  "category": "Hardware",
+  "key": "M4×0.7 · 7 mm AF · h 8 mm",
+  "keywords": "m4 acorn nut cap nut dome nut domed hex din 1587 blind stainless a2",
+  "summary": "High-type domed cap nut, M4: hex body with a one-piece dome that covers the bolt end. Blind threaded hole (true ISO 68-1 helix) running out to a plain drilled bore with a 118° drill point. A2 stainless steel.",
+  "specs": [
+   [
+    "Thread",
+    "M4 × 0.7 (coarse)"
+   ],
+   [
+    "Width across flats s",
+    "7 mm"
+   ],
+   [
+    "Overall height h",
+    "8 mm"
+   ],
+   [
+    "Hex height m",
+    "4.1 mm"
+   ],
+   [
+    "Dome diameter dk",
+    "6.5 mm"
+   ],
+   [
+    "Thread depth t (min)",
+    "5.26 mm"
+   ],
+   [
+    "Wall above drill point (modelled)",
+    "1.76 mm"
+   ],
+   [
+    "Origin",
+    "Centre of bearing face"
+   ]
+  ],
+  "tris": 4416,
+  "glb": "models/nutvar-acorn-m4.glb",
+  "thumb": "thumbs/nutvar-acorn-m4.jpg",
+  "orbit": "20deg 55deg auto",
+  "sources": [
+   {
+    "label": "fasten.it - DIN 1587 domed cap nut table",
+    "url": "https://fasten.it/en/norms/norm/din_1587"
+   }
+  ],
+  "reference": "DIN 1587 (2014) dk max, h, m max, s, t min; thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "nutvar-acorn-m5",
+  "name": "M5 domed cap (acorn) nut",
+  "family": "Acorn cap nuts",
+  "standard": "DIN 1587",
+  "category": "Hardware",
+  "key": "M5×0.8 · 8 mm AF · h 10 mm",
+  "keywords": "m5 acorn nut cap nut dome nut domed hex din 1587 blind stainless a2",
+  "summary": "High-type domed cap nut, M5: hex body with a one-piece dome that covers the bolt end. Blind threaded hole (true ISO 68-1 helix) running out to a plain drilled bore with a 118° drill point. A2 stainless steel.",
+  "specs": [
+   [
+    "Thread",
+    "M5 × 0.8 (coarse)"
+   ],
+   [
+    "Width across flats s",
+    "8 mm"
+   ],
+   [
+    "Overall height h",
+    "10 mm"
+   ],
+   [
+    "Hex height m",
+    "5.4 mm"
+   ],
+   [
+    "Dome diameter dk",
+    "7.5 mm"
+   ],
+   [
+    "Thread depth t (min)",
+    "7.21 mm"
+   ],
+   [
+    "Wall above drill point (modelled)",
+    "1.54 mm"
+   ],
+   [
+    "Origin",
+    "Centre of bearing face"
+   ]
+  ],
+  "tris": 4992,
+  "glb": "models/nutvar-acorn-m5.glb",
+  "thumb": "thumbs/nutvar-acorn-m5.jpg",
+  "orbit": "20deg 55deg auto",
+  "sources": [
+   {
+    "label": "fasten.it - DIN 1587 domed cap nut table",
+    "url": "https://fasten.it/en/norms/norm/din_1587"
+   }
+  ],
+  "reference": "DIN 1587 (2014) dk max, h, m max, s, t min; thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "nutvar-acorn-m6",
+  "name": "M6 domed cap (acorn) nut",
+  "family": "Acorn cap nuts",
+  "standard": "DIN 1587",
+  "category": "Hardware",
+  "key": "M6×1 · 10 mm AF · h 12 mm",
+  "keywords": "m6 acorn nut cap nut dome nut domed hex din 1587 blind stainless a2",
+  "summary": "High-type domed cap nut, M6: hex body with a one-piece dome that covers the bolt end. Blind threaded hole (true ISO 68-1 helix) running out to a plain drilled bore with a 118° drill point. A2 stainless steel.",
+  "specs": [
+   [
+    "Thread",
+    "M6 × 1 (coarse)"
+   ],
+   [
+    "Width across flats s",
+    "10 mm"
+   ],
+   [
+    "Overall height h",
+    "12 mm"
+   ],
+   [
+    "Hex height m",
+    "6 mm"
+   ],
+   [
+    "Dome diameter dk",
+    "9.5 mm"
+   ],
+   [
+    "Thread depth t (min)",
+    "7.71 mm"
+   ],
+   [
+    "Wall above drill point (modelled)",
+    "2.8 mm"
+   ],
+   [
+    "Origin",
+    "Centre of bearing face"
+   ]
+  ],
+  "tris": 6600,
+  "glb": "models/nutvar-acorn-m6.glb",
+  "thumb": "thumbs/nutvar-acorn-m6.jpg",
+  "orbit": "20deg 55deg auto",
+  "sources": [
+   {
+    "label": "fasten.it - DIN 1587 domed cap nut table",
+    "url": "https://fasten.it/en/norms/norm/din_1587"
+   }
+  ],
+  "reference": "DIN 1587 (2014) dk max, h, m max, s, t min; thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "nutvar-acorn-m8",
+  "name": "M8 domed cap (acorn) nut",
+  "family": "Acorn cap nuts",
+  "standard": "DIN 1587",
+  "category": "Hardware",
+  "key": "M8×1.25 · 13 mm AF · h 15 mm",
+  "keywords": "m8 acorn nut cap nut dome nut domed hex din 1587 blind stainless a2",
+  "summary": "High-type domed cap nut, M8: hex body with a one-piece dome that covers the bolt end. Blind threaded hole (true ISO 68-1 helix) running out to a plain drilled bore with a 118° drill point. A2 stainless steel.",
+  "specs": [
+   [
+    "Thread",
+    "M8 × 1.25 (coarse)"
+   ],
+   [
+    "Width across flats s",
+    "13 mm"
+   ],
+   [
+    "Overall height h",
+    "15 mm"
+   ],
+   [
+    "Hex height m",
+    "8.5 mm"
+   ],
+   [
+    "Dome diameter dk",
+    "12.5 mm"
+   ],
+   [
+    "Thread depth t (min)",
+    "10.7 mm"
+   ],
+   [
+    "Wall above drill point (modelled)",
+    "2.29 mm"
+   ],
+   [
+    "Origin",
+    "Centre of bearing face"
+   ]
+  ],
+  "tris": 7088,
+  "glb": "models/nutvar-acorn-m8.glb",
+  "thumb": "thumbs/nutvar-acorn-m8.jpg",
+  "orbit": "20deg 55deg auto",
+  "sources": [
+   {
+    "label": "fasten.it - DIN 1587 domed cap nut table",
+    "url": "https://fasten.it/en/norms/norm/din_1587"
+   }
+  ],
+  "reference": "DIN 1587 (2014) dk max, h, m max, s, t min; thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "nutvar-acorn-m10",
+  "name": "M10 domed cap (acorn) nut",
+  "family": "Acorn cap nuts",
+  "standard": "DIN 1587",
+  "category": "Hardware",
+  "key": "M10×1.5 · 16 mm AF · h 18 mm",
+  "keywords": "m10 acorn nut cap nut dome nut domed hex din 1587 blind stainless a2",
+  "summary": "High-type domed cap nut, M10: hex body with a one-piece dome that covers the bolt end. Blind threaded hole (true ISO 68-1 helix) running out to a plain drilled bore with a 118° drill point. A2 stainless steel.",
+  "specs": [
+   [
+    "Thread",
+    "M10 × 1.5 (coarse)"
+   ],
+   [
+    "Width across flats s",
+    "16 mm"
+   ],
+   [
+    "Overall height h",
+    "18 mm"
+   ],
+   [
+    "Hex height m",
+    "10 mm"
+   ],
+   [
+    "Dome diameter dk",
+    "15 mm"
+   ],
+   [
+    "Thread depth t (min)",
+    "12.7 mm"
+   ],
+   [
+    "Wall above drill point (modelled)",
+    "2.77 mm"
+   ],
+   [
+    "Origin",
+    "Centre of bearing face"
+   ]
+  ],
+  "tris": 7180,
+  "glb": "models/nutvar-acorn-m10.glb",
+  "thumb": "thumbs/nutvar-acorn-m10.jpg",
+  "orbit": "20deg 55deg auto",
+  "sources": [
+   {
+    "label": "fasten.it - DIN 1587 domed cap nut table",
+    "url": "https://fasten.it/en/norms/norm/din_1587"
+   }
+  ],
+  "reference": "DIN 1587 (2014) dk max, h, m max, s, t min; thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "nutvar-acorn-m12",
+  "name": "M12 domed cap (acorn) nut",
+  "family": "Acorn cap nuts",
+  "standard": "DIN 1587",
+  "category": "Hardware",
+  "key": "M12×1.75 · 18 mm AF · h 22 mm",
+  "keywords": "m12 acorn nut cap nut dome nut domed hex din 1587 blind stainless a2",
+  "summary": "High-type domed cap nut, M12: hex body with a one-piece dome that covers the bolt end. Blind threaded hole (true ISO 68-1 helix) running out to a plain drilled bore with a 118° drill point. A2 stainless steel.",
+  "specs": [
+   [
+    "Thread",
+    "M12 × 1.75 (coarse)"
+   ],
+   [
+    "Width across flats s",
+    "18 mm"
+   ],
+   [
+    "Overall height h",
+    "22 mm"
+   ],
+   [
+    "Hex height m",
+    "11.7 mm"
+   ],
+   [
+    "Dome diameter dk",
+    "17 mm"
+   ],
+   [
+    "Thread depth t (min)",
+    "15.7 mm"
+   ],
+   [
+    "Wall above drill point (modelled)",
+    "3.24 mm"
+   ],
+   [
+    "Origin",
+    "Centre of bearing face"
+   ]
+  ],
+  "tris": 7468,
+  "glb": "models/nutvar-acorn-m12.glb",
+  "thumb": "thumbs/nutvar-acorn-m12.jpg",
+  "orbit": "20deg 55deg auto",
+  "sources": [
+   {
+    "label": "fasten.it - DIN 1587 domed cap nut table",
+    "url": "https://fasten.it/en/norms/norm/din_1587"
+   }
+  ],
+  "reference": "DIN 1587 (2014) dk max, h, m max, s, t min; thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "nutvar-acorn-m14",
+  "name": "M14 domed cap (acorn) nut",
+  "family": "Acorn cap nuts",
+  "standard": "DIN 1587",
+  "category": "Hardware",
+  "key": "M14×2 · 21 mm AF · h 25 mm",
+  "keywords": "m14 acorn nut cap nut dome nut domed hex din 1587 blind stainless a2",
+  "summary": "High-type domed cap nut, M14: hex body with a one-piece dome that covers the bolt end. Blind threaded hole (true ISO 68-1 helix) running out to a plain drilled bore with a 118° drill point. A2 stainless steel.",
+  "specs": [
+   [
+    "Thread",
+    "M14 × 2 (coarse)"
+   ],
+   [
+    "Width across flats s",
+    "21 mm"
+   ],
+   [
+    "Overall height h",
+    "25 mm"
+   ],
+   [
+    "Hex height m",
+    "13 mm"
+   ],
+   [
+    "Dome diameter dk",
+    "20 mm"
+   ],
+   [
+    "Thread depth t (min)",
+    "17.7 mm"
+   ],
+   [
+    "Wall above drill point (modelled)",
+    "3.72 mm"
+   ],
+   [
+    "Origin",
+    "Centre of bearing face"
+   ]
+  ],
+  "tris": 7256,
+  "glb": "models/nutvar-acorn-m14.glb",
+  "thumb": "thumbs/nutvar-acorn-m14.jpg",
+  "orbit": "20deg 55deg auto",
+  "sources": [
+   {
+    "label": "fasten.it - DIN 1587 domed cap nut table",
+    "url": "https://fasten.it/en/norms/norm/din_1587"
+   }
+  ],
+  "reference": "DIN 1587 (2014) dk max, h, m max, s, t min; thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "nutvar-acorn-m16",
+  "name": "M16 domed cap (acorn) nut",
+  "family": "Acorn cap nuts",
+  "standard": "DIN 1587",
+  "category": "Hardware",
+  "key": "M16×2 · 24 mm AF · h 28 mm",
+  "keywords": "m16 acorn nut cap nut dome nut domed hex din 1587 blind stainless a2",
+  "summary": "High-type domed cap nut, M16: hex body with a one-piece dome that covers the bolt end. Blind threaded hole (true ISO 68-1 helix) running out to a plain drilled bore with a 118° drill point. A2 stainless steel.",
+  "specs": [
+   [
+    "Thread",
+    "M16 × 2 (coarse)"
+   ],
+   [
+    "Width across flats s",
+    "24 mm"
+   ],
+   [
+    "Overall height h",
+    "28 mm"
+   ],
+   [
+    "Hex height m",
+    "16 mm"
+   ],
+   [
+    "Dome diameter dk",
+    "23 mm"
+   ],
+   [
+    "Thread depth t (min)",
+    "20.6 mm"
+   ],
+   [
+    "Wall above drill point (modelled)",
+    "3.22 mm"
+   ],
+   [
+    "Origin",
+    "Centre of bearing face"
+   ]
+  ],
+  "tris": 8092,
+  "glb": "models/nutvar-acorn-m16.glb",
+  "thumb": "thumbs/nutvar-acorn-m16.jpg",
+  "orbit": "20deg 55deg auto",
+  "sources": [
+   {
+    "label": "fasten.it - DIN 1587 domed cap nut table",
+    "url": "https://fasten.it/en/norms/norm/din_1587"
+   }
+  ],
+  "reference": "DIN 1587 (2014) dk max, h, m max, s, t min; thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "nutvar-acorn-m18",
+  "name": "M18 domed cap (acorn) nut",
+  "family": "Acorn cap nuts",
+  "standard": "DIN 1587",
+  "category": "Hardware",
+  "key": "M18×2.5 · 27 mm AF · h 32 mm",
+  "keywords": "m18 acorn nut cap nut dome nut domed hex din 1587 blind stainless a2",
+  "summary": "High-type domed cap nut, M18: hex body with a one-piece dome that covers the bolt end. Blind threaded hole (true ISO 68-1 helix) running out to a plain drilled bore with a 118° drill point. A2 stainless steel.",
+  "specs": [
+   [
+    "Thread",
+    "M18 × 2.5 (coarse)"
+   ],
+   [
+    "Width across flats s",
+    "27 mm"
+   ],
+   [
+    "Overall height h",
+    "32 mm"
+   ],
+   [
+    "Hex height m",
+    "18.7 mm"
+   ],
+   [
+    "Dome diameter dk",
+    "26 mm"
+   ],
+   [
+    "Thread depth t (min)",
+    "24.6 mm"
+   ],
+   [
+    "Wall above drill point (modelled)",
+    "2.78 mm"
+   ],
+   [
+    "Origin",
+    "Centre of bearing face"
+   ]
+  ],
+  "tris": 7824,
+  "glb": "models/nutvar-acorn-m18.glb",
+  "thumb": "thumbs/nutvar-acorn-m18.jpg",
+  "orbit": "20deg 55deg auto",
+  "sources": [
+   {
+    "label": "fasten.it - DIN 1587 domed cap nut table",
+    "url": "https://fasten.it/en/norms/norm/din_1587"
+   }
+  ],
+  "reference": "DIN 1587 (2014) dk max, h, m max, s, t min; thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "nutvar-acorn-m20",
+  "name": "M20 domed cap (acorn) nut",
+  "family": "Acorn cap nuts",
+  "standard": "DIN 1587",
+  "category": "Hardware",
+  "key": "M20×2.5 · 30 mm AF · h 34 mm",
+  "keywords": "m20 acorn nut cap nut dome nut domed hex din 1587 blind stainless a2",
+  "summary": "High-type domed cap nut, M20: hex body with a one-piece dome that covers the bolt end. Blind threaded hole (true ISO 68-1 helix) running out to a plain drilled bore with a 118° drill point. A2 stainless steel.",
+  "specs": [
+   [
+    "Thread",
+    "M20 × 2.5 (coarse)"
+   ],
+   [
+    "Width across flats s",
+    "30 mm"
+   ],
+   [
+    "Overall height h",
+    "34 mm"
+   ],
+   [
+    "Hex height m",
+    "19.7 mm"
+   ],
+   [
+    "Dome diameter dk",
+    "28 mm"
+   ],
+   [
+    "Thread depth t (min)",
+    "25.6 mm"
+   ],
+   [
+    "Wall above drill point (modelled)",
+    "3.17 mm"
+   ],
+   [
+    "Origin",
+    "Centre of bearing face"
+   ]
+  ],
+  "tris": 8200,
+  "glb": "models/nutvar-acorn-m20.glb",
+  "thumb": "thumbs/nutvar-acorn-m20.jpg",
+  "orbit": "20deg 55deg auto",
+  "sources": [
+   {
+    "label": "fasten.it - DIN 1587 domed cap nut table",
+    "url": "https://fasten.it/en/norms/norm/din_1587"
+   }
+  ],
+  "reference": "DIN 1587 (2014) dk max, h, m max, s, t min; thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "nutvar-acorn-m22",
+  "name": "M22 domed cap (acorn) nut",
+  "family": "Acorn cap nuts",
+  "standard": "DIN 1587",
+  "category": "Hardware",
+  "key": "M22×2.5 · 34 mm AF · h 39 mm",
+  "keywords": "m22 acorn nut cap nut dome nut domed hex din 1587 blind stainless a2",
+  "summary": "High-type domed cap nut, M22: hex body with a one-piece dome that covers the bolt end. Blind threaded hole (true ISO 68-1 helix) running out to a plain drilled bore with a 118° drill point. A2 stainless steel.",
+  "specs": [
+   [
+    "Thread",
+    "M22 × 2.5 (coarse)"
+   ],
+   [
+    "Width across flats s",
+    "34 mm"
+   ],
+   [
+    "Overall height h",
+    "39 mm"
+   ],
+   [
+    "Hex height m",
+    "22.7 mm"
+   ],
+   [
+    "Dome diameter dk",
+    "33 mm"
+   ],
+   [
+    "Thread depth t (min)",
+    "28.6 mm"
+   ],
+   [
+    "Wall above drill point (modelled)",
+    "4.57 mm"
+   ],
+   [
+    "Origin",
+    "Centre of bearing face"
+   ]
+  ],
+  "tris": 8604,
+  "glb": "models/nutvar-acorn-m22.glb",
+  "thumb": "thumbs/nutvar-acorn-m22.jpg",
+  "orbit": "20deg 55deg auto",
+  "sources": [
+   {
+    "label": "fasten.it - DIN 1587 domed cap nut table",
+    "url": "https://fasten.it/en/norms/norm/din_1587"
+   }
+  ],
+  "reference": "DIN 1587 (2014) dk max, h, m max, s, t min; thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "nutvar-acorn-m24",
+  "name": "M24 domed cap (acorn) nut",
+  "family": "Acorn cap nuts",
+  "standard": "DIN 1587",
+  "category": "Hardware",
+  "key": "M24×3 · 36 mm AF · h 42 mm",
+  "keywords": "m24 acorn nut cap nut dome nut domed hex din 1587 blind stainless a2",
+  "summary": "High-type domed cap nut, M24: hex body with a one-piece dome that covers the bolt end. Blind threaded hole (true ISO 68-1 helix) running out to a plain drilled bore with a 118° drill point. A2 stainless steel.",
+  "specs": [
+   [
+    "Thread",
+    "M24 × 3 (coarse)"
+   ],
+   [
+    "Width across flats s",
+    "36 mm"
+   ],
+   [
+    "Overall height h",
+    "42 mm"
+   ],
+   [
+    "Hex height m",
+    "23.5 mm"
+   ],
+   [
+    "Dome diameter dk",
+    "34 mm"
+   ],
+   [
+    "Thread depth t (min)",
+    "30.5 mm"
+   ],
+   [
+    "Wall above drill point (modelled)",
+    "5.23 mm"
+   ],
+   [
+    "Origin",
+    "Centre of bearing face"
+   ]
+  ],
+  "tris": 8156,
+  "glb": "models/nutvar-acorn-m24.glb",
+  "thumb": "thumbs/nutvar-acorn-m24.jpg",
+  "orbit": "20deg 55deg auto",
+  "sources": [
+   {
+    "label": "fasten.it - DIN 1587 domed cap nut table",
+    "url": "https://fasten.it/en/norms/norm/din_1587"
+   }
+  ],
+  "reference": "DIN 1587 (2014) dk max, h, m max, s, t min; thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "nutvar-flange-m5",
+  "name": "M5 serrated hex flange nut",
+  "family": "Hex flange nuts",
+  "standard": "DIN 6923 / ISO 4161",
+  "category": "Hardware",
+  "key": "M5×0.8 · 8 mm AF · Ø11.8 flange",
+  "keywords": "m5 flange nut serrated whiz nut hex flange din 6923 iso 4161 locking",
+  "summary": "Hexagon nut with an integral conical washer flange, M5; ratchet serrations on the bearing face bite into the joint to resist loosening. True ISO 68-1 helical thread. Zinc-plated steel (class 8). Serration count and depth are not set by DIN 6923 and are representative.",
+  "specs": [
+   [
+    "Thread",
+    "M5 × 0.8 (coarse)"
+   ],
+   [
+    "Width across flats s",
+    "8 mm"
+   ],
+   [
+    "Flange diameter dc",
+    "11.8 mm"
+   ],
+   [
+    "Bearing dia dw (min)",
+    "9.8 mm"
+   ],
+   [
+    "Overall height m",
+    "5 mm"
+   ],
+   [
+    "Flange thickness c (min)",
+    "1 mm"
+   ],
+   [
+    "Serrations (modelled)",
+    "24 ratchet teeth, 0.12 mm deep"
+   ],
+   [
+    "Origin",
+    "Centre of bearing face (serration tips)"
+   ]
+  ],
+  "tris": 9784,
+  "glb": "models/nutvar-flange-m5.glb",
+  "thumb": "thumbs/nutvar-flange-m5.jpg",
+  "orbit": "20deg 55deg auto",
+  "sources": [
+   {
+    "label": "Westfield Fasteners - DIN 6923 serrated flange nut table",
+    "url": "https://www.westfieldfasteners.co.uk/Standards/Nut-HexFlgSerr-M.html"
+   }
+  ],
+  "reference": "DIN 6923 c, dc, dw, m, s (Westfield table); thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "nutvar-flange-m6",
+  "name": "M6 serrated hex flange nut",
+  "family": "Hex flange nuts",
+  "standard": "DIN 6923 / ISO 4161",
+  "category": "Hardware",
+  "key": "M6×1 · 10 mm AF · Ø14.2 flange",
+  "keywords": "m6 flange nut serrated whiz nut hex flange din 6923 iso 4161 locking",
+  "summary": "Hexagon nut with an integral conical washer flange, M6; ratchet serrations on the bearing face bite into the joint to resist loosening. True ISO 68-1 helical thread. Zinc-plated steel (class 8). Serration count and depth are not set by DIN 6923 and are representative.",
+  "specs": [
+   [
+    "Thread",
+    "M6 × 1 (coarse)"
+   ],
+   [
+    "Width across flats s",
+    "10 mm"
+   ],
+   [
+    "Flange diameter dc",
+    "14.2 mm"
+   ],
+   [
+    "Bearing dia dw (min)",
+    "12.2 mm"
+   ],
+   [
+    "Overall height m",
+    "6 mm"
+   ],
+   [
+    "Flange thickness c (min)",
+    "1.1 mm"
+   ],
+   [
+    "Serrations (modelled)",
+    "24 ratchet teeth, 0.15 mm deep"
+   ],
+   [
+    "Origin",
+    "Centre of bearing face (serration tips)"
+   ]
+  ],
+  "tris": 9496,
+  "glb": "models/nutvar-flange-m6.glb",
+  "thumb": "thumbs/nutvar-flange-m6.jpg",
+  "orbit": "20deg 55deg auto",
+  "sources": [
+   {
+    "label": "Westfield Fasteners - DIN 6923 serrated flange nut table",
+    "url": "https://www.westfieldfasteners.co.uk/Standards/Nut-HexFlgSerr-M.html"
+   }
+  ],
+  "reference": "DIN 6923 c, dc, dw, m, s (Westfield table); thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "nutvar-flange-m8",
+  "name": "M8 serrated hex flange nut",
+  "family": "Hex flange nuts",
+  "standard": "DIN 6923 / ISO 4161",
+  "category": "Hardware",
+  "key": "M8×1.25 · 13 mm AF · Ø17.9 flange",
+  "keywords": "m8 flange nut serrated whiz nut hex flange din 6923 iso 4161 locking",
+  "summary": "Hexagon nut with an integral conical washer flange, M8; ratchet serrations on the bearing face bite into the joint to resist loosening. True ISO 68-1 helical thread. Zinc-plated steel (class 8). Serration count and depth are not set by DIN 6923 and are representative.",
+  "specs": [
+   [
+    "Thread",
+    "M8 × 1.25 (coarse)"
+   ],
+   [
+    "Width across flats s",
+    "13 mm"
+   ],
+   [
+    "Flange diameter dc",
+    "17.9 mm"
+   ],
+   [
+    "Bearing dia dw (min)",
+    "15.8 mm"
+   ],
+   [
+    "Overall height m",
+    "8 mm"
+   ],
+   [
+    "Flange thickness c (min)",
+    "1.2 mm"
+   ],
+   [
+    "Serrations (modelled)",
+    "36 ratchet teeth, 0.2 mm deep"
+   ],
+   [
+    "Origin",
+    "Centre of bearing face (serration tips)"
+   ]
+  ],
+  "tris": 9960,
+  "glb": "models/nutvar-flange-m8.glb",
+  "thumb": "thumbs/nutvar-flange-m8.jpg",
+  "orbit": "20deg 55deg auto",
+  "sources": [
+   {
+    "label": "Westfield Fasteners - DIN 6923 serrated flange nut table",
+    "url": "https://www.westfieldfasteners.co.uk/Standards/Nut-HexFlgSerr-M.html"
+   }
+  ],
+  "reference": "DIN 6923 c, dc, dw, m, s (Westfield table); thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "nutvar-flange-m10",
+  "name": "M10 serrated hex flange nut",
+  "family": "Hex flange nuts",
+  "standard": "DIN 6923 / ISO 4161",
+  "category": "Hardware",
+  "key": "M10×1.5 · 15 mm AF · Ø21.8 flange",
+  "keywords": "m10 flange nut serrated whiz nut hex flange din 6923 iso 4161 locking",
+  "summary": "Hexagon nut with an integral conical washer flange, M10; ratchet serrations on the bearing face bite into the joint to resist loosening. True ISO 68-1 helical thread. Zinc-plated steel (class 8). Serration count and depth are not set by DIN 6923 and are representative.",
+  "specs": [
+   [
+    "Thread",
+    "M10 × 1.5 (coarse)"
+   ],
+   [
+    "Width across flats s",
+    "15 mm"
+   ],
+   [
+    "Flange diameter dc",
+    "21.8 mm"
+   ],
+   [
+    "Bearing dia dw (min)",
+    "19.6 mm"
+   ],
+   [
+    "Overall height m",
+    "10 mm"
+   ],
+   [
+    "Flange thickness c (min)",
+    "1.5 mm"
+   ],
+   [
+    "Serrations (modelled)",
+    "36 ratchet teeth, 0.25 mm deep"
+   ],
+   [
+    "Origin",
+    "Centre of bearing face (serration tips)"
+   ]
+  ],
+  "tris": 10264,
+  "glb": "models/nutvar-flange-m10.glb",
+  "thumb": "thumbs/nutvar-flange-m10.jpg",
+  "orbit": "20deg 55deg auto",
+  "sources": [
+   {
+    "label": "Westfield Fasteners - DIN 6923 serrated flange nut table",
+    "url": "https://www.westfieldfasteners.co.uk/Standards/Nut-HexFlgSerr-M.html"
+   }
+  ],
+  "reference": "DIN 6923 c, dc, dw, m, s (Westfield table); thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "nutvar-flange-m12",
+  "name": "M12 serrated hex flange nut",
+  "family": "Hex flange nuts",
+  "standard": "DIN 6923 / ISO 4161",
+  "category": "Hardware",
+  "key": "M12×1.75 · 18 mm AF · Ø26 flange",
+  "keywords": "m12 flange nut serrated whiz nut hex flange din 6923 iso 4161 locking",
+  "summary": "Hexagon nut with an integral conical washer flange, M12; ratchet serrations on the bearing face bite into the joint to resist loosening. True ISO 68-1 helical thread. Zinc-plated steel (class 8). Serration count and depth are not set by DIN 6923 and are representative.",
+  "specs": [
+   [
+    "Thread",
+    "M12 × 1.75 (coarse)"
+   ],
+   [
+    "Width across flats s",
+    "18 mm"
+   ],
+   [
+    "Flange diameter dc",
+    "26 mm"
+   ],
+   [
+    "Bearing dia dw (min)",
+    "23.8 mm"
+   ],
+   [
+    "Overall height m",
+    "12 mm"
+   ],
+   [
+    "Flange thickness c (min)",
+    "1.8 mm"
+   ],
+   [
+    "Serrations (modelled)",
+    "36 ratchet teeth, 0.3 mm deep"
+   ],
+   [
+    "Origin",
+    "Centre of bearing face (serration tips)"
+   ]
+  ],
+  "tris": 10488,
+  "glb": "models/nutvar-flange-m12.glb",
+  "thumb": "thumbs/nutvar-flange-m12.jpg",
+  "orbit": "20deg 55deg auto",
+  "sources": [
+   {
+    "label": "Westfield Fasteners - DIN 6923 serrated flange nut table",
+    "url": "https://www.westfieldfasteners.co.uk/Standards/Nut-HexFlgSerr-M.html"
+   }
+  ],
+  "reference": "DIN 6923 c, dc, dw, m, s (Westfield table); thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "nutvar-flange-m14",
+  "name": "M14 serrated hex flange nut",
+  "family": "Hex flange nuts",
+  "standard": "DIN 6923 / ISO 4161",
+  "category": "Hardware",
+  "key": "M14×2 · 21 mm AF · Ø29.9 flange",
+  "keywords": "m14 flange nut serrated whiz nut hex flange din 6923 iso 4161 locking",
+  "summary": "Hexagon nut with an integral conical washer flange, M14; ratchet serrations on the bearing face bite into the joint to resist loosening. True ISO 68-1 helical thread. Zinc-plated steel (class 8). Serration count and depth are not set by DIN 6923 and are representative.",
+  "specs": [
+   [
+    "Thread",
+    "M14 × 2 (coarse)"
+   ],
+   [
+    "Width across flats s",
+    "21 mm"
+   ],
+   [
+    "Flange diameter dc",
+    "29.9 mm"
+   ],
+   [
+    "Bearing dia dw (min)",
+    "27.6 mm"
+   ],
+   [
+    "Overall height m",
+    "14 mm"
+   ],
+   [
+    "Flange thickness c (min)",
+    "2.1 mm"
+   ],
+   [
+    "Serrations (modelled)",
+    "48 ratchet teeth, 0.35 mm deep"
+   ],
+   [
+    "Origin",
+    "Centre of bearing face (serration tips)"
+   ]
+  ],
+  "tris": 10648,
+  "glb": "models/nutvar-flange-m14.glb",
+  "thumb": "thumbs/nutvar-flange-m14.jpg",
+  "orbit": "20deg 55deg auto",
+  "sources": [
+   {
+    "label": "Westfield Fasteners - DIN 6923 serrated flange nut table",
+    "url": "https://www.westfieldfasteners.co.uk/Standards/Nut-HexFlgSerr-M.html"
+   }
+  ],
+  "reference": "DIN 6923 c, dc, dw, m, s (Westfield table); thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "nutvar-flange-m16",
+  "name": "M16 serrated hex flange nut",
+  "family": "Hex flange nuts",
+  "standard": "DIN 6923 / ISO 4161",
+  "category": "Hardware",
+  "key": "M16×2 · 24 mm AF · Ø34.5 flange",
+  "keywords": "m16 flange nut serrated whiz nut hex flange din 6923 iso 4161 locking",
+  "summary": "Hexagon nut with an integral conical washer flange, M16; ratchet serrations on the bearing face bite into the joint to resist loosening. True ISO 68-1 helical thread. Zinc-plated steel (class 8). Serration count and depth are not set by DIN 6923 and are representative.",
+  "specs": [
+   [
+    "Thread",
+    "M16 × 2 (coarse)"
+   ],
+   [
+    "Width across flats s",
+    "24 mm"
+   ],
+   [
+    "Flange diameter dc",
+    "34.5 mm"
+   ],
+   [
+    "Bearing dia dw (min)",
+    "31.9 mm"
+   ],
+   [
+    "Overall height m",
+    "16 mm"
+   ],
+   [
+    "Flange thickness c (min)",
+    "2.4 mm"
+   ],
+   [
+    "Serrations (modelled)",
+    "48 ratchet teeth, 0.4 mm deep"
+   ],
+   [
+    "Origin",
+    "Centre of bearing face (serration tips)"
+   ]
+  ],
+  "tris": 11800,
+  "glb": "models/nutvar-flange-m16.glb",
+  "thumb": "thumbs/nutvar-flange-m16.jpg",
+  "orbit": "20deg 55deg auto",
+  "sources": [
+   {
+    "label": "Westfield Fasteners - DIN 6923 serrated flange nut table",
+    "url": "https://www.westfieldfasteners.co.uk/Standards/Nut-HexFlgSerr-M.html"
+   }
+  ],
+  "reference": "DIN 6923 c, dc, dw, m, s (Westfield table); thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "nutvar-flange-m20",
+  "name": "M20 serrated hex flange nut",
+  "family": "Hex flange nuts",
+  "standard": "DIN 6923 / ISO 4161",
+  "category": "Hardware",
+  "key": "M20×2.5 · 30 mm AF · Ø42.8 flange",
+  "keywords": "m20 flange nut serrated whiz nut hex flange din 6923 iso 4161 locking",
+  "summary": "Hexagon nut with an integral conical washer flange, M20; ratchet serrations on the bearing face bite into the joint to resist loosening. True ISO 68-1 helical thread. Zinc-plated steel (class 8). Serration count and depth are not set by DIN 6923 and are representative.",
+  "specs": [
+   [
+    "Thread",
+    "M20 × 2.5 (coarse)"
+   ],
+   [
+    "Width across flats s",
+    "30 mm"
+   ],
+   [
+    "Flange diameter dc",
+    "42.8 mm"
+   ],
+   [
+    "Bearing dia dw (min)",
+    "39.9 mm"
+   ],
+   [
+    "Overall height m",
+    "20 mm"
+   ],
+   [
+    "Flange thickness c (min)",
+    "3 mm"
+   ],
+   [
+    "Serrations (modelled)",
+    "48 ratchet teeth, 0.5 mm deep"
+   ],
+   [
+    "Origin",
+    "Centre of bearing face (serration tips)"
+   ]
+  ],
+  "tris": 11800,
+  "glb": "models/nutvar-flange-m20.glb",
+  "thumb": "thumbs/nutvar-flange-m20.jpg",
+  "orbit": "20deg 55deg auto",
+  "sources": [
+   {
+    "label": "Westfield Fasteners - DIN 6923 serrated flange nut table",
+    "url": "https://www.westfieldfasteners.co.uk/Standards/Nut-HexFlgSerr-M.html"
+   }
+  ],
+  "reference": "DIN 6923 c, dc, dw, m, s (Westfield table); thread to ISO 68-1 basic profile."
+ }
+]
