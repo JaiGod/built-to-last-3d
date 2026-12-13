@@ -1,0 +1,2669 @@
+[
+ {
+  "slug": "kitchen-gn-1-1-20",
+  "name": "GN 1/1 gastronorm pan, 20 mm deep",
+  "family": "Gastronorm pans",
+  "standard": "EN 631-1 (Gastronorm)",
+  "category": "Kitchen",
+  "key": "GN 1/1 - 530 x 325 x 20 mm - 0.8 mm stainless",
+  "keywords": "gastronorm gn 1/1 20mm hotel pan steam table pan bain marie stainless en 631",
+  "summary": "Stainless steel Gastronorm container, GN 1/1, 20 mm deep. Modelled as a 0.8 mm sheet with the 12.5 mm flat flange and rolled-under bead, gently drafted walls (4 deg), radiused plan corners and a radiused bottom edge.",
+  "specs": [
+   [
+    "GN size",
+    "GN 1/1"
+   ],
+   [
+    "Outer size (rim)",
+    "530 x 325 mm"
+   ],
+   [
+    "Depth",
+    "20 mm"
+   ],
+   [
+    "Clear opening",
+    "505 x 300 mm"
+   ],
+   [
+    "Flange",
+    "12.5 mm, rolled-under bead"
+   ],
+   [
+    "Sheet",
+    "0.8 mm stainless 18/10"
+   ],
+   [
+    "Brim volume (model)",
+    "2.95 L"
+   ],
+   [
+    "Origin",
+    "Bottom centre"
+   ]
+  ],
+  "tris": 5980,
+  "glb": "models/kitchen-gn-1-1-20.glb",
+  "thumb": "thumbs/kitchen-gn-1-1-20.jpg",
+  "orbit": "30deg 60deg auto",
+  "sources": [
+   {
+    "label": "Blanco GN containers catalogue - outer size, clear opening (Lichte Weite), depths, capacities",
+    "url": "https://www.esmeyer-shop.de/out/pictures/wysiwigpro/blanco-gn-behaelter-d.pdf"
+   },
+   {
+    "label": "Wikipedia - Gastronorm sizes (EN 631-1)",
+    "url": "https://en.wikipedia.org/wiki/Gastronorm"
+   }
+  ],
+  "reference": "EN 631-1 outer sizes; clear opening (outer - 25 mm), depth range and capacities from the Blanco GN catalogue; sheet 0.8 mm per Tournus. Wall draft, corner and bead radii are approximations chosen to match the catalogue capacities."
+ },
+ {
+  "slug": "kitchen-gn-1-1-40",
+  "name": "GN 1/1 gastronorm pan, 40 mm deep",
+  "family": "Gastronorm pans",
+  "standard": "EN 631-1 (Gastronorm)",
+  "category": "Kitchen",
+  "key": "GN 1/1 - 530 x 325 x 40 mm - 0.8 mm stainless",
+  "keywords": "gastronorm gn 1/1 40mm hotel pan steam table pan bain marie stainless en 631",
+  "summary": "Stainless steel Gastronorm container, GN 1/1, 40 mm deep. Modelled as a 0.8 mm sheet with the 12.5 mm flat flange and rolled-under bead, anti-jam stacking shoulder, gently drafted walls (4 deg), radiused plan corners and a radiused bottom edge.",
+  "specs": [
+   [
+    "GN size",
+    "GN 1/1"
+   ],
+   [
+    "Outer size (rim)",
+    "530 x 325 mm"
+   ],
+   [
+    "Depth",
+    "40 mm"
+   ],
+   [
+    "Clear opening",
+    "505 x 300 mm"
+   ],
+   [
+    "Flange",
+    "12.5 mm, rolled-under bead"
+   ],
+   [
+    "Sheet",
+    "0.8 mm stainless 18/10"
+   ],
+   [
+    "Brim volume (model)",
+    "5.82 L"
+   ],
+   [
+    "Nominal capacity (catalogue)",
+    "5.1 L"
+   ],
+   [
+    "Stacking shoulder",
+    "yes (anti-jam, from 40 mm deep)"
+   ],
+   [
+    "Origin",
+    "Bottom centre"
+   ]
+  ],
+  "tris": 9148,
+  "glb": "models/kitchen-gn-1-1-40.glb",
+  "thumb": "thumbs/kitchen-gn-1-1-40.jpg",
+  "orbit": "30deg 60deg auto",
+  "sources": [
+   {
+    "label": "Blanco GN containers catalogue - outer size, clear opening (Lichte Weite), depths, capacities",
+    "url": "https://www.esmeyer-shop.de/out/pictures/wysiwigpro/blanco-gn-behaelter-d.pdf"
+   },
+   {
+    "label": "Wikipedia - Gastronorm sizes (EN 631-1)",
+    "url": "https://en.wikipedia.org/wiki/Gastronorm"
+   }
+  ],
+  "reference": "EN 631-1 outer sizes; clear opening (outer - 25 mm), depth range and capacities from the Blanco GN catalogue; sheet 0.8 mm per Tournus. Wall draft, corner and bead radii are approximations chosen to match the catalogue capacities."
+ },
+ {
+  "slug": "kitchen-gn-1-1-65",
+  "name": "GN 1/1 gastronorm pan, 65 mm deep",
+  "family": "Gastronorm pans",
+  "standard": "EN 631-1 (Gastronorm)",
+  "category": "Kitchen",
+  "key": "GN 1/1 - 530 x 325 x 65 mm - 0.8 mm stainless",
+  "keywords": "gastronorm gn 1/1 65mm hotel pan steam table pan bain marie stainless en 631",
+  "summary": "Stainless steel Gastronorm container, GN 1/1, 65 mm deep. Modelled as a 0.8 mm sheet with the 12.5 mm flat flange and rolled-under bead, anti-jam stacking shoulder, gently drafted walls (4 deg), radiused plan corners and a radiused bottom edge.",
+  "specs": [
+   [
+    "GN size",
+    "GN 1/1"
+   ],
+   [
+    "Outer size (rim)",
+    "530 x 325 mm"
+   ],
+   [
+    "Depth",
+    "65 mm"
+   ],
+   [
+    "Clear opening",
+    "505 x 300 mm"
+   ],
+   [
+    "Flange",
+    "12.5 mm, rolled-under bead"
+   ],
+   [
+    "Sheet",
+    "0.8 mm stainless 18/10"
+   ],
+   [
+    "Brim volume (model)",
+    "9.38 L"
+   ],
+   [
+    "Nominal capacity (catalogue)",
+    "8.5 L"
+   ],
+   [
+    "Stacking shoulder",
+    "yes (anti-jam, from 40 mm deep)"
+   ],
+   [
+    "Origin",
+    "Bottom centre"
+   ]
+  ],
+  "tris": 9148,
+  "glb": "models/kitchen-gn-1-1-65.glb",
+  "thumb": "thumbs/kitchen-gn-1-1-65.jpg",
+  "orbit": "30deg 60deg auto",
+  "sources": [
+   {
+    "label": "Blanco GN containers catalogue - outer size, clear opening (Lichte Weite), depths, capacities",
+    "url": "https://www.esmeyer-shop.de/out/pictures/wysiwigpro/blanco-gn-behaelter-d.pdf"
+   },
+   {
+    "label": "Wikipedia - Gastronorm sizes (EN 631-1)",
+    "url": "https://en.wikipedia.org/wiki/Gastronorm"
+   }
+  ],
+  "reference": "EN 631-1 outer sizes; clear opening (outer - 25 mm), depth range and capacities from the Blanco GN catalogue; sheet 0.8 mm per Tournus. Wall draft, corner and bead radii are approximations chosen to match the catalogue capacities."
+ },
+ {
+  "slug": "kitchen-gn-1-1-100",
+  "name": "GN 1/1 gastronorm pan, 100 mm deep",
+  "family": "Gastronorm pans",
+  "standard": "EN 631-1 (Gastronorm)",
+  "category": "Kitchen",
+  "key": "GN 1/1 - 530 x 325 x 100 mm - 0.8 mm stainless",
+  "keywords": "gastronorm gn 1/1 100mm hotel pan steam table pan bain marie stainless en 631",
+  "summary": "Stainless steel Gastronorm container, GN 1/1, 100 mm deep. Modelled as a 0.8 mm sheet with the 12.5 mm flat flange and rolled-under bead, anti-jam stacking shoulder, gently drafted walls (4 deg), radiused plan corners and a radiused bottom edge.",
+  "specs": [
+   [
+    "GN size",
+    "GN 1/1"
+   ],
+   [
+    "Outer size (rim)",
+    "530 x 325 mm"
+   ],
+   [
+    "Depth",
+    "100 mm"
+   ],
+   [
+    "Clear opening",
+    "505 x 300 mm"
+   ],
+   [
+    "Flange",
+    "12.5 mm, rolled-under bead"
+   ],
+   [
+    "Sheet",
+    "0.8 mm stainless 18/10"
+   ],
+   [
+    "Brim volume (model)",
+    "14.25 L"
+   ],
+   [
+    "Nominal capacity (catalogue)",
+    "13.3 L"
+   ],
+   [
+    "Stacking shoulder",
+    "yes (anti-jam, from 40 mm deep)"
+   ],
+   [
+    "Origin",
+    "Bottom centre"
+   ]
+  ],
+  "tris": 9148,
+  "glb": "models/kitchen-gn-1-1-100.glb",
+  "thumb": "thumbs/kitchen-gn-1-1-100.jpg",
+  "orbit": "30deg 60deg auto",
+  "sources": [
+   {
+    "label": "Blanco GN containers catalogue - outer size, clear opening (Lichte Weite), depths, capacities",
+    "url": "https://www.esmeyer-shop.de/out/pictures/wysiwigpro/blanco-gn-behaelter-d.pdf"
+   },
+   {
+    "label": "Wikipedia - Gastronorm sizes (EN 631-1)",
+    "url": "https://en.wikipedia.org/wiki/Gastronorm"
+   }
+  ],
+  "reference": "EN 631-1 outer sizes; clear opening (outer - 25 mm), depth range and capacities from the Blanco GN catalogue; sheet 0.8 mm per Tournus. Wall draft, corner and bead radii are approximations chosen to match the catalogue capacities."
+ },
+ {
+  "slug": "kitchen-gn-1-1-150",
+  "name": "GN 1/1 gastronorm pan, 150 mm deep",
+  "family": "Gastronorm pans",
+  "standard": "EN 631-1 (Gastronorm)",
+  "category": "Kitchen",
+  "key": "GN 1/1 - 530 x 325 x 150 mm - 0.8 mm stainless",
+  "keywords": "gastronorm gn 1/1 150mm hotel pan steam table pan bain marie stainless en 631",
+  "summary": "Stainless steel Gastronorm container, GN 1/1, 150 mm deep. Modelled as a 0.8 mm sheet with the 12.5 mm flat flange and rolled-under bead, anti-jam stacking shoulder, gently drafted walls (4 deg), radiused plan corners and a radiused bottom edge.",
+  "specs": [
+   [
+    "GN size",
+    "GN 1/1"
+   ],
+   [
+    "Outer size (rim)",
+    "530 x 325 mm"
+   ],
+   [
+    "Depth",
+    "150 mm"
+   ],
+   [
+    "Clear opening",
+    "505 x 300 mm"
+   ],
+   [
+    "Flange",
+    "12.5 mm, rolled-under bead"
+   ],
+   [
+    "Sheet",
+    "0.8 mm stainless 18/10"
+   ],
+   [
+    "Brim volume (model)",
+    "20.98 L"
+   ],
+   [
+    "Nominal capacity (catalogue)",
+    "20.0 L"
+   ],
+   [
+    "Stacking shoulder",
+    "yes (anti-jam, from 40 mm deep)"
+   ],
+   [
+    "Origin",
+    "Bottom centre"
+   ]
+  ],
+  "tris": 9148,
+  "glb": "models/kitchen-gn-1-1-150.glb",
+  "thumb": "thumbs/kitchen-gn-1-1-150.jpg",
+  "orbit": "30deg 60deg auto",
+  "sources": [
+   {
+    "label": "Blanco GN containers catalogue - outer size, clear opening (Lichte Weite), depths, capacities",
+    "url": "https://www.esmeyer-shop.de/out/pictures/wysiwigpro/blanco-gn-behaelter-d.pdf"
+   },
+   {
+    "label": "Wikipedia - Gastronorm sizes (EN 631-1)",
+    "url": "https://en.wikipedia.org/wiki/Gastronorm"
+   }
+  ],
+  "reference": "EN 631-1 outer sizes; clear opening (outer - 25 mm), depth range and capacities from the Blanco GN catalogue; sheet 0.8 mm per Tournus. Wall draft, corner and bead radii are approximations chosen to match the catalogue capacities."
+ },
+ {
+  "slug": "kitchen-gn-2-3-20",
+  "name": "GN 2/3 gastronorm pan, 20 mm deep",
+  "family": "Gastronorm pans",
+  "standard": "EN 631-1 (Gastronorm)",
+  "category": "Kitchen",
+  "key": "GN 2/3 - 354 x 325 x 20 mm - 0.8 mm stainless",
+  "keywords": "gastronorm gn 2/3 20mm hotel pan steam table pan bain marie stainless en 631",
+  "summary": "Stainless steel Gastronorm container, GN 2/3, 20 mm deep. Modelled as a 0.8 mm sheet with the 12.5 mm flat flange and rolled-under bead, gently drafted walls (4 deg), radiused plan corners and a radiused bottom edge.",
+  "specs": [
+   [
+    "GN size",
+    "GN 2/3"
+   ],
+   [
+    "Outer size (rim)",
+    "354 x 325 mm"
+   ],
+   [
+    "Depth",
+    "20 mm"
+   ],
+   [
+    "Clear opening",
+    "329 x 300 mm"
+   ],
+   [
+    "Flange",
+    "12.5 mm, rolled-under bead"
+   ],
+   [
+    "Sheet",
+    "0.8 mm stainless 18/10"
+   ],
+   [
+    "Brim volume (model)",
+    "1.91 L"
+   ],
+   [
+    "Origin",
+    "Bottom centre"
+   ]
+  ],
+  "tris": 5980,
+  "glb": "models/kitchen-gn-2-3-20.glb",
+  "thumb": "thumbs/kitchen-gn-2-3-20.jpg",
+  "orbit": "30deg 60deg auto",
+  "sources": [
+   {
+    "label": "Blanco GN containers catalogue - outer size, clear opening (Lichte Weite), depths, capacities",
+    "url": "https://www.esmeyer-shop.de/out/pictures/wysiwigpro/blanco-gn-behaelter-d.pdf"
+   },
+   {
+    "label": "Wikipedia - Gastronorm sizes (EN 631-1)",
+    "url": "https://en.wikipedia.org/wiki/Gastronorm"
+   },
+   {
+    "label": "GGM Gastro - stainless GN 2/3 pans 20/40/200 mm",
+    "url": "https://www.ggmgastro.com/en-ie-eur/kitchenware/basic-equipment/gastronomy-food-ice-cream-und-dough-containers/gn-container/gn-container-stainless-steel/gn-2-3"
+   }
+  ],
+  "reference": "EN 631-1 outer sizes; clear opening (outer - 25 mm), depth range and capacities from the Blanco GN catalogue; sheet 0.8 mm per Tournus. Wall draft, corner and bead radii are approximations chosen to match the catalogue capacities."
+ },
+ {
+  "slug": "kitchen-gn-2-3-40",
+  "name": "GN 2/3 gastronorm pan, 40 mm deep",
+  "family": "Gastronorm pans",
+  "standard": "EN 631-1 (Gastronorm)",
+  "category": "Kitchen",
+  "key": "GN 2/3 - 354 x 325 x 40 mm - 0.8 mm stainless",
+  "keywords": "gastronorm gn 2/3 40mm hotel pan steam table pan bain marie stainless en 631",
+  "summary": "Stainless steel Gastronorm container, GN 2/3, 40 mm deep. Modelled as a 0.8 mm sheet with the 12.5 mm flat flange and rolled-under bead, anti-jam stacking shoulder, gently drafted walls (4 deg), radiused plan corners and a radiused bottom edge.",
+  "specs": [
+   [
+    "GN size",
+    "GN 2/3"
+   ],
+   [
+    "Outer size (rim)",
+    "354 x 325 mm"
+   ],
+   [
+    "Depth",
+    "40 mm"
+   ],
+   [
+    "Clear opening",
+    "329 x 300 mm"
+   ],
+   [
+    "Flange",
+    "12.5 mm, rolled-under bead"
+   ],
+   [
+    "Sheet",
+    "0.8 mm stainless 18/10"
+   ],
+   [
+    "Brim volume (model)",
+    "3.77 L"
+   ],
+   [
+    "Nominal capacity (catalogue)",
+    "3.3 L"
+   ],
+   [
+    "Stacking shoulder",
+    "yes (anti-jam, from 40 mm deep)"
+   ],
+   [
+    "Origin",
+    "Bottom centre"
+   ]
+  ],
+  "tris": 9148,
+  "glb": "models/kitchen-gn-2-3-40.glb",
+  "thumb": "thumbs/kitchen-gn-2-3-40.jpg",
+  "orbit": "30deg 60deg auto",
+  "sources": [
+   {
+    "label": "Blanco GN containers catalogue - outer size, clear opening (Lichte Weite), depths, capacities",
+    "url": "https://www.esmeyer-shop.de/out/pictures/wysiwigpro/blanco-gn-behaelter-d.pdf"
+   },
+   {
+    "label": "Wikipedia - Gastronorm sizes (EN 631-1)",
+    "url": "https://en.wikipedia.org/wiki/Gastronorm"
+   },
+   {
+    "label": "GGM Gastro - stainless GN 2/3 pans 20/40/200 mm",
+    "url": "https://www.ggmgastro.com/en-ie-eur/kitchenware/basic-equipment/gastronomy-food-ice-cream-und-dough-containers/gn-container/gn-container-stainless-steel/gn-2-3"
+   }
+  ],
+  "reference": "EN 631-1 outer sizes; clear opening (outer - 25 mm), depth range and capacities from the Blanco GN catalogue; sheet 0.8 mm per Tournus. Wall draft, corner and bead radii are approximations chosen to match the catalogue capacities."
+ },
+ {
+  "slug": "kitchen-gn-2-3-65",
+  "name": "GN 2/3 gastronorm pan, 65 mm deep",
+  "family": "Gastronorm pans",
+  "standard": "EN 631-1 (Gastronorm)",
+  "category": "Kitchen",
+  "key": "GN 2/3 - 354 x 325 x 65 mm - 0.8 mm stainless",
+  "keywords": "gastronorm gn 2/3 65mm hotel pan steam table pan bain marie stainless en 631",
+  "summary": "Stainless steel Gastronorm container, GN 2/3, 65 mm deep. Modelled as a 0.8 mm sheet with the 12.5 mm flat flange and rolled-under bead, anti-jam stacking shoulder, gently drafted walls (4 deg), radiused plan corners and a radiused bottom edge.",
+  "specs": [
+   [
+    "GN size",
+    "GN 2/3"
+   ],
+   [
+    "Outer size (rim)",
+    "354 x 325 mm"
+   ],
+   [
+    "Depth",
+    "65 mm"
+   ],
+   [
+    "Clear opening",
+    "329 x 300 mm"
+   ],
+   [
+    "Flange",
+    "12.5 mm, rolled-under bead"
+   ],
+   [
+    "Sheet",
+    "0.8 mm stainless 18/10"
+   ],
+   [
+    "Brim volume (model)",
+    "6.05 L"
+   ],
+   [
+    "Nominal capacity (catalogue)",
+    "5.4 L"
+   ],
+   [
+    "Stacking shoulder",
+    "yes (anti-jam, from 40 mm deep)"
+   ],
+   [
+    "Origin",
+    "Bottom centre"
+   ]
+  ],
+  "tris": 9148,
+  "glb": "models/kitchen-gn-2-3-65.glb",
+  "thumb": "thumbs/kitchen-gn-2-3-65.jpg",
+  "orbit": "30deg 60deg auto",
+  "sources": [
+   {
+    "label": "Blanco GN containers catalogue - outer size, clear opening (Lichte Weite), depths, capacities",
+    "url": "https://www.esmeyer-shop.de/out/pictures/wysiwigpro/blanco-gn-behaelter-d.pdf"
+   },
+   {
+    "label": "Wikipedia - Gastronorm sizes (EN 631-1)",
+    "url": "https://en.wikipedia.org/wiki/Gastronorm"
+   }
+  ],
+  "reference": "EN 631-1 outer sizes; clear opening (outer - 25 mm), depth range and capacities from the Blanco GN catalogue; sheet 0.8 mm per Tournus. Wall draft, corner and bead radii are approximations chosen to match the catalogue capacities."
+ },
+ {
+  "slug": "kitchen-gn-2-3-100",
+  "name": "GN 2/3 gastronorm pan, 100 mm deep",
+  "family": "Gastronorm pans",
+  "standard": "EN 631-1 (Gastronorm)",
+  "category": "Kitchen",
+  "key": "GN 2/3 - 354 x 325 x 100 mm - 0.8 mm stainless",
+  "keywords": "gastronorm gn 2/3 100mm hotel pan steam table pan bain marie stainless en 631",
+  "summary": "Stainless steel Gastronorm container, GN 2/3, 100 mm deep. Modelled as a 0.8 mm sheet with the 12.5 mm flat flange and rolled-under bead, anti-jam stacking shoulder, gently drafted walls (4 deg), radiused plan corners and a radiused bottom edge.",
+  "specs": [
+   [
+    "GN size",
+    "GN 2/3"
+   ],
+   [
+    "Outer size (rim)",
+    "354 x 325 mm"
+   ],
+   [
+    "Depth",
+    "100 mm"
+   ],
+   [
+    "Clear opening",
+    "329 x 300 mm"
+   ],
+   [
+    "Flange",
+    "12.5 mm, rolled-under bead"
+   ],
+   [
+    "Sheet",
+    "0.8 mm stainless 18/10"
+   ],
+   [
+    "Brim volume (model)",
+    "9.17 L"
+   ],
+   [
+    "Nominal capacity (catalogue)",
+    "8.5 L"
+   ],
+   [
+    "Stacking shoulder",
+    "yes (anti-jam, from 40 mm deep)"
+   ],
+   [
+    "Origin",
+    "Bottom centre"
+   ]
+  ],
+  "tris": 9148,
+  "glb": "models/kitchen-gn-2-3-100.glb",
+  "thumb": "thumbs/kitchen-gn-2-3-100.jpg",
+  "orbit": "30deg 60deg auto",
+  "sources": [
+   {
+    "label": "Blanco GN containers catalogue - outer size, clear opening (Lichte Weite), depths, capacities",
+    "url": "https://www.esmeyer-shop.de/out/pictures/wysiwigpro/blanco-gn-behaelter-d.pdf"
+   },
+   {
+    "label": "Wikipedia - Gastronorm sizes (EN 631-1)",
+    "url": "https://en.wikipedia.org/wiki/Gastronorm"
+   }
+  ],
+  "reference": "EN 631-1 outer sizes; clear opening (outer - 25 mm), depth range and capacities from the Blanco GN catalogue; sheet 0.8 mm per Tournus. Wall draft, corner and bead radii are approximations chosen to match the catalogue capacities."
+ },
+ {
+  "slug": "kitchen-gn-2-3-150",
+  "name": "GN 2/3 gastronorm pan, 150 mm deep",
+  "family": "Gastronorm pans",
+  "standard": "EN 631-1 (Gastronorm)",
+  "category": "Kitchen",
+  "key": "GN 2/3 - 354 x 325 x 150 mm - 0.8 mm stainless",
+  "keywords": "gastronorm gn 2/3 150mm hotel pan steam table pan bain marie stainless en 631",
+  "summary": "Stainless steel Gastronorm container, GN 2/3, 150 mm deep. Modelled as a 0.8 mm sheet with the 12.5 mm flat flange and rolled-under bead, anti-jam stacking shoulder, gently drafted walls (4 deg), radiused plan corners and a radiused bottom edge.",
+  "specs": [
+   [
+    "GN size",
+    "GN 2/3"
+   ],
+   [
+    "Outer size (rim)",
+    "354 x 325 mm"
+   ],
+   [
+    "Depth",
+    "150 mm"
+   ],
+   [
+    "Clear opening",
+    "329 x 300 mm"
+   ],
+   [
+    "Flange",
+    "12.5 mm, rolled-under bead"
+   ],
+   [
+    "Sheet",
+    "0.8 mm stainless 18/10"
+   ],
+   [
+    "Brim volume (model)",
+    "13.45 L"
+   ],
+   [
+    "Nominal capacity (catalogue)",
+    "12.7 L"
+   ],
+   [
+    "Stacking shoulder",
+    "yes (anti-jam, from 40 mm deep)"
+   ],
+   [
+    "Origin",
+    "Bottom centre"
+   ]
+  ],
+  "tris": 9148,
+  "glb": "models/kitchen-gn-2-3-150.glb",
+  "thumb": "thumbs/kitchen-gn-2-3-150.jpg",
+  "orbit": "30deg 60deg auto",
+  "sources": [
+   {
+    "label": "Blanco GN containers catalogue - outer size, clear opening (Lichte Weite), depths, capacities",
+    "url": "https://www.esmeyer-shop.de/out/pictures/wysiwigpro/blanco-gn-behaelter-d.pdf"
+   },
+   {
+    "label": "Wikipedia - Gastronorm sizes (EN 631-1)",
+    "url": "https://en.wikipedia.org/wiki/Gastronorm"
+   }
+  ],
+  "reference": "EN 631-1 outer sizes; clear opening (outer - 25 mm), depth range and capacities from the Blanco GN catalogue; sheet 0.8 mm per Tournus. Wall draft, corner and bead radii are approximations chosen to match the catalogue capacities."
+ },
+ {
+  "slug": "kitchen-gn-1-2-20",
+  "name": "GN 1/2 gastronorm pan, 20 mm deep",
+  "family": "Gastronorm pans",
+  "standard": "EN 631-1 (Gastronorm)",
+  "category": "Kitchen",
+  "key": "GN 1/2 - 325 x 265 x 20 mm - 0.8 mm stainless",
+  "keywords": "gastronorm gn 1/2 20mm hotel pan steam table pan bain marie stainless en 631",
+  "summary": "Stainless steel Gastronorm container, GN 1/2, 20 mm deep. Modelled as a 0.8 mm sheet with the 12.5 mm flat flange and rolled-under bead, gently drafted walls (4 deg), radiused plan corners and a radiused bottom edge.",
+  "specs": [
+   [
+    "GN size",
+    "GN 1/2"
+   ],
+   [
+    "Outer size (rim)",
+    "325 x 265 mm"
+   ],
+   [
+    "Depth",
+    "20 mm"
+   ],
+   [
+    "Clear opening",
+    "300 x 240 mm"
+   ],
+   [
+    "Flange",
+    "12.5 mm, rolled-under bead"
+   ],
+   [
+    "Sheet",
+    "0.8 mm stainless 18/10"
+   ],
+   [
+    "Brim volume (model)",
+    "1.39 L"
+   ],
+   [
+    "Origin",
+    "Bottom centre"
+   ]
+  ],
+  "tris": 5980,
+  "glb": "models/kitchen-gn-1-2-20.glb",
+  "thumb": "thumbs/kitchen-gn-1-2-20.jpg",
+  "orbit": "30deg 60deg auto",
+  "sources": [
+   {
+    "label": "Blanco GN containers catalogue - outer size, clear opening (Lichte Weite), depths, capacities",
+    "url": "https://www.esmeyer-shop.de/out/pictures/wysiwigpro/blanco-gn-behaelter-d.pdf"
+   },
+   {
+    "label": "Wikipedia - Gastronorm sizes (EN 631-1)",
+    "url": "https://en.wikipedia.org/wiki/Gastronorm"
+   }
+  ],
+  "reference": "EN 631-1 outer sizes; clear opening (outer - 25 mm), depth range and capacities from the Blanco GN catalogue; sheet 0.8 mm per Tournus. Wall draft, corner and bead radii are approximations chosen to match the catalogue capacities."
+ },
+ {
+  "slug": "kitchen-gn-1-2-40",
+  "name": "GN 1/2 gastronorm pan, 40 mm deep",
+  "family": "Gastronorm pans",
+  "standard": "EN 631-1 (Gastronorm)",
+  "category": "Kitchen",
+  "key": "GN 1/2 - 325 x 265 x 40 mm - 0.8 mm stainless",
+  "keywords": "gastronorm gn 1/2 40mm hotel pan steam table pan bain marie stainless en 631",
+  "summary": "Stainless steel Gastronorm container, GN 1/2, 40 mm deep. Modelled as a 0.8 mm sheet with the 12.5 mm flat flange and rolled-under bead, anti-jam stacking shoulder, gently drafted walls (4 deg), radiused plan corners and a radiused bottom edge.",
+  "specs": [
+   [
+    "GN size",
+    "GN 1/2"
+   ],
+   [
+    "Outer size (rim)",
+    "325 x 265 mm"
+   ],
+   [
+    "Depth",
+    "40 mm"
+   ],
+   [
+    "Clear opening",
+    "300 x 240 mm"
+   ],
+   [
+    "Flange",
+    "12.5 mm, rolled-under bead"
+   ],
+   [
+    "Sheet",
+    "0.8 mm stainless 18/10"
+   ],
+   [
+    "Brim volume (model)",
+    "2.73 L"
+   ],
+   [
+    "Nominal capacity (catalogue)",
+    "2.3 L"
+   ],
+   [
+    "Stacking shoulder",
+    "yes (anti-jam, from 40 mm deep)"
+   ],
+   [
+    "Origin",
+    "Bottom centre"
+   ]
+  ],
+  "tris": 9148,
+  "glb": "models/kitchen-gn-1-2-40.glb",
+  "thumb": "thumbs/kitchen-gn-1-2-40.jpg",
+  "orbit": "30deg 60deg auto",
+  "sources": [
+   {
+    "label": "Blanco GN containers catalogue - outer size, clear opening (Lichte Weite), depths, capacities",
+    "url": "https://www.esmeyer-shop.de/out/pictures/wysiwigpro/blanco-gn-behaelter-d.pdf"
+   },
+   {
+    "label": "Wikipedia - Gastronorm sizes (EN 631-1)",
+    "url": "https://en.wikipedia.org/wiki/Gastronorm"
+   }
+  ],
+  "reference": "EN 631-1 outer sizes; clear opening (outer - 25 mm), depth range and capacities from the Blanco GN catalogue; sheet 0.8 mm per Tournus. Wall draft, corner and bead radii are approximations chosen to match the catalogue capacities."
+ },
+ {
+  "slug": "kitchen-gn-1-2-65",
+  "name": "GN 1/2 gastronorm pan, 65 mm deep",
+  "family": "Gastronorm pans",
+  "standard": "EN 631-1 (Gastronorm)",
+  "category": "Kitchen",
+  "key": "GN 1/2 - 325 x 265 x 65 mm - 0.8 mm stainless",
+  "keywords": "gastronorm gn 1/2 65mm hotel pan steam table pan bain marie stainless en 631",
+  "summary": "Stainless steel Gastronorm container, GN 1/2, 65 mm deep. Modelled as a 0.8 mm sheet with the 12.5 mm flat flange and rolled-under bead, anti-jam stacking shoulder, gently drafted walls (4 deg), radiused plan corners and a radiused bottom edge.",
+  "specs": [
+   [
+    "GN size",
+    "GN 1/2"
+   ],
+   [
+    "Outer size (rim)",
+    "325 x 265 mm"
+   ],
+   [
+    "Depth",
+    "65 mm"
+   ],
+   [
+    "Clear opening",
+    "300 x 240 mm"
+   ],
+   [
+    "Flange",
+    "12.5 mm, rolled-under bead"
+   ],
+   [
+    "Sheet",
+    "0.8 mm stainless 18/10"
+   ],
+   [
+    "Brim volume (model)",
+    "4.37 L"
+   ],
+   [
+    "Nominal capacity (catalogue)",
+    "3.8 L"
+   ],
+   [
+    "Stacking shoulder",
+    "yes (anti-jam, from 40 mm deep)"
+   ],
+   [
+    "Origin",
+    "Bottom centre"
+   ]
+  ],
+  "tris": 9148,
+  "glb": "models/kitchen-gn-1-2-65.glb",
+  "thumb": "thumbs/kitchen-gn-1-2-65.jpg",
+  "orbit": "30deg 60deg auto",
+  "sources": [
+   {
+    "label": "Blanco GN containers catalogue - outer size, clear opening (Lichte Weite), depths, capacities",
+    "url": "https://www.esmeyer-shop.de/out/pictures/wysiwigpro/blanco-gn-behaelter-d.pdf"
+   },
+   {
+    "label": "Wikipedia - Gastronorm sizes (EN 631-1)",
+    "url": "https://en.wikipedia.org/wiki/Gastronorm"
+   }
+  ],
+  "reference": "EN 631-1 outer sizes; clear opening (outer - 25 mm), depth range and capacities from the Blanco GN catalogue; sheet 0.8 mm per Tournus. Wall draft, corner and bead radii are approximations chosen to match the catalogue capacities."
+ },
+ {
+  "slug": "kitchen-gn-1-2-100",
+  "name": "GN 1/2 gastronorm pan, 100 mm deep",
+  "family": "Gastronorm pans",
+  "standard": "EN 631-1 (Gastronorm)",
+  "category": "Kitchen",
+  "key": "GN 1/2 - 325 x 265 x 100 mm - 0.8 mm stainless",
+  "keywords": "gastronorm gn 1/2 100mm hotel pan steam table pan bain marie stainless en 631",
+  "summary": "Stainless steel Gastronorm container, GN 1/2, 100 mm deep. Modelled as a 0.8 mm sheet with the 12.5 mm flat flange and rolled-under bead, anti-jam stacking shoulder, gently drafted walls (4 deg), radiused plan corners and a radiused bottom edge.",
+  "specs": [
+   [
+    "GN size",
+    "GN 1/2"
+   ],
+   [
+    "Outer size (rim)",
+    "325 x 265 mm"
+   ],
+   [
+    "Depth",
+    "100 mm"
+   ],
+   [
+    "Clear opening",
+    "300 x 240 mm"
+   ],
+   [
+    "Flange",
+    "12.5 mm, rolled-under bead"
+   ],
+   [
+    "Sheet",
+    "0.8 mm stainless 18/10"
+   ],
+   [
+    "Brim volume (model)",
+    "6.60 L"
+   ],
+   [
+    "Nominal capacity (catalogue)",
+    "6.0 L"
+   ],
+   [
+    "Stacking shoulder",
+    "yes (anti-jam, from 40 mm deep)"
+   ],
+   [
+    "Origin",
+    "Bottom centre"
+   ]
+  ],
+  "tris": 9148,
+  "glb": "models/kitchen-gn-1-2-100.glb",
+  "thumb": "thumbs/kitchen-gn-1-2-100.jpg",
+  "orbit": "30deg 60deg auto",
+  "sources": [
+   {
+    "label": "Blanco GN containers catalogue - outer size, clear opening (Lichte Weite), depths, capacities",
+    "url": "https://www.esmeyer-shop.de/out/pictures/wysiwigpro/blanco-gn-behaelter-d.pdf"
+   },
+   {
+    "label": "Wikipedia - Gastronorm sizes (EN 631-1)",
+    "url": "https://en.wikipedia.org/wiki/Gastronorm"
+   }
+  ],
+  "reference": "EN 631-1 outer sizes; clear opening (outer - 25 mm), depth range and capacities from the Blanco GN catalogue; sheet 0.8 mm per Tournus. Wall draft, corner and bead radii are approximations chosen to match the catalogue capacities."
+ },
+ {
+  "slug": "kitchen-gn-1-2-150",
+  "name": "GN 1/2 gastronorm pan, 150 mm deep",
+  "family": "Gastronorm pans",
+  "standard": "EN 631-1 (Gastronorm)",
+  "category": "Kitchen",
+  "key": "GN 1/2 - 325 x 265 x 150 mm - 0.8 mm stainless",
+  "keywords": "gastronorm gn 1/2 150mm hotel pan steam table pan bain marie stainless en 631",
+  "summary": "Stainless steel Gastronorm container, GN 1/2, 150 mm deep. Modelled as a 0.8 mm sheet with the 12.5 mm flat flange and rolled-under bead, anti-jam stacking shoulder, gently drafted walls (4 deg), radiused plan corners and a radiused bottom edge.",
+  "specs": [
+   [
+    "GN size",
+    "GN 1/2"
+   ],
+   [
+    "Outer size (rim)",
+    "325 x 265 mm"
+   ],
+   [
+    "Depth",
+    "150 mm"
+   ],
+   [
+    "Clear opening",
+    "300 x 240 mm"
+   ],
+   [
+    "Flange",
+    "12.5 mm, rolled-under bead"
+   ],
+   [
+    "Sheet",
+    "0.8 mm stainless 18/10"
+   ],
+   [
+    "Brim volume (model)",
+    "9.64 L"
+   ],
+   [
+    "Nominal capacity (catalogue)",
+    "8.9 L"
+   ],
+   [
+    "Stacking shoulder",
+    "yes (anti-jam, from 40 mm deep)"
+   ],
+   [
+    "Origin",
+    "Bottom centre"
+   ]
+  ],
+  "tris": 9148,
+  "glb": "models/kitchen-gn-1-2-150.glb",
+  "thumb": "thumbs/kitchen-gn-1-2-150.jpg",
+  "orbit": "30deg 60deg auto",
+  "sources": [
+   {
+    "label": "Blanco GN containers catalogue - outer size, clear opening (Lichte Weite), depths, capacities",
+    "url": "https://www.esmeyer-shop.de/out/pictures/wysiwigpro/blanco-gn-behaelter-d.pdf"
+   },
+   {
+    "label": "Wikipedia - Gastronorm sizes (EN 631-1)",
+    "url": "https://en.wikipedia.org/wiki/Gastronorm"
+   }
+  ],
+  "reference": "EN 631-1 outer sizes; clear opening (outer - 25 mm), depth range and capacities from the Blanco GN catalogue; sheet 0.8 mm per Tournus. Wall draft, corner and bead radii are approximations chosen to match the catalogue capacities."
+ },
+ {
+  "slug": "kitchen-gn-1-3-20",
+  "name": "GN 1/3 gastronorm pan, 20 mm deep",
+  "family": "Gastronorm pans",
+  "standard": "EN 631-1 (Gastronorm)",
+  "category": "Kitchen",
+  "key": "GN 1/3 - 325 x 176 x 20 mm - 0.8 mm stainless",
+  "keywords": "gastronorm gn 1/3 20mm hotel pan steam table pan bain marie stainless en 631",
+  "summary": "Stainless steel Gastronorm container, GN 1/3, 20 mm deep. Modelled as a 0.8 mm sheet with the 12.5 mm flat flange and rolled-under bead, gently drafted walls (4 deg), radiused plan corners and a radiused bottom edge.",
+  "specs": [
+   [
+    "GN size",
+    "GN 1/3"
+   ],
+   [
+    "Outer size (rim)",
+    "325 x 176 mm"
+   ],
+   [
+    "Depth",
+    "20 mm"
+   ],
+   [
+    "Clear opening",
+    "300 x 151 mm"
+   ],
+   [
+    "Flange",
+    "12.5 mm, rolled-under bead"
+   ],
+   [
+    "Sheet",
+    "0.8 mm stainless 18/10"
+   ],
+   [
+    "Brim volume (model)",
+    "0.87 L"
+   ],
+   [
+    "Origin",
+    "Bottom centre"
+   ]
+  ],
+  "tris": 5980,
+  "glb": "models/kitchen-gn-1-3-20.glb",
+  "thumb": "thumbs/kitchen-gn-1-3-20.jpg",
+  "orbit": "30deg 60deg auto",
+  "sources": [
+   {
+    "label": "Blanco GN containers catalogue - outer size, clear opening (Lichte Weite), depths, capacities",
+    "url": "https://www.esmeyer-shop.de/out/pictures/wysiwigpro/blanco-gn-behaelter-d.pdf"
+   },
+   {
+    "label": "Wikipedia - Gastronorm sizes (EN 631-1)",
+    "url": "https://en.wikipedia.org/wiki/Gastronorm"
+   },
+   {
+    "label": "GGM Gastro - stainless GN 1/3 pan, 20 mm",
+    "url": "https://www.ggmgastro.com/en-gb-eur/1-piece-stainless-steel-gastronorm-pan-gn-1-3-height-20-mm-gbh1320"
+   }
+  ],
+  "reference": "EN 631-1 outer sizes; clear opening (outer - 25 mm), depth range and capacities from the Blanco GN catalogue; sheet 0.8 mm per Tournus. Wall draft, corner and bead radii are approximations chosen to match the catalogue capacities."
+ },
+ {
+  "slug": "kitchen-gn-1-3-40",
+  "name": "GN 1/3 gastronorm pan, 40 mm deep",
+  "family": "Gastronorm pans",
+  "standard": "EN 631-1 (Gastronorm)",
+  "category": "Kitchen",
+  "key": "GN 1/3 - 325 x 176 x 40 mm - 0.8 mm stainless",
+  "keywords": "gastronorm gn 1/3 40mm hotel pan steam table pan bain marie stainless en 631",
+  "summary": "Stainless steel Gastronorm container, GN 1/3, 40 mm deep. Modelled as a 0.8 mm sheet with the 12.5 mm flat flange and rolled-under bead, anti-jam stacking shoulder, gently drafted walls (4 deg), radiused plan corners and a radiused bottom edge.",
+  "specs": [
+   [
+    "GN size",
+    "GN 1/3"
+   ],
+   [
+    "Outer size (rim)",
+    "325 x 176 mm"
+   ],
+   [
+    "Depth",
+    "40 mm"
+   ],
+   [
+    "Clear opening",
+    "300 x 151 mm"
+   ],
+   [
+    "Flange",
+    "12.5 mm, rolled-under bead"
+   ],
+   [
+    "Sheet",
+    "0.8 mm stainless 18/10"
+   ],
+   [
+    "Brim volume (model)",
+    "1.69 L"
+   ],
+   [
+    "Nominal capacity (catalogue)",
+    "1.4 L"
+   ],
+   [
+    "Stacking shoulder",
+    "yes (anti-jam, from 40 mm deep)"
+   ],
+   [
+    "Origin",
+    "Bottom centre"
+   ]
+  ],
+  "tris": 9148,
+  "glb": "models/kitchen-gn-1-3-40.glb",
+  "thumb": "thumbs/kitchen-gn-1-3-40.jpg",
+  "orbit": "30deg 60deg auto",
+  "sources": [
+   {
+    "label": "Blanco GN containers catalogue - outer size, clear opening (Lichte Weite), depths, capacities",
+    "url": "https://www.esmeyer-shop.de/out/pictures/wysiwigpro/blanco-gn-behaelter-d.pdf"
+   },
+   {
+    "label": "Wikipedia - Gastronorm sizes (EN 631-1)",
+    "url": "https://en.wikipedia.org/wiki/Gastronorm"
+   },
+   {
+    "label": "GGM Gastro - stainless GN 1/3 pan, 40 mm",
+    "url": "https://www.ggmgastro.com/en-gb-gbp/1-piece-stainless-steel-gastronorm-pan-gn-1-3-height-40-mm-gbh1340"
+   }
+  ],
+  "reference": "EN 631-1 outer sizes; clear opening (outer - 25 mm), depth range and capacities from the Blanco GN catalogue; sheet 0.8 mm per Tournus. Wall draft, corner and bead radii are approximations chosen to match the catalogue capacities."
+ },
+ {
+  "slug": "kitchen-gn-1-3-65",
+  "name": "GN 1/3 gastronorm pan, 65 mm deep",
+  "family": "Gastronorm pans",
+  "standard": "EN 631-1 (Gastronorm)",
+  "category": "Kitchen",
+  "key": "GN 1/3 - 325 x 176 x 65 mm - 0.8 mm stainless",
+  "keywords": "gastronorm gn 1/3 65mm hotel pan steam table pan bain marie stainless en 631",
+  "summary": "Stainless steel Gastronorm container, GN 1/3, 65 mm deep. Modelled as a 0.8 mm sheet with the 12.5 mm flat flange and rolled-under bead, anti-jam stacking shoulder, gently drafted walls (4 deg), radiused plan corners and a radiused bottom edge.",
+  "specs": [
+   [
+    "GN size",
+    "GN 1/3"
+   ],
+   [
+    "Outer size (rim)",
+    "325 x 176 mm"
+   ],
+   [
+    "Depth",
+    "65 mm"
+   ],
+   [
+    "Clear opening",
+    "300 x 151 mm"
+   ],
+   [
+    "Flange",
+    "12.5 mm, rolled-under bead"
+   ],
+   [
+    "Sheet",
+    "0.8 mm stainless 18/10"
+   ],
+   [
+    "Brim volume (model)",
+    "2.69 L"
+   ],
+   [
+    "Nominal capacity (catalogue)",
+    "2.4 L"
+   ],
+   [
+    "Stacking shoulder",
+    "yes (anti-jam, from 40 mm deep)"
+   ],
+   [
+    "Origin",
+    "Bottom centre"
+   ]
+  ],
+  "tris": 9148,
+  "glb": "models/kitchen-gn-1-3-65.glb",
+  "thumb": "thumbs/kitchen-gn-1-3-65.jpg",
+  "orbit": "30deg 60deg auto",
+  "sources": [
+   {
+    "label": "Blanco GN containers catalogue - outer size, clear opening (Lichte Weite), depths, capacities",
+    "url": "https://www.esmeyer-shop.de/out/pictures/wysiwigpro/blanco-gn-behaelter-d.pdf"
+   },
+   {
+    "label": "Wikipedia - Gastronorm sizes (EN 631-1)",
+    "url": "https://en.wikipedia.org/wiki/Gastronorm"
+   }
+  ],
+  "reference": "EN 631-1 outer sizes; clear opening (outer - 25 mm), depth range and capacities from the Blanco GN catalogue; sheet 0.8 mm per Tournus. Wall draft, corner and bead radii are approximations chosen to match the catalogue capacities."
+ },
+ {
+  "slug": "kitchen-gn-1-3-100",
+  "name": "GN 1/3 gastronorm pan, 100 mm deep",
+  "family": "Gastronorm pans",
+  "standard": "EN 631-1 (Gastronorm)",
+  "category": "Kitchen",
+  "key": "GN 1/3 - 325 x 176 x 100 mm - 0.8 mm stainless",
+  "keywords": "gastronorm gn 1/3 100mm hotel pan steam table pan bain marie stainless en 631",
+  "summary": "Stainless steel Gastronorm container, GN 1/3, 100 mm deep. Modelled as a 0.8 mm sheet with the 12.5 mm flat flange and rolled-under bead, anti-jam stacking shoulder, gently drafted walls (4 deg), radiused plan corners and a radiused bottom edge.",
+  "specs": [
+   [
+    "GN size",
+    "GN 1/3"
+   ],
+   [
+    "Outer size (rim)",
+    "325 x 176 mm"
+   ],
+   [
+    "Depth",
+    "100 mm"
+   ],
+   [
+    "Clear opening",
+    "300 x 151 mm"
+   ],
+   [
+    "Flange",
+    "12.5 mm, rolled-under bead"
+   ],
+   [
+    "Sheet",
+    "0.8 mm stainless 18/10"
+   ],
+   [
+    "Brim volume (model)",
+    "4.03 L"
+   ],
+   [
+    "Nominal capacity (catalogue)",
+    "3.8 L"
+   ],
+   [
+    "Stacking shoulder",
+    "yes (anti-jam, from 40 mm deep)"
+   ],
+   [
+    "Origin",
+    "Bottom centre"
+   ]
+  ],
+  "tris": 9148,
+  "glb": "models/kitchen-gn-1-3-100.glb",
+  "thumb": "thumbs/kitchen-gn-1-3-100.jpg",
+  "orbit": "30deg 60deg auto",
+  "sources": [
+   {
+    "label": "Blanco GN containers catalogue - outer size, clear opening (Lichte Weite), depths, capacities",
+    "url": "https://www.esmeyer-shop.de/out/pictures/wysiwigpro/blanco-gn-behaelter-d.pdf"
+   },
+   {
+    "label": "Wikipedia - Gastronorm sizes (EN 631-1)",
+    "url": "https://en.wikipedia.org/wiki/Gastronorm"
+   }
+  ],
+  "reference": "EN 631-1 outer sizes; clear opening (outer - 25 mm), depth range and capacities from the Blanco GN catalogue; sheet 0.8 mm per Tournus. Wall draft, corner and bead radii are approximations chosen to match the catalogue capacities."
+ },
+ {
+  "slug": "kitchen-gn-1-3-150",
+  "name": "GN 1/3 gastronorm pan, 150 mm deep",
+  "family": "Gastronorm pans",
+  "standard": "EN 631-1 (Gastronorm)",
+  "category": "Kitchen",
+  "key": "GN 1/3 - 325 x 176 x 150 mm - 0.8 mm stainless",
+  "keywords": "gastronorm gn 1/3 150mm hotel pan steam table pan bain marie stainless en 631",
+  "summary": "Stainless steel Gastronorm container, GN 1/3, 150 mm deep. Modelled as a 0.8 mm sheet with the 12.5 mm flat flange and rolled-under bead, anti-jam stacking shoulder, gently drafted walls (4 deg), radiused plan corners and a radiused bottom edge.",
+  "specs": [
+   [
+    "GN size",
+    "GN 1/3"
+   ],
+   [
+    "Outer size (rim)",
+    "325 x 176 mm"
+   ],
+   [
+    "Depth",
+    "150 mm"
+   ],
+   [
+    "Clear opening",
+    "300 x 151 mm"
+   ],
+   [
+    "Flange",
+    "12.5 mm, rolled-under bead"
+   ],
+   [
+    "Sheet",
+    "0.8 mm stainless 18/10"
+   ],
+   [
+    "Brim volume (model)",
+    "5.83 L"
+   ],
+   [
+    "Nominal capacity (catalogue)",
+    "5.5 L"
+   ],
+   [
+    "Stacking shoulder",
+    "yes (anti-jam, from 40 mm deep)"
+   ],
+   [
+    "Origin",
+    "Bottom centre"
+   ]
+  ],
+  "tris": 9148,
+  "glb": "models/kitchen-gn-1-3-150.glb",
+  "thumb": "thumbs/kitchen-gn-1-3-150.jpg",
+  "orbit": "30deg 60deg auto",
+  "sources": [
+   {
+    "label": "Blanco GN containers catalogue - outer size, clear opening (Lichte Weite), depths, capacities",
+    "url": "https://www.esmeyer-shop.de/out/pictures/wysiwigpro/blanco-gn-behaelter-d.pdf"
+   },
+   {
+    "label": "Wikipedia - Gastronorm sizes (EN 631-1)",
+    "url": "https://en.wikipedia.org/wiki/Gastronorm"
+   }
+  ],
+  "reference": "EN 631-1 outer sizes; clear opening (outer - 25 mm), depth range and capacities from the Blanco GN catalogue; sheet 0.8 mm per Tournus. Wall draft, corner and bead radii are approximations chosen to match the catalogue capacities."
+ },
+ {
+  "slug": "kitchen-gn-1-4-20",
+  "name": "GN 1/4 gastronorm pan, 20 mm deep",
+  "family": "Gastronorm pans",
+  "standard": "EN 631-1 (Gastronorm)",
+  "category": "Kitchen",
+  "key": "GN 1/4 - 265 x 162 x 20 mm - 0.8 mm stainless",
+  "keywords": "gastronorm gn 1/4 20mm hotel pan steam table pan bain marie stainless en 631",
+  "summary": "Stainless steel Gastronorm container, GN 1/4, 20 mm deep. Modelled as a 0.8 mm sheet with the 12.5 mm flat flange and rolled-under bead, gently drafted walls (4 deg), radiused plan corners and a radiused bottom edge.",
+  "specs": [
+   [
+    "GN size",
+    "GN 1/4"
+   ],
+   [
+    "Outer size (rim)",
+    "265 x 162 mm"
+   ],
+   [
+    "Depth",
+    "20 mm"
+   ],
+   [
+    "Clear opening",
+    "240 x 137 mm"
+   ],
+   [
+    "Flange",
+    "12.5 mm, rolled-under bead"
+   ],
+   [
+    "Sheet",
+    "0.8 mm stainless 18/10"
+   ],
+   [
+    "Brim volume (model)",
+    "0.63 L"
+   ],
+   [
+    "Origin",
+    "Bottom centre"
+   ]
+  ],
+  "tris": 5980,
+  "glb": "models/kitchen-gn-1-4-20.glb",
+  "thumb": "thumbs/kitchen-gn-1-4-20.jpg",
+  "orbit": "30deg 60deg auto",
+  "sources": [
+   {
+    "label": "Blanco GN containers catalogue - outer size, clear opening (Lichte Weite), depths, capacities",
+    "url": "https://www.esmeyer-shop.de/out/pictures/wysiwigpro/blanco-gn-behaelter-d.pdf"
+   },
+   {
+    "label": "Wikipedia - Gastronorm sizes (EN 631-1)",
+    "url": "https://en.wikipedia.org/wiki/Gastronorm"
+   }
+  ],
+  "reference": "EN 631-1 outer sizes; clear opening (outer - 25 mm), depth range and capacities from the Blanco GN catalogue; sheet 0.8 mm per Tournus. Wall draft, corner and bead radii are approximations chosen to match the catalogue capacities."
+ },
+ {
+  "slug": "kitchen-gn-1-4-40",
+  "name": "GN 1/4 gastronorm pan, 40 mm deep",
+  "family": "Gastronorm pans",
+  "standard": "EN 631-1 (Gastronorm)",
+  "category": "Kitchen",
+  "key": "GN 1/4 - 265 x 162 x 40 mm - 0.8 mm stainless",
+  "keywords": "gastronorm gn 1/4 40mm hotel pan steam table pan bain marie stainless en 631",
+  "summary": "Stainless steel Gastronorm container, GN 1/4, 40 mm deep. Modelled as a 0.8 mm sheet with the 12.5 mm flat flange and rolled-under bead, anti-jam stacking shoulder, gently drafted walls (4 deg), radiused plan corners and a radiused bottom edge.",
+  "specs": [
+   [
+    "GN size",
+    "GN 1/4"
+   ],
+   [
+    "Outer size (rim)",
+    "265 x 162 mm"
+   ],
+   [
+    "Depth",
+    "40 mm"
+   ],
+   [
+    "Clear opening",
+    "240 x 137 mm"
+   ],
+   [
+    "Flange",
+    "12.5 mm, rolled-under bead"
+   ],
+   [
+    "Sheet",
+    "0.8 mm stainless 18/10"
+   ],
+   [
+    "Brim volume (model)",
+    "1.21 L"
+   ],
+   [
+    "Stacking shoulder",
+    "yes (anti-jam, from 40 mm deep)"
+   ],
+   [
+    "Origin",
+    "Bottom centre"
+   ]
+  ],
+  "tris": 9148,
+  "glb": "models/kitchen-gn-1-4-40.glb",
+  "thumb": "thumbs/kitchen-gn-1-4-40.jpg",
+  "orbit": "30deg 60deg auto",
+  "sources": [
+   {
+    "label": "Blanco GN containers catalogue - outer size, clear opening (Lichte Weite), depths, capacities",
+    "url": "https://www.esmeyer-shop.de/out/pictures/wysiwigpro/blanco-gn-behaelter-d.pdf"
+   },
+   {
+    "label": "Wikipedia - Gastronorm sizes (EN 631-1)",
+    "url": "https://en.wikipedia.org/wiki/Gastronorm"
+   },
+   {
+    "label": "GGM Gastro - stainless GN 1/4 pan, 40 mm, 162 x 265 mm",
+    "url": "https://www.ggmgastro.com/en-gb-gbp/1-piece-stainless-steel-gastronorm-pan-gn-1-4-height-40-mm-gbh1440"
+   }
+  ],
+  "reference": "EN 631-1 outer sizes; clear opening (outer - 25 mm), depth range and capacities from the Blanco GN catalogue; sheet 0.8 mm per Tournus. Wall draft, corner and bead radii are approximations chosen to match the catalogue capacities."
+ },
+ {
+  "slug": "kitchen-gn-1-4-65",
+  "name": "GN 1/4 gastronorm pan, 65 mm deep",
+  "family": "Gastronorm pans",
+  "standard": "EN 631-1 (Gastronorm)",
+  "category": "Kitchen",
+  "key": "GN 1/4 - 265 x 162 x 65 mm - 0.8 mm stainless",
+  "keywords": "gastronorm gn 1/4 65mm hotel pan steam table pan bain marie stainless en 631",
+  "summary": "Stainless steel Gastronorm container, GN 1/4, 65 mm deep. Modelled as a 0.8 mm sheet with the 12.5 mm flat flange and rolled-under bead, anti-jam stacking shoulder, gently drafted walls (4 deg), radiused plan corners and a radiused bottom edge.",
+  "specs": [
+   [
+    "GN size",
+    "GN 1/4"
+   ],
+   [
+    "Outer size (rim)",
+    "265 x 162 mm"
+   ],
+   [
+    "Depth",
+    "65 mm"
+   ],
+   [
+    "Clear opening",
+    "240 x 137 mm"
+   ],
+   [
+    "Flange",
+    "12.5 mm, rolled-under bead"
+   ],
+   [
+    "Sheet",
+    "0.8 mm stainless 18/10"
+   ],
+   [
+    "Brim volume (model)",
+    "1.92 L"
+   ],
+   [
+    "Nominal capacity (catalogue)",
+    "1.7 L"
+   ],
+   [
+    "Stacking shoulder",
+    "yes (anti-jam, from 40 mm deep)"
+   ],
+   [
+    "Origin",
+    "Bottom centre"
+   ]
+  ],
+  "tris": 9148,
+  "glb": "models/kitchen-gn-1-4-65.glb",
+  "thumb": "thumbs/kitchen-gn-1-4-65.jpg",
+  "orbit": "30deg 60deg auto",
+  "sources": [
+   {
+    "label": "Blanco GN containers catalogue - outer size, clear opening (Lichte Weite), depths, capacities",
+    "url": "https://www.esmeyer-shop.de/out/pictures/wysiwigpro/blanco-gn-behaelter-d.pdf"
+   },
+   {
+    "label": "Wikipedia - Gastronorm sizes (EN 631-1)",
+    "url": "https://en.wikipedia.org/wiki/Gastronorm"
+   }
+  ],
+  "reference": "EN 631-1 outer sizes; clear opening (outer - 25 mm), depth range and capacities from the Blanco GN catalogue; sheet 0.8 mm per Tournus. Wall draft, corner and bead radii are approximations chosen to match the catalogue capacities."
+ },
+ {
+  "slug": "kitchen-gn-1-4-100",
+  "name": "GN 1/4 gastronorm pan, 100 mm deep",
+  "family": "Gastronorm pans",
+  "standard": "EN 631-1 (Gastronorm)",
+  "category": "Kitchen",
+  "key": "GN 1/4 - 265 x 162 x 100 mm - 0.8 mm stainless",
+  "keywords": "gastronorm gn 1/4 100mm hotel pan steam table pan bain marie stainless en 631",
+  "summary": "Stainless steel Gastronorm container, GN 1/4, 100 mm deep. Modelled as a 0.8 mm sheet with the 12.5 mm flat flange and rolled-under bead, anti-jam stacking shoulder, gently drafted walls (4 deg), radiused plan corners and a radiused bottom edge.",
+  "specs": [
+   [
+    "GN size",
+    "GN 1/4"
+   ],
+   [
+    "Outer size (rim)",
+    "265 x 162 mm"
+   ],
+   [
+    "Depth",
+    "100 mm"
+   ],
+   [
+    "Clear opening",
+    "240 x 137 mm"
+   ],
+   [
+    "Flange",
+    "12.5 mm, rolled-under bead"
+   ],
+   [
+    "Sheet",
+    "0.8 mm stainless 18/10"
+   ],
+   [
+    "Brim volume (model)",
+    "2.87 L"
+   ],
+   [
+    "Nominal capacity (catalogue)",
+    "2.7 L"
+   ],
+   [
+    "Stacking shoulder",
+    "yes (anti-jam, from 40 mm deep)"
+   ],
+   [
+    "Origin",
+    "Bottom centre"
+   ]
+  ],
+  "tris": 9148,
+  "glb": "models/kitchen-gn-1-4-100.glb",
+  "thumb": "thumbs/kitchen-gn-1-4-100.jpg",
+  "orbit": "30deg 60deg auto",
+  "sources": [
+   {
+    "label": "Blanco GN containers catalogue - outer size, clear opening (Lichte Weite), depths, capacities",
+    "url": "https://www.esmeyer-shop.de/out/pictures/wysiwigpro/blanco-gn-behaelter-d.pdf"
+   },
+   {
+    "label": "Wikipedia - Gastronorm sizes (EN 631-1)",
+    "url": "https://en.wikipedia.org/wiki/Gastronorm"
+   }
+  ],
+  "reference": "EN 631-1 outer sizes; clear opening (outer - 25 mm), depth range and capacities from the Blanco GN catalogue; sheet 0.8 mm per Tournus. Wall draft, corner and bead radii are approximations chosen to match the catalogue capacities."
+ },
+ {
+  "slug": "kitchen-gn-1-4-150",
+  "name": "GN 1/4 gastronorm pan, 150 mm deep",
+  "family": "Gastronorm pans",
+  "standard": "EN 631-1 (Gastronorm)",
+  "category": "Kitchen",
+  "key": "GN 1/4 - 265 x 162 x 150 mm - 0.8 mm stainless",
+  "keywords": "gastronorm gn 1/4 150mm hotel pan steam table pan bain marie stainless en 631",
+  "summary": "Stainless steel Gastronorm container, GN 1/4, 150 mm deep. Modelled as a 0.8 mm sheet with the 12.5 mm flat flange and rolled-under bead, anti-jam stacking shoulder, gently drafted walls (4 deg), radiused plan corners and a radiused bottom edge.",
+  "specs": [
+   [
+    "GN size",
+    "GN 1/4"
+   ],
+   [
+    "Outer size (rim)",
+    "265 x 162 mm"
+   ],
+   [
+    "Depth",
+    "150 mm"
+   ],
+   [
+    "Clear opening",
+    "240 x 137 mm"
+   ],
+   [
+    "Flange",
+    "12.5 mm, rolled-under bead"
+   ],
+   [
+    "Sheet",
+    "0.8 mm stainless 18/10"
+   ],
+   [
+    "Brim volume (model)",
+    "4.12 L"
+   ],
+   [
+    "Nominal capacity (catalogue)",
+    "4.0 L"
+   ],
+   [
+    "Stacking shoulder",
+    "yes (anti-jam, from 40 mm deep)"
+   ],
+   [
+    "Origin",
+    "Bottom centre"
+   ]
+  ],
+  "tris": 9148,
+  "glb": "models/kitchen-gn-1-4-150.glb",
+  "thumb": "thumbs/kitchen-gn-1-4-150.jpg",
+  "orbit": "30deg 60deg auto",
+  "sources": [
+   {
+    "label": "Blanco GN containers catalogue - outer size, clear opening (Lichte Weite), depths, capacities",
+    "url": "https://www.esmeyer-shop.de/out/pictures/wysiwigpro/blanco-gn-behaelter-d.pdf"
+   },
+   {
+    "label": "Wikipedia - Gastronorm sizes (EN 631-1)",
+    "url": "https://en.wikipedia.org/wiki/Gastronorm"
+   }
+  ],
+  "reference": "EN 631-1 outer sizes; clear opening (outer - 25 mm), depth range and capacities from the Blanco GN catalogue; sheet 0.8 mm per Tournus. Wall draft, corner and bead radii are approximations chosen to match the catalogue capacities."
+ },
+ {
+  "slug": "kitchen-gn-1-6-40",
+  "name": "GN 1/6 gastronorm pan, 40 mm deep",
+  "family": "Gastronorm pans",
+  "standard": "EN 631-1 (Gastronorm)",
+  "category": "Kitchen",
+  "key": "GN 1/6 - 176 x 162 x 40 mm - 0.8 mm stainless",
+  "keywords": "gastronorm gn 1/6 40mm hotel pan steam table pan bain marie stainless en 631",
+  "summary": "Stainless steel Gastronorm container, GN 1/6, 40 mm deep. Modelled as a 0.8 mm sheet with the 12.5 mm flat flange and rolled-under bead, anti-jam stacking shoulder, gently drafted walls (4 deg), radiused plan corners and a radiused bottom edge.",
+  "specs": [
+   [
+    "GN size",
+    "GN 1/6"
+   ],
+   [
+    "Outer size (rim)",
+    "176 x 162 mm"
+   ],
+   [
+    "Depth",
+    "40 mm"
+   ],
+   [
+    "Clear opening",
+    "151 x 137 mm"
+   ],
+   [
+    "Flange",
+    "12.5 mm, rolled-under bead"
+   ],
+   [
+    "Sheet",
+    "0.8 mm stainless 18/10"
+   ],
+   [
+    "Brim volume (model)",
+    "0.74 L"
+   ],
+   [
+    "Stacking shoulder",
+    "yes (anti-jam, from 40 mm deep)"
+   ],
+   [
+    "Origin",
+    "Bottom centre"
+   ]
+  ],
+  "tris": 9148,
+  "glb": "models/kitchen-gn-1-6-40.glb",
+  "thumb": "thumbs/kitchen-gn-1-6-40.jpg",
+  "orbit": "30deg 60deg auto",
+  "sources": [
+   {
+    "label": "Blanco GN containers catalogue - outer size, clear opening (Lichte Weite), depths, capacities",
+    "url": "https://www.esmeyer-shop.de/out/pictures/wysiwigpro/blanco-gn-behaelter-d.pdf"
+   },
+   {
+    "label": "Wikipedia - Gastronorm sizes (EN 631-1)",
+    "url": "https://en.wikipedia.org/wiki/Gastronorm"
+   },
+   {
+    "label": "Gastroland - GN 1/6 stainless tray, 40 mm",
+    "url": "https://gastroland.fr/en/gn-1-6-stainless-steel-gastro-tray/204-gn-1-6-stainless-steel-gastronorm-tray-full-h-40-mm-3701666002830.html"
+   }
+  ],
+  "reference": "EN 631-1 outer sizes; clear opening (outer - 25 mm), depth range and capacities from the Blanco GN catalogue; sheet 0.8 mm per Tournus. Wall draft, corner and bead radii are approximations chosen to match the catalogue capacities."
+ },
+ {
+  "slug": "kitchen-gn-1-6-65",
+  "name": "GN 1/6 gastronorm pan, 65 mm deep",
+  "family": "Gastronorm pans",
+  "standard": "EN 631-1 (Gastronorm)",
+  "category": "Kitchen",
+  "key": "GN 1/6 - 176 x 162 x 65 mm - 0.8 mm stainless",
+  "keywords": "gastronorm gn 1/6 65mm hotel pan steam table pan bain marie stainless en 631",
+  "summary": "Stainless steel Gastronorm container, GN 1/6, 65 mm deep. Modelled as a 0.8 mm sheet with the 12.5 mm flat flange and rolled-under bead, anti-jam stacking shoulder, gently drafted walls (4 deg), radiused plan corners and a radiused bottom edge.",
+  "specs": [
+   [
+    "GN size",
+    "GN 1/6"
+   ],
+   [
+    "Outer size (rim)",
+    "176 x 162 mm"
+   ],
+   [
+    "Depth",
+    "65 mm"
+   ],
+   [
+    "Clear opening",
+    "151 x 137 mm"
+   ],
+   [
+    "Flange",
+    "12.5 mm, rolled-under bead"
+   ],
+   [
+    "Sheet",
+    "0.8 mm stainless 18/10"
+   ],
+   [
+    "Brim volume (model)",
+    "1.17 L"
+   ],
+   [
+    "Nominal capacity (catalogue)",
+    "1.0 L"
+   ],
+   [
+    "Stacking shoulder",
+    "yes (anti-jam, from 40 mm deep)"
+   ],
+   [
+    "Origin",
+    "Bottom centre"
+   ]
+  ],
+  "tris": 9148,
+  "glb": "models/kitchen-gn-1-6-65.glb",
+  "thumb": "thumbs/kitchen-gn-1-6-65.jpg",
+  "orbit": "30deg 60deg auto",
+  "sources": [
+   {
+    "label": "Blanco GN containers catalogue - outer size, clear opening (Lichte Weite), depths, capacities",
+    "url": "https://www.esmeyer-shop.de/out/pictures/wysiwigpro/blanco-gn-behaelter-d.pdf"
+   },
+   {
+    "label": "Wikipedia - Gastronorm sizes (EN 631-1)",
+    "url": "https://en.wikipedia.org/wiki/Gastronorm"
+   }
+  ],
+  "reference": "EN 631-1 outer sizes; clear opening (outer - 25 mm), depth range and capacities from the Blanco GN catalogue; sheet 0.8 mm per Tournus. Wall draft, corner and bead radii are approximations chosen to match the catalogue capacities."
+ },
+ {
+  "slug": "kitchen-gn-1-6-100",
+  "name": "GN 1/6 gastronorm pan, 100 mm deep",
+  "family": "Gastronorm pans",
+  "standard": "EN 631-1 (Gastronorm)",
+  "category": "Kitchen",
+  "key": "GN 1/6 - 176 x 162 x 100 mm - 0.8 mm stainless",
+  "keywords": "gastronorm gn 1/6 100mm hotel pan steam table pan bain marie stainless en 631",
+  "summary": "Stainless steel Gastronorm container, GN 1/6, 100 mm deep. Modelled as a 0.8 mm sheet with the 12.5 mm flat flange and rolled-under bead, anti-jam stacking shoulder, gently drafted walls (4 deg), radiused plan corners and a radiused bottom edge.",
+  "specs": [
+   [
+    "GN size",
+    "GN 1/6"
+   ],
+   [
+    "Outer size (rim)",
+    "176 x 162 mm"
+   ],
+   [
+    "Depth",
+    "100 mm"
+   ],
+   [
+    "Clear opening",
+    "151 x 137 mm"
+   ],
+   [
+    "Flange",
+    "12.5 mm, rolled-under bead"
+   ],
+   [
+    "Sheet",
+    "0.8 mm stainless 18/10"
+   ],
+   [
+    "Brim volume (model)",
+    "1.74 L"
+   ],
+   [
+    "Nominal capacity (catalogue)",
+    "1.6 L"
+   ],
+   [
+    "Stacking shoulder",
+    "yes (anti-jam, from 40 mm deep)"
+   ],
+   [
+    "Origin",
+    "Bottom centre"
+   ]
+  ],
+  "tris": 9148,
+  "glb": "models/kitchen-gn-1-6-100.glb",
+  "thumb": "thumbs/kitchen-gn-1-6-100.jpg",
+  "orbit": "30deg 60deg auto",
+  "sources": [
+   {
+    "label": "Blanco GN containers catalogue - outer size, clear opening (Lichte Weite), depths, capacities",
+    "url": "https://www.esmeyer-shop.de/out/pictures/wysiwigpro/blanco-gn-behaelter-d.pdf"
+   },
+   {
+    "label": "Wikipedia - Gastronorm sizes (EN 631-1)",
+    "url": "https://en.wikipedia.org/wiki/Gastronorm"
+   }
+  ],
+  "reference": "EN 631-1 outer sizes; clear opening (outer - 25 mm), depth range and capacities from the Blanco GN catalogue; sheet 0.8 mm per Tournus. Wall draft, corner and bead radii are approximations chosen to match the catalogue capacities."
+ },
+ {
+  "slug": "kitchen-gn-1-6-150",
+  "name": "GN 1/6 gastronorm pan, 150 mm deep",
+  "family": "Gastronorm pans",
+  "standard": "EN 631-1 (Gastronorm)",
+  "category": "Kitchen",
+  "key": "GN 1/6 - 176 x 162 x 150 mm - 0.8 mm stainless",
+  "keywords": "gastronorm gn 1/6 150mm hotel pan steam table pan bain marie stainless en 631",
+  "summary": "Stainless steel Gastronorm container, GN 1/6, 150 mm deep. Modelled as a 0.8 mm sheet with the 12.5 mm flat flange and rolled-under bead, anti-jam stacking shoulder, gently drafted walls (4 deg), radiused plan corners and a radiused bottom edge.",
+  "specs": [
+   [
+    "GN size",
+    "GN 1/6"
+   ],
+   [
+    "Outer size (rim)",
+    "176 x 162 mm"
+   ],
+   [
+    "Depth",
+    "150 mm"
+   ],
+   [
+    "Clear opening",
+    "151 x 137 mm"
+   ],
+   [
+    "Flange",
+    "12.5 mm, rolled-under bead"
+   ],
+   [
+    "Sheet",
+    "0.8 mm stainless 18/10"
+   ],
+   [
+    "Brim volume (model)",
+    "2.48 L"
+   ],
+   [
+    "Nominal capacity (catalogue)",
+    "2.2 L"
+   ],
+   [
+    "Stacking shoulder",
+    "yes (anti-jam, from 40 mm deep)"
+   ],
+   [
+    "Origin",
+    "Bottom centre"
+   ]
+  ],
+  "tris": 9148,
+  "glb": "models/kitchen-gn-1-6-150.glb",
+  "thumb": "thumbs/kitchen-gn-1-6-150.jpg",
+  "orbit": "30deg 60deg auto",
+  "sources": [
+   {
+    "label": "Blanco GN containers catalogue - outer size, clear opening (Lichte Weite), depths, capacities",
+    "url": "https://www.esmeyer-shop.de/out/pictures/wysiwigpro/blanco-gn-behaelter-d.pdf"
+   },
+   {
+    "label": "Wikipedia - Gastronorm sizes (EN 631-1)",
+    "url": "https://en.wikipedia.org/wiki/Gastronorm"
+   }
+  ],
+  "reference": "EN 631-1 outer sizes; clear opening (outer - 25 mm), depth range and capacities from the Blanco GN catalogue; sheet 0.8 mm per Tournus. Wall draft, corner and bead radii are approximations chosen to match the catalogue capacities."
+ },
+ {
+  "slug": "kitchen-gn-1-9-65",
+  "name": "GN 1/9 gastronorm pan, 65 mm deep",
+  "family": "Gastronorm pans",
+  "standard": "EN 631-1 (Gastronorm)",
+  "category": "Kitchen",
+  "key": "GN 1/9 - 176 x 108 x 65 mm - 0.8 mm stainless",
+  "keywords": "gastronorm gn 1/9 65mm hotel pan steam table pan bain marie stainless en 631",
+  "summary": "Stainless steel Gastronorm container, GN 1/9, 65 mm deep. Modelled as a 0.8 mm sheet with the 12.5 mm flat flange and rolled-under bead, anti-jam stacking shoulder, gently drafted walls (4 deg), radiused plan corners and a radiused bottom edge.",
+  "specs": [
+   [
+    "GN size",
+    "GN 1/9"
+   ],
+   [
+    "Outer size (rim)",
+    "176 x 108 mm"
+   ],
+   [
+    "Depth",
+    "65 mm"
+   ],
+   [
+    "Clear opening",
+    "151 x 83 mm"
+   ],
+   [
+    "Flange",
+    "12.5 mm, rolled-under bead"
+   ],
+   [
+    "Sheet",
+    "0.8 mm stainless 18/10"
+   ],
+   [
+    "Brim volume (model)",
+    "0.67 L"
+   ],
+   [
+    "Nominal capacity (catalogue)",
+    "0.6 L"
+   ],
+   [
+    "Stacking shoulder",
+    "yes (anti-jam, from 40 mm deep)"
+   ],
+   [
+    "Origin",
+    "Bottom centre"
+   ]
+  ],
+  "tris": 9148,
+  "glb": "models/kitchen-gn-1-9-65.glb",
+  "thumb": "thumbs/kitchen-gn-1-9-65.jpg",
+  "orbit": "30deg 60deg auto",
+  "sources": [
+   {
+    "label": "Blanco GN containers catalogue - outer size, clear opening (Lichte Weite), depths, capacities",
+    "url": "https://www.esmeyer-shop.de/out/pictures/wysiwigpro/blanco-gn-behaelter-d.pdf"
+   },
+   {
+    "label": "Wikipedia - Gastronorm sizes (EN 631-1)",
+    "url": "https://en.wikipedia.org/wiki/Gastronorm"
+   }
+  ],
+  "reference": "EN 631-1 outer sizes; clear opening (outer - 25 mm), depth range and capacities from the Blanco GN catalogue; sheet 0.8 mm per Tournus. Wall draft, corner and bead radii are approximations chosen to match the catalogue capacities."
+ },
+ {
+  "slug": "kitchen-gn-1-9-100",
+  "name": "GN 1/9 gastronorm pan, 100 mm deep",
+  "family": "Gastronorm pans",
+  "standard": "EN 631-1 (Gastronorm)",
+  "category": "Kitchen",
+  "key": "GN 1/9 - 176 x 108 x 100 mm - 0.8 mm stainless",
+  "keywords": "gastronorm gn 1/9 100mm hotel pan steam table pan bain marie stainless en 631",
+  "summary": "Stainless steel Gastronorm container, GN 1/9, 100 mm deep. Modelled as a 0.8 mm sheet with the 12.5 mm flat flange and rolled-under bead, anti-jam stacking shoulder, gently drafted walls (4 deg), radiused plan corners and a radiused bottom edge.",
+  "specs": [
+   [
+    "GN size",
+    "GN 1/9"
+   ],
+   [
+    "Outer size (rim)",
+    "176 x 108 mm"
+   ],
+   [
+    "Depth",
+    "100 mm"
+   ],
+   [
+    "Clear opening",
+    "151 x 83 mm"
+   ],
+   [
+    "Flange",
+    "12.5 mm, rolled-under bead"
+   ],
+   [
+    "Sheet",
+    "0.8 mm stainless 18/10"
+   ],
+   [
+    "Brim volume (model)",
+    "0.98 L"
+   ],
+   [
+    "Nominal capacity (catalogue)",
+    "0.9 L"
+   ],
+   [
+    "Stacking shoulder",
+    "yes (anti-jam, from 40 mm deep)"
+   ],
+   [
+    "Origin",
+    "Bottom centre"
+   ]
+  ],
+  "tris": 9148,
+  "glb": "models/kitchen-gn-1-9-100.glb",
+  "thumb": "thumbs/kitchen-gn-1-9-100.jpg",
+  "orbit": "30deg 60deg auto",
+  "sources": [
+   {
+    "label": "Blanco GN containers catalogue - outer size, clear opening (Lichte Weite), depths, capacities",
+    "url": "https://www.esmeyer-shop.de/out/pictures/wysiwigpro/blanco-gn-behaelter-d.pdf"
+   },
+   {
+    "label": "Wikipedia - Gastronorm sizes (EN 631-1)",
+    "url": "https://en.wikipedia.org/wiki/Gastronorm"
+   }
+  ],
+  "reference": "EN 631-1 outer sizes; clear opening (outer - 25 mm), depth range and capacities from the Blanco GN catalogue; sheet 0.8 mm per Tournus. Wall draft, corner and bead radii are approximations chosen to match the catalogue capacities."
+ },
+ {
+  "slug": "kitchen-gn-1-9-150",
+  "name": "GN 1/9 gastronorm pan, 150 mm deep",
+  "family": "Gastronorm pans",
+  "standard": "EN 631-1 (Gastronorm)",
+  "category": "Kitchen",
+  "key": "GN 1/9 - 176 x 108 x 150 mm - 0.8 mm stainless",
+  "keywords": "gastronorm gn 1/9 150mm hotel pan steam table pan bain marie stainless en 631",
+  "summary": "Stainless steel Gastronorm container, GN 1/9, 150 mm deep. Modelled as a 0.8 mm sheet with the 12.5 mm flat flange and rolled-under bead, anti-jam stacking shoulder, gently drafted walls (4 deg), radiused plan corners and a radiused bottom edge.",
+  "specs": [
+   [
+    "GN size",
+    "GN 1/9"
+   ],
+   [
+    "Outer size (rim)",
+    "176 x 108 mm"
+   ],
+   [
+    "Depth",
+    "150 mm"
+   ],
+   [
+    "Clear opening",
+    "151 x 83 mm"
+   ],
+   [
+    "Flange",
+    "12.5 mm, rolled-under bead"
+   ],
+   [
+    "Sheet",
+    "0.8 mm stainless 18/10"
+   ],
+   [
+    "Brim volume (model)",
+    "1.38 L"
+   ],
+   [
+    "Stacking shoulder",
+    "yes (anti-jam, from 40 mm deep)"
+   ],
+   [
+    "Origin",
+    "Bottom centre"
+   ]
+  ],
+  "tris": 9148,
+  "glb": "models/kitchen-gn-1-9-150.glb",
+  "thumb": "thumbs/kitchen-gn-1-9-150.jpg",
+  "orbit": "30deg 60deg auto",
+  "sources": [
+   {
+    "label": "Blanco GN containers catalogue - outer size, clear opening (Lichte Weite), depths, capacities",
+    "url": "https://www.esmeyer-shop.de/out/pictures/wysiwigpro/blanco-gn-behaelter-d.pdf"
+   },
+   {
+    "label": "Wikipedia - Gastronorm sizes (EN 631-1)",
+    "url": "https://en.wikipedia.org/wiki/Gastronorm"
+   },
+   {
+    "label": "Stephensons - stainless gastronorm range (incl. GN 1/9 150 mm)",
+    "url": "https://www.stephensons.com/kitchen-equipment/gastronorm/stainless-steel-gastronorm"
+   }
+  ],
+  "reference": "EN 631-1 outer sizes; clear opening (outer - 25 mm), depth range and capacities from the Blanco GN catalogue; sheet 0.8 mm per Tournus. Wall draft, corner and bead radii are approximations chosen to match the catalogue capacities."
+ },
+ {
+  "slug": "kitchen-sheet-pan-full",
+  "name": "Full sheet pan, aluminium, wire-in-rim",
+  "family": "Sheet pans (US bun pans)",
+  "standard": "US foodservice sheet-pan sizes (full 18x26, half 13x18, quarter 9x13 in nominal)",
+  "category": "Kitchen",
+  "key": "Full - 25.6 x 17.75 x 1 in - 18 ga aluminium",
+  "keywords": "sheet pan bun pan full size baking tray aluminum wire in rim rolled rim commercial",
+  "summary": "Full-size commercial aluminium sheet pan with flared sides and a beaded rim rolled around a steel reinforcing wire (the wire is modelled inside the curl).",
+  "specs": [
+   [
+    "Size",
+    "Full"
+   ],
+   [
+    "Outer (rim)",
+    "25.625 x 17.75 in (651 x 451 mm)"
+   ],
+   [
+    "Height",
+    "1 in (25.4 mm)"
+   ],
+   [
+    "Bottom",
+    "618 x 418 mm"
+   ],
+   [
+    "Gauge",
+    "18 ga (1.02 mm)"
+   ],
+   [
+    "Rim",
+    "Beaded, rolled around 4 mm steel wire"
+   ],
+   [
+    "Side flare",
+    "26 deg from vertical"
+   ],
+   [
+    "Origin",
+    "Bottom centre"
+   ]
+  ],
+  "tris": 7564,
+  "glb": "models/kitchen-sheet-pan-full.glb",
+  "thumb": "thumbs/kitchen-sheet-pan-full.jpg",
+  "orbit": "30deg 55deg auto",
+  "sources": [
+   {
+    "label": "KaTom - full size bun/sheet pan 17 3/4 x 25 5/8 in, 18 ga aluminium",
+    "url": "https://www.katom.com/241-SP182618.html"
+   },
+   {
+    "label": "WebstaurantStore - wire-in-rim full sheet pan 18 x 26 in, 18 ga",
+    "url": "https://www.webstaurantstore.com/bakers-lane-full-size-18-gauge-18-x-26-wire-in-rim-aluminum-bun-pan-sheet-pan/176BUNFULL18.html"
+   }
+  ],
+  "reference": "Outer sizes and gauge from distributor spec pages; top-to-bottom inset from the quarter pan's published bottom size (11 3/4 x 8 1/8 in), applied to all three. Wire diameter and corner radius are approximations."
+ },
+ {
+  "slug": "kitchen-sheet-pan-half",
+  "name": "Half sheet pan, aluminium, wire-in-rim",
+  "family": "Sheet pans (US bun pans)",
+  "standard": "US foodservice sheet-pan sizes (full 18x26, half 13x18, quarter 9x13 in nominal)",
+  "category": "Kitchen",
+  "key": "Half - 17.8 x 12.88 x 1 in - 18 ga aluminium",
+  "keywords": "sheet pan bun pan half size baking tray aluminum wire in rim rolled rim commercial",
+  "summary": "Half-size commercial aluminium sheet pan with flared sides and a beaded rim rolled around a steel reinforcing wire (the wire is modelled inside the curl).",
+  "specs": [
+   [
+    "Size",
+    "Half"
+   ],
+   [
+    "Outer (rim)",
+    "17.75 x 12.875 in (451 x 327 mm)"
+   ],
+   [
+    "Height",
+    "1 in (25.4 mm)"
+   ],
+   [
+    "Bottom",
+    "418 x 294 mm"
+   ],
+   [
+    "Gauge",
+    "18 ga (1.02 mm)"
+   ],
+   [
+    "Rim",
+    "Beaded, rolled around 4 mm steel wire"
+   ],
+   [
+    "Side flare",
+    "26 deg from vertical"
+   ],
+   [
+    "Origin",
+    "Bottom centre"
+   ]
+  ],
+  "tris": 7564,
+  "glb": "models/kitchen-sheet-pan-half.glb",
+  "thumb": "thumbs/kitchen-sheet-pan-half.jpg",
+  "orbit": "30deg 55deg auto",
+  "sources": [
+   {
+    "label": "WebstaurantStore - half size 18 ga wire-in-rim pan, 12 7/8 x 17 3/4 in",
+    "url": "https://www.webstaurantstore.com/chicago-metallic-40850-half-size-18-gauge-aluminum-sheet-pan-wire-in-rim-13-x-18/32640850.html"
+   },
+   {
+    "label": "WebstaurantStore - half size 18 ga, galvanized rod in beaded rim, 1 in high",
+    "url": "https://www.webstaurantstore.com/vollrath-5303-wear-ever-heavy-duty-half-size-aluminum-bun-sheet-pan-18-gauge-wire-in-rim-13-x-18/9365303.html"
+   }
+  ],
+  "reference": "Outer sizes and gauge from distributor spec pages; top-to-bottom inset from the quarter pan's published bottom size (11 3/4 x 8 1/8 in), applied to all three. Wire diameter and corner radius are approximations."
+ },
+ {
+  "slug": "kitchen-sheet-pan-quarter",
+  "name": "Quarter sheet pan, aluminium, wire-in-rim",
+  "family": "Sheet pans (US bun pans)",
+  "standard": "US foodservice sheet-pan sizes (full 18x26, half 13x18, quarter 9x13 in nominal)",
+  "category": "Kitchen",
+  "key": "Quarter - 13 x 9.5 x 1 in - 19 ga aluminium",
+  "keywords": "sheet pan bun pan quarter size baking tray aluminum wire in rim rolled rim commercial",
+  "summary": "Quarter-size commercial aluminium sheet pan with flared sides and a beaded rim rolled around a steel reinforcing wire (the wire is modelled inside the curl).",
+  "specs": [
+   [
+    "Size",
+    "Quarter"
+   ],
+   [
+    "Outer (rim)",
+    "13 x 9.5 in (330 x 241 mm)"
+   ],
+   [
+    "Height",
+    "1 in (25.4 mm)"
+   ],
+   [
+    "Bottom",
+    "297 x 208 mm"
+   ],
+   [
+    "Gauge",
+    "19 ga (0.91 mm)"
+   ],
+   [
+    "Rim",
+    "Beaded, rolled around 4 mm steel wire"
+   ],
+   [
+    "Side flare",
+    "26 deg from vertical"
+   ],
+   [
+    "Origin",
+    "Bottom centre"
+   ]
+  ],
+  "tris": 7564,
+  "glb": "models/kitchen-sheet-pan-quarter.glb",
+  "thumb": "thumbs/kitchen-sheet-pan-quarter.jpg",
+  "orbit": "30deg 55deg auto",
+  "sources": [
+   {
+    "label": "WebstaurantStore - quarter size 9 1/2 x 13 x 1 in, bottom 8 1/8 x 11 3/4 in, 19 ga",
+    "url": "https://www.webstaurantstore.com/quarter-size-19-gauge-wire-in-rim-aluminum-bun-sheet-pan/407BUNQRTR.html"
+   }
+  ],
+  "reference": "Outer sizes and gauge from distributor spec pages; top-to-bottom inset from the quarter pan's published bottom size (11 3/4 x 8 1/8 in), applied to all three. Wire diameter and corner radius are approximations."
+ },
+ {
+  "slug": "kitchen-canning-jar-regular-half-pint",
+  "name": "Regular-mouth canning jar, half-pint (8 oz), with lid and band",
+  "family": "Glass canning jars",
+  "standard": "70-450 threaded jar finish (70 mm closures), two-piece lid",
+  "category": "Kitchen",
+  "key": "Regular 8 oz - 100 mm tall x 67 mm dia - 70 mm band",
+  "keywords": "canning jar mason jar regular mouth half-pint (8 oz) 8 oz glass preserving jar lid band 70-450",
+  "summary": "Plain (unembossed) soda-lime glass canning jar, regular mouth, half-pint (8 oz), with a helical continuous-thread finish, a flat tinplate lid with sealing-compound ring and a knurled screw band.",
+  "specs": [
+   [
+    "Capacity",
+    "8 US fl oz nominal (model brim 265 ml)"
+   ],
+   [
+    "Glass height",
+    "98.6 mm (3.88 in)"
+   ],
+   [
+    "Body diameter",
+    "66.8 mm (2.63 in)"
+   ],
+   [
+    "Finish",
+    "70-450"
+   ],
+   [
+    "Band OD",
+    "69.8 mm"
+   ],
+   [
+    "Mouth ID",
+    "60.3 mm"
+   ],
+   [
+    "Glass thread",
+    "approx. 6 TPI, 1.3 mm deep, ~2 turns"
+   ],
+   [
+    "Lid",
+    "Flat tinplate disc + plastisol sealing ring"
+   ],
+   [
+    "Origin",
+    "Bottom centre"
+   ]
+  ],
+  "tris": 33024,
+  "glb": "models/kitchen-canning-jar-regular-half-pint.glb",
+  "thumb": "thumbs/kitchen-canning-jar-regular-half-pint.jpg",
+  "orbit": "15deg 75deg auto",
+  "sources": [
+   {
+    "label": "Uline spec sheet - 8 oz jar, 70-450 finish, 3.88 in H x 2.63 in dia",
+    "url": "https://img.uline.com/is/content/uline/RS-17490pdf"
+   },
+   {
+    "label": "McMaster-Carr - canning jars: lid OD 2 3/4 / 3 3/8 in, mouth ID 2 3/8 / 2 15/16 in, sizes",
+    "url": "https://www.mcmaster.com/products/mason-jars/"
+   }
+  ],
+  "reference": "Height and diameter from distributor spec sheets; band OD and mouth ID from McMaster-Carr. Thread pitch/depth, glass wall thickness and shoulder shape are approximations (no published 450-finish drawing found)."
+ },
+ {
+  "slug": "kitchen-canning-jar-regular-pint",
+  "name": "Regular-mouth canning jar, pint (16 oz), with lid and band",
+  "family": "Glass canning jars",
+  "standard": "70-450 threaded jar finish (70 mm closures), two-piece lid",
+  "category": "Kitchen",
+  "key": "Regular 16 oz - 132 mm tall x 76 mm dia - 70 mm band",
+  "keywords": "canning jar mason jar regular mouth pint (16 oz) 16 oz glass preserving jar lid band 70-450",
+  "summary": "Plain (unembossed) soda-lime glass canning jar, regular mouth, pint (16 oz), with a helical continuous-thread finish, a flat tinplate lid with sealing-compound ring and a knurled screw band.",
+  "specs": [
+   [
+    "Capacity",
+    "16 US fl oz nominal (model brim 460 ml)"
+   ],
+   [
+    "Glass height",
+    "130.6 mm (5.14 in)"
+   ],
+   [
+    "Body diameter",
+    "76.5 mm (3.01 in)"
+   ],
+   [
+    "Finish",
+    "70-450"
+   ],
+   [
+    "Band OD",
+    "69.8 mm"
+   ],
+   [
+    "Mouth ID",
+    "60.3 mm"
+   ],
+   [
+    "Glass thread",
+    "approx. 6 TPI, 1.3 mm deep, ~2 turns"
+   ],
+   [
+    "Lid",
+    "Flat tinplate disc + plastisol sealing ring"
+   ],
+   [
+    "Origin",
+    "Bottom centre"
+   ]
+  ],
+  "tris": 33024,
+  "glb": "models/kitchen-canning-jar-regular-pint.glb",
+  "thumb": "thumbs/kitchen-canning-jar-regular-pint.jpg",
+  "orbit": "15deg 75deg auto",
+  "sources": [
+   {
+    "label": "Uline spec sheet - 16 oz jar, 70-450 finish, 5.14 in H x 3.01 in dia",
+    "url": "https://img.uline.com/is/content/uline/RS-17491pdf"
+   },
+   {
+    "label": "McMaster-Carr - canning jars: lid OD 2 3/4 / 3 3/8 in, mouth ID 2 3/8 / 2 15/16 in, sizes",
+    "url": "https://www.mcmaster.com/products/mason-jars/"
+   }
+  ],
+  "reference": "Height and diameter from distributor spec sheets; band OD and mouth ID from McMaster-Carr. Thread pitch/depth, glass wall thickness and shoulder shape are approximations (no published 450-finish drawing found)."
+ },
+ {
+  "slug": "kitchen-canning-jar-regular-quart",
+  "name": "Regular-mouth canning jar, quart (32 oz), with lid and band",
+  "family": "Glass canning jars",
+  "standard": "70-450 threaded jar finish (70 mm closures), two-piece lid",
+  "category": "Kitchen",
+  "key": "Regular 32 oz - 164 mm tall x 95 mm dia - 70 mm band",
+  "keywords": "canning jar mason jar regular mouth quart (32 oz) 32 oz glass preserving jar lid band 70-450",
+  "summary": "Plain (unembossed) soda-lime glass canning jar, regular mouth, quart (32 oz), with a helical continuous-thread finish, a flat tinplate lid with sealing-compound ring and a knurled screw band.",
+  "specs": [
+   [
+    "Capacity",
+    "32 US fl oz nominal (model brim 871 ml)"
+   ],
+   [
+    "Glass height",
+    "162.1 mm (6.38 in)"
+   ],
+   [
+    "Body diameter",
+    "95.2 mm (3.75 in)"
+   ],
+   [
+    "Finish",
+    "70-450"
+   ],
+   [
+    "Band OD",
+    "69.8 mm"
+   ],
+   [
+    "Mouth ID",
+    "60.3 mm"
+   ],
+   [
+    "Glass thread",
+    "approx. 6 TPI, 1.3 mm deep, ~2 turns"
+   ],
+   [
+    "Lid",
+    "Flat tinplate disc + plastisol sealing ring"
+   ],
+   [
+    "Origin",
+    "Bottom centre"
+   ]
+  ],
+  "tris": 33024,
+  "glb": "models/kitchen-canning-jar-regular-quart.glb",
+  "thumb": "thumbs/kitchen-canning-jar-regular-quart.jpg",
+  "orbit": "15deg 75deg auto",
+  "sources": [
+   {
+    "label": "McMaster-Carr - canning jars: lid OD 2 3/4 / 3 3/8 in, mouth ID 2 3/8 / 2 15/16 in, sizes",
+    "url": "https://www.mcmaster.com/products/mason-jars/"
+   }
+  ],
+  "reference": "Height and diameter from distributor spec sheets; band OD and mouth ID from McMaster-Carr. Thread pitch/depth, glass wall thickness and shoulder shape are approximations (no published 450-finish drawing found)."
+ },
+ {
+  "slug": "kitchen-canning-jar-wide-half-pint",
+  "name": "Wide-mouth canning jar, half-pint (8 oz), with lid and band",
+  "family": "Glass canning jars",
+  "standard": "86-450 threaded jar finish (86 mm closures), two-piece lid",
+  "category": "Kitchen",
+  "key": "Wide 8 oz - 65 mm tall x 89 mm dia - 86 mm band",
+  "keywords": "canning jar mason jar wide mouth half-pint (8 oz) 8 oz glass preserving jar lid band 86-450",
+  "summary": "Plain (unembossed) soda-lime glass canning jar, wide mouth, half-pint (8 oz), with a helical continuous-thread finish, a flat tinplate lid with sealing-compound ring and a knurled screw band.",
+  "specs": [
+   [
+    "Capacity",
+    "8 US fl oz nominal (model brim 281 ml)"
+   ],
+   [
+    "Glass height",
+    "63.5 mm (2.50 in)"
+   ],
+   [
+    "Body diameter",
+    "88.9 mm (3.50 in)"
+   ],
+   [
+    "Finish",
+    "86-450"
+   ],
+   [
+    "Band OD",
+    "85.7 mm"
+   ],
+   [
+    "Mouth ID",
+    "74.6 mm"
+   ],
+   [
+    "Glass thread",
+    "approx. 6 TPI, 1.3 mm deep, ~2 turns"
+   ],
+   [
+    "Lid",
+    "Flat tinplate disc + plastisol sealing ring"
+   ],
+   [
+    "Origin",
+    "Bottom centre"
+   ]
+  ],
+  "tris": 33024,
+  "glb": "models/kitchen-canning-jar-wide-half-pint.glb",
+  "thumb": "thumbs/kitchen-canning-jar-wide-half-pint.jpg",
+  "orbit": "15deg 75deg auto",
+  "sources": [
+   {
+    "label": "Uline - 8 oz wide-mouth canning jar, 2 1/2 in H (2 5/8 with lid)",
+    "url": "https://www.uline.com/Product/Detail/S-19401/Canning-Jars/Ball-Wide-Mouth-Canning-Jars-8-oz"
+   },
+   {
+    "label": "McMaster-Carr - canning jars: lid OD 2 3/4 / 3 3/8 in, mouth ID 2 3/8 / 2 15/16 in, sizes",
+    "url": "https://www.mcmaster.com/products/mason-jars/"
+   }
+  ],
+  "reference": "Height and diameter from distributor spec sheets; band OD and mouth ID from McMaster-Carr. Thread pitch/depth, glass wall thickness and shoulder shape are approximations (no published 450-finish drawing found)."
+ },
+ {
+  "slug": "kitchen-canning-jar-wide-pint",
+  "name": "Wide-mouth canning jar, pint (16 oz), with lid and band",
+  "family": "Glass canning jars",
+  "standard": "86-450 threaded jar finish (86 mm closures), two-piece lid",
+  "category": "Kitchen",
+  "key": "Wide 16 oz - 119 mm tall x 89 mm dia - 86 mm band",
+  "keywords": "canning jar mason jar wide mouth pint (16 oz) 16 oz glass preserving jar lid band 86-450",
+  "summary": "Plain (unembossed) soda-lime glass canning jar, wide mouth, pint (16 oz), with a helical continuous-thread finish, a flat tinplate lid with sealing-compound ring and a knurled screw band.",
+  "specs": [
+   [
+    "Capacity",
+    "16 US fl oz nominal (model brim 574 ml)"
+   ],
+   [
+    "Glass height",
+    "117.5 mm (4.62 in)"
+   ],
+   [
+    "Body diameter",
+    "88.9 mm (3.50 in)"
+   ],
+   [
+    "Finish",
+    "86-450"
+   ],
+   [
+    "Band OD",
+    "85.7 mm"
+   ],
+   [
+    "Mouth ID",
+    "74.6 mm"
+   ],
+   [
+    "Glass thread",
+    "approx. 6 TPI, 1.3 mm deep, ~2 turns"
+   ],
+   [
+    "Lid",
+    "Flat tinplate disc + plastisol sealing ring"
+   ],
+   [
+    "Origin",
+    "Bottom centre"
+   ]
+  ],
+  "tris": 33024,
+  "glb": "models/kitchen-canning-jar-wide-pint.glb",
+  "thumb": "thumbs/kitchen-canning-jar-wide-pint.jpg",
+  "orbit": "15deg 75deg auto",
+  "sources": [
+   {
+    "label": "Uline - 16 oz wide-mouth canning jar, 4 5/8 in H (4 3/4 with lid)",
+    "url": "https://www.uline.com/product/detail/s-19402/jars-jugs-and-bottles/16-oz-wide-mouth-canning-jars"
+   },
+   {
+    "label": "McMaster-Carr - canning jars: lid OD 2 3/4 / 3 3/8 in, mouth ID 2 3/8 / 2 15/16 in, sizes",
+    "url": "https://www.mcmaster.com/products/mason-jars/"
+   }
+  ],
+  "reference": "Height and diameter from distributor spec sheets; band OD and mouth ID from McMaster-Carr. Thread pitch/depth, glass wall thickness and shoulder shape are approximations (no published 450-finish drawing found)."
+ },
+ {
+  "slug": "kitchen-canning-jar-wide-quart",
+  "name": "Wide-mouth canning jar, quart (32 oz), with lid and band",
+  "family": "Glass canning jars",
+  "standard": "86-450 threaded jar finish (86 mm closures), two-piece lid",
+  "category": "Kitchen",
+  "key": "Wide 32 oz - 164 mm tall x 98 mm dia - 86 mm band",
+  "keywords": "canning jar mason jar wide mouth quart (32 oz) 32 oz glass preserving jar lid band 86-450",
+  "summary": "Plain (unembossed) soda-lime glass canning jar, wide mouth, quart (32 oz), with a helical continuous-thread finish, a flat tinplate lid with sealing-compound ring and a knurled screw band.",
+  "specs": [
+   [
+    "Capacity",
+    "32 US fl oz nominal (model brim 983 ml)"
+   ],
+   [
+    "Glass height",
+    "162.1 mm (6.38 in)"
+   ],
+   [
+    "Body diameter",
+    "98.4 mm (3.88 in)"
+   ],
+   [
+    "Finish",
+    "86-450"
+   ],
+   [
+    "Band OD",
+    "85.7 mm"
+   ],
+   [
+    "Mouth ID",
+    "74.6 mm"
+   ],
+   [
+    "Glass thread",
+    "approx. 6 TPI, 1.3 mm deep, ~2 turns"
+   ],
+   [
+    "Lid",
+    "Flat tinplate disc + plastisol sealing ring"
+   ],
+   [
+    "Origin",
+    "Bottom centre"
+   ]
+  ],
+  "tris": 33024,
+  "glb": "models/kitchen-canning-jar-wide-quart.glb",
+  "thumb": "thumbs/kitchen-canning-jar-wide-quart.jpg",
+  "orbit": "15deg 75deg auto",
+  "sources": [
+   {
+    "label": "WebstaurantStore - 32 oz wide-mouth quart: 6 1/2 in H, max dia 3 7/8 in",
+    "url": "https://www.webstaurantstore.com/choice-32-oz-quart-wide-mouth-glass-canning-mason-jar-with-silver-metal-lid-and-band-pack/40732OZWMCJ.html"
+   },
+   {
+    "label": "McMaster-Carr - canning jars: lid OD 2 3/4 / 3 3/8 in, mouth ID 2 3/8 / 2 15/16 in, sizes",
+    "url": "https://www.mcmaster.com/products/mason-jars/"
+   }
+  ],
+  "reference": "Height and diameter from distributor spec sheets; band OD and mouth ID from McMaster-Carr. Thread pitch/depth, glass wall thickness and shoulder shape are approximations (no published 450-finish drawing found)."
+ }
+]
