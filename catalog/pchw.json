@@ -1,0 +1,924 @@
+[
+ {
+  "slug": "pchw-hdd-3_5in",
+  "name": "3.5\" hard disk drive (SATA, 26.1 mm)",
+  "family": "Storage drives",
+  "standard": "SFF-8301 (3.5\" form factor)",
+  "category": "Computer",
+  "key": "147 × 101.6 × 26.1 mm · 6-32 UNC holes",
+  "keywords": "3.5 inch hdd hard drive hard disk sata desktop sff-8301 mounting holes 6-32",
+  "summary": "Generic 3.5-inch desktop hard drive: cast aluminium base with stainless top cover, bottom PCB in its pocket, SATA data + power connectors at the rear, 6 bottom and 6 side 6-32 UNC mounting holes in the SFF-8301 pattern.",
+  "specs": [
+   [
+    "Length A2",
+    "147.0 mm (max)"
+   ],
+   [
+    "Width A3",
+    "101.6 mm"
+   ],
+   [
+    "Height A1",
+    "26.1 mm (max)"
+   ],
+   [
+    "Bottom holes",
+    "95.25 mm apart, 3.18 mm in from sides; 41.28 / +44.45 / +76.20 mm"
+   ],
+   [
+    "Side holes",
+    "6.35 mm up; 28.5 / 88.5 / 130.1 mm from front"
+   ],
+   [
+    "Thread",
+    "6-32 UNC-2B"
+   ],
+   [
+    "Connectors",
+    "SATA 7-pin data + 15-pin power (1.27 mm pitch)"
+   ]
+  ],
+  "sources": [
+   {
+    "label": "SNIA SFF-8301 rev 1.6 — 3.5\" form factor (Table 4-1: 147 × 101.6 × 26.1, 95.25/44.45/41.28/76.20, 28.50, 6.35)",
+    "url": "https://git.applefritter.com/Macintosh-HW/Reference_Design_Library/raw/branch/main/3.5%20Hard%20Drive%2050-pin%20SCSI%20PCB/docs/references/SFF-8301-Specification-for-Form-Factor-of-3.5-Disk-Drives-v1.6-March-16-2010.pdf"
+   },
+   {
+    "label": "HGST 3.5\" drive spec — hole locations (28.5 / 60.0 / 41.6 side holes, 6-32 UNC)",
+    "url": "https://Manualslib.com/manual/574143/Hitachi-Hds723020bla642.html?page=36"
+   },
+   {
+    "label": "Western Digital 3.5\" mounting note (6-32 UNC-2B, SFF-8300 A6/A7/A13)",
+    "url": "https://support.wdc.com/images/kb/2579-771970-A03.pdf"
+   },
+   {
+    "label": "Wikipedia — SATA (7-pin data, 15-pin power, 1.27 mm pitch)",
+    "url": "https://en.wikipedia.org/wiki/SATA"
+   }
+  ],
+  "reference": "SFF-8301 Table 4-1 (A1–A13) for envelope and hole pattern; side-hole spacing 28.5/60.0/41.6 from the HGST drawing. Hole positions are measured from the front (non-connector) face. SATA connector placement and cover screw layout are typical, not from a single drawing.",
+  "orbit": "25deg 60deg auto",
+  "tris": 3978,
+  "glb": "models/pchw-hdd-3_5in.glb",
+  "thumb": "thumbs/pchw-hdd-3_5in.jpg"
+ },
+ {
+  "slug": "pchw-ssd-2_5in-7mm",
+  "name": "2.5\" SATA SSD, 7 mm",
+  "family": "Storage drives",
+  "standard": "SFF-8201 (2.5\" form factor, 7.0 mm)",
+  "category": "Computer",
+  "key": "100.45 × 69.85 × 7.0 mm · M3 holes",
+  "keywords": "2.5 inch ssd solid state drive sata 7mm laptop sff-8201 m3",
+  "summary": "Generic 7 mm 2.5-inch SATA SSD: anodised aluminium tray with plastic top shell and label recess, SATA data + power at the rear, M3 side holes (3.0 mm up) and bottom holes (61.72 mm apart) at 14.0 / 90.6 mm.",
+  "specs": [
+   [
+    "Length A6",
+    "100.45 mm (max)"
+   ],
+   [
+    "Width A4",
+    "69.85 mm"
+   ],
+   [
+    "Height A1",
+    "7.00 mm"
+   ],
+   [
+    "Side holes",
+    "M3, 3.00 mm up, at 14.00 / 90.60 mm"
+   ],
+   [
+    "Bottom holes",
+    "M3, 61.72 mm apart, 4.07 mm in"
+   ],
+   [
+    "Max screw penetration",
+    "2.0 mm (A1 ≤ 7 mm)"
+   ],
+   [
+    "Connectors",
+    "SATA 7 + 15 pin"
+   ]
+  ],
+  "sources": [
+   {
+    "label": "SNIA SFF-8201 rev 3.4 — 2.5\" form factor (69.85 × 100.45, heights 7.0/9.5, M3, 4.07, 61.72, 14.00, 90.60, 3.00)",
+    "url": "https://members.snia.org/document/dl/25851"
+   },
+   {
+    "label": "Wikipedia — SATA (7-pin data, 15-pin power, 1.27 mm pitch)",
+    "url": "https://en.wikipedia.org/wiki/SATA"
+   }
+  ],
+  "reference": "SFF-8201 Table 3-1 (A1, A4, A6, A23, A28, A29, A38, A50–A53). Hole positions measured from the front face; connector placement typical.",
+  "orbit": "25deg 60deg auto",
+  "tris": 2066,
+  "glb": "models/pchw-ssd-2_5in-7mm.glb",
+  "thumb": "thumbs/pchw-ssd-2_5in-7mm.jpg"
+ },
+ {
+  "slug": "pchw-hdd-2_5in-9_5mm",
+  "name": "2.5\" laptop hard drive, 9.5 mm",
+  "family": "Storage drives",
+  "standard": "SFF-8201 (2.5\" form factor, 9.5 mm)",
+  "category": "Computer",
+  "key": "100.45 × 69.85 × 9.5 mm · M3 holes",
+  "keywords": "2.5 inch hdd laptop notebook hard drive 9.5mm sata sff-8201",
+  "summary": "Generic 9.5 mm 2.5-inch notebook hard drive: aluminium base, stainless cover with spindle and actuator screws, PCB underneath, SATA at the rear, M3 side and bottom holes per SFF-8201.",
+  "specs": [
+   [
+    "Length",
+    "100.45 mm (max)"
+   ],
+   [
+    "Width",
+    "69.85 mm"
+   ],
+   [
+    "Height",
+    "9.50 mm"
+   ],
+   [
+    "Side holes",
+    "M3, 3.00 mm up, 14.00 / 90.60 mm"
+   ],
+   [
+    "Bottom holes",
+    "M3, 61.72 mm apart"
+   ],
+   [
+    "Max screw penetration",
+    "3.0 mm (A1 > 7 mm)"
+   ]
+  ],
+  "sources": [
+   {
+    "label": "SNIA SFF-8201 rev 3.4 — 2.5\" form factor (69.85 × 100.45, heights 7.0/9.5, M3, 4.07, 61.72, 14.00, 90.60, 3.00)",
+    "url": "https://members.snia.org/document/dl/25851"
+   },
+   {
+    "label": "Wikipedia — SATA (7-pin data, 15-pin power, 1.27 mm pitch)",
+    "url": "https://en.wikipedia.org/wiki/SATA"
+   }
+  ],
+  "reference": "SFF-8201 Table 3-1; cover screw layout and connector placement typical.",
+  "orbit": "25deg 60deg auto",
+  "tris": 3280,
+  "glb": "models/pchw-hdd-2_5in-9_5mm.glb",
+  "thumb": "thumbs/pchw-hdd-2_5in-9_5mm.jpg"
+ },
+ {
+  "slug": "pchw-m2-2230-m-key",
+  "name": "M.2 2230 NVMe SSD (M key)",
+  "family": "M.2 SSDs",
+  "standard": "PCI-SIG M.2 Type 2230-S3-M",
+  "category": "Computer",
+  "key": "22 × 30 × 0.8 mm PCB · M key · S3",
+  "keywords": "m.2 m2 2230 nvme ssd m key pcie ngff 30mm",
+  "summary": "Single-sided M.2 2230 module: 0.8 mm board with a D3.5 half-moon screw notch and D5.5 plated pad, 0.5 mm-pitch gold fingers (odd pins top, even pins bottom), M-key notch 6.125 mm off centre, and generic controller / NAND packages.",
+  "specs": [
+   [
+    "Width",
+    "22.0 mm"
+   ],
+   [
+    "Length",
+    "30.0 mm"
+   ],
+   [
+    "PCB",
+    "0.8 mm"
+   ],
+   [
+    "Key",
+    "M (pins 59–66), 6.125 mm from centre"
+   ],
+   [
+    "Mounting",
+    "D3.5 half-moon, D5.5 plated pad"
+   ],
+   [
+    "Component height",
+    "≤ 1.5 mm top (S3)"
+   ],
+   [
+    "Contacts",
+    "0.5 mm pitch per side, 75 positions"
+   ]
+  ],
+  "sources": [
+   {
+    "label": "PCI-SIG M.2 spec excerpt — 22 mm width, 0.8 mm PCB, D3.5 mounting notch, D5.5 plated pad, 0.5 mm pitch, key offsets 6.125 / 5.625",
+    "url": "https://myriad.splitkb.com/assets/pdf/m2_spec.pdf"
+   },
+   {
+    "label": "Wikipedia — M.2 (lengths, S1–S3 component heights, key pin ranges, 75 positions)",
+    "url": "https://en.wikipedia.org/wiki/M.2"
+   }
+  ],
+  "reference": "M.2 spec card-outline figures (width, thickness, mounting hole, pad pitch, key tables). Chip sizes and layout are generic, not copied from any product.",
+  "orbit": "20deg 50deg auto",
+  "tris": 3280,
+  "glb": "models/pchw-m2-2230-m-key.glb",
+  "thumb": "thumbs/pchw-m2-2230-m-key.jpg"
+ },
+ {
+  "slug": "pchw-m2-2242-m-key",
+  "name": "M.2 2242 NVMe SSD (M key)",
+  "family": "M.2 SSDs",
+  "standard": "PCI-SIG M.2 Type 2242-S3-M",
+  "category": "Computer",
+  "key": "22 × 42 × 0.8 mm PCB · M key · S3",
+  "keywords": "m.2 m2 2242 nvme ssd m key pcie ngff 42mm",
+  "summary": "Single-sided M.2 2242 module: 0.8 mm board with a D3.5 half-moon screw notch and D5.5 plated pad, 0.5 mm-pitch gold fingers (odd pins top, even pins bottom), M-key notch 6.125 mm off centre, and generic controller / NAND packages.",
+  "specs": [
+   [
+    "Width",
+    "22.0 mm"
+   ],
+   [
+    "Length",
+    "42.0 mm"
+   ],
+   [
+    "PCB",
+    "0.8 mm"
+   ],
+   [
+    "Key",
+    "M (pins 59–66), 6.125 mm from centre"
+   ],
+   [
+    "Mounting",
+    "D3.5 half-moon, D5.5 plated pad"
+   ],
+   [
+    "Component height",
+    "≤ 1.5 mm top (S3)"
+   ],
+   [
+    "Contacts",
+    "0.5 mm pitch per side, 75 positions"
+   ]
+  ],
+  "sources": [
+   {
+    "label": "PCI-SIG M.2 spec excerpt — 22 mm width, 0.8 mm PCB, D3.5 mounting notch, D5.5 plated pad, 0.5 mm pitch, key offsets 6.125 / 5.625",
+    "url": "https://myriad.splitkb.com/assets/pdf/m2_spec.pdf"
+   },
+   {
+    "label": "Wikipedia — M.2 (lengths, S1–S3 component heights, key pin ranges, 75 positions)",
+    "url": "https://en.wikipedia.org/wiki/M.2"
+   }
+  ],
+  "reference": "M.2 spec card-outline figures (width, thickness, mounting hole, pad pitch, key tables). Chip sizes and layout are generic, not copied from any product.",
+  "orbit": "20deg 50deg auto",
+  "tris": 3364,
+  "glb": "models/pchw-m2-2242-m-key.glb",
+  "thumb": "thumbs/pchw-m2-2242-m-key.jpg"
+ },
+ {
+  "slug": "pchw-m2-2260-m-key",
+  "name": "M.2 2260 NVMe SSD (M key)",
+  "family": "M.2 SSDs",
+  "standard": "PCI-SIG M.2 Type 2260-S3-M",
+  "category": "Computer",
+  "key": "22 × 60 × 0.8 mm PCB · M key · S3",
+  "keywords": "m.2 m2 2260 nvme ssd m key pcie ngff 60mm",
+  "summary": "Single-sided M.2 2260 module: 0.8 mm board with a D3.5 half-moon screw notch and D5.5 plated pad, 0.5 mm-pitch gold fingers (odd pins top, even pins bottom), M-key notch 6.125 mm off centre, and generic controller / NAND / DRAM packages.",
+  "specs": [
+   [
+    "Width",
+    "22.0 mm"
+   ],
+   [
+    "Length",
+    "60.0 mm"
+   ],
+   [
+    "PCB",
+    "0.8 mm"
+   ],
+   [
+    "Key",
+    "M (pins 59–66), 6.125 mm from centre"
+   ],
+   [
+    "Mounting",
+    "D3.5 half-moon, D5.5 plated pad"
+   ],
+   [
+    "Component height",
+    "≤ 1.5 mm top (S3)"
+   ],
+   [
+    "Contacts",
+    "0.5 mm pitch per side, 75 positions"
+   ]
+  ],
+  "sources": [
+   {
+    "label": "PCI-SIG M.2 spec excerpt — 22 mm width, 0.8 mm PCB, D3.5 mounting notch, D5.5 plated pad, 0.5 mm pitch, key offsets 6.125 / 5.625",
+    "url": "https://myriad.splitkb.com/assets/pdf/m2_spec.pdf"
+   },
+   {
+    "label": "Wikipedia — M.2 (lengths, S1–S3 component heights, key pin ranges, 75 positions)",
+    "url": "https://en.wikipedia.org/wiki/M.2"
+   }
+  ],
+  "reference": "M.2 spec card-outline figures (width, thickness, mounting hole, pad pitch, key tables). Chip sizes and layout are generic, not copied from any product.",
+  "orbit": "20deg 50deg auto",
+  "tris": 3408,
+  "glb": "models/pchw-m2-2260-m-key.glb",
+  "thumb": "thumbs/pchw-m2-2260-m-key.jpg"
+ },
+ {
+  "slug": "pchw-m2-2280-m-key",
+  "name": "M.2 2280 NVMe SSD (M key)",
+  "family": "M.2 SSDs",
+  "standard": "PCI-SIG M.2 Type 2280-S3-M",
+  "category": "Computer",
+  "key": "22 × 80 × 0.8 mm PCB · M key · S3",
+  "keywords": "m.2 m2 2280 nvme ssd m key pcie ngff 80mm",
+  "summary": "Single-sided M.2 2280 module: 0.8 mm board with a D3.5 half-moon screw notch and D5.5 plated pad, 0.5 mm-pitch gold fingers (odd pins top, even pins bottom), M-key notch 6.125 mm off centre, and generic controller / NAND / DRAM packages.",
+  "specs": [
+   [
+    "Width",
+    "22.0 mm"
+   ],
+   [
+    "Length",
+    "80.0 mm"
+   ],
+   [
+    "PCB",
+    "0.8 mm"
+   ],
+   [
+    "Key",
+    "M (pins 59–66), 6.125 mm from centre"
+   ],
+   [
+    "Mounting",
+    "D3.5 half-moon, D5.5 plated pad"
+   ],
+   [
+    "Component height",
+    "≤ 1.5 mm top (S3)"
+   ],
+   [
+    "Contacts",
+    "0.5 mm pitch per side, 75 positions"
+   ]
+  ],
+  "sources": [
+   {
+    "label": "PCI-SIG M.2 spec excerpt — 22 mm width, 0.8 mm PCB, D3.5 mounting notch, D5.5 plated pad, 0.5 mm pitch, key offsets 6.125 / 5.625",
+    "url": "https://myriad.splitkb.com/assets/pdf/m2_spec.pdf"
+   },
+   {
+    "label": "Wikipedia — M.2 (lengths, S1–S3 component heights, key pin ranges, 75 positions)",
+    "url": "https://en.wikipedia.org/wiki/M.2"
+   }
+  ],
+  "reference": "M.2 spec card-outline figures (width, thickness, mounting hole, pad pitch, key tables). Chip sizes and layout are generic, not copied from any product.",
+  "orbit": "20deg 50deg auto",
+  "tris": 3452,
+  "glb": "models/pchw-m2-2280-m-key.glb",
+  "thumb": "thumbs/pchw-m2-2280-m-key.jpg"
+ },
+ {
+  "slug": "pchw-m2-22110-m-key",
+  "name": "M.2 22110 NVMe SSD (M key)",
+  "family": "M.2 SSDs",
+  "standard": "PCI-SIG M.2 Type 22110-S3-M",
+  "category": "Computer",
+  "key": "22 × 110 × 0.8 mm PCB · M key · S3",
+  "keywords": "m.2 m2 22110 nvme ssd m key pcie ngff 110mm",
+  "summary": "Single-sided M.2 22110 module: 0.8 mm board with a D3.5 half-moon screw notch and D5.5 plated pad, 0.5 mm-pitch gold fingers (odd pins top, even pins bottom), M-key notch 6.125 mm off centre, and generic controller / NAND / DRAM packages plus power-loss capacitors.",
+  "specs": [
+   [
+    "Width",
+    "22.0 mm"
+   ],
+   [
+    "Length",
+    "110.0 mm"
+   ],
+   [
+    "PCB",
+    "0.8 mm"
+   ],
+   [
+    "Key",
+    "M (pins 59–66), 6.125 mm from centre"
+   ],
+   [
+    "Mounting",
+    "D3.5 half-moon, D5.5 plated pad"
+   ],
+   [
+    "Component height",
+    "≤ 1.5 mm top (S3)"
+   ],
+   [
+    "Contacts",
+    "0.5 mm pitch per side, 75 positions"
+   ]
+  ],
+  "sources": [
+   {
+    "label": "PCI-SIG M.2 spec excerpt — 22 mm width, 0.8 mm PCB, D3.5 mounting notch, D5.5 plated pad, 0.5 mm pitch, key offsets 6.125 / 5.625",
+    "url": "https://myriad.splitkb.com/assets/pdf/m2_spec.pdf"
+   },
+   {
+    "label": "Wikipedia — M.2 (lengths, S1–S3 component heights, key pin ranges, 75 positions)",
+    "url": "https://en.wikipedia.org/wiki/M.2"
+   }
+  ],
+  "reference": "M.2 spec card-outline figures (width, thickness, mounting hole, pad pitch, key tables). Chip sizes and layout are generic, not copied from any product.",
+  "orbit": "20deg 50deg auto",
+  "tris": 3848,
+  "glb": "models/pchw-m2-22110-m-key.glb",
+  "thumb": "thumbs/pchw-m2-22110-m-key.jpg"
+ },
+ {
+  "slug": "pchw-m2-2280-bm-key",
+  "name": "M.2 2280 SATA SSD (B+M key)",
+  "family": "M.2 SSDs",
+  "standard": "PCI-SIG M.2 Type 2280-S3-B-M",
+  "category": "Computer",
+  "key": "22 × 80 × 0.8 mm PCB · B+M keys",
+  "keywords": "m.2 m2 2280 sata ssd b+m key ngff b key m key",
+  "summary": "M.2 2280 SATA-style module with both B and M key notches (B key 5.625 mm and M key 6.125 mm either side of centre), half-moon screw notch and generic packages.",
+  "specs": [
+   [
+    "Width",
+    "22.0 mm"
+   ],
+   [
+    "Length",
+    "80.0 mm"
+   ],
+   [
+    "Keys",
+    "B (pins 12–19) + M (pins 59–66)"
+   ],
+   [
+    "PCB",
+    "0.8 mm"
+   ]
+  ],
+  "sources": [
+   {
+    "label": "PCI-SIG M.2 spec excerpt — 22 mm width, 0.8 mm PCB, D3.5 mounting notch, D5.5 plated pad, 0.5 mm pitch, key offsets 6.125 / 5.625",
+    "url": "https://myriad.splitkb.com/assets/pdf/m2_spec.pdf"
+   },
+   {
+    "label": "Wikipedia — M.2 (lengths, S1–S3 component heights, key pin ranges, 75 positions)",
+    "url": "https://en.wikipedia.org/wiki/M.2"
+   }
+  ],
+  "reference": "M.2 key tables (B: Q 5.625, M: V 6.125) and card outline; packages generic.",
+  "orbit": "20deg 50deg auto",
+  "tris": 3272,
+  "glb": "models/pchw-m2-2280-bm-key.glb",
+  "thumb": "thumbs/pchw-m2-2280-bm-key.jpg"
+ },
+ {
+  "slug": "pchw-sd-card",
+  "name": "SD memory card (full size)",
+  "family": "Memory cards",
+  "standard": "SD Association SD (full size)",
+  "category": "Computer",
+  "key": "32 × 24 × 2.1 mm",
+  "keywords": "sd card sdhc sdxc memory card camera write protect",
+  "summary": "Full-size SD card: 45° corner chamfer at the insertion end, label recess, nine recessed gold contacts on the back and a white write-protect slider on the left edge.",
+  "specs": [
+   [
+    "Length",
+    "32.0 mm"
+   ],
+   [
+    "Width",
+    "24.0 mm"
+   ],
+   [
+    "Thickness",
+    "2.1 mm"
+   ],
+   [
+    "Contacts",
+    "9"
+   ],
+   [
+    "Write protect",
+    "sliding tab, left edge"
+   ]
+  ],
+  "sources": [
+   {
+    "label": "Wikipedia — SD card sizes (32 × 24 × 2.1, microSD 15 × 11 × 1.0, write-protect slider)",
+    "url": "https://www.wikiwand.com/en/SDHC"
+   },
+   {
+    "label": "Kingston industrial SD datasheet (L 32, W 24, T 2.1 mm)",
+    "url": "https://www.mouser.com/catalog/specsheets/Kingston_4900298A_SDIT_8_to_64GB_2.pdf"
+   }
+  ],
+  "reference": "Outer size from SD Association figures (Wikipedia, Kingston datasheet). Chamfer, contact window and slider dimensions are typical.",
+  "orbit": "15deg 55deg auto",
+  "tris": 832,
+  "glb": "models/pchw-sd-card.glb",
+  "thumb": "thumbs/pchw-sd-card.jpg"
+ },
+ {
+  "slug": "pchw-microsd-card",
+  "name": "microSD memory card",
+  "family": "Memory cards",
+  "standard": "SD Association microSD",
+  "category": "Computer",
+  "key": "15 × 11 × 1.0 mm",
+  "keywords": "microsd micro sd tf card memory card phone",
+  "summary": "microSD card with the stepped side notch, label recess, grip ridge at the back end and 8 gold contacts underneath.",
+  "specs": [
+   [
+    "Length",
+    "15.0 mm"
+   ],
+   [
+    "Width",
+    "11.0 mm"
+   ],
+   [
+    "Thickness",
+    "1.0 mm"
+   ],
+   [
+    "Contacts",
+    "8"
+   ]
+  ],
+  "sources": [
+   {
+    "label": "Wikipedia — SD card sizes (32 × 24 × 2.1, microSD 15 × 11 × 1.0, write-protect slider)",
+    "url": "https://www.wikiwand.com/en/SDHC"
+   }
+  ],
+  "reference": "Outer size from SD Association figures (Wikipedia). Side-notch and contact geometry are typical.",
+  "orbit": "15deg 55deg auto",
+  "tris": 366,
+  "glb": "models/pchw-microsd-card.glb",
+  "thumb": "thumbs/pchw-microsd-card.jpg"
+ },
+ {
+  "slug": "pchw-ddr4-udimm",
+  "name": "DDR4 UDIMM memory module (288-pin)",
+  "family": "Memory modules",
+  "standard": "JEDEC DDR4 288-pin UDIMM",
+  "category": "Computer",
+  "key": "133.35 × 31.25 mm · 0.85 mm pitch",
+  "keywords": "ddr4 ram dimm udimm desktop memory stick 288 pin",
+  "summary": "Desktop DDR4 unbuffered DIMM: 133.35 mm board, curved contact edge, key notch 64.6 mm from the first contact, 1.25 × 45° edge chamfers, latch notches, eight x8 DRAM packages, SPD EEPROM and decoupling capacitors.",
+  "specs": [
+   [
+    "Length",
+    "133.35 mm"
+   ],
+   [
+    "Height",
+    "31.25 mm"
+   ],
+   [
+    "Pins",
+    "288 (0.85 mm pitch)"
+   ],
+   [
+    "Key notch",
+    "64.6 mm from pin 1 (≈3.9 mm off centre)"
+   ],
+   [
+    "Edge chamfer",
+    "1.25 × 45°"
+   ],
+   [
+    "Contacts",
+    "first/last at 5.95 / 126.65 mm"
+   ]
+  ],
+  "sources": [
+   {
+    "label": "Micron DDR4 UDIMM datasheet — module dimensions (133.35 × 31.25, 0.85 pitch, 5.95, 64.6/56.1, 126.65, 1.25 × 45°)",
+    "url": "https://pdf.elecfans.com/MICRON/MTA18ASF1G72AZ-2G1A1.html"
+   },
+   {
+    "label": "Micron DDR4 UDIMM core datasheet — Figure 1 module dimensions",
+    "url": "https://static6.arrow.com/aropdfconversion/4c2702c2d7d96589e789bdab969c93fc5002046d/ddr4_udimm_core.pdf"
+   },
+   {
+    "label": "Wikipedia — DIMM (288 pins, 133.35 mm, 31.25 mm height for DDR4/DDR5)",
+    "url": "https://en.wikipedia.org/wiki/DIMM"
+   }
+  ],
+  "reference": "Micron DDR4 UDIMM module-dimension figures. Latch-notch size/height, DRAM placement and the 0.5 mm edge curvature are typical.",
+  "orbit": "10deg 75deg auto",
+  "tris": 9100,
+  "glb": "models/pchw-ddr4-udimm.glb",
+  "thumb": "thumbs/pchw-ddr4-udimm.jpg"
+ },
+ {
+  "slug": "pchw-ddr5-udimm",
+  "name": "DDR5 UDIMM memory module (288-pin)",
+  "family": "Memory modules",
+  "standard": "JEDEC DDR5 288-pin UDIMM",
+  "category": "Computer",
+  "key": "133.35 × 31.25 mm · 0.85 mm pitch",
+  "keywords": "ddr5 ram dimm udimm desktop memory stick 288 pin pmic",
+  "summary": "Desktop DDR5 unbuffered DIMM: 133.35 mm board with the DDR5 key position (62.9 mm from the first contact), on-module PMIC with inductors above the notch, SPD hub, eight x8 DRAM packages and decoupling capacitors.",
+  "specs": [
+   [
+    "Length",
+    "133.35 mm"
+   ],
+   [
+    "Height",
+    "31.25 mm"
+   ],
+   [
+    "PCB",
+    "1.27 mm"
+   ],
+   [
+    "Pins",
+    "288 (0.85 mm pitch)"
+   ],
+   [
+    "Key notch",
+    "62.9 mm from pin 1"
+   ],
+   [
+    "Power",
+    "on-module PMIC (5 V input on PC modules)"
+   ]
+  ],
+  "sources": [
+   {
+    "label": "Micron DDR5 DIMM core datasheet — module dimensions (133.35 × 31.25, 1.27 PCB, 62.9/57.8, PMIC above notch)",
+    "url": "https://www.mouser.com/datasheet/2/671/ddr5_rdimm_core-3310292.pdf"
+   },
+   {
+    "label": "Wikipedia — DIMM (288 pins, 133.35 mm, 31.25 mm height for DDR4/DDR5)",
+    "url": "https://en.wikipedia.org/wiki/DIMM"
+   },
+   {
+    "label": "Kingston DDR5 overview (key notch moved vs DDR4, on-module PMIC)",
+    "url": "https://media.kingston.com/kingston/articles/MKF_954-DDR5-Collateral_us.pdf"
+   }
+  ],
+  "reference": "Micron DDR5 module-dimension figure (62.9 / 57.8 split, 1.27 PCB); PMIC/SPD-hub roles from Kingston. Component sizes and placement typical.",
+  "orbit": "10deg 75deg auto",
+  "tris": 9320,
+  "glb": "models/pchw-ddr5-udimm.glb",
+  "thumb": "thumbs/pchw-ddr5-udimm.jpg"
+ },
+ {
+  "slug": "pchw-fan-80mm",
+  "name": "80 mm case fan, 25 mm thick",
+  "family": "Case fans",
+  "standard": "80 × 80 × 25 mm axial fan",
+  "category": "Computer",
+  "key": "80 × 80 × 25 mm · holes 71.5 mm apart",
+  "keywords": "80mm case fan pc cooling fan axial 80 x 25 computer",
+  "summary": "Generic 80 mm axial PC case fan: square frame with front and rear flanges, venturi shroud, four Ø4.3 screw holes on 71.5 mm centres, 7-blade swept rotor and a 4-strut motor mount on the outlet side.",
+  "specs": [
+   [
+    "Size",
+    "80 × 80 mm"
+   ],
+   [
+    "Thickness",
+    "25 mm"
+   ],
+   [
+    "Hole spacing",
+    "71.5 mm"
+   ],
+   [
+    "Holes",
+    "Ø4.3 mm (fan screw)"
+   ],
+   [
+    "Blades",
+    "7"
+   ],
+   [
+    "Struts",
+    "4"
+   ]
+  ],
+  "sources": [
+   {
+    "label": "Wikipedia — Computer fan (hole spacing 71.5 / 82.5 / 105 / 124.5 mm, 25 mm thickness)",
+    "url": "https://en.wikipedia.org/wiki/Computer_fan"
+   }
+  ],
+  "reference": "Frame size, thickness and hole spacing from the computer-fan size table; bore, hub and blade geometry typical.",
+  "orbit": "25deg 50deg auto",
+  "tris": 7236,
+  "glb": "models/pchw-fan-80mm.glb",
+  "thumb": "thumbs/pchw-fan-80mm.jpg"
+ },
+ {
+  "slug": "pchw-fan-92mm",
+  "name": "92 mm case fan, 25 mm thick",
+  "family": "Case fans",
+  "standard": "92 × 92 × 25 mm axial fan",
+  "category": "Computer",
+  "key": "92 × 92 × 25 mm · holes 82.5 mm apart",
+  "keywords": "92mm case fan pc cooling fan axial 92 x 25 computer",
+  "summary": "Generic 92 mm axial PC case fan: square frame with front and rear flanges, venturi shroud, four Ø4.3 screw holes on 82.5 mm centres, 7-blade swept rotor and a 4-strut motor mount on the outlet side.",
+  "specs": [
+   [
+    "Size",
+    "92 × 92 mm"
+   ],
+   [
+    "Thickness",
+    "25 mm"
+   ],
+   [
+    "Hole spacing",
+    "82.5 mm"
+   ],
+   [
+    "Holes",
+    "Ø4.3 mm (fan screw)"
+   ],
+   [
+    "Blades",
+    "7"
+   ],
+   [
+    "Struts",
+    "4"
+   ]
+  ],
+  "sources": [
+   {
+    "label": "Wikipedia — Computer fan (hole spacing 71.5 / 82.5 / 105 / 124.5 mm, 25 mm thickness)",
+    "url": "https://en.wikipedia.org/wiki/Computer_fan"
+   }
+  ],
+  "reference": "Frame size, thickness and hole spacing from the computer-fan size table; bore, hub and blade geometry typical.",
+  "orbit": "25deg 50deg auto",
+  "tris": 7260,
+  "glb": "models/pchw-fan-92mm.glb",
+  "thumb": "thumbs/pchw-fan-92mm.jpg"
+ },
+ {
+  "slug": "pchw-fan-120mm",
+  "name": "120 mm case fan, 25 mm thick",
+  "family": "Case fans",
+  "standard": "120 × 120 × 25 mm axial fan",
+  "category": "Computer",
+  "key": "120 × 120 × 25 mm · holes 105 mm apart",
+  "keywords": "120mm case fan pc cooling fan axial 120 x 25 computer",
+  "summary": "Generic 120 mm axial PC case fan: square frame with front and rear flanges, venturi shroud, four Ø4.3 screw holes on 105 mm centres, 7-blade swept rotor and a 4-strut motor mount on the outlet side.",
+  "specs": [
+   [
+    "Size",
+    "120 × 120 mm"
+   ],
+   [
+    "Thickness",
+    "25 mm"
+   ],
+   [
+    "Hole spacing",
+    "105 mm"
+   ],
+   [
+    "Holes",
+    "Ø4.3 mm (fan screw)"
+   ],
+   [
+    "Blades",
+    "7"
+   ],
+   [
+    "Struts",
+    "4"
+   ]
+  ],
+  "sources": [
+   {
+    "label": "Wikipedia — Computer fan (hole spacing 71.5 / 82.5 / 105 / 124.5 mm, 25 mm thickness)",
+    "url": "https://en.wikipedia.org/wiki/Computer_fan"
+   }
+  ],
+  "reference": "Frame size, thickness and hole spacing from the computer-fan size table; bore, hub and blade geometry typical.",
+  "orbit": "25deg 50deg auto",
+  "tris": 7228,
+  "glb": "models/pchw-fan-120mm.glb",
+  "thumb": "thumbs/pchw-fan-120mm.jpg"
+ },
+ {
+  "slug": "pchw-fan-140mm",
+  "name": "140 mm case fan, 25 mm thick",
+  "family": "Case fans",
+  "standard": "140 × 140 × 25 mm axial fan",
+  "category": "Computer",
+  "key": "140 × 140 × 25 mm · holes 124.5 mm apart",
+  "keywords": "140mm case fan pc cooling fan axial 140 x 25 computer",
+  "summary": "Generic 140 mm axial PC case fan: square frame with front and rear flanges, venturi shroud, four Ø4.3 screw holes on 124.5 mm centres, 7-blade swept rotor and a 4-strut motor mount on the outlet side.",
+  "specs": [
+   [
+    "Size",
+    "140 × 140 mm"
+   ],
+   [
+    "Thickness",
+    "25 mm"
+   ],
+   [
+    "Hole spacing",
+    "124.5 mm"
+   ],
+   [
+    "Holes",
+    "Ø4.3 mm (fan screw)"
+   ],
+   [
+    "Blades",
+    "7"
+   ],
+   [
+    "Struts",
+    "4"
+   ]
+  ],
+  "sources": [
+   {
+    "label": "Wikipedia — Computer fan (hole spacing 71.5 / 82.5 / 105 / 124.5 mm, 25 mm thickness)",
+    "url": "https://en.wikipedia.org/wiki/Computer_fan"
+   }
+  ],
+  "reference": "Frame size, thickness and hole spacing from the computer-fan size table; bore, hub and blade geometry typical.",
+  "orbit": "25deg 50deg auto",
+  "tris": 7228,
+  "glb": "models/pchw-fan-140mm.glb",
+  "thumb": "thumbs/pchw-fan-140mm.jpg"
+ },
+ {
+  "slug": "pchw-atx-psu",
+  "name": "ATX power supply (150 × 86 × 140 mm)",
+  "family": "Power supplies",
+  "standard": "ATX12V PSU design guide (ATX form factor)",
+  "category": "Computer",
+  "key": "150 × 86 × 140 mm · 120 mm fan · C14 inlet",
+  "keywords": "atx psu power supply unit pc computer 120mm fan c14",
+  "summary": "Generic ATX power supply: black powder-coated steel housing, 120 mm fan with wire grille, honeycomb rear vent, IEC C14 inlet in a 27.4 × 19.8 mm cut-out, rocker switch, four 6-32 rear mounting holes and a grommeted cable bundle at the front.",
+  "specs": [
+   [
+    "Width",
+    "150 mm"
+   ],
+   [
+    "Height",
+    "86 mm"
+   ],
+   [
+    "Depth",
+    "140 mm"
+   ],
+   [
+    "Inlet",
+    "IEC 60320 C14"
+   ],
+   [
+    "Fan",
+    "120 mm"
+   ],
+   [
+    "Mounting",
+    "4 × 6-32 on the rear face"
+   ]
+  ],
+  "sources": [
+   {
+    "label": "Wikipedia — ATX (PSU 150 × 86 × 140 mm per ATX12V design guide, 4-screw rear mounting)",
+    "url": "https://en.wikipedia.org/wiki/ATX"
+   },
+   {
+    "label": "RS — C14 chassis inlet, cut-out 19.8 × 27.4 mm",
+    "url": "https://hkcn.rs-online.com/web/p/iec-connectors/3118031"
+   }
+  ],
+  "reference": "Envelope from the ATX12V design guide (via Wikipedia); C14 cut-out from RS. Rear hole positions, vent and switch layout are typical, not from a specific unit.",
+  "orbit": "35deg 60deg auto",
+  "tris": 21208,
+  "glb": "models/pchw-atx-psu.glb",
+  "thumb": "thumbs/pchw-atx-psu.jpg"
+ }
+]
