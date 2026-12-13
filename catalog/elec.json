@@ -1,0 +1,2348 @@
+[
+ {
+  "slug": "elec-pdip-8",
+  "name": "DIP-8 (300 mil) plastic dual in-line package",
+  "family": "Through-hole electronics & prototyping",
+  "standard": "JEDEC MS-001-BA (PDIP, 300 mil row spacing)",
+  "category": "Electronics",
+  "key": "8 leads · 2.54 mm pitch · 7.62 mm rows · body 9.27 × 6.35 mm",
+  "keywords": "dip8 pdip-8 dil ic chip through-hole 300 mil jedec ms-001-ba breadboard",
+  "summary": "Generic 8-pin plastic DIP integrated-circuit package at JEDEC MS-001-BA nominal size: black epoxy body with mould draft, pin-1 end notch and dimple, and tin-plated leads with the wide shoulder stopping at the seating plane and 0.46 mm tips for 2.54 mm holes. No markings.",
+  "specs": [
+   [
+    "Leads",
+    "8 (2 rows of 4)"
+   ],
+   [
+    "Pitch e",
+    "2.54 mm (0.100\")"
+   ],
+   [
+    "Row spacing eA",
+    "7.62 mm"
+   ],
+   [
+    "Body length D",
+    "9.27 mm"
+   ],
+   [
+    "Body width E1",
+    "6.35 mm"
+   ],
+   [
+    "Body thickness A2",
+    "3.30 mm"
+   ],
+   [
+    "Seated height A",
+    "3.81 mm (max 5.33/6.35)"
+   ],
+   [
+    "Lead width b / shoulder b2",
+    "0.46 / 1.52 mm"
+   ],
+   [
+    "Lead thickness c",
+    "0.25 mm"
+   ],
+   [
+    "Lead length below seating plane L",
+    "3.3 mm"
+   ],
+   [
+    "Origin",
+    "Seating plane (PCB top), body centre"
+   ]
+  ],
+  "tris": 1116,
+  "glb": "models/elec-pdip-8.glb",
+  "thumb": "thumbs/elec-pdip-8.jpg",
+  "orbit": "25deg 60deg auto",
+  "sources": [
+   {
+    "label": "Renesas E8.3 outline — JEDEC MS-001-BA 8-lead PDIP",
+    "url": "https://www.renesas.com/package-image/pdf/outdrawing/e8.3.pdf"
+   },
+   {
+    "label": "Renesas E18.3 outline — JEDEC MS-001-AC 18-lead PDIP",
+    "url": "https://www.renesas.com/en-us/package-image/pdf/outdrawing/e18.3.pdf"
+   }
+  ],
+  "reference": "JEDEC MS-001-BA limits as tabulated in Renesas/Intersil E-series outlines; nominal values chosen inside min–max."
+ },
+ {
+  "slug": "elec-pdip-14",
+  "name": "DIP-14 (300 mil) plastic dual in-line package",
+  "family": "Through-hole electronics & prototyping",
+  "standard": "JEDEC MS-001-AA (PDIP, 300 mil row spacing)",
+  "category": "Electronics",
+  "key": "14 leads · 2.54 mm pitch · 7.62 mm rows · body 19.05 × 6.35 mm",
+  "keywords": "dip14 pdip-14 dil ic chip through-hole 300 mil jedec ms-001-aa breadboard",
+  "summary": "Generic 14-pin plastic DIP integrated-circuit package at JEDEC MS-001-AA nominal size: black epoxy body with mould draft, pin-1 end notch and dimple, and tin-plated leads with the wide shoulder stopping at the seating plane and 0.46 mm tips for 2.54 mm holes. No markings.",
+  "specs": [
+   [
+    "Leads",
+    "14 (2 rows of 7)"
+   ],
+   [
+    "Pitch e",
+    "2.54 mm (0.100\")"
+   ],
+   [
+    "Row spacing eA",
+    "7.62 mm"
+   ],
+   [
+    "Body length D",
+    "19.05 mm"
+   ],
+   [
+    "Body width E1",
+    "6.35 mm"
+   ],
+   [
+    "Body thickness A2",
+    "3.30 mm"
+   ],
+   [
+    "Seated height A",
+    "3.81 mm (max 5.33/6.35)"
+   ],
+   [
+    "Lead width b / shoulder b2",
+    "0.46 / 1.52 mm"
+   ],
+   [
+    "Lead thickness c",
+    "0.25 mm"
+   ],
+   [
+    "Lead length below seating plane L",
+    "3.3 mm"
+   ],
+   [
+    "Origin",
+    "Seating plane (PCB top), body centre"
+   ]
+  ],
+  "tris": 1620,
+  "glb": "models/elec-pdip-14.glb",
+  "thumb": "thumbs/elec-pdip-14.jpg",
+  "orbit": "25deg 60deg auto",
+  "sources": [
+   {
+    "label": "Renesas E8.3 outline — JEDEC MS-001-BA 8-lead PDIP",
+    "url": "https://www.renesas.com/package-image/pdf/outdrawing/e8.3.pdf"
+   },
+   {
+    "label": "Renesas E18.3 outline — JEDEC MS-001-AC 18-lead PDIP",
+    "url": "https://www.renesas.com/en-us/package-image/pdf/outdrawing/e18.3.pdf"
+   }
+  ],
+  "reference": "JEDEC MS-001-AA limits as tabulated in Renesas/Intersil E-series outlines; nominal values chosen inside min–max."
+ },
+ {
+  "slug": "elec-pdip-16",
+  "name": "DIP-16 (300 mil) plastic dual in-line package",
+  "family": "Through-hole electronics & prototyping",
+  "standard": "JEDEC MS-001-BB (PDIP, 300 mil row spacing)",
+  "category": "Electronics",
+  "key": "16 leads · 2.54 mm pitch · 7.62 mm rows · body 19.30 × 6.35 mm",
+  "keywords": "dip16 pdip-16 dil ic chip through-hole 300 mil jedec ms-001-bb breadboard",
+  "summary": "Generic 16-pin plastic DIP integrated-circuit package at JEDEC MS-001-BB nominal size: black epoxy body with mould draft, pin-1 end notch and dimple, and tin-plated leads with the wide shoulder stopping at the seating plane and 0.46 mm tips for 2.54 mm holes. No markings.",
+  "specs": [
+   [
+    "Leads",
+    "16 (2 rows of 8)"
+   ],
+   [
+    "Pitch e",
+    "2.54 mm (0.100\")"
+   ],
+   [
+    "Row spacing eA",
+    "7.62 mm"
+   ],
+   [
+    "Body length D",
+    "19.30 mm"
+   ],
+   [
+    "Body width E1",
+    "6.35 mm"
+   ],
+   [
+    "Body thickness A2",
+    "3.30 mm"
+   ],
+   [
+    "Seated height A",
+    "3.81 mm (max 5.33/6.35)"
+   ],
+   [
+    "Lead width b / shoulder b2",
+    "0.46 / 1.52 mm"
+   ],
+   [
+    "Lead thickness c",
+    "0.25 mm"
+   ],
+   [
+    "Lead length below seating plane L",
+    "3.3 mm"
+   ],
+   [
+    "Origin",
+    "Seating plane (PCB top), body centre"
+   ]
+  ],
+  "tris": 1788,
+  "glb": "models/elec-pdip-16.glb",
+  "thumb": "thumbs/elec-pdip-16.jpg",
+  "orbit": "25deg 60deg auto",
+  "sources": [
+   {
+    "label": "Renesas E8.3 outline — JEDEC MS-001-BA 8-lead PDIP",
+    "url": "https://www.renesas.com/package-image/pdf/outdrawing/e8.3.pdf"
+   },
+   {
+    "label": "Renesas E18.3 outline — JEDEC MS-001-AC 18-lead PDIP",
+    "url": "https://www.renesas.com/en-us/package-image/pdf/outdrawing/e18.3.pdf"
+   }
+  ],
+  "reference": "JEDEC MS-001-BB limits as tabulated in Renesas/Intersil E-series outlines; nominal values chosen inside min–max."
+ },
+ {
+  "slug": "elec-pdip-18",
+  "name": "DIP-18 (300 mil) plastic dual in-line package",
+  "family": "Through-hole electronics & prototyping",
+  "standard": "JEDEC MS-001-AC (PDIP, 300 mil row spacing)",
+  "category": "Electronics",
+  "key": "18 leads · 2.54 mm pitch · 7.62 mm rows · body 22.86 × 6.35 mm",
+  "keywords": "dip18 pdip-18 dil ic chip through-hole 300 mil jedec ms-001-ac breadboard",
+  "summary": "Generic 18-pin plastic DIP integrated-circuit package at JEDEC MS-001-AC nominal size: black epoxy body with mould draft, pin-1 end notch and dimple, and tin-plated leads with the wide shoulder stopping at the seating plane and 0.46 mm tips for 2.54 mm holes. No markings.",
+  "specs": [
+   [
+    "Leads",
+    "18 (2 rows of 9)"
+   ],
+   [
+    "Pitch e",
+    "2.54 mm (0.100\")"
+   ],
+   [
+    "Row spacing eA",
+    "7.62 mm"
+   ],
+   [
+    "Body length D",
+    "22.86 mm"
+   ],
+   [
+    "Body width E1",
+    "6.35 mm"
+   ],
+   [
+    "Body thickness A2",
+    "3.30 mm"
+   ],
+   [
+    "Seated height A",
+    "3.81 mm (max 5.33/6.35)"
+   ],
+   [
+    "Lead width b / shoulder b2",
+    "0.46 / 1.52 mm"
+   ],
+   [
+    "Lead thickness c",
+    "0.25 mm"
+   ],
+   [
+    "Lead length below seating plane L",
+    "3.3 mm"
+   ],
+   [
+    "Origin",
+    "Seating plane (PCB top), body centre"
+   ]
+  ],
+  "tris": 1956,
+  "glb": "models/elec-pdip-18.glb",
+  "thumb": "thumbs/elec-pdip-18.jpg",
+  "orbit": "25deg 60deg auto",
+  "sources": [
+   {
+    "label": "Renesas E8.3 outline — JEDEC MS-001-BA 8-lead PDIP",
+    "url": "https://www.renesas.com/package-image/pdf/outdrawing/e8.3.pdf"
+   },
+   {
+    "label": "Renesas E18.3 outline — JEDEC MS-001-AC 18-lead PDIP",
+    "url": "https://www.renesas.com/en-us/package-image/pdf/outdrawing/e18.3.pdf"
+   }
+  ],
+  "reference": "JEDEC MS-001-AC limits as tabulated in Renesas/Intersil E-series outlines; nominal values chosen inside min–max."
+ },
+ {
+  "slug": "elec-pdip-20",
+  "name": "DIP-20 (300 mil) plastic dual in-line package",
+  "family": "Through-hole electronics & prototyping",
+  "standard": "JEDEC MS-001-AD (PDIP, 300 mil row spacing)",
+  "category": "Electronics",
+  "key": "20 leads · 2.54 mm pitch · 7.62 mm rows · body 26.16 × 6.35 mm",
+  "keywords": "dip20 pdip-20 dil ic chip through-hole 300 mil jedec ms-001-ad breadboard",
+  "summary": "Generic 20-pin plastic DIP integrated-circuit package at JEDEC MS-001-AD nominal size: black epoxy body with mould draft, pin-1 end notch and dimple, and tin-plated leads with the wide shoulder stopping at the seating plane and 0.46 mm tips for 2.54 mm holes. No markings.",
+  "specs": [
+   [
+    "Leads",
+    "20 (2 rows of 10)"
+   ],
+   [
+    "Pitch e",
+    "2.54 mm (0.100\")"
+   ],
+   [
+    "Row spacing eA",
+    "7.62 mm"
+   ],
+   [
+    "Body length D",
+    "26.16 mm"
+   ],
+   [
+    "Body width E1",
+    "6.35 mm"
+   ],
+   [
+    "Body thickness A2",
+    "3.30 mm"
+   ],
+   [
+    "Seated height A",
+    "3.81 mm (max 5.33/6.35)"
+   ],
+   [
+    "Lead width b / shoulder b2",
+    "0.46 / 1.52 mm"
+   ],
+   [
+    "Lead thickness c",
+    "0.25 mm"
+   ],
+   [
+    "Lead length below seating plane L",
+    "3.3 mm"
+   ],
+   [
+    "Origin",
+    "Seating plane (PCB top), body centre"
+   ]
+  ],
+  "tris": 2124,
+  "glb": "models/elec-pdip-20.glb",
+  "thumb": "thumbs/elec-pdip-20.jpg",
+  "orbit": "25deg 60deg auto",
+  "sources": [
+   {
+    "label": "Renesas E8.3 outline — JEDEC MS-001-BA 8-lead PDIP",
+    "url": "https://www.renesas.com/package-image/pdf/outdrawing/e8.3.pdf"
+   },
+   {
+    "label": "Renesas E18.3 outline — JEDEC MS-001-AC 18-lead PDIP",
+    "url": "https://www.renesas.com/en-us/package-image/pdf/outdrawing/e18.3.pdf"
+   }
+  ],
+  "reference": "JEDEC MS-001-AD limits as tabulated in Renesas/Intersil E-series outlines; nominal values chosen inside min–max."
+ },
+ {
+  "slug": "elec-pdip-24",
+  "name": "DIP-24 (600 mil) plastic dual in-line package",
+  "family": "Through-hole electronics & prototyping",
+  "standard": "JEDEC MS-011-AA (PDIP, 600 mil row spacing)",
+  "category": "Electronics",
+  "key": "24 leads · 2.54 mm pitch · 15.24 mm rows · body 31.75 × 13.97 mm",
+  "keywords": "dip24 pdip-24 dil ic chip through-hole 600 mil jedec ms-011-aa breadboard",
+  "summary": "Generic 24-pin plastic DIP integrated-circuit package at JEDEC MS-011-AA nominal size: black epoxy body with mould draft, pin-1 end notch and dimple, and tin-plated leads with the wide shoulder stopping at the seating plane and 0.46 mm tips for 2.54 mm holes. No markings.",
+  "specs": [
+   [
+    "Leads",
+    "24 (2 rows of 12)"
+   ],
+   [
+    "Pitch e",
+    "2.54 mm (0.100\")"
+   ],
+   [
+    "Row spacing eA",
+    "15.24 mm"
+   ],
+   [
+    "Body length D",
+    "31.75 mm"
+   ],
+   [
+    "Body width E1",
+    "13.97 mm"
+   ],
+   [
+    "Body thickness A2",
+    "3.81 mm"
+   ],
+   [
+    "Seated height A",
+    "4.32 mm (max 5.33/6.35)"
+   ],
+   [
+    "Lead width b / shoulder b2",
+    "0.46 / 1.27 mm"
+   ],
+   [
+    "Lead thickness c",
+    "0.25 mm"
+   ],
+   [
+    "Lead length below seating plane L",
+    "3.3 mm"
+   ],
+   [
+    "Origin",
+    "Seating plane (PCB top), body centre"
+   ]
+  ],
+  "tris": 2460,
+  "glb": "models/elec-pdip-24.glb",
+  "thumb": "thumbs/elec-pdip-24.jpg",
+  "orbit": "25deg 60deg auto",
+  "sources": [
+   {
+    "label": "Renesas E24.6 outline — JEDEC MS-011-AA 24-lead PDIP",
+    "url": "https://www.renesas.com/en-us/package-image/pdf/outdrawing/e24.6.pdf"
+   },
+   {
+    "label": "Renesas E28.6 outline — JEDEC MS-011-AB 28-lead PDIP",
+    "url": "https://www.renesas.com/en-in/package-image/pdf/outdrawing/e28.6.pdf"
+   },
+   {
+    "label": "Intersil E40.6 outline — JEDEC MS-011-AC 40-lead PDIP",
+    "url": "https://www.radiolocman.com/datasheet/data.html?di=459729&/E40.6"
+   }
+  ],
+  "reference": "JEDEC MS-011-AA limits as tabulated in Renesas/Intersil E-series outlines; nominal values chosen inside min–max."
+ },
+ {
+  "slug": "elec-pdip-28",
+  "name": "DIP-28 (600 mil) plastic dual in-line package",
+  "family": "Through-hole electronics & prototyping",
+  "standard": "JEDEC MS-011-AB (PDIP, 600 mil row spacing)",
+  "category": "Electronics",
+  "key": "28 leads · 2.54 mm pitch · 15.24 mm rows · body 36.83 × 13.97 mm",
+  "keywords": "dip28 pdip-28 dil ic chip through-hole 600 mil jedec ms-011-ab breadboard",
+  "summary": "Generic 28-pin plastic DIP integrated-circuit package at JEDEC MS-011-AB nominal size: black epoxy body with mould draft, pin-1 end notch and dimple, and tin-plated leads with the wide shoulder stopping at the seating plane and 0.46 mm tips for 2.54 mm holes. No markings.",
+  "specs": [
+   [
+    "Leads",
+    "28 (2 rows of 14)"
+   ],
+   [
+    "Pitch e",
+    "2.54 mm (0.100\")"
+   ],
+   [
+    "Row spacing eA",
+    "15.24 mm"
+   ],
+   [
+    "Body length D",
+    "36.83 mm"
+   ],
+   [
+    "Body width E1",
+    "13.97 mm"
+   ],
+   [
+    "Body thickness A2",
+    "3.81 mm"
+   ],
+   [
+    "Seated height A",
+    "4.32 mm (max 5.33/6.35)"
+   ],
+   [
+    "Lead width b / shoulder b2",
+    "0.46 / 1.27 mm"
+   ],
+   [
+    "Lead thickness c",
+    "0.25 mm"
+   ],
+   [
+    "Lead length below seating plane L",
+    "3.3 mm"
+   ],
+   [
+    "Origin",
+    "Seating plane (PCB top), body centre"
+   ]
+  ],
+  "tris": 2796,
+  "glb": "models/elec-pdip-28.glb",
+  "thumb": "thumbs/elec-pdip-28.jpg",
+  "orbit": "25deg 60deg auto",
+  "sources": [
+   {
+    "label": "Renesas E24.6 outline — JEDEC MS-011-AA 24-lead PDIP",
+    "url": "https://www.renesas.com/en-us/package-image/pdf/outdrawing/e24.6.pdf"
+   },
+   {
+    "label": "Renesas E28.6 outline — JEDEC MS-011-AB 28-lead PDIP",
+    "url": "https://www.renesas.com/en-in/package-image/pdf/outdrawing/e28.6.pdf"
+   },
+   {
+    "label": "Intersil E40.6 outline — JEDEC MS-011-AC 40-lead PDIP",
+    "url": "https://www.radiolocman.com/datasheet/data.html?di=459729&/E40.6"
+   }
+  ],
+  "reference": "JEDEC MS-011-AB limits as tabulated in Renesas/Intersil E-series outlines; nominal values chosen inside min–max."
+ },
+ {
+  "slug": "elec-pdip-40",
+  "name": "DIP-40 (600 mil) plastic dual in-line package",
+  "family": "Through-hole electronics & prototyping",
+  "standard": "JEDEC MS-011-AC (PDIP, 600 mil row spacing)",
+  "category": "Electronics",
+  "key": "40 leads · 2.54 mm pitch · 15.24 mm rows · body 52.07 × 13.97 mm",
+  "keywords": "dip40 pdip-40 dil ic chip through-hole 600 mil jedec ms-011-ac breadboard",
+  "summary": "Generic 40-pin plastic DIP integrated-circuit package at JEDEC MS-011-AC nominal size: black epoxy body with mould draft, pin-1 end notch and dimple, and tin-plated leads with the wide shoulder stopping at the seating plane and 0.46 mm tips for 2.54 mm holes. No markings.",
+  "specs": [
+   [
+    "Leads",
+    "40 (2 rows of 20)"
+   ],
+   [
+    "Pitch e",
+    "2.54 mm (0.100\")"
+   ],
+   [
+    "Row spacing eA",
+    "15.24 mm"
+   ],
+   [
+    "Body length D",
+    "52.07 mm"
+   ],
+   [
+    "Body width E1",
+    "13.97 mm"
+   ],
+   [
+    "Body thickness A2",
+    "3.81 mm"
+   ],
+   [
+    "Seated height A",
+    "4.32 mm (max 5.33/6.35)"
+   ],
+   [
+    "Lead width b / shoulder b2",
+    "0.46 / 1.27 mm"
+   ],
+   [
+    "Lead thickness c",
+    "0.25 mm"
+   ],
+   [
+    "Lead length below seating plane L",
+    "3.3 mm"
+   ],
+   [
+    "Origin",
+    "Seating plane (PCB top), body centre"
+   ]
+  ],
+  "tris": 3804,
+  "glb": "models/elec-pdip-40.glb",
+  "thumb": "thumbs/elec-pdip-40.jpg",
+  "orbit": "25deg 60deg auto",
+  "sources": [
+   {
+    "label": "Renesas E24.6 outline — JEDEC MS-011-AA 24-lead PDIP",
+    "url": "https://www.renesas.com/en-us/package-image/pdf/outdrawing/e24.6.pdf"
+   },
+   {
+    "label": "Renesas E28.6 outline — JEDEC MS-011-AB 28-lead PDIP",
+    "url": "https://www.renesas.com/en-in/package-image/pdf/outdrawing/e28.6.pdf"
+   },
+   {
+    "label": "Intersil E40.6 outline — JEDEC MS-011-AC 40-lead PDIP",
+    "url": "https://www.radiolocman.com/datasheet/data.html?di=459729&/E40.6"
+   }
+  ],
+  "reference": "JEDEC MS-011-AC limits as tabulated in Renesas/Intersil E-series outlines; nominal values chosen inside min–max."
+ },
+ {
+  "slug": "elec-to220ab",
+  "name": "TO-220AB power package (3-lead)",
+  "family": "Through-hole electronics & prototyping",
+  "standard": "JEDEC TO-220AB",
+  "category": "Electronics",
+  "key": "10.16 mm wide · 1.27 mm tab · Ø3.7 mm hole · 2.54 mm pitch",
+  "keywords": "to-220 to220 to-220ab regulator mosfet transistor power package heatsink tab",
+  "summary": "Generic TO-220AB through-hole power package (regulators, MOSFETs, triacs): black moulded body, nickel-plated copper tab with Ø3.7 mm mounting hole, and three tin-plated leads with 1.27 mm shoulders at 2.54 mm pitch. No markings.",
+  "specs": [
+   [
+    "Body width",
+    "10.16 mm"
+   ],
+   [
+    "Body height (moulded)",
+    "9.05 mm"
+   ],
+   [
+    "Overall height body + tab",
+    "15.4 mm"
+   ],
+   [
+    "Seated thickness A",
+    "4.45 mm"
+   ],
+   [
+    "Tab thickness",
+    "1.27 mm"
+   ],
+   [
+    "Mounting hole",
+    "Ø3.70 mm, 2.80 mm from tab top"
+   ],
+   [
+    "Leads",
+    "0.81 × 0.46 mm, shoulder 1.27 mm × 2.8 mm"
+   ],
+   [
+    "Pitch",
+    "2.54 mm"
+   ],
+   [
+    "Lead length from body",
+    "13.5 mm"
+   ],
+   [
+    "Origin",
+    "Seating plane at end of lead shoulders"
+   ]
+  ],
+  "tris": 568,
+  "glb": "models/elec-to220ab.glb",
+  "thumb": "thumbs/elec-to220ab.jpg",
+  "orbit": "-25deg 75deg auto",
+  "sources": [
+   {
+    "label": "NXP SOT78B (TO-220AB) package outline",
+    "url": "https://www.nxp.com.cn/documents/outline_drawing/SOT78B.pdf"
+   },
+   {
+    "label": "MCC TO-220AB package dimensions",
+    "url": "https://cdn.mccsemi.com/pdf/productpackaging/TO-220AB%20Package.pdf"
+   }
+  ],
+  "reference": "TO-220AB limits from NXP SOT78B (A 4.1–4.5, D 15.2–15.8, E 9.7–10.3) and MCC TO-220AB table; nominal values used."
+ },
+ {
+  "slug": "elec-to92",
+  "name": "TO-92 small-signal package (3-lead)",
+  "family": "Through-hole electronics & prototyping",
+  "standard": "JEDEC TO-92 (TO-226AA)",
+  "category": "Electronics",
+  "key": "4.5 × 3.5 × 4.5 mm body · 1.27 mm pitch · 0.45 mm leads",
+  "keywords": "to-92 to92 transistor bjt 2n3904 regulator 78l05 small signal package",
+  "summary": "Generic TO-92 package used for small transistors and regulators: black epoxy D-shaped body with flat marking face, three straight tin-plated leads in line at 1.27 mm pitch. No markings.",
+  "specs": [
+   [
+    "Body width (round)",
+    "4.50 mm"
+   ],
+   [
+    "Body depth (flat to back)",
+    "3.50 mm"
+   ],
+   [
+    "Body height",
+    "4.50 mm"
+   ],
+   [
+    "Lead section",
+    "0.45 × 0.38 mm"
+   ],
+   [
+    "Pitch",
+    "1.27 mm (2.54 mm outer-to-outer)"
+   ],
+   [
+    "Lead length",
+    "14.0 mm (min 12.7)"
+   ],
+   [
+    "Origin",
+    "Underside of body"
+   ]
+  ],
+  "tris": 592,
+  "glb": "models/elec-to92.glb",
+  "thumb": "thumbs/elec-to92.jpg",
+  "orbit": "-30deg 75deg auto",
+  "sources": [
+   {
+    "label": "MCC TO-92 package dimensions",
+    "url": "https://mccsemi.com/pdf/productpackaging/TO-92%20Package.pdf"
+   }
+  ],
+  "reference": "MCC TO-92 table: A/B 4.30–4.70, E 3.30–3.70, D 0.38–0.55, C ≥ 12.70, lead span 2.42–2.67 mm."
+ },
+ {
+  "slug": "elec-do41-diode",
+  "name": "DO-41 axial rectifier diode",
+  "family": "Through-hole electronics & prototyping",
+  "standard": "JEDEC DO-204AL (DO-41)",
+  "category": "Electronics",
+  "key": "Ø2.6 × 5.0 mm body · Ø0.8 mm leads × 27 mm",
+  "keywords": "do-41 do41 diode 1n4001 1n4007 rectifier axial cathode band",
+  "summary": "Generic DO-41 axial-lead diode package (the 1N400x size): black epoxy body with grey cathode band, straight tin-plated copper leads as supplied on tape. No markings.",
+  "specs": [
+   [
+    "Body diameter",
+    "2.60 mm (2.00–2.70)"
+   ],
+   [
+    "Body length",
+    "5.00 mm (4.10–5.20)"
+   ],
+   [
+    "Lead diameter",
+    "0.80 mm (0.71–0.86)"
+   ],
+   [
+    "Lead length each side",
+    "27 mm (min 25.4)"
+   ],
+   [
+    "Polarity",
+    "Band = cathode"
+   ],
+   [
+    "Origin",
+    "Body centre, resting on bench"
+   ]
+  ],
+  "tris": 764,
+  "glb": "models/elec-do41-diode.glb",
+  "thumb": "thumbs/elec-do41-diode.jpg",
+  "orbit": "0deg 70deg auto",
+  "sources": [
+   {
+    "label": "onsemi 1N4001–1N4007 datasheet, DO-41 case outline",
+    "url": "https://www.onsemi.com/pdf/datasheet/1n4001-d.pdf"
+   },
+   {
+    "label": "Wikipedia — DO-204 (DO-41 = DO-204AL) dimensions",
+    "url": "https://en.wikipedia.org/wiki/DO-204"
+   }
+  ],
+  "reference": "onsemi Case 59-10 (DO-41): body 4.10–5.20 × Ø2.00–2.70, leads Ø0.71–0.86, K ≥ 25.40 mm."
+ },
+ {
+  "slug": "elec-resistor-quarter-watt-10k",
+  "name": "1/4 W axial resistor, 10 kΩ",
+  "family": "Through-hole electronics & prototyping",
+  "standard": "Carbon film 1/4 W (CFR-25 size), IEC 60062 colour code",
+  "category": "Electronics",
+  "key": "Ø2.4 × 6.3 mm body · Ø0.55 mm leads · brown–black–orange–gold",
+  "keywords": "resistor 1/4w quarter watt axial carbon film 10 kΩ 10k colour code bands",
+  "summary": "Generic 1/4 W carbon-film axial resistor with dog-bone body, tan lacquer coating and the standard 4-band colour code for 10 kΩ ±5% (brown–black–orange–gold); straight tin-plated leads.",
+  "specs": [
+   [
+    "Value",
+    "10 kΩ ±5%"
+   ],
+   [
+    "Colour bands",
+    "brown–black–orange–gold"
+   ],
+   [
+    "Body length L",
+    "6.3 mm"
+   ],
+   [
+    "Body diameter D",
+    "2.4 mm (end caps)"
+   ],
+   [
+    "Lead diameter",
+    "0.55 mm"
+   ],
+   [
+    "Lead length each side",
+    "28 mm"
+   ],
+   [
+    "Origin",
+    "Body centre, resting on bench"
+   ]
+  ],
+  "tris": 9584,
+  "glb": "models/elec-resistor-quarter-watt-10k.glb",
+  "thumb": "thumbs/elec-resistor-quarter-watt-10k.jpg",
+  "orbit": "0deg 70deg auto",
+  "sources": [
+   {
+    "label": "Yageo CFR series carbon film resistor datasheet (CFR-25 dimensions)",
+    "url": "https://cdn.sparkfun.com/assets/a/9/3/0/e/yageo-cfr_datasheet.pdf"
+   }
+  ],
+  "reference": "Yageo CFR-25: L 6.3±0.5, ØD 2.4±0.2, Ød 0.55±0.05, H 28±2 mm; colour code per IEC 60062."
+ },
+ {
+  "slug": "elec-resistor-quarter-watt-1k",
+  "name": "1/4 W axial resistor, 1 kΩ",
+  "family": "Through-hole electronics & prototyping",
+  "standard": "Carbon film 1/4 W (CFR-25 size), IEC 60062 colour code",
+  "category": "Electronics",
+  "key": "Ø2.4 × 6.3 mm body · Ø0.55 mm leads · brown–black–red–gold",
+  "keywords": "resistor 1/4w quarter watt axial carbon film 1 kΩ 1k colour code bands",
+  "summary": "Generic 1/4 W carbon-film axial resistor with dog-bone body, tan lacquer coating and the standard 4-band colour code for 1 kΩ ±5% (brown–black–red–gold); straight tin-plated leads.",
+  "specs": [
+   [
+    "Value",
+    "1 kΩ ±5%"
+   ],
+   [
+    "Colour bands",
+    "brown–black–red–gold"
+   ],
+   [
+    "Body length L",
+    "6.3 mm"
+   ],
+   [
+    "Body diameter D",
+    "2.4 mm (end caps)"
+   ],
+   [
+    "Lead diameter",
+    "0.55 mm"
+   ],
+   [
+    "Lead length each side",
+    "28 mm"
+   ],
+   [
+    "Origin",
+    "Body centre, resting on bench"
+   ]
+  ],
+  "tris": 9584,
+  "glb": "models/elec-resistor-quarter-watt-1k.glb",
+  "thumb": "thumbs/elec-resistor-quarter-watt-1k.jpg",
+  "orbit": "0deg 70deg auto",
+  "sources": [
+   {
+    "label": "Yageo CFR series carbon film resistor datasheet (CFR-25 dimensions)",
+    "url": "https://cdn.sparkfun.com/assets/a/9/3/0/e/yageo-cfr_datasheet.pdf"
+   }
+  ],
+  "reference": "Yageo CFR-25: L 6.3±0.5, ØD 2.4±0.2, Ød 0.55±0.05, H 28±2 mm; colour code per IEC 60062."
+ },
+ {
+  "slug": "elec-resistor-quarter-watt-220r",
+  "name": "1/4 W axial resistor, 220 Ω",
+  "family": "Through-hole electronics & prototyping",
+  "standard": "Carbon film 1/4 W (CFR-25 size), IEC 60062 colour code",
+  "category": "Electronics",
+  "key": "Ø2.4 × 6.3 mm body · Ø0.55 mm leads · red–red–brown–gold",
+  "keywords": "resistor 1/4w quarter watt axial carbon film 220 Ω 220r colour code bands",
+  "summary": "Generic 1/4 W carbon-film axial resistor with dog-bone body, tan lacquer coating and the standard 4-band colour code for 220 Ω ±5% (red–red–brown–gold); straight tin-plated leads.",
+  "specs": [
+   [
+    "Value",
+    "220 Ω ±5%"
+   ],
+   [
+    "Colour bands",
+    "red–red–brown–gold"
+   ],
+   [
+    "Body length L",
+    "6.3 mm"
+   ],
+   [
+    "Body diameter D",
+    "2.4 mm (end caps)"
+   ],
+   [
+    "Lead diameter",
+    "0.55 mm"
+   ],
+   [
+    "Lead length each side",
+    "28 mm"
+   ],
+   [
+    "Origin",
+    "Body centre, resting on bench"
+   ]
+  ],
+  "tris": 9584,
+  "glb": "models/elec-resistor-quarter-watt-220r.glb",
+  "thumb": "thumbs/elec-resistor-quarter-watt-220r.jpg",
+  "orbit": "0deg 70deg auto",
+  "sources": [
+   {
+    "label": "Yageo CFR series carbon film resistor datasheet (CFR-25 dimensions)",
+    "url": "https://cdn.sparkfun.com/assets/a/9/3/0/e/yageo-cfr_datasheet.pdf"
+   }
+  ],
+  "reference": "Yageo CFR-25: L 6.3±0.5, ØD 2.4±0.2, Ød 0.55±0.05, H 28±2 mm; colour code per IEC 60062."
+ },
+ {
+  "slug": "elec-led-3mm-clear",
+  "name": "3 mm (T-1) round LED, clear",
+  "family": "Through-hole electronics & prototyping",
+  "standard": "T-1 3 mm through-hole lamp (typical datasheet outline)",
+  "category": "Electronics",
+  "key": "Ø3.0 lens · Ø3.8 flange · 5.3 mm tall · 2.54 mm leads",
+  "keywords": "led 3mm T-1 round lamp clear indicator through-hole diode anode cathode",
+  "summary": "Generic 3 mm domed through-hole LED in water-clear epoxy. Modelled with the flange flat on the cathode side, the internal lead frame (cathode anvil with reflector cup, die, bond wire, anode post) and the long anode / short cathode leads.",
+  "specs": [
+   [
+    "Lens diameter",
+    "3.00 mm"
+   ],
+   [
+    "Flange diameter",
+    "3.80 mm"
+   ],
+   [
+    "Flange thickness",
+    "0.80 mm"
+   ],
+   [
+    "Height (flange base to dome)",
+    "5.30 mm"
+   ],
+   [
+    "Lead section",
+    "0.50 mm square"
+   ],
+   [
+    "Lead spacing",
+    "2.54 mm"
+   ],
+   [
+    "Anode / cathode lead",
+    "27.0 / 25.4 mm (anode longer)"
+   ],
+   [
+    "Cathode mark",
+    "Flat on flange + short lead"
+   ],
+   [
+    "Origin",
+    "Underside of flange (PCB surface when seated)"
+   ]
+  ],
+  "tris": 1616,
+  "glb": "models/elec-led-3mm-clear.glb",
+  "thumb": "thumbs/elec-led-3mm-clear.jpg",
+  "orbit": "-30deg 70deg auto",
+  "sources": [
+   {
+    "label": "RS — 3 mm (T-1) round LED listing (lens 3 × 4.6 mm)",
+    "url": "https://uk.rs-online.com/web/p/leds/8486506"
+   },
+   {
+    "label": "LTM T-1 3 mm LED mount drawing (Ø3.0 lens, 0.5 mm sq leads, 2.54 spacing, 25.4 mm leads)",
+    "url": "https://www.mouser.com/datasheet/2/50/LTMXXX3XX-880598.pdf"
+   }
+  ],
+  "reference": "3 mm (T-1): lens Ø3.0, dome length ≈4.6 mm, 0.5 mm square leads at 2.54 mm, 25.4 mm leads; flange Ø3.8 typical."
+ },
+ {
+  "slug": "elec-led-3mm-red",
+  "name": "3 mm (T-1) round LED, red",
+  "family": "Through-hole electronics & prototyping",
+  "standard": "T-1 3 mm through-hole lamp (typical datasheet outline)",
+  "category": "Electronics",
+  "key": "Ø3.0 lens · Ø3.8 flange · 5.3 mm tall · 2.54 mm leads",
+  "keywords": "led 3mm T-1 round lamp red indicator through-hole diode anode cathode",
+  "summary": "Generic 3 mm domed through-hole LED in red-tinted epoxy. Modelled with the flange flat on the cathode side, the internal lead frame (cathode anvil with reflector cup, die, bond wire, anode post) and the long anode / short cathode leads.",
+  "specs": [
+   [
+    "Lens diameter",
+    "3.00 mm"
+   ],
+   [
+    "Flange diameter",
+    "3.80 mm"
+   ],
+   [
+    "Flange thickness",
+    "0.80 mm"
+   ],
+   [
+    "Height (flange base to dome)",
+    "5.30 mm"
+   ],
+   [
+    "Lead section",
+    "0.50 mm square"
+   ],
+   [
+    "Lead spacing",
+    "2.54 mm"
+   ],
+   [
+    "Anode / cathode lead",
+    "27.0 / 25.4 mm (anode longer)"
+   ],
+   [
+    "Cathode mark",
+    "Flat on flange + short lead"
+   ],
+   [
+    "Origin",
+    "Underside of flange (PCB surface when seated)"
+   ]
+  ],
+  "tris": 1616,
+  "glb": "models/elec-led-3mm-red.glb",
+  "thumb": "thumbs/elec-led-3mm-red.jpg",
+  "orbit": "-30deg 70deg auto",
+  "sources": [
+   {
+    "label": "RS — 3 mm (T-1) round LED listing (lens 3 × 4.6 mm)",
+    "url": "https://uk.rs-online.com/web/p/leds/8486506"
+   },
+   {
+    "label": "LTM T-1 3 mm LED mount drawing (Ø3.0 lens, 0.5 mm sq leads, 2.54 spacing, 25.4 mm leads)",
+    "url": "https://www.mouser.com/datasheet/2/50/LTMXXX3XX-880598.pdf"
+   }
+  ],
+  "reference": "3 mm (T-1): lens Ø3.0, dome length ≈4.6 mm, 0.5 mm square leads at 2.54 mm, 25.4 mm leads; flange Ø3.8 typical."
+ },
+ {
+  "slug": "elec-led-3mm-green",
+  "name": "3 mm (T-1) round LED, green",
+  "family": "Through-hole electronics & prototyping",
+  "standard": "T-1 3 mm through-hole lamp (typical datasheet outline)",
+  "category": "Electronics",
+  "key": "Ø3.0 lens · Ø3.8 flange · 5.3 mm tall · 2.54 mm leads",
+  "keywords": "led 3mm T-1 round lamp green indicator through-hole diode anode cathode",
+  "summary": "Generic 3 mm domed through-hole LED in green-tinted epoxy. Modelled with the flange flat on the cathode side, the internal lead frame (cathode anvil with reflector cup, die, bond wire, anode post) and the long anode / short cathode leads.",
+  "specs": [
+   [
+    "Lens diameter",
+    "3.00 mm"
+   ],
+   [
+    "Flange diameter",
+    "3.80 mm"
+   ],
+   [
+    "Flange thickness",
+    "0.80 mm"
+   ],
+   [
+    "Height (flange base to dome)",
+    "5.30 mm"
+   ],
+   [
+    "Lead section",
+    "0.50 mm square"
+   ],
+   [
+    "Lead spacing",
+    "2.54 mm"
+   ],
+   [
+    "Anode / cathode lead",
+    "27.0 / 25.4 mm (anode longer)"
+   ],
+   [
+    "Cathode mark",
+    "Flat on flange + short lead"
+   ],
+   [
+    "Origin",
+    "Underside of flange (PCB surface when seated)"
+   ]
+  ],
+  "tris": 1616,
+  "glb": "models/elec-led-3mm-green.glb",
+  "thumb": "thumbs/elec-led-3mm-green.jpg",
+  "orbit": "-30deg 70deg auto",
+  "sources": [
+   {
+    "label": "RS — 3 mm (T-1) round LED listing (lens 3 × 4.6 mm)",
+    "url": "https://uk.rs-online.com/web/p/leds/8486506"
+   },
+   {
+    "label": "LTM T-1 3 mm LED mount drawing (Ø3.0 lens, 0.5 mm sq leads, 2.54 spacing, 25.4 mm leads)",
+    "url": "https://www.mouser.com/datasheet/2/50/LTMXXX3XX-880598.pdf"
+   }
+  ],
+  "reference": "3 mm (T-1): lens Ø3.0, dome length ≈4.6 mm, 0.5 mm square leads at 2.54 mm, 25.4 mm leads; flange Ø3.8 typical."
+ },
+ {
+  "slug": "elec-led-3mm-blue",
+  "name": "3 mm (T-1) round LED, blue",
+  "family": "Through-hole electronics & prototyping",
+  "standard": "T-1 3 mm through-hole lamp (typical datasheet outline)",
+  "category": "Electronics",
+  "key": "Ø3.0 lens · Ø3.8 flange · 5.3 mm tall · 2.54 mm leads",
+  "keywords": "led 3mm T-1 round lamp blue indicator through-hole diode anode cathode",
+  "summary": "Generic 3 mm domed through-hole LED in blue-tinted epoxy. Modelled with the flange flat on the cathode side, the internal lead frame (cathode anvil with reflector cup, die, bond wire, anode post) and the long anode / short cathode leads.",
+  "specs": [
+   [
+    "Lens diameter",
+    "3.00 mm"
+   ],
+   [
+    "Flange diameter",
+    "3.80 mm"
+   ],
+   [
+    "Flange thickness",
+    "0.80 mm"
+   ],
+   [
+    "Height (flange base to dome)",
+    "5.30 mm"
+   ],
+   [
+    "Lead section",
+    "0.50 mm square"
+   ],
+   [
+    "Lead spacing",
+    "2.54 mm"
+   ],
+   [
+    "Anode / cathode lead",
+    "27.0 / 25.4 mm (anode longer)"
+   ],
+   [
+    "Cathode mark",
+    "Flat on flange + short lead"
+   ],
+   [
+    "Origin",
+    "Underside of flange (PCB surface when seated)"
+   ]
+  ],
+  "tris": 1616,
+  "glb": "models/elec-led-3mm-blue.glb",
+  "thumb": "thumbs/elec-led-3mm-blue.jpg",
+  "orbit": "-30deg 70deg auto",
+  "sources": [
+   {
+    "label": "RS — 3 mm (T-1) round LED listing (lens 3 × 4.6 mm)",
+    "url": "https://uk.rs-online.com/web/p/leds/8486506"
+   },
+   {
+    "label": "LTM T-1 3 mm LED mount drawing (Ø3.0 lens, 0.5 mm sq leads, 2.54 spacing, 25.4 mm leads)",
+    "url": "https://www.mouser.com/datasheet/2/50/LTMXXX3XX-880598.pdf"
+   }
+  ],
+  "reference": "3 mm (T-1): lens Ø3.0, dome length ≈4.6 mm, 0.5 mm square leads at 2.54 mm, 25.4 mm leads; flange Ø3.8 typical."
+ },
+ {
+  "slug": "elec-led-5mm-clear",
+  "name": "5 mm (T-1¾) round LED, clear",
+  "family": "Through-hole electronics & prototyping",
+  "standard": "T-1¾ 5 mm through-hole lamp (typical datasheet outline)",
+  "category": "Electronics",
+  "key": "Ø5.0 lens · Ø5.8 flange · 8.6 mm tall · 2.54 mm leads",
+  "keywords": "led 5mm T-1¾ round lamp clear indicator through-hole diode anode cathode",
+  "summary": "Generic 5 mm domed through-hole LED in water-clear epoxy. Modelled with the flange flat on the cathode side, the internal lead frame (cathode anvil with reflector cup, die, bond wire, anode post) and the long anode / short cathode leads.",
+  "specs": [
+   [
+    "Lens diameter",
+    "5.00 mm"
+   ],
+   [
+    "Flange diameter",
+    "5.84 mm"
+   ],
+   [
+    "Flange thickness",
+    "1.00 mm"
+   ],
+   [
+    "Height (flange base to dome)",
+    "8.60 mm"
+   ],
+   [
+    "Lead section",
+    "0.50 mm square"
+   ],
+   [
+    "Lead spacing",
+    "2.54 mm"
+   ],
+   [
+    "Anode / cathode lead",
+    "27.0 / 25.4 mm (anode longer)"
+   ],
+   [
+    "Cathode mark",
+    "Flat on flange + short lead"
+   ],
+   [
+    "Origin",
+    "Underside of flange (PCB surface when seated)"
+   ]
+  ],
+  "tris": 1808,
+  "glb": "models/elec-led-5mm-clear.glb",
+  "thumb": "thumbs/elec-led-5mm-clear.jpg",
+  "orbit": "-30deg 70deg auto",
+  "sources": [
+   {
+    "label": "RS — 5 mm round LED package drawings (Ø5.08/5.84 flange, 8.43–8.81 mm, 25.1 mm min leads)",
+    "url": "https://docs.rs-online.com/1cdc/0900766b800312ad.pdf"
+   },
+   {
+    "label": "Dialight 550-xx04F drawing — 5 mm LED, 2.54 mm lead spacing",
+    "url": "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/590/550-xx04F_Dwg.pdf"
+   }
+  ],
+  "reference": "5 mm drawings: lens Ø4.83–5.08, flange Ø5.84, height 8.43–8.81, leads 0.46–0.64, 2.54 spacing, ≥25.1 mm."
+ },
+ {
+  "slug": "elec-led-5mm-red",
+  "name": "5 mm (T-1¾) round LED, red",
+  "family": "Through-hole electronics & prototyping",
+  "standard": "T-1¾ 5 mm through-hole lamp (typical datasheet outline)",
+  "category": "Electronics",
+  "key": "Ø5.0 lens · Ø5.8 flange · 8.6 mm tall · 2.54 mm leads",
+  "keywords": "led 5mm T-1¾ round lamp red indicator through-hole diode anode cathode",
+  "summary": "Generic 5 mm domed through-hole LED in red-tinted epoxy. Modelled with the flange flat on the cathode side, the internal lead frame (cathode anvil with reflector cup, die, bond wire, anode post) and the long anode / short cathode leads.",
+  "specs": [
+   [
+    "Lens diameter",
+    "5.00 mm"
+   ],
+   [
+    "Flange diameter",
+    "5.84 mm"
+   ],
+   [
+    "Flange thickness",
+    "1.00 mm"
+   ],
+   [
+    "Height (flange base to dome)",
+    "8.60 mm"
+   ],
+   [
+    "Lead section",
+    "0.50 mm square"
+   ],
+   [
+    "Lead spacing",
+    "2.54 mm"
+   ],
+   [
+    "Anode / cathode lead",
+    "27.0 / 25.4 mm (anode longer)"
+   ],
+   [
+    "Cathode mark",
+    "Flat on flange + short lead"
+   ],
+   [
+    "Origin",
+    "Underside of flange (PCB surface when seated)"
+   ]
+  ],
+  "tris": 1808,
+  "glb": "models/elec-led-5mm-red.glb",
+  "thumb": "thumbs/elec-led-5mm-red.jpg",
+  "orbit": "-30deg 70deg auto",
+  "sources": [
+   {
+    "label": "RS — 5 mm round LED package drawings (Ø5.08/5.84 flange, 8.43–8.81 mm, 25.1 mm min leads)",
+    "url": "https://docs.rs-online.com/1cdc/0900766b800312ad.pdf"
+   },
+   {
+    "label": "Dialight 550-xx04F drawing — 5 mm LED, 2.54 mm lead spacing",
+    "url": "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/590/550-xx04F_Dwg.pdf"
+   }
+  ],
+  "reference": "5 mm drawings: lens Ø4.83–5.08, flange Ø5.84, height 8.43–8.81, leads 0.46–0.64, 2.54 spacing, ≥25.1 mm."
+ },
+ {
+  "slug": "elec-led-5mm-green",
+  "name": "5 mm (T-1¾) round LED, green",
+  "family": "Through-hole electronics & prototyping",
+  "standard": "T-1¾ 5 mm through-hole lamp (typical datasheet outline)",
+  "category": "Electronics",
+  "key": "Ø5.0 lens · Ø5.8 flange · 8.6 mm tall · 2.54 mm leads",
+  "keywords": "led 5mm T-1¾ round lamp green indicator through-hole diode anode cathode",
+  "summary": "Generic 5 mm domed through-hole LED in green-tinted epoxy. Modelled with the flange flat on the cathode side, the internal lead frame (cathode anvil with reflector cup, die, bond wire, anode post) and the long anode / short cathode leads.",
+  "specs": [
+   [
+    "Lens diameter",
+    "5.00 mm"
+   ],
+   [
+    "Flange diameter",
+    "5.84 mm"
+   ],
+   [
+    "Flange thickness",
+    "1.00 mm"
+   ],
+   [
+    "Height (flange base to dome)",
+    "8.60 mm"
+   ],
+   [
+    "Lead section",
+    "0.50 mm square"
+   ],
+   [
+    "Lead spacing",
+    "2.54 mm"
+   ],
+   [
+    "Anode / cathode lead",
+    "27.0 / 25.4 mm (anode longer)"
+   ],
+   [
+    "Cathode mark",
+    "Flat on flange + short lead"
+   ],
+   [
+    "Origin",
+    "Underside of flange (PCB surface when seated)"
+   ]
+  ],
+  "tris": 1808,
+  "glb": "models/elec-led-5mm-green.glb",
+  "thumb": "thumbs/elec-led-5mm-green.jpg",
+  "orbit": "-30deg 70deg auto",
+  "sources": [
+   {
+    "label": "RS — 5 mm round LED package drawings (Ø5.08/5.84 flange, 8.43–8.81 mm, 25.1 mm min leads)",
+    "url": "https://docs.rs-online.com/1cdc/0900766b800312ad.pdf"
+   },
+   {
+    "label": "Dialight 550-xx04F drawing — 5 mm LED, 2.54 mm lead spacing",
+    "url": "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/590/550-xx04F_Dwg.pdf"
+   }
+  ],
+  "reference": "5 mm drawings: lens Ø4.83–5.08, flange Ø5.84, height 8.43–8.81, leads 0.46–0.64, 2.54 spacing, ≥25.1 mm."
+ },
+ {
+  "slug": "elec-led-5mm-blue",
+  "name": "5 mm (T-1¾) round LED, blue",
+  "family": "Through-hole electronics & prototyping",
+  "standard": "T-1¾ 5 mm through-hole lamp (typical datasheet outline)",
+  "category": "Electronics",
+  "key": "Ø5.0 lens · Ø5.8 flange · 8.6 mm tall · 2.54 mm leads",
+  "keywords": "led 5mm T-1¾ round lamp blue indicator through-hole diode anode cathode",
+  "summary": "Generic 5 mm domed through-hole LED in blue-tinted epoxy. Modelled with the flange flat on the cathode side, the internal lead frame (cathode anvil with reflector cup, die, bond wire, anode post) and the long anode / short cathode leads.",
+  "specs": [
+   [
+    "Lens diameter",
+    "5.00 mm"
+   ],
+   [
+    "Flange diameter",
+    "5.84 mm"
+   ],
+   [
+    "Flange thickness",
+    "1.00 mm"
+   ],
+   [
+    "Height (flange base to dome)",
+    "8.60 mm"
+   ],
+   [
+    "Lead section",
+    "0.50 mm square"
+   ],
+   [
+    "Lead spacing",
+    "2.54 mm"
+   ],
+   [
+    "Anode / cathode lead",
+    "27.0 / 25.4 mm (anode longer)"
+   ],
+   [
+    "Cathode mark",
+    "Flat on flange + short lead"
+   ],
+   [
+    "Origin",
+    "Underside of flange (PCB surface when seated)"
+   ]
+  ],
+  "tris": 1808,
+  "glb": "models/elec-led-5mm-blue.glb",
+  "thumb": "thumbs/elec-led-5mm-blue.jpg",
+  "orbit": "-30deg 70deg auto",
+  "sources": [
+   {
+    "label": "RS — 5 mm round LED package drawings (Ø5.08/5.84 flange, 8.43–8.81 mm, 25.1 mm min leads)",
+    "url": "https://docs.rs-online.com/1cdc/0900766b800312ad.pdf"
+   },
+   {
+    "label": "Dialight 550-xx04F drawing — 5 mm LED, 2.54 mm lead spacing",
+    "url": "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/590/550-xx04F_Dwg.pdf"
+   }
+  ],
+  "reference": "5 mm drawings: lens Ø4.83–5.08, flange Ø5.84, height 8.43–8.81, leads 0.46–0.64, 2.54 spacing, ≥25.1 mm."
+ },
+ {
+  "slug": "elec-tact-switch-6x6-h4_3",
+  "name": "6 × 6 mm tactile push switch, 4.3 mm tall",
+  "family": "Through-hole electronics & prototyping",
+  "standard": "6×6 mm THT tactile switch (PTS645-type outline)",
+  "category": "Electronics",
+  "key": "6.0 × 6.0 mm · H 4.3 mm · Ø3.5 actuator · 6.5 × 4.5 mm pins",
+  "keywords": "tactile switch tact button pushbutton 6x6 4.3mm momentary breadboard arduino through-hole",
+  "summary": "Generic 6×6 mm through-hole momentary tactile switch, 4.3 mm overall height: black plastic base, stamped steel cover plate with side clips, Ø3.5 mm round actuator and four tin-plated snap-in terminals on a 6.5 × 4.5 mm grid.",
+  "specs": [
+   [
+    "Body",
+    "6.0 × 6.0 mm"
+   ],
+   [
+    "Overall height",
+    "4.3 mm"
+   ],
+   [
+    "Base + cover height",
+    "3.45 mm"
+   ],
+   [
+    "Actuator",
+    "Ø3.5 mm round"
+   ],
+   [
+    "Terminal grid",
+    "6.5 × 4.5 mm (Ø1.0 mm PCB holes)"
+   ],
+   [
+    "Terminal section",
+    "0.7 × 0.3 mm"
+   ],
+   [
+    "Terminal length below base",
+    "3.5 mm"
+   ],
+   [
+    "Origin",
+    "Seating plane (underside of base)"
+   ]
+  ],
+  "tris": 728,
+  "glb": "models/elec-tact-switch-6x6-h4_3.glb",
+  "thumb": "thumbs/elec-tact-switch-6x6-h4_3.jpg",
+  "orbit": "-30deg 60deg auto",
+  "sources": [
+   {
+    "label": "C&K / Littelfuse PTS645 6×6 mm tactile switch datasheet",
+    "url": "https://www.littelfuse.com/assetdocs/littelfuse-ck-tactile-pts645-series-datasheet?assetguid=d58fc8a8-f6e1-4527-ab68-27635e632e39"
+   },
+   {
+    "label": "TE FSM4JRT 6×6 mm tactile switch (5 mm height, 3.5 mm button)",
+    "url": "https://docs.rs-online.com/b831/A700000013659193.pdf"
+   }
+  ],
+  "reference": "PTS645: 6×6 mm, heights 4.3/5.0/7.0/9.5 mm, Ø3.5 actuator, 6.5×4.5 mm hole pattern; terminal size typical."
+ },
+ {
+  "slug": "elec-tact-switch-6x6-h5_0",
+  "name": "6 × 6 mm tactile push switch, 5.0 mm tall",
+  "family": "Through-hole electronics & prototyping",
+  "standard": "6×6 mm THT tactile switch (PTS645-type outline)",
+  "category": "Electronics",
+  "key": "6.0 × 6.0 mm · H 5.0 mm · Ø3.5 actuator · 6.5 × 4.5 mm pins",
+  "keywords": "tactile switch tact button pushbutton 6x6 5.0mm momentary breadboard arduino through-hole",
+  "summary": "Generic 6×6 mm through-hole momentary tactile switch, 5.0 mm overall height: black plastic base, stamped steel cover plate with side clips, Ø3.5 mm round actuator and four tin-plated snap-in terminals on a 6.5 × 4.5 mm grid.",
+  "specs": [
+   [
+    "Body",
+    "6.0 × 6.0 mm"
+   ],
+   [
+    "Overall height",
+    "5.0 mm"
+   ],
+   [
+    "Base + cover height",
+    "3.45 mm"
+   ],
+   [
+    "Actuator",
+    "Ø3.5 mm round"
+   ],
+   [
+    "Terminal grid",
+    "6.5 × 4.5 mm (Ø1.0 mm PCB holes)"
+   ],
+   [
+    "Terminal section",
+    "0.7 × 0.3 mm"
+   ],
+   [
+    "Terminal length below base",
+    "3.5 mm"
+   ],
+   [
+    "Origin",
+    "Seating plane (underside of base)"
+   ]
+  ],
+  "tris": 728,
+  "glb": "models/elec-tact-switch-6x6-h5_0.glb",
+  "thumb": "thumbs/elec-tact-switch-6x6-h5_0.jpg",
+  "orbit": "-30deg 60deg auto",
+  "sources": [
+   {
+    "label": "C&K / Littelfuse PTS645 6×6 mm tactile switch datasheet",
+    "url": "https://www.littelfuse.com/assetdocs/littelfuse-ck-tactile-pts645-series-datasheet?assetguid=d58fc8a8-f6e1-4527-ab68-27635e632e39"
+   },
+   {
+    "label": "TE FSM4JRT 6×6 mm tactile switch (5 mm height, 3.5 mm button)",
+    "url": "https://docs.rs-online.com/b831/A700000013659193.pdf"
+   }
+  ],
+  "reference": "PTS645: 6×6 mm, heights 4.3/5.0/7.0/9.5 mm, Ø3.5 actuator, 6.5×4.5 mm hole pattern; terminal size typical."
+ },
+ {
+  "slug": "elec-tact-switch-6x6-h7_0",
+  "name": "6 × 6 mm tactile push switch, 7.0 mm tall",
+  "family": "Through-hole electronics & prototyping",
+  "standard": "6×6 mm THT tactile switch (PTS645-type outline)",
+  "category": "Electronics",
+  "key": "6.0 × 6.0 mm · H 7.0 mm · Ø3.5 actuator · 6.5 × 4.5 mm pins",
+  "keywords": "tactile switch tact button pushbutton 6x6 7.0mm momentary breadboard arduino through-hole",
+  "summary": "Generic 6×6 mm through-hole momentary tactile switch, 7.0 mm overall height: black plastic base, stamped steel cover plate with side clips, Ø3.5 mm round actuator and four tin-plated snap-in terminals on a 6.5 × 4.5 mm grid.",
+  "specs": [
+   [
+    "Body",
+    "6.0 × 6.0 mm"
+   ],
+   [
+    "Overall height",
+    "7.0 mm"
+   ],
+   [
+    "Base + cover height",
+    "3.45 mm"
+   ],
+   [
+    "Actuator",
+    "Ø3.5 mm round"
+   ],
+   [
+    "Terminal grid",
+    "6.5 × 4.5 mm (Ø1.0 mm PCB holes)"
+   ],
+   [
+    "Terminal section",
+    "0.7 × 0.3 mm"
+   ],
+   [
+    "Terminal length below base",
+    "3.5 mm"
+   ],
+   [
+    "Origin",
+    "Seating plane (underside of base)"
+   ]
+  ],
+  "tris": 728,
+  "glb": "models/elec-tact-switch-6x6-h7_0.glb",
+  "thumb": "thumbs/elec-tact-switch-6x6-h7_0.jpg",
+  "orbit": "-30deg 60deg auto",
+  "sources": [
+   {
+    "label": "C&K / Littelfuse PTS645 6×6 mm tactile switch datasheet",
+    "url": "https://www.littelfuse.com/assetdocs/littelfuse-ck-tactile-pts645-series-datasheet?assetguid=d58fc8a8-f6e1-4527-ab68-27635e632e39"
+   },
+   {
+    "label": "TE FSM4JRT 6×6 mm tactile switch (5 mm height, 3.5 mm button)",
+    "url": "https://docs.rs-online.com/b831/A700000013659193.pdf"
+   }
+  ],
+  "reference": "PTS645: 6×6 mm, heights 4.3/5.0/7.0/9.5 mm, Ø3.5 actuator, 6.5×4.5 mm hole pattern; terminal size typical."
+ },
+ {
+  "slug": "elec-tact-switch-6x6-h9_5",
+  "name": "6 × 6 mm tactile push switch, 9.5 mm tall",
+  "family": "Through-hole electronics & prototyping",
+  "standard": "6×6 mm THT tactile switch (PTS645-type outline)",
+  "category": "Electronics",
+  "key": "6.0 × 6.0 mm · H 9.5 mm · Ø3.5 actuator · 6.5 × 4.5 mm pins",
+  "keywords": "tactile switch tact button pushbutton 6x6 9.5mm momentary breadboard arduino through-hole",
+  "summary": "Generic 6×6 mm through-hole momentary tactile switch, 9.5 mm overall height: black plastic base, stamped steel cover plate with side clips, Ø3.5 mm round actuator and four tin-plated snap-in terminals on a 6.5 × 4.5 mm grid.",
+  "specs": [
+   [
+    "Body",
+    "6.0 × 6.0 mm"
+   ],
+   [
+    "Overall height",
+    "9.5 mm"
+   ],
+   [
+    "Base + cover height",
+    "3.45 mm"
+   ],
+   [
+    "Actuator",
+    "Ø3.5 mm round"
+   ],
+   [
+    "Terminal grid",
+    "6.5 × 4.5 mm (Ø1.0 mm PCB holes)"
+   ],
+   [
+    "Terminal section",
+    "0.7 × 0.3 mm"
+   ],
+   [
+    "Terminal length below base",
+    "3.5 mm"
+   ],
+   [
+    "Origin",
+    "Seating plane (underside of base)"
+   ]
+  ],
+  "tris": 728,
+  "glb": "models/elec-tact-switch-6x6-h9_5.glb",
+  "thumb": "thumbs/elec-tact-switch-6x6-h9_5.jpg",
+  "orbit": "-30deg 60deg auto",
+  "sources": [
+   {
+    "label": "C&K / Littelfuse PTS645 6×6 mm tactile switch datasheet",
+    "url": "https://www.littelfuse.com/assetdocs/littelfuse-ck-tactile-pts645-series-datasheet?assetguid=d58fc8a8-f6e1-4527-ab68-27635e632e39"
+   },
+   {
+    "label": "TE FSM4JRT 6×6 mm tactile switch (5 mm height, 3.5 mm button)",
+    "url": "https://docs.rs-online.com/b831/A700000013659193.pdf"
+   }
+  ],
+  "reference": "PTS645: 6×6 mm, heights 4.3/5.0/7.0/9.5 mm, Ø3.5 actuator, 6.5×4.5 mm hole pattern; terminal size typical."
+ },
+ {
+  "slug": "elec-header-1x02",
+  "name": "2.54 mm male pin header, 1×2",
+  "family": "Through-hole electronics & prototyping",
+  "standard": "0.100\" (2.54 mm) pitch straight pin header, 0.64 mm square posts",
+  "category": "Electronics",
+  "key": "1×2 pins · 2.54 mm pitch · 11.6 mm pins · 2.5 mm insulator",
+  "keywords": "pin header male 1x2 2.54mm 0.1 inch breakaway dupont arduino raspberry pi gpio breadboard",
+  "summary": "Generic straight break-away male pin header, 1 row of 2: black PBT insulator with V break notches, tin-plated 0.64 mm square pins with chamfered tips.",
+  "specs": [
+   [
+    "Positions",
+    "2 (1×2)"
+   ],
+   [
+    "Pitch",
+    "2.54 mm"
+   ],
+   [
+    "Pin section",
+    "0.64 mm square"
+   ],
+   [
+    "Mating length (above insulator)",
+    "6.10 mm"
+   ],
+   [
+    "Insulator height",
+    "2.50 mm"
+   ],
+   [
+    "Tail length",
+    "3.00 mm"
+   ],
+   [
+    "Overall pin length",
+    "11.60 mm"
+   ],
+   [
+    "Insulator length",
+    "5.08 mm"
+   ],
+   [
+    "Origin",
+    "PCB surface (underside of insulator)"
+   ]
+  ],
+  "tris": 92,
+  "glb": "models/elec-header-1x02.glb",
+  "thumb": "thumbs/elec-header-1x02.jpg",
+  "orbit": "-25deg 65deg auto",
+  "sources": [
+   {
+    "label": "Digi-Key 2.54 mm male header parametrics (6.10 mating / 2.50 insulator / 3.00 tail / 11.60 overall)",
+    "url": "https://www.digikey.com/en/products/detail/oupiin/2011-1X06G00SI025B/13251298"
+   }
+  ],
+  "reference": "Digi-Key header parametrics: mating 6.10, insulator 2.50, post 3.00, overall 11.60 mm, 2.54 mm pitch, square contact."
+ },
+ {
+  "slug": "elec-header-1x03",
+  "name": "2.54 mm male pin header, 1×3",
+  "family": "Through-hole electronics & prototyping",
+  "standard": "0.100\" (2.54 mm) pitch straight pin header, 0.64 mm square posts",
+  "category": "Electronics",
+  "key": "1×3 pins · 2.54 mm pitch · 11.6 mm pins · 2.5 mm insulator",
+  "keywords": "pin header male 1x3 2.54mm 0.1 inch breakaway dupont arduino raspberry pi gpio breadboard",
+  "summary": "Generic straight break-away male pin header, 1 row of 3: black PBT insulator with V break notches, tin-plated 0.64 mm square pins with chamfered tips.",
+  "specs": [
+   [
+    "Positions",
+    "3 (1×3)"
+   ],
+   [
+    "Pitch",
+    "2.54 mm"
+   ],
+   [
+    "Pin section",
+    "0.64 mm square"
+   ],
+   [
+    "Mating length (above insulator)",
+    "6.10 mm"
+   ],
+   [
+    "Insulator height",
+    "2.50 mm"
+   ],
+   [
+    "Tail length",
+    "3.00 mm"
+   ],
+   [
+    "Overall pin length",
+    "11.60 mm"
+   ],
+   [
+    "Insulator length",
+    "7.62 mm"
+   ],
+   [
+    "Origin",
+    "PCB surface (underside of insulator)"
+   ]
+  ],
+  "tris": 144,
+  "glb": "models/elec-header-1x03.glb",
+  "thumb": "thumbs/elec-header-1x03.jpg",
+  "orbit": "-25deg 65deg auto",
+  "sources": [
+   {
+    "label": "Digi-Key 2.54 mm male header parametrics (6.10 mating / 2.50 insulator / 3.00 tail / 11.60 overall)",
+    "url": "https://www.digikey.com/en/products/detail/oupiin/2011-1X06G00SI025B/13251298"
+   }
+  ],
+  "reference": "Digi-Key header parametrics: mating 6.10, insulator 2.50, post 3.00, overall 11.60 mm, 2.54 mm pitch, square contact."
+ },
+ {
+  "slug": "elec-header-1x04",
+  "name": "2.54 mm male pin header, 1×4",
+  "family": "Through-hole electronics & prototyping",
+  "standard": "0.100\" (2.54 mm) pitch straight pin header, 0.64 mm square posts",
+  "category": "Electronics",
+  "key": "1×4 pins · 2.54 mm pitch · 11.6 mm pins · 2.5 mm insulator",
+  "keywords": "pin header male 1x4 2.54mm 0.1 inch breakaway dupont arduino raspberry pi gpio breadboard",
+  "summary": "Generic straight break-away male pin header, 1 row of 4: black PBT insulator with V break notches, tin-plated 0.64 mm square pins with chamfered tips.",
+  "specs": [
+   [
+    "Positions",
+    "4 (1×4)"
+   ],
+   [
+    "Pitch",
+    "2.54 mm"
+   ],
+   [
+    "Pin section",
+    "0.64 mm square"
+   ],
+   [
+    "Mating length (above insulator)",
+    "6.10 mm"
+   ],
+   [
+    "Insulator height",
+    "2.50 mm"
+   ],
+   [
+    "Tail length",
+    "3.00 mm"
+   ],
+   [
+    "Overall pin length",
+    "11.60 mm"
+   ],
+   [
+    "Insulator length",
+    "10.16 mm"
+   ],
+   [
+    "Origin",
+    "PCB surface (underside of insulator)"
+   ]
+  ],
+  "tris": 196,
+  "glb": "models/elec-header-1x04.glb",
+  "thumb": "thumbs/elec-header-1x04.jpg",
+  "orbit": "-25deg 65deg auto",
+  "sources": [
+   {
+    "label": "Digi-Key 2.54 mm male header parametrics (6.10 mating / 2.50 insulator / 3.00 tail / 11.60 overall)",
+    "url": "https://www.digikey.com/en/products/detail/oupiin/2011-1X06G00SI025B/13251298"
+   }
+  ],
+  "reference": "Digi-Key header parametrics: mating 6.10, insulator 2.50, post 3.00, overall 11.60 mm, 2.54 mm pitch, square contact."
+ },
+ {
+  "slug": "elec-header-1x05",
+  "name": "2.54 mm male pin header, 1×5",
+  "family": "Through-hole electronics & prototyping",
+  "standard": "0.100\" (2.54 mm) pitch straight pin header, 0.64 mm square posts",
+  "category": "Electronics",
+  "key": "1×5 pins · 2.54 mm pitch · 11.6 mm pins · 2.5 mm insulator",
+  "keywords": "pin header male 1x5 2.54mm 0.1 inch breakaway dupont arduino raspberry pi gpio breadboard",
+  "summary": "Generic straight break-away male pin header, 1 row of 5: black PBT insulator with V break notches, tin-plated 0.64 mm square pins with chamfered tips.",
+  "specs": [
+   [
+    "Positions",
+    "5 (1×5)"
+   ],
+   [
+    "Pitch",
+    "2.54 mm"
+   ],
+   [
+    "Pin section",
+    "0.64 mm square"
+   ],
+   [
+    "Mating length (above insulator)",
+    "6.10 mm"
+   ],
+   [
+    "Insulator height",
+    "2.50 mm"
+   ],
+   [
+    "Tail length",
+    "3.00 mm"
+   ],
+   [
+    "Overall pin length",
+    "11.60 mm"
+   ],
+   [
+    "Insulator length",
+    "12.70 mm"
+   ],
+   [
+    "Origin",
+    "PCB surface (underside of insulator)"
+   ]
+  ],
+  "tris": 248,
+  "glb": "models/elec-header-1x05.glb",
+  "thumb": "thumbs/elec-header-1x05.jpg",
+  "orbit": "-25deg 65deg auto",
+  "sources": [
+   {
+    "label": "Digi-Key 2.54 mm male header parametrics (6.10 mating / 2.50 insulator / 3.00 tail / 11.60 overall)",
+    "url": "https://www.digikey.com/en/products/detail/oupiin/2011-1X06G00SI025B/13251298"
+   }
+  ],
+  "reference": "Digi-Key header parametrics: mating 6.10, insulator 2.50, post 3.00, overall 11.60 mm, 2.54 mm pitch, square contact."
+ },
+ {
+  "slug": "elec-header-1x06",
+  "name": "2.54 mm male pin header, 1×6",
+  "family": "Through-hole electronics & prototyping",
+  "standard": "0.100\" (2.54 mm) pitch straight pin header, 0.64 mm square posts",
+  "category": "Electronics",
+  "key": "1×6 pins · 2.54 mm pitch · 11.6 mm pins · 2.5 mm insulator",
+  "keywords": "pin header male 1x6 2.54mm 0.1 inch breakaway dupont arduino raspberry pi gpio breadboard",
+  "summary": "Generic straight break-away male pin header, 1 row of 6: black PBT insulator with V break notches, tin-plated 0.64 mm square pins with chamfered tips.",
+  "specs": [
+   [
+    "Positions",
+    "6 (1×6)"
+   ],
+   [
+    "Pitch",
+    "2.54 mm"
+   ],
+   [
+    "Pin section",
+    "0.64 mm square"
+   ],
+   [
+    "Mating length (above insulator)",
+    "6.10 mm"
+   ],
+   [
+    "Insulator height",
+    "2.50 mm"
+   ],
+   [
+    "Tail length",
+    "3.00 mm"
+   ],
+   [
+    "Overall pin length",
+    "11.60 mm"
+   ],
+   [
+    "Insulator length",
+    "15.24 mm"
+   ],
+   [
+    "Origin",
+    "PCB surface (underside of insulator)"
+   ]
+  ],
+  "tris": 300,
+  "glb": "models/elec-header-1x06.glb",
+  "thumb": "thumbs/elec-header-1x06.jpg",
+  "orbit": "-25deg 65deg auto",
+  "sources": [
+   {
+    "label": "Digi-Key 2.54 mm male header parametrics (6.10 mating / 2.50 insulator / 3.00 tail / 11.60 overall)",
+    "url": "https://www.digikey.com/en/products/detail/oupiin/2011-1X06G00SI025B/13251298"
+   }
+  ],
+  "reference": "Digi-Key header parametrics: mating 6.10, insulator 2.50, post 3.00, overall 11.60 mm, 2.54 mm pitch, square contact."
+ },
+ {
+  "slug": "elec-header-1x07",
+  "name": "2.54 mm male pin header, 1×7",
+  "family": "Through-hole electronics & prototyping",
+  "standard": "0.100\" (2.54 mm) pitch straight pin header, 0.64 mm square posts",
+  "category": "Electronics",
+  "key": "1×7 pins · 2.54 mm pitch · 11.6 mm pins · 2.5 mm insulator",
+  "keywords": "pin header male 1x7 2.54mm 0.1 inch breakaway dupont arduino raspberry pi gpio breadboard",
+  "summary": "Generic straight break-away male pin header, 1 row of 7: black PBT insulator with V break notches, tin-plated 0.64 mm square pins with chamfered tips.",
+  "specs": [
+   [
+    "Positions",
+    "7 (1×7)"
+   ],
+   [
+    "Pitch",
+    "2.54 mm"
+   ],
+   [
+    "Pin section",
+    "0.64 mm square"
+   ],
+   [
+    "Mating length (above insulator)",
+    "6.10 mm"
+   ],
+   [
+    "Insulator height",
+    "2.50 mm"
+   ],
+   [
+    "Tail length",
+    "3.00 mm"
+   ],
+   [
+    "Overall pin length",
+    "11.60 mm"
+   ],
+   [
+    "Insulator length",
+    "17.78 mm"
+   ],
+   [
+    "Origin",
+    "PCB surface (underside of insulator)"
+   ]
+  ],
+  "tris": 352,
+  "glb": "models/elec-header-1x07.glb",
+  "thumb": "thumbs/elec-header-1x07.jpg",
+  "orbit": "-25deg 65deg auto",
+  "sources": [
+   {
+    "label": "Digi-Key 2.54 mm male header parametrics (6.10 mating / 2.50 insulator / 3.00 tail / 11.60 overall)",
+    "url": "https://www.digikey.com/en/products/detail/oupiin/2011-1X06G00SI025B/13251298"
+   }
+  ],
+  "reference": "Digi-Key header parametrics: mating 6.10, insulator 2.50, post 3.00, overall 11.60 mm, 2.54 mm pitch, square contact."
+ },
+ {
+  "slug": "elec-header-1x08",
+  "name": "2.54 mm male pin header, 1×8",
+  "family": "Through-hole electronics & prototyping",
+  "standard": "0.100\" (2.54 mm) pitch straight pin header, 0.64 mm square posts",
+  "category": "Electronics",
+  "key": "1×8 pins · 2.54 mm pitch · 11.6 mm pins · 2.5 mm insulator",
+  "keywords": "pin header male 1x8 2.54mm 0.1 inch breakaway dupont arduino raspberry pi gpio breadboard",
+  "summary": "Generic straight break-away male pin header, 1 row of 8: black PBT insulator with V break notches, tin-plated 0.64 mm square pins with chamfered tips.",
+  "specs": [
+   [
+    "Positions",
+    "8 (1×8)"
+   ],
+   [
+    "Pitch",
+    "2.54 mm"
+   ],
+   [
+    "Pin section",
+    "0.64 mm square"
+   ],
+   [
+    "Mating length (above insulator)",
+    "6.10 mm"
+   ],
+   [
+    "Insulator height",
+    "2.50 mm"
+   ],
+   [
+    "Tail length",
+    "3.00 mm"
+   ],
+   [
+    "Overall pin length",
+    "11.60 mm"
+   ],
+   [
+    "Insulator length",
+    "20.32 mm"
+   ],
+   [
+    "Origin",
+    "PCB surface (underside of insulator)"
+   ]
+  ],
+  "tris": 404,
+  "glb": "models/elec-header-1x08.glb",
+  "thumb": "thumbs/elec-header-1x08.jpg",
+  "orbit": "-25deg 65deg auto",
+  "sources": [
+   {
+    "label": "Digi-Key 2.54 mm male header parametrics (6.10 mating / 2.50 insulator / 3.00 tail / 11.60 overall)",
+    "url": "https://www.digikey.com/en/products/detail/oupiin/2011-1X06G00SI025B/13251298"
+   }
+  ],
+  "reference": "Digi-Key header parametrics: mating 6.10, insulator 2.50, post 3.00, overall 11.60 mm, 2.54 mm pitch, square contact."
+ },
+ {
+  "slug": "elec-header-1x09",
+  "name": "2.54 mm male pin header, 1×9",
+  "family": "Through-hole electronics & prototyping",
+  "standard": "0.100\" (2.54 mm) pitch straight pin header, 0.64 mm square posts",
+  "category": "Electronics",
+  "key": "1×9 pins · 2.54 mm pitch · 11.6 mm pins · 2.5 mm insulator",
+  "keywords": "pin header male 1x9 2.54mm 0.1 inch breakaway dupont arduino raspberry pi gpio breadboard",
+  "summary": "Generic straight break-away male pin header, 1 row of 9: black PBT insulator with V break notches, tin-plated 0.64 mm square pins with chamfered tips.",
+  "specs": [
+   [
+    "Positions",
+    "9 (1×9)"
+   ],
+   [
+    "Pitch",
+    "2.54 mm"
+   ],
+   [
+    "Pin section",
+    "0.64 mm square"
+   ],
+   [
+    "Mating length (above insulator)",
+    "6.10 mm"
+   ],
+   [
+    "Insulator height",
+    "2.50 mm"
+   ],
+   [
+    "Tail length",
+    "3.00 mm"
+   ],
+   [
+    "Overall pin length",
+    "11.60 mm"
+   ],
+   [
+    "Insulator length",
+    "22.86 mm"
+   ],
+   [
+    "Origin",
+    "PCB surface (underside of insulator)"
+   ]
+  ],
+  "tris": 456,
+  "glb": "models/elec-header-1x09.glb",
+  "thumb": "thumbs/elec-header-1x09.jpg",
+  "orbit": "-25deg 65deg auto",
+  "sources": [
+   {
+    "label": "Digi-Key 2.54 mm male header parametrics (6.10 mating / 2.50 insulator / 3.00 tail / 11.60 overall)",
+    "url": "https://www.digikey.com/en/products/detail/oupiin/2011-1X06G00SI025B/13251298"
+   }
+  ],
+  "reference": "Digi-Key header parametrics: mating 6.10, insulator 2.50, post 3.00, overall 11.60 mm, 2.54 mm pitch, square contact."
+ },
+ {
+  "slug": "elec-header-1x10",
+  "name": "2.54 mm male pin header, 1×10",
+  "family": "Through-hole electronics & prototyping",
+  "standard": "0.100\" (2.54 mm) pitch straight pin header, 0.64 mm square posts",
+  "category": "Electronics",
+  "key": "1×10 pins · 2.54 mm pitch · 11.6 mm pins · 2.5 mm insulator",
+  "keywords": "pin header male 1x10 2.54mm 0.1 inch breakaway dupont arduino raspberry pi gpio breadboard",
+  "summary": "Generic straight break-away male pin header, 1 row of 10: black PBT insulator with V break notches, tin-plated 0.64 mm square pins with chamfered tips.",
+  "specs": [
+   [
+    "Positions",
+    "10 (1×10)"
+   ],
+   [
+    "Pitch",
+    "2.54 mm"
+   ],
+   [
+    "Pin section",
+    "0.64 mm square"
+   ],
+   [
+    "Mating length (above insulator)",
+    "6.10 mm"
+   ],
+   [
+    "Insulator height",
+    "2.50 mm"
+   ],
+   [
+    "Tail length",
+    "3.00 mm"
+   ],
+   [
+    "Overall pin length",
+    "11.60 mm"
+   ],
+   [
+    "Insulator length",
+    "25.40 mm"
+   ],
+   [
+    "Origin",
+    "PCB surface (underside of insulator)"
+   ]
+  ],
+  "tris": 508,
+  "glb": "models/elec-header-1x10.glb",
+  "thumb": "thumbs/elec-header-1x10.jpg",
+  "orbit": "-25deg 65deg auto",
+  "sources": [
+   {
+    "label": "Digi-Key 2.54 mm male header parametrics (6.10 mating / 2.50 insulator / 3.00 tail / 11.60 overall)",
+    "url": "https://www.digikey.com/en/products/detail/oupiin/2011-1X06G00SI025B/13251298"
+   }
+  ],
+  "reference": "Digi-Key header parametrics: mating 6.10, insulator 2.50, post 3.00, overall 11.60 mm, 2.54 mm pitch, square contact."
+ },
+ {
+  "slug": "elec-header-1x40",
+  "name": "2.54 mm male pin header, 1×40",
+  "family": "Through-hole electronics & prototyping",
+  "standard": "0.100\" (2.54 mm) pitch straight pin header, 0.64 mm square posts",
+  "category": "Electronics",
+  "key": "1×40 pins · 2.54 mm pitch · 11.6 mm pins · 2.5 mm insulator",
+  "keywords": "pin header male 1x40 2.54mm 0.1 inch breakaway dupont arduino raspberry pi gpio breadboard",
+  "summary": "Generic straight break-away male pin header, 1 row of 40: black PBT insulator with V break notches, tin-plated 0.64 mm square pins with chamfered tips.",
+  "specs": [
+   [
+    "Positions",
+    "40 (1×40)"
+   ],
+   [
+    "Pitch",
+    "2.54 mm"
+   ],
+   [
+    "Pin section",
+    "0.64 mm square"
+   ],
+   [
+    "Mating length (above insulator)",
+    "6.10 mm"
+   ],
+   [
+    "Insulator height",
+    "2.50 mm"
+   ],
+   [
+    "Tail length",
+    "3.00 mm"
+   ],
+   [
+    "Overall pin length",
+    "11.60 mm"
+   ],
+   [
+    "Insulator length",
+    "101.60 mm"
+   ],
+   [
+    "Origin",
+    "PCB surface (underside of insulator)"
+   ]
+  ],
+  "tris": 2068,
+  "glb": "models/elec-header-1x40.glb",
+  "thumb": "thumbs/elec-header-1x40.jpg",
+  "orbit": "-25deg 65deg auto",
+  "sources": [
+   {
+    "label": "Digi-Key 2.54 mm male header parametrics (6.10 mating / 2.50 insulator / 3.00 tail / 11.60 overall)",
+    "url": "https://www.digikey.com/en/products/detail/oupiin/2011-1X06G00SI025B/13251298"
+   }
+  ],
+  "reference": "Digi-Key header parametrics: mating 6.10, insulator 2.50, post 3.00, overall 11.60 mm, 2.54 mm pitch, square contact."
+ },
+ {
+  "slug": "elec-header-2x20",
+  "name": "2.54 mm male pin header, 2×20",
+  "family": "Through-hole electronics & prototyping",
+  "standard": "0.100\" (2.54 mm) pitch straight pin header, 0.64 mm square posts",
+  "category": "Electronics",
+  "key": "2×20 pins · 2.54 mm pitch · 11.6 mm pins · 2.5 mm insulator",
+  "keywords": "pin header male 2x20 2.54mm 0.1 inch breakaway dupont arduino raspberry pi gpio breadboard",
+  "summary": "Generic straight break-away male pin header, 2 rows of 20: black PBT insulator with V break notches, tin-plated 0.64 mm square pins with chamfered tips.",
+  "specs": [
+   [
+    "Positions",
+    "40 (2×20)"
+   ],
+   [
+    "Pitch",
+    "2.54 mm"
+   ],
+   [
+    "Pin section",
+    "0.64 mm square"
+   ],
+   [
+    "Mating length (above insulator)",
+    "6.10 mm"
+   ],
+   [
+    "Insulator height",
+    "2.50 mm"
+   ],
+   [
+    "Tail length",
+    "3.00 mm"
+   ],
+   [
+    "Overall pin length",
+    "11.60 mm"
+   ],
+   [
+    "Insulator length",
+    "50.80 mm"
+   ],
+   [
+    "Origin",
+    "PCB surface (underside of insulator)"
+   ]
+  ],
+  "tris": 1588,
+  "glb": "models/elec-header-2x20.glb",
+  "thumb": "thumbs/elec-header-2x20.jpg",
+  "orbit": "-25deg 65deg auto",
+  "sources": [
+   {
+    "label": "Digi-Key 2.54 mm male header parametrics (6.10 mating / 2.50 insulator / 3.00 tail / 11.60 overall)",
+    "url": "https://www.digikey.com/en/products/detail/oupiin/2011-1X06G00SI025B/13251298"
+   }
+  ],
+  "reference": "Digi-Key header parametrics: mating 6.10, insulator 2.50, post 3.00, overall 11.60 mm, 2.54 mm pitch, square contact."
+ },
+ {
+  "slug": "elec-breadboard-830",
+  "name": "830 tie-point solderless breadboard",
+  "family": "Through-hole electronics & prototyping",
+  "standard": "Full-size 830-point solderless breadboard (common outline)",
+  "category": "Electronics",
+  "key": "165.1 × 54.6 × 8.5 mm · 2.54 mm grid · 630 + 200 tie points",
+  "keywords": "breadboard solderless 830 tie point full size prototyping protoboard power rail arduino",
+  "summary": "Generic full-size solderless breadboard: 63 columns × 2 banks of 5 contacts (a–e, f–j) either side of a 7.62 mm-centred DIP channel, plus two split-free power rail pairs (50 holes each, groups of 5) marked by red/blue lines. White ABS, contact holes modelled as blind square entries. No printing or brands.",
+  "specs": [
+   [
+    "Size",
+    "165.1 × 54.6 × 8.5 mm"
+   ],
+   [
+    "Tie points",
+    "830 (830 modelled holes)"
+   ],
+   [
+    "Terminal strips",
+    "63 × (5 + 5)"
+   ],
+   [
+    "Power rails",
+    "4 × 50 holes (groups of 5)"
+   ],
+   [
+    "Hole pitch",
+    "2.54 mm"
+   ],
+   [
+    "Row e to row f",
+    "7.62 mm (0.3\") for DIPs"
+   ],
+   [
+    "Origin",
+    "Underside of board"
+   ]
+  ],
+  "tris": 18044,
+  "glb": "models/elec-breadboard-830.glb",
+  "thumb": "thumbs/elec-breadboard-830.jpg",
+  "orbit": "-20deg 45deg auto",
+  "sources": [
+   {
+    "label": "Arrow — BB830 830 tie-point breadboard (165.1 × 54.6 × 8.5 mm)",
+    "url": "https://www.arrow.com/en/products/bb830/busboard-prototype-systems"
+   },
+   {
+    "label": "SparkFun full-size breadboard (830 tie points, 63 rows, 0.1\" pitch, 0.3\" centre gap)",
+    "url": "https://sparkfun.com/products/12615"
+   }
+  ],
+  "reference": "Arrow BB830 165.1 × 54.6 × 8.5 mm; SparkFun: 830 points, 63 rows, 10 columns, 2 power buses, 0.1\" pitch, 0.3\" gap."
+ }
+]
