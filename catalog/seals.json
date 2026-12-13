@@ -1,0 +1,3008 @@
+[
+ {
+  "slug": "seals-as568-006",
+  "name": "AS568-006 O-ring",
+  "family": "O-rings (AS568)",
+  "standard": "SAE AS568 (ARP568)",
+  "category": "Hardware",
+  "key": "ID 0.114\" (2.90 mm) × CS 0.070\" (1.78 mm)",
+  "keywords": "o-ring oring as568 -006 006 dash nbr nitrile buna-n 70 durometer seal gasket 2.9mm",
+  "summary": "Standard AS568 dash -006 O-ring at nominal actual size, modelled as an exact torus (inside diameter 2.90 mm, round cross-section 1.78 mm). Black nitrile (NBR) 70 Shore A.",
+  "specs": [
+   [
+    "Dash number",
+    "-006"
+   ],
+   [
+    "Inside diameter",
+    "0.114\" ± 0.005\" (2.90 mm)"
+   ],
+   [
+    "Cross-section W",
+    "0.070\" ± 0.003\" (1.78 mm)"
+   ],
+   [
+    "Outside diameter",
+    "0.254\" (6.45 mm)"
+   ],
+   [
+    "Material",
+    "Nitrile rubber (NBR), 70 Shore A, black"
+   ],
+   [
+    "Origin",
+    "Ring centre, mid-plane"
+   ]
+  ],
+  "tris": 3072,
+  "glb": "models/seals-as568-006.glb",
+  "thumb": "thumbs/seals-as568-006.jpg",
+  "orbit": "20deg 50deg auto",
+  "sources": [
+   {
+    "label": "Greene Tweed — AS568 standard O-ring sizing (PDF)",
+    "url": "https://www.gtweed.com/wp-content/uploads/AS568-standard-o-ring-sizing.pdf"
+   },
+   {
+    "label": "eFunda — AS568 O-ring size table",
+    "url": "https://www.efunda.com/designstandards/oring/oring_as568.cfm"
+   },
+   {
+    "label": "Global O-Ring — AS568 series cross-sections",
+    "url": "https://www.globaloring.com/as568-size-chart/"
+   }
+  ],
+  "reference": "AS568 actual ID and cross-section with tolerances (Greene Tweed AS568 sizing chart; -0xx also eFunda)."
+ },
+ {
+  "slug": "seals-as568-008",
+  "name": "AS568-008 O-ring",
+  "family": "O-rings (AS568)",
+  "standard": "SAE AS568 (ARP568)",
+  "category": "Hardware",
+  "key": "ID 0.176\" (4.47 mm) × CS 0.070\" (1.78 mm)",
+  "keywords": "o-ring oring as568 -008 008 dash nbr nitrile buna-n 70 durometer seal gasket 4.5mm",
+  "summary": "Standard AS568 dash -008 O-ring at nominal actual size, modelled as an exact torus (inside diameter 4.47 mm, round cross-section 1.78 mm). Black nitrile (NBR) 70 Shore A.",
+  "specs": [
+   [
+    "Dash number",
+    "-008"
+   ],
+   [
+    "Inside diameter",
+    "0.176\" ± 0.005\" (4.47 mm)"
+   ],
+   [
+    "Cross-section W",
+    "0.070\" ± 0.003\" (1.78 mm)"
+   ],
+   [
+    "Outside diameter",
+    "0.316\" (8.03 mm)"
+   ],
+   [
+    "Material",
+    "Nitrile rubber (NBR), 70 Shore A, black"
+   ],
+   [
+    "Origin",
+    "Ring centre, mid-plane"
+   ]
+  ],
+  "tris": 3072,
+  "glb": "models/seals-as568-008.glb",
+  "thumb": "thumbs/seals-as568-008.jpg",
+  "orbit": "20deg 50deg auto",
+  "sources": [
+   {
+    "label": "Greene Tweed — AS568 standard O-ring sizing (PDF)",
+    "url": "https://www.gtweed.com/wp-content/uploads/AS568-standard-o-ring-sizing.pdf"
+   },
+   {
+    "label": "eFunda — AS568 O-ring size table",
+    "url": "https://www.efunda.com/designstandards/oring/oring_as568.cfm"
+   },
+   {
+    "label": "Global O-Ring — AS568 series cross-sections",
+    "url": "https://www.globaloring.com/as568-size-chart/"
+   }
+  ],
+  "reference": "AS568 actual ID and cross-section with tolerances (Greene Tweed AS568 sizing chart; -0xx also eFunda)."
+ },
+ {
+  "slug": "seals-as568-010",
+  "name": "AS568-010 O-ring",
+  "family": "O-rings (AS568)",
+  "standard": "SAE AS568 (ARP568)",
+  "category": "Hardware",
+  "key": "ID 0.239\" (6.07 mm) × CS 0.070\" (1.78 mm)",
+  "keywords": "o-ring oring as568 -010 010 dash nbr nitrile buna-n 70 durometer seal gasket 6.1mm",
+  "summary": "Standard AS568 dash -010 O-ring at nominal actual size, modelled as an exact torus (inside diameter 6.07 mm, round cross-section 1.78 mm). Black nitrile (NBR) 70 Shore A.",
+  "specs": [
+   [
+    "Dash number",
+    "-010"
+   ],
+   [
+    "Inside diameter",
+    "0.239\" ± 0.005\" (6.07 mm)"
+   ],
+   [
+    "Cross-section W",
+    "0.070\" ± 0.003\" (1.78 mm)"
+   ],
+   [
+    "Outside diameter",
+    "0.379\" (9.63 mm)"
+   ],
+   [
+    "Material",
+    "Nitrile rubber (NBR), 70 Shore A, black"
+   ],
+   [
+    "Origin",
+    "Ring centre, mid-plane"
+   ]
+  ],
+  "tris": 3072,
+  "glb": "models/seals-as568-010.glb",
+  "thumb": "thumbs/seals-as568-010.jpg",
+  "orbit": "20deg 50deg auto",
+  "sources": [
+   {
+    "label": "Greene Tweed — AS568 standard O-ring sizing (PDF)",
+    "url": "https://www.gtweed.com/wp-content/uploads/AS568-standard-o-ring-sizing.pdf"
+   },
+   {
+    "label": "eFunda — AS568 O-ring size table",
+    "url": "https://www.efunda.com/designstandards/oring/oring_as568.cfm"
+   },
+   {
+    "label": "Global O-Ring — AS568 series cross-sections",
+    "url": "https://www.globaloring.com/as568-size-chart/"
+   }
+  ],
+  "reference": "AS568 actual ID and cross-section with tolerances (Greene Tweed AS568 sizing chart; -0xx also eFunda)."
+ },
+ {
+  "slug": "seals-as568-011",
+  "name": "AS568-011 O-ring",
+  "family": "O-rings (AS568)",
+  "standard": "SAE AS568 (ARP568)",
+  "category": "Hardware",
+  "key": "ID 0.301\" (7.65 mm) × CS 0.070\" (1.78 mm)",
+  "keywords": "o-ring oring as568 -011 011 dash nbr nitrile buna-n 70 durometer seal gasket 7.6mm",
+  "summary": "Standard AS568 dash -011 O-ring at nominal actual size, modelled as an exact torus (inside diameter 7.65 mm, round cross-section 1.78 mm). Black nitrile (NBR) 70 Shore A.",
+  "specs": [
+   [
+    "Dash number",
+    "-011"
+   ],
+   [
+    "Inside diameter",
+    "0.301\" ± 0.005\" (7.65 mm)"
+   ],
+   [
+    "Cross-section W",
+    "0.070\" ± 0.003\" (1.78 mm)"
+   ],
+   [
+    "Outside diameter",
+    "0.441\" (11.20 mm)"
+   ],
+   [
+    "Material",
+    "Nitrile rubber (NBR), 70 Shore A, black"
+   ],
+   [
+    "Origin",
+    "Ring centre, mid-plane"
+   ]
+  ],
+  "tris": 3072,
+  "glb": "models/seals-as568-011.glb",
+  "thumb": "thumbs/seals-as568-011.jpg",
+  "orbit": "20deg 50deg auto",
+  "sources": [
+   {
+    "label": "Greene Tweed — AS568 standard O-ring sizing (PDF)",
+    "url": "https://www.gtweed.com/wp-content/uploads/AS568-standard-o-ring-sizing.pdf"
+   },
+   {
+    "label": "eFunda — AS568 O-ring size table",
+    "url": "https://www.efunda.com/designstandards/oring/oring_as568.cfm"
+   },
+   {
+    "label": "Global O-Ring — AS568 series cross-sections",
+    "url": "https://www.globaloring.com/as568-size-chart/"
+   }
+  ],
+  "reference": "AS568 actual ID and cross-section with tolerances (Greene Tweed AS568 sizing chart; -0xx also eFunda)."
+ },
+ {
+  "slug": "seals-as568-012",
+  "name": "AS568-012 O-ring",
+  "family": "O-rings (AS568)",
+  "standard": "SAE AS568 (ARP568)",
+  "category": "Hardware",
+  "key": "ID 0.364\" (9.25 mm) × CS 0.070\" (1.78 mm)",
+  "keywords": "o-ring oring as568 -012 012 dash nbr nitrile buna-n 70 durometer seal gasket 9.2mm",
+  "summary": "Standard AS568 dash -012 O-ring at nominal actual size, modelled as an exact torus (inside diameter 9.25 mm, round cross-section 1.78 mm). Black nitrile (NBR) 70 Shore A.",
+  "specs": [
+   [
+    "Dash number",
+    "-012"
+   ],
+   [
+    "Inside diameter",
+    "0.364\" ± 0.005\" (9.25 mm)"
+   ],
+   [
+    "Cross-section W",
+    "0.070\" ± 0.003\" (1.78 mm)"
+   ],
+   [
+    "Outside diameter",
+    "0.504\" (12.80 mm)"
+   ],
+   [
+    "Material",
+    "Nitrile rubber (NBR), 70 Shore A, black"
+   ],
+   [
+    "Origin",
+    "Ring centre, mid-plane"
+   ]
+  ],
+  "tris": 3072,
+  "glb": "models/seals-as568-012.glb",
+  "thumb": "thumbs/seals-as568-012.jpg",
+  "orbit": "20deg 50deg auto",
+  "sources": [
+   {
+    "label": "Greene Tweed — AS568 standard O-ring sizing (PDF)",
+    "url": "https://www.gtweed.com/wp-content/uploads/AS568-standard-o-ring-sizing.pdf"
+   },
+   {
+    "label": "eFunda — AS568 O-ring size table",
+    "url": "https://www.efunda.com/designstandards/oring/oring_as568.cfm"
+   },
+   {
+    "label": "Global O-Ring — AS568 series cross-sections",
+    "url": "https://www.globaloring.com/as568-size-chart/"
+   }
+  ],
+  "reference": "AS568 actual ID and cross-section with tolerances (Greene Tweed AS568 sizing chart; -0xx also eFunda)."
+ },
+ {
+  "slug": "seals-as568-013",
+  "name": "AS568-013 O-ring",
+  "family": "O-rings (AS568)",
+  "standard": "SAE AS568 (ARP568)",
+  "category": "Hardware",
+  "key": "ID 0.426\" (10.82 mm) × CS 0.070\" (1.78 mm)",
+  "keywords": "o-ring oring as568 -013 013 dash nbr nitrile buna-n 70 durometer seal gasket 10.8mm",
+  "summary": "Standard AS568 dash -013 O-ring at nominal actual size, modelled as an exact torus (inside diameter 10.82 mm, round cross-section 1.78 mm). Black nitrile (NBR) 70 Shore A.",
+  "specs": [
+   [
+    "Dash number",
+    "-013"
+   ],
+   [
+    "Inside diameter",
+    "0.426\" ± 0.005\" (10.82 mm)"
+   ],
+   [
+    "Cross-section W",
+    "0.070\" ± 0.003\" (1.78 mm)"
+   ],
+   [
+    "Outside diameter",
+    "0.566\" (14.38 mm)"
+   ],
+   [
+    "Material",
+    "Nitrile rubber (NBR), 70 Shore A, black"
+   ],
+   [
+    "Origin",
+    "Ring centre, mid-plane"
+   ]
+  ],
+  "tris": 3264,
+  "glb": "models/seals-as568-013.glb",
+  "thumb": "thumbs/seals-as568-013.jpg",
+  "orbit": "20deg 50deg auto",
+  "sources": [
+   {
+    "label": "Greene Tweed — AS568 standard O-ring sizing (PDF)",
+    "url": "https://www.gtweed.com/wp-content/uploads/AS568-standard-o-ring-sizing.pdf"
+   },
+   {
+    "label": "eFunda — AS568 O-ring size table",
+    "url": "https://www.efunda.com/designstandards/oring/oring_as568.cfm"
+   },
+   {
+    "label": "Global O-Ring — AS568 series cross-sections",
+    "url": "https://www.globaloring.com/as568-size-chart/"
+   }
+  ],
+  "reference": "AS568 actual ID and cross-section with tolerances (Greene Tweed AS568 sizing chart; -0xx also eFunda)."
+ },
+ {
+  "slug": "seals-as568-014",
+  "name": "AS568-014 O-ring",
+  "family": "O-rings (AS568)",
+  "standard": "SAE AS568 (ARP568)",
+  "category": "Hardware",
+  "key": "ID 0.489\" (12.42 mm) × CS 0.070\" (1.78 mm)",
+  "keywords": "o-ring oring as568 -014 014 dash nbr nitrile buna-n 70 durometer seal gasket 12.4mm",
+  "summary": "Standard AS568 dash -014 O-ring at nominal actual size, modelled as an exact torus (inside diameter 12.42 mm, round cross-section 1.78 mm). Black nitrile (NBR) 70 Shore A.",
+  "specs": [
+   [
+    "Dash number",
+    "-014"
+   ],
+   [
+    "Inside diameter",
+    "0.489\" ± 0.005\" (12.42 mm)"
+   ],
+   [
+    "Cross-section W",
+    "0.070\" ± 0.003\" (1.78 mm)"
+   ],
+   [
+    "Outside diameter",
+    "0.629\" (15.98 mm)"
+   ],
+   [
+    "Material",
+    "Nitrile rubber (NBR), 70 Shore A, black"
+   ],
+   [
+    "Origin",
+    "Ring centre, mid-plane"
+   ]
+  ],
+  "tris": 3648,
+  "glb": "models/seals-as568-014.glb",
+  "thumb": "thumbs/seals-as568-014.jpg",
+  "orbit": "20deg 50deg auto",
+  "sources": [
+   {
+    "label": "Greene Tweed — AS568 standard O-ring sizing (PDF)",
+    "url": "https://www.gtweed.com/wp-content/uploads/AS568-standard-o-ring-sizing.pdf"
+   },
+   {
+    "label": "eFunda — AS568 O-ring size table",
+    "url": "https://www.efunda.com/designstandards/oring/oring_as568.cfm"
+   },
+   {
+    "label": "Global O-Ring — AS568 series cross-sections",
+    "url": "https://www.globaloring.com/as568-size-chart/"
+   }
+  ],
+  "reference": "AS568 actual ID and cross-section with tolerances (Greene Tweed AS568 sizing chart; -0xx also eFunda)."
+ },
+ {
+  "slug": "seals-as568-016",
+  "name": "AS568-016 O-ring",
+  "family": "O-rings (AS568)",
+  "standard": "SAE AS568 (ARP568)",
+  "category": "Hardware",
+  "key": "ID 0.614\" (15.60 mm) × CS 0.070\" (1.78 mm)",
+  "keywords": "o-ring oring as568 -016 016 dash nbr nitrile buna-n 70 durometer seal gasket 15.6mm",
+  "summary": "Standard AS568 dash -016 O-ring at nominal actual size, modelled as an exact torus (inside diameter 15.60 mm, round cross-section 1.78 mm). Black nitrile (NBR) 70 Shore A.",
+  "specs": [
+   [
+    "Dash number",
+    "-016"
+   ],
+   [
+    "Inside diameter",
+    "0.614\" ± 0.009\" (15.60 mm)"
+   ],
+   [
+    "Cross-section W",
+    "0.070\" ± 0.003\" (1.78 mm)"
+   ],
+   [
+    "Outside diameter",
+    "0.754\" (19.15 mm)"
+   ],
+   [
+    "Material",
+    "Nitrile rubber (NBR), 70 Shore A, black"
+   ],
+   [
+    "Origin",
+    "Ring centre, mid-plane"
+   ]
+  ],
+  "tris": 4608,
+  "glb": "models/seals-as568-016.glb",
+  "thumb": "thumbs/seals-as568-016.jpg",
+  "orbit": "20deg 50deg auto",
+  "sources": [
+   {
+    "label": "Greene Tweed — AS568 standard O-ring sizing (PDF)",
+    "url": "https://www.gtweed.com/wp-content/uploads/AS568-standard-o-ring-sizing.pdf"
+   },
+   {
+    "label": "eFunda — AS568 O-ring size table",
+    "url": "https://www.efunda.com/designstandards/oring/oring_as568.cfm"
+   },
+   {
+    "label": "Global O-Ring — AS568 series cross-sections",
+    "url": "https://www.globaloring.com/as568-size-chart/"
+   }
+  ],
+  "reference": "AS568 actual ID and cross-section with tolerances (Greene Tweed AS568 sizing chart; -0xx also eFunda)."
+ },
+ {
+  "slug": "seals-as568-018",
+  "name": "AS568-018 O-ring",
+  "family": "O-rings (AS568)",
+  "standard": "SAE AS568 (ARP568)",
+  "category": "Hardware",
+  "key": "ID 0.739\" (18.77 mm) × CS 0.070\" (1.78 mm)",
+  "keywords": "o-ring oring as568 -018 018 dash nbr nitrile buna-n 70 durometer seal gasket 18.8mm",
+  "summary": "Standard AS568 dash -018 O-ring at nominal actual size, modelled as an exact torus (inside diameter 18.77 mm, round cross-section 1.78 mm). Black nitrile (NBR) 70 Shore A.",
+  "specs": [
+   [
+    "Dash number",
+    "-018"
+   ],
+   [
+    "Inside diameter",
+    "0.739\" ± 0.009\" (18.77 mm)"
+   ],
+   [
+    "Cross-section W",
+    "0.070\" ± 0.003\" (1.78 mm)"
+   ],
+   [
+    "Outside diameter",
+    "0.879\" (22.33 mm)"
+   ],
+   [
+    "Material",
+    "Nitrile rubber (NBR), 70 Shore A, black"
+   ],
+   [
+    "Origin",
+    "Ring centre, mid-plane"
+   ]
+  ],
+  "tris": 5376,
+  "glb": "models/seals-as568-018.glb",
+  "thumb": "thumbs/seals-as568-018.jpg",
+  "orbit": "20deg 50deg auto",
+  "sources": [
+   {
+    "label": "Greene Tweed — AS568 standard O-ring sizing (PDF)",
+    "url": "https://www.gtweed.com/wp-content/uploads/AS568-standard-o-ring-sizing.pdf"
+   },
+   {
+    "label": "eFunda — AS568 O-ring size table",
+    "url": "https://www.efunda.com/designstandards/oring/oring_as568.cfm"
+   },
+   {
+    "label": "Global O-Ring — AS568 series cross-sections",
+    "url": "https://www.globaloring.com/as568-size-chart/"
+   }
+  ],
+  "reference": "AS568 actual ID and cross-section with tolerances (Greene Tweed AS568 sizing chart; -0xx also eFunda)."
+ },
+ {
+  "slug": "seals-as568-020",
+  "name": "AS568-020 O-ring",
+  "family": "O-rings (AS568)",
+  "standard": "SAE AS568 (ARP568)",
+  "category": "Hardware",
+  "key": "ID 0.864\" (21.95 mm) × CS 0.070\" (1.78 mm)",
+  "keywords": "o-ring oring as568 -020 020 dash nbr nitrile buna-n 70 durometer seal gasket 21.9mm",
+  "summary": "Standard AS568 dash -020 O-ring at nominal actual size, modelled as an exact torus (inside diameter 21.95 mm, round cross-section 1.78 mm). Black nitrile (NBR) 70 Shore A.",
+  "specs": [
+   [
+    "Dash number",
+    "-020"
+   ],
+   [
+    "Inside diameter",
+    "0.864\" ± 0.009\" (21.95 mm)"
+   ],
+   [
+    "Cross-section W",
+    "0.070\" ± 0.003\" (1.78 mm)"
+   ],
+   [
+    "Outside diameter",
+    "1.004\" (25.50 mm)"
+   ],
+   [
+    "Material",
+    "Nitrile rubber (NBR), 70 Shore A, black"
+   ],
+   [
+    "Origin",
+    "Ring centre, mid-plane"
+   ]
+  ],
+  "tris": 6144,
+  "glb": "models/seals-as568-020.glb",
+  "thumb": "thumbs/seals-as568-020.jpg",
+  "orbit": "20deg 50deg auto",
+  "sources": [
+   {
+    "label": "Greene Tweed — AS568 standard O-ring sizing (PDF)",
+    "url": "https://www.gtweed.com/wp-content/uploads/AS568-standard-o-ring-sizing.pdf"
+   },
+   {
+    "label": "eFunda — AS568 O-ring size table",
+    "url": "https://www.efunda.com/designstandards/oring/oring_as568.cfm"
+   },
+   {
+    "label": "Global O-Ring — AS568 series cross-sections",
+    "url": "https://www.globaloring.com/as568-size-chart/"
+   }
+  ],
+  "reference": "AS568 actual ID and cross-section with tolerances (Greene Tweed AS568 sizing chart; -0xx also eFunda)."
+ },
+ {
+  "slug": "seals-as568-022",
+  "name": "AS568-022 O-ring",
+  "family": "O-rings (AS568)",
+  "standard": "SAE AS568 (ARP568)",
+  "category": "Hardware",
+  "key": "ID 0.989\" (25.12 mm) × CS 0.070\" (1.78 mm)",
+  "keywords": "o-ring oring as568 -022 022 dash nbr nitrile buna-n 70 durometer seal gasket 25.1mm",
+  "summary": "Standard AS568 dash -022 O-ring at nominal actual size, modelled as an exact torus (inside diameter 25.12 mm, round cross-section 1.78 mm). Black nitrile (NBR) 70 Shore A.",
+  "specs": [
+   [
+    "Dash number",
+    "-022"
+   ],
+   [
+    "Inside diameter",
+    "0.989\" ± 0.010\" (25.12 mm)"
+   ],
+   [
+    "Cross-section W",
+    "0.070\" ± 0.003\" (1.78 mm)"
+   ],
+   [
+    "Outside diameter",
+    "1.129\" (28.68 mm)"
+   ],
+   [
+    "Material",
+    "Nitrile rubber (NBR), 70 Shore A, black"
+   ],
+   [
+    "Origin",
+    "Ring centre, mid-plane"
+   ]
+  ],
+  "tris": 7104,
+  "glb": "models/seals-as568-022.glb",
+  "thumb": "thumbs/seals-as568-022.jpg",
+  "orbit": "20deg 50deg auto",
+  "sources": [
+   {
+    "label": "Greene Tweed — AS568 standard O-ring sizing (PDF)",
+    "url": "https://www.gtweed.com/wp-content/uploads/AS568-standard-o-ring-sizing.pdf"
+   },
+   {
+    "label": "eFunda — AS568 O-ring size table",
+    "url": "https://www.efunda.com/designstandards/oring/oring_as568.cfm"
+   },
+   {
+    "label": "Global O-Ring — AS568 series cross-sections",
+    "url": "https://www.globaloring.com/as568-size-chart/"
+   }
+  ],
+  "reference": "AS568 actual ID and cross-section with tolerances (Greene Tweed AS568 sizing chart; -0xx also eFunda)."
+ },
+ {
+  "slug": "seals-as568-024",
+  "name": "AS568-024 O-ring",
+  "family": "O-rings (AS568)",
+  "standard": "SAE AS568 (ARP568)",
+  "category": "Hardware",
+  "key": "ID 1.114\" (28.30 mm) × CS 0.070\" (1.78 mm)",
+  "keywords": "o-ring oring as568 -024 024 dash nbr nitrile buna-n 70 durometer seal gasket 28.3mm",
+  "summary": "Standard AS568 dash -024 O-ring at nominal actual size, modelled as an exact torus (inside diameter 28.30 mm, round cross-section 1.78 mm). Black nitrile (NBR) 70 Shore A.",
+  "specs": [
+   [
+    "Dash number",
+    "-024"
+   ],
+   [
+    "Inside diameter",
+    "1.114\" ± 0.010\" (28.30 mm)"
+   ],
+   [
+    "Cross-section W",
+    "0.070\" ± 0.003\" (1.78 mm)"
+   ],
+   [
+    "Outside diameter",
+    "1.254\" (31.85 mm)"
+   ],
+   [
+    "Material",
+    "Nitrile rubber (NBR), 70 Shore A, black"
+   ],
+   [
+    "Origin",
+    "Ring centre, mid-plane"
+   ]
+  ],
+  "tris": 7872,
+  "glb": "models/seals-as568-024.glb",
+  "thumb": "thumbs/seals-as568-024.jpg",
+  "orbit": "20deg 50deg auto",
+  "sources": [
+   {
+    "label": "Greene Tweed — AS568 standard O-ring sizing (PDF)",
+    "url": "https://www.gtweed.com/wp-content/uploads/AS568-standard-o-ring-sizing.pdf"
+   },
+   {
+    "label": "eFunda — AS568 O-ring size table",
+    "url": "https://www.efunda.com/designstandards/oring/oring_as568.cfm"
+   },
+   {
+    "label": "Global O-Ring — AS568 series cross-sections",
+    "url": "https://www.globaloring.com/as568-size-chart/"
+   }
+  ],
+  "reference": "AS568 actual ID and cross-section with tolerances (Greene Tweed AS568 sizing chart; -0xx also eFunda)."
+ },
+ {
+  "slug": "seals-as568-026",
+  "name": "AS568-026 O-ring",
+  "family": "O-rings (AS568)",
+  "standard": "SAE AS568 (ARP568)",
+  "category": "Hardware",
+  "key": "ID 1.239\" (31.47 mm) × CS 0.070\" (1.78 mm)",
+  "keywords": "o-ring oring as568 -026 026 dash nbr nitrile buna-n 70 durometer seal gasket 31.5mm",
+  "summary": "Standard AS568 dash -026 O-ring at nominal actual size, modelled as an exact torus (inside diameter 31.47 mm, round cross-section 1.78 mm). Black nitrile (NBR) 70 Shore A.",
+  "specs": [
+   [
+    "Dash number",
+    "-026"
+   ],
+   [
+    "Inside diameter",
+    "1.239\" ± 0.011\" (31.47 mm)"
+   ],
+   [
+    "Cross-section W",
+    "0.070\" ± 0.003\" (1.78 mm)"
+   ],
+   [
+    "Outside diameter",
+    "1.379\" (35.03 mm)"
+   ],
+   [
+    "Material",
+    "Nitrile rubber (NBR), 70 Shore A, black"
+   ],
+   [
+    "Origin",
+    "Ring centre, mid-plane"
+   ]
+  ],
+  "tris": 8832,
+  "glb": "models/seals-as568-026.glb",
+  "thumb": "thumbs/seals-as568-026.jpg",
+  "orbit": "20deg 50deg auto",
+  "sources": [
+   {
+    "label": "Greene Tweed — AS568 standard O-ring sizing (PDF)",
+    "url": "https://www.gtweed.com/wp-content/uploads/AS568-standard-o-ring-sizing.pdf"
+   },
+   {
+    "label": "eFunda — AS568 O-ring size table",
+    "url": "https://www.efunda.com/designstandards/oring/oring_as568.cfm"
+   },
+   {
+    "label": "Global O-Ring — AS568 series cross-sections",
+    "url": "https://www.globaloring.com/as568-size-chart/"
+   }
+  ],
+  "reference": "AS568 actual ID and cross-section with tolerances (Greene Tweed AS568 sizing chart; -0xx also eFunda)."
+ },
+ {
+  "slug": "seals-as568-030",
+  "name": "AS568-030 O-ring",
+  "family": "O-rings (AS568)",
+  "standard": "SAE AS568 (ARP568)",
+  "category": "Hardware",
+  "key": "ID 1.614\" (41.00 mm) × CS 0.070\" (1.78 mm)",
+  "keywords": "o-ring oring as568 -030 030 dash nbr nitrile buna-n 70 durometer seal gasket 41.0mm",
+  "summary": "Standard AS568 dash -030 O-ring at nominal actual size, modelled as an exact torus (inside diameter 41.00 mm, round cross-section 1.78 mm). Black nitrile (NBR) 70 Shore A.",
+  "specs": [
+   [
+    "Dash number",
+    "-030"
+   ],
+   [
+    "Inside diameter",
+    "1.614\" ± 0.013\" (41.00 mm)"
+   ],
+   [
+    "Cross-section W",
+    "0.070\" ± 0.003\" (1.78 mm)"
+   ],
+   [
+    "Outside diameter",
+    "1.754\" (44.55 mm)"
+   ],
+   [
+    "Material",
+    "Nitrile rubber (NBR), 70 Shore A, black"
+   ],
+   [
+    "Origin",
+    "Ring centre, mid-plane"
+   ]
+  ],
+  "tris": 9216,
+  "glb": "models/seals-as568-030.glb",
+  "thumb": "thumbs/seals-as568-030.jpg",
+  "orbit": "20deg 50deg auto",
+  "sources": [
+   {
+    "label": "Greene Tweed — AS568 standard O-ring sizing (PDF)",
+    "url": "https://www.gtweed.com/wp-content/uploads/AS568-standard-o-ring-sizing.pdf"
+   },
+   {
+    "label": "eFunda — AS568 O-ring size table",
+    "url": "https://www.efunda.com/designstandards/oring/oring_as568.cfm"
+   },
+   {
+    "label": "Global O-Ring — AS568 series cross-sections",
+    "url": "https://www.globaloring.com/as568-size-chart/"
+   }
+  ],
+  "reference": "AS568 actual ID and cross-section with tolerances (Greene Tweed AS568 sizing chart; -0xx also eFunda)."
+ },
+ {
+  "slug": "seals-as568-110",
+  "name": "AS568-110 O-ring",
+  "family": "O-rings (AS568)",
+  "standard": "SAE AS568 (ARP568)",
+  "category": "Hardware",
+  "key": "ID 0.362\" (9.19 mm) × CS 0.103\" (2.62 mm)",
+  "keywords": "o-ring oring as568 -110 110 dash nbr nitrile buna-n 70 durometer seal gasket 9.2mm",
+  "summary": "Standard AS568 dash -110 O-ring at nominal actual size, modelled as an exact torus (inside diameter 9.19 mm, round cross-section 2.62 mm). Black nitrile (NBR) 70 Shore A.",
+  "specs": [
+   [
+    "Dash number",
+    "-110"
+   ],
+   [
+    "Inside diameter",
+    "0.362\" ± 0.005\" (9.19 mm)"
+   ],
+   [
+    "Cross-section W",
+    "0.103\" ± 0.003\" (2.62 mm)"
+   ],
+   [
+    "Outside diameter",
+    "0.568\" (14.43 mm)"
+   ],
+   [
+    "Material",
+    "Nitrile rubber (NBR), 70 Shore A, black"
+   ],
+   [
+    "Origin",
+    "Ring centre, mid-plane"
+   ]
+  ],
+  "tris": 3072,
+  "glb": "models/seals-as568-110.glb",
+  "thumb": "thumbs/seals-as568-110.jpg",
+  "orbit": "20deg 50deg auto",
+  "sources": [
+   {
+    "label": "Greene Tweed — AS568 standard O-ring sizing (PDF)",
+    "url": "https://www.gtweed.com/wp-content/uploads/AS568-standard-o-ring-sizing.pdf"
+   },
+   {
+    "label": "eFunda — AS568 O-ring size table",
+    "url": "https://www.efunda.com/designstandards/oring/oring_as568.cfm"
+   },
+   {
+    "label": "Global O-Ring — AS568 series cross-sections",
+    "url": "https://www.globaloring.com/as568-size-chart/"
+   }
+  ],
+  "reference": "AS568 actual ID and cross-section with tolerances (Greene Tweed AS568 sizing chart; -0xx also eFunda)."
+ },
+ {
+  "slug": "seals-as568-111",
+  "name": "AS568-111 O-ring",
+  "family": "O-rings (AS568)",
+  "standard": "SAE AS568 (ARP568)",
+  "category": "Hardware",
+  "key": "ID 0.424\" (10.77 mm) × CS 0.103\" (2.62 mm)",
+  "keywords": "o-ring oring as568 -111 111 dash nbr nitrile buna-n 70 durometer seal gasket 10.8mm",
+  "summary": "Standard AS568 dash -111 O-ring at nominal actual size, modelled as an exact torus (inside diameter 10.77 mm, round cross-section 2.62 mm). Black nitrile (NBR) 70 Shore A.",
+  "specs": [
+   [
+    "Dash number",
+    "-111"
+   ],
+   [
+    "Inside diameter",
+    "0.424\" ± 0.005\" (10.77 mm)"
+   ],
+   [
+    "Cross-section W",
+    "0.103\" ± 0.003\" (2.62 mm)"
+   ],
+   [
+    "Outside diameter",
+    "0.630\" (16.00 mm)"
+   ],
+   [
+    "Material",
+    "Nitrile rubber (NBR), 70 Shore A, black"
+   ],
+   [
+    "Origin",
+    "Ring centre, mid-plane"
+   ]
+  ],
+  "tris": 3072,
+  "glb": "models/seals-as568-111.glb",
+  "thumb": "thumbs/seals-as568-111.jpg",
+  "orbit": "20deg 50deg auto",
+  "sources": [
+   {
+    "label": "Greene Tweed — AS568 standard O-ring sizing (PDF)",
+    "url": "https://www.gtweed.com/wp-content/uploads/AS568-standard-o-ring-sizing.pdf"
+   },
+   {
+    "label": "eFunda — AS568 O-ring size table",
+    "url": "https://www.efunda.com/designstandards/oring/oring_as568.cfm"
+   },
+   {
+    "label": "Global O-Ring — AS568 series cross-sections",
+    "url": "https://www.globaloring.com/as568-size-chart/"
+   }
+  ],
+  "reference": "AS568 actual ID and cross-section with tolerances (Greene Tweed AS568 sizing chart; -0xx also eFunda)."
+ },
+ {
+  "slug": "seals-as568-112",
+  "name": "AS568-112 O-ring",
+  "family": "O-rings (AS568)",
+  "standard": "SAE AS568 (ARP568)",
+  "category": "Hardware",
+  "key": "ID 0.487\" (12.37 mm) × CS 0.103\" (2.62 mm)",
+  "keywords": "o-ring oring as568 -112 112 dash nbr nitrile buna-n 70 durometer seal gasket 12.4mm",
+  "summary": "Standard AS568 dash -112 O-ring at nominal actual size, modelled as an exact torus (inside diameter 12.37 mm, round cross-section 2.62 mm). Black nitrile (NBR) 70 Shore A.",
+  "specs": [
+   [
+    "Dash number",
+    "-112"
+   ],
+   [
+    "Inside diameter",
+    "0.487\" ± 0.005\" (12.37 mm)"
+   ],
+   [
+    "Cross-section W",
+    "0.103\" ± 0.003\" (2.62 mm)"
+   ],
+   [
+    "Outside diameter",
+    "0.693\" (17.60 mm)"
+   ],
+   [
+    "Material",
+    "Nitrile rubber (NBR), 70 Shore A, black"
+   ],
+   [
+    "Origin",
+    "Ring centre, mid-plane"
+   ]
+  ],
+  "tris": 3072,
+  "glb": "models/seals-as568-112.glb",
+  "thumb": "thumbs/seals-as568-112.jpg",
+  "orbit": "20deg 50deg auto",
+  "sources": [
+   {
+    "label": "Greene Tweed — AS568 standard O-ring sizing (PDF)",
+    "url": "https://www.gtweed.com/wp-content/uploads/AS568-standard-o-ring-sizing.pdf"
+   },
+   {
+    "label": "eFunda — AS568 O-ring size table",
+    "url": "https://www.efunda.com/designstandards/oring/oring_as568.cfm"
+   },
+   {
+    "label": "Global O-Ring — AS568 series cross-sections",
+    "url": "https://www.globaloring.com/as568-size-chart/"
+   }
+  ],
+  "reference": "AS568 actual ID and cross-section with tolerances (Greene Tweed AS568 sizing chart; -0xx also eFunda)."
+ },
+ {
+  "slug": "seals-as568-113",
+  "name": "AS568-113 O-ring",
+  "family": "O-rings (AS568)",
+  "standard": "SAE AS568 (ARP568)",
+  "category": "Hardware",
+  "key": "ID 0.549\" (13.94 mm) × CS 0.103\" (2.62 mm)",
+  "keywords": "o-ring oring as568 -113 113 dash nbr nitrile buna-n 70 durometer seal gasket 13.9mm",
+  "summary": "Standard AS568 dash -113 O-ring at nominal actual size, modelled as an exact torus (inside diameter 13.94 mm, round cross-section 2.62 mm). Black nitrile (NBR) 70 Shore A.",
+  "specs": [
+   [
+    "Dash number",
+    "-113"
+   ],
+   [
+    "Inside diameter",
+    "0.549\" ± 0.007\" (13.94 mm)"
+   ],
+   [
+    "Cross-section W",
+    "0.103\" ± 0.003\" (2.62 mm)"
+   ],
+   [
+    "Outside diameter",
+    "0.755\" (19.18 mm)"
+   ],
+   [
+    "Material",
+    "Nitrile rubber (NBR), 70 Shore A, black"
+   ],
+   [
+    "Origin",
+    "Ring centre, mid-plane"
+   ]
+  ],
+  "tris": 3072,
+  "glb": "models/seals-as568-113.glb",
+  "thumb": "thumbs/seals-as568-113.jpg",
+  "orbit": "20deg 50deg auto",
+  "sources": [
+   {
+    "label": "Greene Tweed — AS568 standard O-ring sizing (PDF)",
+    "url": "https://www.gtweed.com/wp-content/uploads/AS568-standard-o-ring-sizing.pdf"
+   },
+   {
+    "label": "eFunda — AS568 O-ring size table",
+    "url": "https://www.efunda.com/designstandards/oring/oring_as568.cfm"
+   },
+   {
+    "label": "Global O-Ring — AS568 series cross-sections",
+    "url": "https://www.globaloring.com/as568-size-chart/"
+   }
+  ],
+  "reference": "AS568 actual ID and cross-section with tolerances (Greene Tweed AS568 sizing chart; -0xx also eFunda)."
+ },
+ {
+  "slug": "seals-as568-114",
+  "name": "AS568-114 O-ring",
+  "family": "O-rings (AS568)",
+  "standard": "SAE AS568 (ARP568)",
+  "category": "Hardware",
+  "key": "ID 0.612\" (15.54 mm) × CS 0.103\" (2.62 mm)",
+  "keywords": "o-ring oring as568 -114 114 dash nbr nitrile buna-n 70 durometer seal gasket 15.5mm",
+  "summary": "Standard AS568 dash -114 O-ring at nominal actual size, modelled as an exact torus (inside diameter 15.54 mm, round cross-section 2.62 mm). Black nitrile (NBR) 70 Shore A.",
+  "specs": [
+   [
+    "Dash number",
+    "-114"
+   ],
+   [
+    "Inside diameter",
+    "0.612\" ± 0.009\" (15.54 mm)"
+   ],
+   [
+    "Cross-section W",
+    "0.103\" ± 0.003\" (2.62 mm)"
+   ],
+   [
+    "Outside diameter",
+    "0.818\" (20.78 mm)"
+   ],
+   [
+    "Material",
+    "Nitrile rubber (NBR), 70 Shore A, black"
+   ],
+   [
+    "Origin",
+    "Ring centre, mid-plane"
+   ]
+  ],
+  "tris": 3264,
+  "glb": "models/seals-as568-114.glb",
+  "thumb": "thumbs/seals-as568-114.jpg",
+  "orbit": "20deg 50deg auto",
+  "sources": [
+   {
+    "label": "Greene Tweed — AS568 standard O-ring sizing (PDF)",
+    "url": "https://www.gtweed.com/wp-content/uploads/AS568-standard-o-ring-sizing.pdf"
+   },
+   {
+    "label": "eFunda — AS568 O-ring size table",
+    "url": "https://www.efunda.com/designstandards/oring/oring_as568.cfm"
+   },
+   {
+    "label": "Global O-Ring — AS568 series cross-sections",
+    "url": "https://www.globaloring.com/as568-size-chart/"
+   }
+  ],
+  "reference": "AS568 actual ID and cross-section with tolerances (Greene Tweed AS568 sizing chart; -0xx also eFunda)."
+ },
+ {
+  "slug": "seals-as568-116",
+  "name": "AS568-116 O-ring",
+  "family": "O-rings (AS568)",
+  "standard": "SAE AS568 (ARP568)",
+  "category": "Hardware",
+  "key": "ID 0.737\" (18.72 mm) × CS 0.103\" (2.62 mm)",
+  "keywords": "o-ring oring as568 -116 116 dash nbr nitrile buna-n 70 durometer seal gasket 18.7mm",
+  "summary": "Standard AS568 dash -116 O-ring at nominal actual size, modelled as an exact torus (inside diameter 18.72 mm, round cross-section 2.62 mm). Black nitrile (NBR) 70 Shore A.",
+  "specs": [
+   [
+    "Dash number",
+    "-116"
+   ],
+   [
+    "Inside diameter",
+    "0.737\" ± 0.009\" (18.72 mm)"
+   ],
+   [
+    "Cross-section W",
+    "0.103\" ± 0.003\" (2.62 mm)"
+   ],
+   [
+    "Outside diameter",
+    "0.943\" (23.95 mm)"
+   ],
+   [
+    "Material",
+    "Nitrile rubber (NBR), 70 Shore A, black"
+   ],
+   [
+    "Origin",
+    "Ring centre, mid-plane"
+   ]
+  ],
+  "tris": 3840,
+  "glb": "models/seals-as568-116.glb",
+  "thumb": "thumbs/seals-as568-116.jpg",
+  "orbit": "20deg 50deg auto",
+  "sources": [
+   {
+    "label": "Greene Tweed — AS568 standard O-ring sizing (PDF)",
+    "url": "https://www.gtweed.com/wp-content/uploads/AS568-standard-o-ring-sizing.pdf"
+   },
+   {
+    "label": "eFunda — AS568 O-ring size table",
+    "url": "https://www.efunda.com/designstandards/oring/oring_as568.cfm"
+   },
+   {
+    "label": "Global O-Ring — AS568 series cross-sections",
+    "url": "https://www.globaloring.com/as568-size-chart/"
+   }
+  ],
+  "reference": "AS568 actual ID and cross-section with tolerances (Greene Tweed AS568 sizing chart; -0xx also eFunda)."
+ },
+ {
+  "slug": "seals-as568-118",
+  "name": "AS568-118 O-ring",
+  "family": "O-rings (AS568)",
+  "standard": "SAE AS568 (ARP568)",
+  "category": "Hardware",
+  "key": "ID 0.862\" (21.89 mm) × CS 0.103\" (2.62 mm)",
+  "keywords": "o-ring oring as568 -118 118 dash nbr nitrile buna-n 70 durometer seal gasket 21.9mm",
+  "summary": "Standard AS568 dash -118 O-ring at nominal actual size, modelled as an exact torus (inside diameter 21.89 mm, round cross-section 2.62 mm). Black nitrile (NBR) 70 Shore A.",
+  "specs": [
+   [
+    "Dash number",
+    "-118"
+   ],
+   [
+    "Inside diameter",
+    "0.862\" ± 0.010\" (21.89 mm)"
+   ],
+   [
+    "Cross-section W",
+    "0.103\" ± 0.003\" (2.62 mm)"
+   ],
+   [
+    "Outside diameter",
+    "1.068\" (27.13 mm)"
+   ],
+   [
+    "Material",
+    "Nitrile rubber (NBR), 70 Shore A, black"
+   ],
+   [
+    "Origin",
+    "Ring centre, mid-plane"
+   ]
+  ],
+  "tris": 4416,
+  "glb": "models/seals-as568-118.glb",
+  "thumb": "thumbs/seals-as568-118.jpg",
+  "orbit": "20deg 50deg auto",
+  "sources": [
+   {
+    "label": "Greene Tweed — AS568 standard O-ring sizing (PDF)",
+    "url": "https://www.gtweed.com/wp-content/uploads/AS568-standard-o-ring-sizing.pdf"
+   },
+   {
+    "label": "eFunda — AS568 O-ring size table",
+    "url": "https://www.efunda.com/designstandards/oring/oring_as568.cfm"
+   },
+   {
+    "label": "Global O-Ring — AS568 series cross-sections",
+    "url": "https://www.globaloring.com/as568-size-chart/"
+   }
+  ],
+  "reference": "AS568 actual ID and cross-section with tolerances (Greene Tweed AS568 sizing chart; -0xx also eFunda)."
+ },
+ {
+  "slug": "seals-as568-120",
+  "name": "AS568-120 O-ring",
+  "family": "O-rings (AS568)",
+  "standard": "SAE AS568 (ARP568)",
+  "category": "Hardware",
+  "key": "ID 0.987\" (25.07 mm) × CS 0.103\" (2.62 mm)",
+  "keywords": "o-ring oring as568 -120 120 dash nbr nitrile buna-n 70 durometer seal gasket 25.1mm",
+  "summary": "Standard AS568 dash -120 O-ring at nominal actual size, modelled as an exact torus (inside diameter 25.07 mm, round cross-section 2.62 mm). Black nitrile (NBR) 70 Shore A.",
+  "specs": [
+   [
+    "Dash number",
+    "-120"
+   ],
+   [
+    "Inside diameter",
+    "0.987\" ± 0.010\" (25.07 mm)"
+   ],
+   [
+    "Cross-section W",
+    "0.103\" ± 0.003\" (2.62 mm)"
+   ],
+   [
+    "Outside diameter",
+    "1.193\" (30.30 mm)"
+   ],
+   [
+    "Material",
+    "Nitrile rubber (NBR), 70 Shore A, black"
+   ],
+   [
+    "Origin",
+    "Ring centre, mid-plane"
+   ]
+  ],
+  "tris": 4992,
+  "glb": "models/seals-as568-120.glb",
+  "thumb": "thumbs/seals-as568-120.jpg",
+  "orbit": "20deg 50deg auto",
+  "sources": [
+   {
+    "label": "Greene Tweed — AS568 standard O-ring sizing (PDF)",
+    "url": "https://www.gtweed.com/wp-content/uploads/AS568-standard-o-ring-sizing.pdf"
+   },
+   {
+    "label": "eFunda — AS568 O-ring size table",
+    "url": "https://www.efunda.com/designstandards/oring/oring_as568.cfm"
+   },
+   {
+    "label": "Global O-Ring — AS568 series cross-sections",
+    "url": "https://www.globaloring.com/as568-size-chart/"
+   }
+  ],
+  "reference": "AS568 actual ID and cross-section with tolerances (Greene Tweed AS568 sizing chart; -0xx also eFunda)."
+ },
+ {
+  "slug": "seals-as568-122",
+  "name": "AS568-122 O-ring",
+  "family": "O-rings (AS568)",
+  "standard": "SAE AS568 (ARP568)",
+  "category": "Hardware",
+  "key": "ID 1.112\" (28.24 mm) × CS 0.103\" (2.62 mm)",
+  "keywords": "o-ring oring as568 -122 122 dash nbr nitrile buna-n 70 durometer seal gasket 28.2mm",
+  "summary": "Standard AS568 dash -122 O-ring at nominal actual size, modelled as an exact torus (inside diameter 28.24 mm, round cross-section 2.62 mm). Black nitrile (NBR) 70 Shore A.",
+  "specs": [
+   [
+    "Dash number",
+    "-122"
+   ],
+   [
+    "Inside diameter",
+    "1.112\" ± 0.010\" (28.24 mm)"
+   ],
+   [
+    "Cross-section W",
+    "0.103\" ± 0.003\" (2.62 mm)"
+   ],
+   [
+    "Outside diameter",
+    "1.318\" (33.48 mm)"
+   ],
+   [
+    "Material",
+    "Nitrile rubber (NBR), 70 Shore A, black"
+   ],
+   [
+    "Origin",
+    "Ring centre, mid-plane"
+   ]
+  ],
+  "tris": 5568,
+  "glb": "models/seals-as568-122.glb",
+  "thumb": "thumbs/seals-as568-122.jpg",
+  "orbit": "20deg 50deg auto",
+  "sources": [
+   {
+    "label": "Greene Tweed — AS568 standard O-ring sizing (PDF)",
+    "url": "https://www.gtweed.com/wp-content/uploads/AS568-standard-o-ring-sizing.pdf"
+   },
+   {
+    "label": "eFunda — AS568 O-ring size table",
+    "url": "https://www.efunda.com/designstandards/oring/oring_as568.cfm"
+   },
+   {
+    "label": "Global O-Ring — AS568 series cross-sections",
+    "url": "https://www.globaloring.com/as568-size-chart/"
+   }
+  ],
+  "reference": "AS568 actual ID and cross-section with tolerances (Greene Tweed AS568 sizing chart; -0xx also eFunda)."
+ },
+ {
+  "slug": "seals-as568-124",
+  "name": "AS568-124 O-ring",
+  "family": "O-rings (AS568)",
+  "standard": "SAE AS568 (ARP568)",
+  "category": "Hardware",
+  "key": "ID 1.237\" (31.42 mm) × CS 0.103\" (2.62 mm)",
+  "keywords": "o-ring oring as568 -124 124 dash nbr nitrile buna-n 70 durometer seal gasket 31.4mm",
+  "summary": "Standard AS568 dash -124 O-ring at nominal actual size, modelled as an exact torus (inside diameter 31.42 mm, round cross-section 2.62 mm). Black nitrile (NBR) 70 Shore A.",
+  "specs": [
+   [
+    "Dash number",
+    "-124"
+   ],
+   [
+    "Inside diameter",
+    "1.237\" ± 0.012\" (31.42 mm)"
+   ],
+   [
+    "Cross-section W",
+    "0.103\" ± 0.003\" (2.62 mm)"
+   ],
+   [
+    "Outside diameter",
+    "1.443\" (36.65 mm)"
+   ],
+   [
+    "Material",
+    "Nitrile rubber (NBR), 70 Shore A, black"
+   ],
+   [
+    "Origin",
+    "Ring centre, mid-plane"
+   ]
+  ],
+  "tris": 6144,
+  "glb": "models/seals-as568-124.glb",
+  "thumb": "thumbs/seals-as568-124.jpg",
+  "orbit": "20deg 50deg auto",
+  "sources": [
+   {
+    "label": "Greene Tweed — AS568 standard O-ring sizing (PDF)",
+    "url": "https://www.gtweed.com/wp-content/uploads/AS568-standard-o-ring-sizing.pdf"
+   },
+   {
+    "label": "eFunda — AS568 O-ring size table",
+    "url": "https://www.efunda.com/designstandards/oring/oring_as568.cfm"
+   },
+   {
+    "label": "Global O-Ring — AS568 series cross-sections",
+    "url": "https://www.globaloring.com/as568-size-chart/"
+   }
+  ],
+  "reference": "AS568 actual ID and cross-section with tolerances (Greene Tweed AS568 sizing chart; -0xx also eFunda)."
+ },
+ {
+  "slug": "seals-as568-126",
+  "name": "AS568-126 O-ring",
+  "family": "O-rings (AS568)",
+  "standard": "SAE AS568 (ARP568)",
+  "category": "Hardware",
+  "key": "ID 1.362\" (34.59 mm) × CS 0.103\" (2.62 mm)",
+  "keywords": "o-ring oring as568 -126 126 dash nbr nitrile buna-n 70 durometer seal gasket 34.6mm",
+  "summary": "Standard AS568 dash -126 O-ring at nominal actual size, modelled as an exact torus (inside diameter 34.59 mm, round cross-section 2.62 mm). Black nitrile (NBR) 70 Shore A.",
+  "specs": [
+   [
+    "Dash number",
+    "-126"
+   ],
+   [
+    "Inside diameter",
+    "1.362\" ± 0.012\" (34.59 mm)"
+   ],
+   [
+    "Cross-section W",
+    "0.103\" ± 0.003\" (2.62 mm)"
+   ],
+   [
+    "Outside diameter",
+    "1.568\" (39.83 mm)"
+   ],
+   [
+    "Material",
+    "Nitrile rubber (NBR), 70 Shore A, black"
+   ],
+   [
+    "Origin",
+    "Ring centre, mid-plane"
+   ]
+  ],
+  "tris": 6720,
+  "glb": "models/seals-as568-126.glb",
+  "thumb": "thumbs/seals-as568-126.jpg",
+  "orbit": "20deg 50deg auto",
+  "sources": [
+   {
+    "label": "Greene Tweed — AS568 standard O-ring sizing (PDF)",
+    "url": "https://www.gtweed.com/wp-content/uploads/AS568-standard-o-ring-sizing.pdf"
+   },
+   {
+    "label": "eFunda — AS568 O-ring size table",
+    "url": "https://www.efunda.com/designstandards/oring/oring_as568.cfm"
+   },
+   {
+    "label": "Global O-Ring — AS568 series cross-sections",
+    "url": "https://www.globaloring.com/as568-size-chart/"
+   }
+  ],
+  "reference": "AS568 actual ID and cross-section with tolerances (Greene Tweed AS568 sizing chart; -0xx also eFunda)."
+ },
+ {
+  "slug": "seals-as568-130",
+  "name": "AS568-130 O-ring",
+  "family": "O-rings (AS568)",
+  "standard": "SAE AS568 (ARP568)",
+  "category": "Hardware",
+  "key": "ID 1.612\" (40.94 mm) × CS 0.103\" (2.62 mm)",
+  "keywords": "o-ring oring as568 -130 130 dash nbr nitrile buna-n 70 durometer seal gasket 40.9mm",
+  "summary": "Standard AS568 dash -130 O-ring at nominal actual size, modelled as an exact torus (inside diameter 40.94 mm, round cross-section 2.62 mm). Black nitrile (NBR) 70 Shore A.",
+  "specs": [
+   [
+    "Dash number",
+    "-130"
+   ],
+   [
+    "Inside diameter",
+    "1.612\" ± 0.015\" (40.94 mm)"
+   ],
+   [
+    "Cross-section W",
+    "0.103\" ± 0.003\" (2.62 mm)"
+   ],
+   [
+    "Outside diameter",
+    "1.818\" (46.18 mm)"
+   ],
+   [
+    "Material",
+    "Nitrile rubber (NBR), 70 Shore A, black"
+   ],
+   [
+    "Origin",
+    "Ring centre, mid-plane"
+   ]
+  ],
+  "tris": 7680,
+  "glb": "models/seals-as568-130.glb",
+  "thumb": "thumbs/seals-as568-130.jpg",
+  "orbit": "20deg 50deg auto",
+  "sources": [
+   {
+    "label": "Greene Tweed — AS568 standard O-ring sizing (PDF)",
+    "url": "https://www.gtweed.com/wp-content/uploads/AS568-standard-o-ring-sizing.pdf"
+   },
+   {
+    "label": "eFunda — AS568 O-ring size table",
+    "url": "https://www.efunda.com/designstandards/oring/oring_as568.cfm"
+   },
+   {
+    "label": "Global O-Ring — AS568 series cross-sections",
+    "url": "https://www.globaloring.com/as568-size-chart/"
+   }
+  ],
+  "reference": "AS568 actual ID and cross-section with tolerances (Greene Tweed AS568 sizing chart; -0xx also eFunda)."
+ },
+ {
+  "slug": "seals-as568-210",
+  "name": "AS568-210 O-ring",
+  "family": "O-rings (AS568)",
+  "standard": "SAE AS568 (ARP568)",
+  "category": "Hardware",
+  "key": "ID 0.734\" (18.64 mm) × CS 0.139\" (3.53 mm)",
+  "keywords": "o-ring oring as568 -210 210 dash nbr nitrile buna-n 70 durometer seal gasket 18.6mm",
+  "summary": "Standard AS568 dash -210 O-ring at nominal actual size, modelled as an exact torus (inside diameter 18.64 mm, round cross-section 3.53 mm). Black nitrile (NBR) 70 Shore A.",
+  "specs": [
+   [
+    "Dash number",
+    "-210"
+   ],
+   [
+    "Inside diameter",
+    "0.734\" ± 0.010\" (18.64 mm)"
+   ],
+   [
+    "Cross-section W",
+    "0.139\" ± 0.004\" (3.53 mm)"
+   ],
+   [
+    "Outside diameter",
+    "1.012\" (25.70 mm)"
+   ],
+   [
+    "Material",
+    "Nitrile rubber (NBR), 70 Shore A, black"
+   ],
+   [
+    "Origin",
+    "Ring centre, mid-plane"
+   ]
+  ],
+  "tris": 3072,
+  "glb": "models/seals-as568-210.glb",
+  "thumb": "thumbs/seals-as568-210.jpg",
+  "orbit": "20deg 50deg auto",
+  "sources": [
+   {
+    "label": "Greene Tweed — AS568 standard O-ring sizing (PDF)",
+    "url": "https://www.gtweed.com/wp-content/uploads/AS568-standard-o-ring-sizing.pdf"
+   },
+   {
+    "label": "eFunda — AS568 O-ring size table",
+    "url": "https://www.efunda.com/designstandards/oring/oring_as568.cfm"
+   },
+   {
+    "label": "Global O-Ring — AS568 series cross-sections",
+    "url": "https://www.globaloring.com/as568-size-chart/"
+   }
+  ],
+  "reference": "AS568 actual ID and cross-section with tolerances (Greene Tweed AS568 sizing chart; -0xx also eFunda)."
+ },
+ {
+  "slug": "seals-as568-211",
+  "name": "AS568-211 O-ring",
+  "family": "O-rings (AS568)",
+  "standard": "SAE AS568 (ARP568)",
+  "category": "Hardware",
+  "key": "ID 0.796\" (20.22 mm) × CS 0.139\" (3.53 mm)",
+  "keywords": "o-ring oring as568 -211 211 dash nbr nitrile buna-n 70 durometer seal gasket 20.2mm",
+  "summary": "Standard AS568 dash -211 O-ring at nominal actual size, modelled as an exact torus (inside diameter 20.22 mm, round cross-section 3.53 mm). Black nitrile (NBR) 70 Shore A.",
+  "specs": [
+   [
+    "Dash number",
+    "-211"
+   ],
+   [
+    "Inside diameter",
+    "0.796\" ± 0.010\" (20.22 mm)"
+   ],
+   [
+    "Cross-section W",
+    "0.139\" ± 0.004\" (3.53 mm)"
+   ],
+   [
+    "Outside diameter",
+    "1.074\" (27.28 mm)"
+   ],
+   [
+    "Material",
+    "Nitrile rubber (NBR), 70 Shore A, black"
+   ],
+   [
+    "Origin",
+    "Ring centre, mid-plane"
+   ]
+  ],
+  "tris": 3072,
+  "glb": "models/seals-as568-211.glb",
+  "thumb": "thumbs/seals-as568-211.jpg",
+  "orbit": "20deg 50deg auto",
+  "sources": [
+   {
+    "label": "Greene Tweed — AS568 standard O-ring sizing (PDF)",
+    "url": "https://www.gtweed.com/wp-content/uploads/AS568-standard-o-ring-sizing.pdf"
+   },
+   {
+    "label": "eFunda — AS568 O-ring size table",
+    "url": "https://www.efunda.com/designstandards/oring/oring_as568.cfm"
+   },
+   {
+    "label": "Global O-Ring — AS568 series cross-sections",
+    "url": "https://www.globaloring.com/as568-size-chart/"
+   }
+  ],
+  "reference": "AS568 actual ID and cross-section with tolerances (Greene Tweed AS568 sizing chart; -0xx also eFunda)."
+ },
+ {
+  "slug": "seals-as568-212",
+  "name": "AS568-212 O-ring",
+  "family": "O-rings (AS568)",
+  "standard": "SAE AS568 (ARP568)",
+  "category": "Hardware",
+  "key": "ID 0.859\" (21.82 mm) × CS 0.139\" (3.53 mm)",
+  "keywords": "o-ring oring as568 -212 212 dash nbr nitrile buna-n 70 durometer seal gasket 21.8mm",
+  "summary": "Standard AS568 dash -212 O-ring at nominal actual size, modelled as an exact torus (inside diameter 21.82 mm, round cross-section 3.53 mm). Black nitrile (NBR) 70 Shore A.",
+  "specs": [
+   [
+    "Dash number",
+    "-212"
+   ],
+   [
+    "Inside diameter",
+    "0.859\" ± 0.010\" (21.82 mm)"
+   ],
+   [
+    "Cross-section W",
+    "0.139\" ± 0.004\" (3.53 mm)"
+   ],
+   [
+    "Outside diameter",
+    "1.137\" (28.88 mm)"
+   ],
+   [
+    "Material",
+    "Nitrile rubber (NBR), 70 Shore A, black"
+   ],
+   [
+    "Origin",
+    "Ring centre, mid-plane"
+   ]
+  ],
+  "tris": 3264,
+  "glb": "models/seals-as568-212.glb",
+  "thumb": "thumbs/seals-as568-212.jpg",
+  "orbit": "20deg 50deg auto",
+  "sources": [
+   {
+    "label": "Greene Tweed — AS568 standard O-ring sizing (PDF)",
+    "url": "https://www.gtweed.com/wp-content/uploads/AS568-standard-o-ring-sizing.pdf"
+   },
+   {
+    "label": "eFunda — AS568 O-ring size table",
+    "url": "https://www.efunda.com/designstandards/oring/oring_as568.cfm"
+   },
+   {
+    "label": "Global O-Ring — AS568 series cross-sections",
+    "url": "https://www.globaloring.com/as568-size-chart/"
+   }
+  ],
+  "reference": "AS568 actual ID and cross-section with tolerances (Greene Tweed AS568 sizing chart; -0xx also eFunda)."
+ },
+ {
+  "slug": "seals-as568-214",
+  "name": "AS568-214 O-ring",
+  "family": "O-rings (AS568)",
+  "standard": "SAE AS568 (ARP568)",
+  "category": "Hardware",
+  "key": "ID 0.984\" (24.99 mm) × CS 0.139\" (3.53 mm)",
+  "keywords": "o-ring oring as568 -214 214 dash nbr nitrile buna-n 70 durometer seal gasket 25.0mm",
+  "summary": "Standard AS568 dash -214 O-ring at nominal actual size, modelled as an exact torus (inside diameter 24.99 mm, round cross-section 3.53 mm). Black nitrile (NBR) 70 Shore A.",
+  "specs": [
+   [
+    "Dash number",
+    "-214"
+   ],
+   [
+    "Inside diameter",
+    "0.984\" ± 0.010\" (24.99 mm)"
+   ],
+   [
+    "Cross-section W",
+    "0.139\" ± 0.004\" (3.53 mm)"
+   ],
+   [
+    "Outside diameter",
+    "1.262\" (32.05 mm)"
+   ],
+   [
+    "Material",
+    "Nitrile rubber (NBR), 70 Shore A, black"
+   ],
+   [
+    "Origin",
+    "Ring centre, mid-plane"
+   ]
+  ],
+  "tris": 3648,
+  "glb": "models/seals-as568-214.glb",
+  "thumb": "thumbs/seals-as568-214.jpg",
+  "orbit": "20deg 50deg auto",
+  "sources": [
+   {
+    "label": "Greene Tweed — AS568 standard O-ring sizing (PDF)",
+    "url": "https://www.gtweed.com/wp-content/uploads/AS568-standard-o-ring-sizing.pdf"
+   },
+   {
+    "label": "eFunda — AS568 O-ring size table",
+    "url": "https://www.efunda.com/designstandards/oring/oring_as568.cfm"
+   },
+   {
+    "label": "Global O-Ring — AS568 series cross-sections",
+    "url": "https://www.globaloring.com/as568-size-chart/"
+   }
+  ],
+  "reference": "AS568 actual ID and cross-section with tolerances (Greene Tweed AS568 sizing chart; -0xx also eFunda)."
+ },
+ {
+  "slug": "seals-as568-216",
+  "name": "AS568-216 O-ring",
+  "family": "O-rings (AS568)",
+  "standard": "SAE AS568 (ARP568)",
+  "category": "Hardware",
+  "key": "ID 1.109\" (28.17 mm) × CS 0.139\" (3.53 mm)",
+  "keywords": "o-ring oring as568 -216 216 dash nbr nitrile buna-n 70 durometer seal gasket 28.2mm",
+  "summary": "Standard AS568 dash -216 O-ring at nominal actual size, modelled as an exact torus (inside diameter 28.17 mm, round cross-section 3.53 mm). Black nitrile (NBR) 70 Shore A.",
+  "specs": [
+   [
+    "Dash number",
+    "-216"
+   ],
+   [
+    "Inside diameter",
+    "1.109\" ± 0.012\" (28.17 mm)"
+   ],
+   [
+    "Cross-section W",
+    "0.139\" ± 0.004\" (3.53 mm)"
+   ],
+   [
+    "Outside diameter",
+    "1.387\" (35.23 mm)"
+   ],
+   [
+    "Material",
+    "Nitrile rubber (NBR), 70 Shore A, black"
+   ],
+   [
+    "Origin",
+    "Ring centre, mid-plane"
+   ]
+  ],
+  "tris": 4224,
+  "glb": "models/seals-as568-216.glb",
+  "thumb": "thumbs/seals-as568-216.jpg",
+  "orbit": "20deg 50deg auto",
+  "sources": [
+   {
+    "label": "Greene Tweed — AS568 standard O-ring sizing (PDF)",
+    "url": "https://www.gtweed.com/wp-content/uploads/AS568-standard-o-ring-sizing.pdf"
+   },
+   {
+    "label": "eFunda — AS568 O-ring size table",
+    "url": "https://www.efunda.com/designstandards/oring/oring_as568.cfm"
+   },
+   {
+    "label": "Global O-Ring — AS568 series cross-sections",
+    "url": "https://www.globaloring.com/as568-size-chart/"
+   }
+  ],
+  "reference": "AS568 actual ID and cross-section with tolerances (Greene Tweed AS568 sizing chart; -0xx also eFunda)."
+ },
+ {
+  "slug": "seals-as568-218",
+  "name": "AS568-218 O-ring",
+  "family": "O-rings (AS568)",
+  "standard": "SAE AS568 (ARP568)",
+  "category": "Hardware",
+  "key": "ID 1.234\" (31.34 mm) × CS 0.139\" (3.53 mm)",
+  "keywords": "o-ring oring as568 -218 218 dash nbr nitrile buna-n 70 durometer seal gasket 31.3mm",
+  "summary": "Standard AS568 dash -218 O-ring at nominal actual size, modelled as an exact torus (inside diameter 31.34 mm, round cross-section 3.53 mm). Black nitrile (NBR) 70 Shore A.",
+  "specs": [
+   [
+    "Dash number",
+    "-218"
+   ],
+   [
+    "Inside diameter",
+    "1.234\" ± 0.012\" (31.34 mm)"
+   ],
+   [
+    "Cross-section W",
+    "0.139\" ± 0.004\" (3.53 mm)"
+   ],
+   [
+    "Outside diameter",
+    "1.512\" (38.40 mm)"
+   ],
+   [
+    "Material",
+    "Nitrile rubber (NBR), 70 Shore A, black"
+   ],
+   [
+    "Origin",
+    "Ring centre, mid-plane"
+   ]
+  ],
+  "tris": 4608,
+  "glb": "models/seals-as568-218.glb",
+  "thumb": "thumbs/seals-as568-218.jpg",
+  "orbit": "20deg 50deg auto",
+  "sources": [
+   {
+    "label": "Greene Tweed — AS568 standard O-ring sizing (PDF)",
+    "url": "https://www.gtweed.com/wp-content/uploads/AS568-standard-o-ring-sizing.pdf"
+   },
+   {
+    "label": "eFunda — AS568 O-ring size table",
+    "url": "https://www.efunda.com/designstandards/oring/oring_as568.cfm"
+   },
+   {
+    "label": "Global O-Ring — AS568 series cross-sections",
+    "url": "https://www.globaloring.com/as568-size-chart/"
+   }
+  ],
+  "reference": "AS568 actual ID and cross-section with tolerances (Greene Tweed AS568 sizing chart; -0xx also eFunda)."
+ },
+ {
+  "slug": "seals-as568-220",
+  "name": "AS568-220 O-ring",
+  "family": "O-rings (AS568)",
+  "standard": "SAE AS568 (ARP568)",
+  "category": "Hardware",
+  "key": "ID 1.359\" (34.52 mm) × CS 0.139\" (3.53 mm)",
+  "keywords": "o-ring oring as568 -220 220 dash nbr nitrile buna-n 70 durometer seal gasket 34.5mm",
+  "summary": "Standard AS568 dash -220 O-ring at nominal actual size, modelled as an exact torus (inside diameter 34.52 mm, round cross-section 3.53 mm). Black nitrile (NBR) 70 Shore A.",
+  "specs": [
+   [
+    "Dash number",
+    "-220"
+   ],
+   [
+    "Inside diameter",
+    "1.359\" ± 0.012\" (34.52 mm)"
+   ],
+   [
+    "Cross-section W",
+    "0.139\" ± 0.004\" (3.53 mm)"
+   ],
+   [
+    "Outside diameter",
+    "1.637\" (41.58 mm)"
+   ],
+   [
+    "Material",
+    "Nitrile rubber (NBR), 70 Shore A, black"
+   ],
+   [
+    "Origin",
+    "Ring centre, mid-plane"
+   ]
+  ],
+  "tris": 4992,
+  "glb": "models/seals-as568-220.glb",
+  "thumb": "thumbs/seals-as568-220.jpg",
+  "orbit": "20deg 50deg auto",
+  "sources": [
+   {
+    "label": "Greene Tweed — AS568 standard O-ring sizing (PDF)",
+    "url": "https://www.gtweed.com/wp-content/uploads/AS568-standard-o-ring-sizing.pdf"
+   },
+   {
+    "label": "eFunda — AS568 O-ring size table",
+    "url": "https://www.efunda.com/designstandards/oring/oring_as568.cfm"
+   },
+   {
+    "label": "Global O-Ring — AS568 series cross-sections",
+    "url": "https://www.globaloring.com/as568-size-chart/"
+   }
+  ],
+  "reference": "AS568 actual ID and cross-section with tolerances (Greene Tweed AS568 sizing chart; -0xx also eFunda)."
+ },
+ {
+  "slug": "seals-as568-222",
+  "name": "AS568-222 O-ring",
+  "family": "O-rings (AS568)",
+  "standard": "SAE AS568 (ARP568)",
+  "category": "Hardware",
+  "key": "ID 1.484\" (37.69 mm) × CS 0.139\" (3.53 mm)",
+  "keywords": "o-ring oring as568 -222 222 dash nbr nitrile buna-n 70 durometer seal gasket 37.7mm",
+  "summary": "Standard AS568 dash -222 O-ring at nominal actual size, modelled as an exact torus (inside diameter 37.69 mm, round cross-section 3.53 mm). Black nitrile (NBR) 70 Shore A.",
+  "specs": [
+   [
+    "Dash number",
+    "-222"
+   ],
+   [
+    "Inside diameter",
+    "1.484\" ± 0.015\" (37.69 mm)"
+   ],
+   [
+    "Cross-section W",
+    "0.139\" ± 0.004\" (3.53 mm)"
+   ],
+   [
+    "Outside diameter",
+    "1.762\" (44.75 mm)"
+   ],
+   [
+    "Material",
+    "Nitrile rubber (NBR), 70 Shore A, black"
+   ],
+   [
+    "Origin",
+    "Ring centre, mid-plane"
+   ]
+  ],
+  "tris": 5376,
+  "glb": "models/seals-as568-222.glb",
+  "thumb": "thumbs/seals-as568-222.jpg",
+  "orbit": "20deg 50deg auto",
+  "sources": [
+   {
+    "label": "Greene Tweed — AS568 standard O-ring sizing (PDF)",
+    "url": "https://www.gtweed.com/wp-content/uploads/AS568-standard-o-ring-sizing.pdf"
+   },
+   {
+    "label": "eFunda — AS568 O-ring size table",
+    "url": "https://www.efunda.com/designstandards/oring/oring_as568.cfm"
+   },
+   {
+    "label": "Global O-Ring — AS568 series cross-sections",
+    "url": "https://www.globaloring.com/as568-size-chart/"
+   }
+  ],
+  "reference": "AS568 actual ID and cross-section with tolerances (Greene Tweed AS568 sizing chart; -0xx also eFunda)."
+ },
+ {
+  "slug": "seals-as568-224",
+  "name": "AS568-224 O-ring",
+  "family": "O-rings (AS568)",
+  "standard": "SAE AS568 (ARP568)",
+  "category": "Hardware",
+  "key": "ID 1.734\" (44.04 mm) × CS 0.139\" (3.53 mm)",
+  "keywords": "o-ring oring as568 -224 224 dash nbr nitrile buna-n 70 durometer seal gasket 44.0mm",
+  "summary": "Standard AS568 dash -224 O-ring at nominal actual size, modelled as an exact torus (inside diameter 44.04 mm, round cross-section 3.53 mm). Black nitrile (NBR) 70 Shore A.",
+  "specs": [
+   [
+    "Dash number",
+    "-224"
+   ],
+   [
+    "Inside diameter",
+    "1.734\" ± 0.015\" (44.04 mm)"
+   ],
+   [
+    "Cross-section W",
+    "0.139\" ± 0.004\" (3.53 mm)"
+   ],
+   [
+    "Outside diameter",
+    "2.012\" (51.10 mm)"
+   ],
+   [
+    "Material",
+    "Nitrile rubber (NBR), 70 Shore A, black"
+   ],
+   [
+    "Origin",
+    "Ring centre, mid-plane"
+   ]
+  ],
+  "tris": 6336,
+  "glb": "models/seals-as568-224.glb",
+  "thumb": "thumbs/seals-as568-224.jpg",
+  "orbit": "20deg 50deg auto",
+  "sources": [
+   {
+    "label": "Greene Tweed — AS568 standard O-ring sizing (PDF)",
+    "url": "https://www.gtweed.com/wp-content/uploads/AS568-standard-o-ring-sizing.pdf"
+   },
+   {
+    "label": "eFunda — AS568 O-ring size table",
+    "url": "https://www.efunda.com/designstandards/oring/oring_as568.cfm"
+   },
+   {
+    "label": "Global O-Ring — AS568 series cross-sections",
+    "url": "https://www.globaloring.com/as568-size-chart/"
+   }
+  ],
+  "reference": "AS568 actual ID and cross-section with tolerances (Greene Tweed AS568 sizing chart; -0xx also eFunda)."
+ },
+ {
+  "slug": "seals-as568-226",
+  "name": "AS568-226 O-ring",
+  "family": "O-rings (AS568)",
+  "standard": "SAE AS568 (ARP568)",
+  "category": "Hardware",
+  "key": "ID 1.984\" (50.39 mm) × CS 0.139\" (3.53 mm)",
+  "keywords": "o-ring oring as568 -226 226 dash nbr nitrile buna-n 70 durometer seal gasket 50.4mm",
+  "summary": "Standard AS568 dash -226 O-ring at nominal actual size, modelled as an exact torus (inside diameter 50.39 mm, round cross-section 3.53 mm). Black nitrile (NBR) 70 Shore A.",
+  "specs": [
+   [
+    "Dash number",
+    "-226"
+   ],
+   [
+    "Inside diameter",
+    "1.984\" ± 0.018\" (50.39 mm)"
+   ],
+   [
+    "Cross-section W",
+    "0.139\" ± 0.004\" (3.53 mm)"
+   ],
+   [
+    "Outside diameter",
+    "2.262\" (57.45 mm)"
+   ],
+   [
+    "Material",
+    "Nitrile rubber (NBR), 70 Shore A, black"
+   ],
+   [
+    "Origin",
+    "Ring centre, mid-plane"
+   ]
+  ],
+  "tris": 7104,
+  "glb": "models/seals-as568-226.glb",
+  "thumb": "thumbs/seals-as568-226.jpg",
+  "orbit": "20deg 50deg auto",
+  "sources": [
+   {
+    "label": "Greene Tweed — AS568 standard O-ring sizing (PDF)",
+    "url": "https://www.gtweed.com/wp-content/uploads/AS568-standard-o-ring-sizing.pdf"
+   },
+   {
+    "label": "eFunda — AS568 O-ring size table",
+    "url": "https://www.efunda.com/designstandards/oring/oring_as568.cfm"
+   },
+   {
+    "label": "Global O-Ring — AS568 series cross-sections",
+    "url": "https://www.globaloring.com/as568-size-chart/"
+   }
+  ],
+  "reference": "AS568 actual ID and cross-section with tolerances (Greene Tweed AS568 sizing chart; -0xx also eFunda)."
+ },
+ {
+  "slug": "seals-as568-230",
+  "name": "AS568-230 O-ring",
+  "family": "O-rings (AS568)",
+  "standard": "SAE AS568 (ARP568)",
+  "category": "Hardware",
+  "key": "ID 2.484\" (63.09 mm) × CS 0.139\" (3.53 mm)",
+  "keywords": "o-ring oring as568 -230 230 dash nbr nitrile buna-n 70 durometer seal gasket 63.1mm",
+  "summary": "Standard AS568 dash -230 O-ring at nominal actual size, modelled as an exact torus (inside diameter 63.09 mm, round cross-section 3.53 mm). Black nitrile (NBR) 70 Shore A.",
+  "specs": [
+   [
+    "Dash number",
+    "-230"
+   ],
+   [
+    "Inside diameter",
+    "2.484\" ± 0.020\" (63.09 mm)"
+   ],
+   [
+    "Cross-section W",
+    "0.139\" ± 0.004\" (3.53 mm)"
+   ],
+   [
+    "Outside diameter",
+    "2.762\" (70.15 mm)"
+   ],
+   [
+    "Material",
+    "Nitrile rubber (NBR), 70 Shore A, black"
+   ],
+   [
+    "Origin",
+    "Ring centre, mid-plane"
+   ]
+  ],
+  "tris": 8832,
+  "glb": "models/seals-as568-230.glb",
+  "thumb": "thumbs/seals-as568-230.jpg",
+  "orbit": "20deg 50deg auto",
+  "sources": [
+   {
+    "label": "Greene Tweed — AS568 standard O-ring sizing (PDF)",
+    "url": "https://www.gtweed.com/wp-content/uploads/AS568-standard-o-ring-sizing.pdf"
+   },
+   {
+    "label": "eFunda — AS568 O-ring size table",
+    "url": "https://www.efunda.com/designstandards/oring/oring_as568.cfm"
+   },
+   {
+    "label": "Global O-Ring — AS568 series cross-sections",
+    "url": "https://www.globaloring.com/as568-size-chart/"
+   }
+  ],
+  "reference": "AS568 actual ID and cross-section with tolerances (Greene Tweed AS568 sizing chart; -0xx also eFunda)."
+ },
+ {
+  "slug": "seals-as568-325",
+  "name": "AS568-325 O-ring",
+  "family": "O-rings (AS568)",
+  "standard": "SAE AS568 (ARP568)",
+  "category": "Hardware",
+  "key": "ID 1.475\" (37.47 mm) × CS 0.210\" (5.33 mm)",
+  "keywords": "o-ring oring as568 -325 325 dash nbr nitrile buna-n 70 durometer seal gasket 37.5mm",
+  "summary": "Standard AS568 dash -325 O-ring at nominal actual size, modelled as an exact torus (inside diameter 37.47 mm, round cross-section 5.33 mm). Black nitrile (NBR) 70 Shore A.",
+  "specs": [
+   [
+    "Dash number",
+    "-325"
+   ],
+   [
+    "Inside diameter",
+    "1.475\" ± 0.015\" (37.47 mm)"
+   ],
+   [
+    "Cross-section W",
+    "0.210\" ± 0.005\" (5.33 mm)"
+   ],
+   [
+    "Outside diameter",
+    "1.895\" (48.13 mm)"
+   ],
+   [
+    "Material",
+    "Nitrile rubber (NBR), 70 Shore A, black"
+   ],
+   [
+    "Origin",
+    "Ring centre, mid-plane"
+   ]
+  ],
+  "tris": 3648,
+  "glb": "models/seals-as568-325.glb",
+  "thumb": "thumbs/seals-as568-325.jpg",
+  "orbit": "20deg 50deg auto",
+  "sources": [
+   {
+    "label": "Greene Tweed — AS568 standard O-ring sizing (PDF)",
+    "url": "https://www.gtweed.com/wp-content/uploads/AS568-standard-o-ring-sizing.pdf"
+   },
+   {
+    "label": "eFunda — AS568 O-ring size table",
+    "url": "https://www.efunda.com/designstandards/oring/oring_as568.cfm"
+   },
+   {
+    "label": "Global O-Ring — AS568 series cross-sections",
+    "url": "https://www.globaloring.com/as568-size-chart/"
+   }
+  ],
+  "reference": "AS568 actual ID and cross-section with tolerances (Greene Tweed AS568 sizing chart; -0xx also eFunda)."
+ },
+ {
+  "slug": "seals-as568-326",
+  "name": "AS568-326 O-ring",
+  "family": "O-rings (AS568)",
+  "standard": "SAE AS568 (ARP568)",
+  "category": "Hardware",
+  "key": "ID 1.600\" (40.64 mm) × CS 0.210\" (5.33 mm)",
+  "keywords": "o-ring oring as568 -326 326 dash nbr nitrile buna-n 70 durometer seal gasket 40.6mm",
+  "summary": "Standard AS568 dash -326 O-ring at nominal actual size, modelled as an exact torus (inside diameter 40.64 mm, round cross-section 5.33 mm). Black nitrile (NBR) 70 Shore A.",
+  "specs": [
+   [
+    "Dash number",
+    "-326"
+   ],
+   [
+    "Inside diameter",
+    "1.600\" ± 0.015\" (40.64 mm)"
+   ],
+   [
+    "Cross-section W",
+    "0.210\" ± 0.005\" (5.33 mm)"
+   ],
+   [
+    "Outside diameter",
+    "2.020\" (51.31 mm)"
+   ],
+   [
+    "Material",
+    "Nitrile rubber (NBR), 70 Shore A, black"
+   ],
+   [
+    "Origin",
+    "Ring centre, mid-plane"
+   ]
+  ],
+  "tris": 4032,
+  "glb": "models/seals-as568-326.glb",
+  "thumb": "thumbs/seals-as568-326.jpg",
+  "orbit": "20deg 50deg auto",
+  "sources": [
+   {
+    "label": "Greene Tweed — AS568 standard O-ring sizing (PDF)",
+    "url": "https://www.gtweed.com/wp-content/uploads/AS568-standard-o-ring-sizing.pdf"
+   },
+   {
+    "label": "eFunda — AS568 O-ring size table",
+    "url": "https://www.efunda.com/designstandards/oring/oring_as568.cfm"
+   },
+   {
+    "label": "Global O-Ring — AS568 series cross-sections",
+    "url": "https://www.globaloring.com/as568-size-chart/"
+   }
+  ],
+  "reference": "AS568 actual ID and cross-section with tolerances (Greene Tweed AS568 sizing chart; -0xx also eFunda)."
+ },
+ {
+  "slug": "seals-as568-328",
+  "name": "AS568-328 O-ring",
+  "family": "O-rings (AS568)",
+  "standard": "SAE AS568 (ARP568)",
+  "category": "Hardware",
+  "key": "ID 1.850\" (46.99 mm) × CS 0.210\" (5.33 mm)",
+  "keywords": "o-ring oring as568 -328 328 dash nbr nitrile buna-n 70 durometer seal gasket 47.0mm",
+  "summary": "Standard AS568 dash -328 O-ring at nominal actual size, modelled as an exact torus (inside diameter 46.99 mm, round cross-section 5.33 mm). Black nitrile (NBR) 70 Shore A.",
+  "specs": [
+   [
+    "Dash number",
+    "-328"
+   ],
+   [
+    "Inside diameter",
+    "1.850\" ± 0.015\" (46.99 mm)"
+   ],
+   [
+    "Cross-section W",
+    "0.210\" ± 0.005\" (5.33 mm)"
+   ],
+   [
+    "Outside diameter",
+    "2.270\" (57.66 mm)"
+   ],
+   [
+    "Material",
+    "Nitrile rubber (NBR), 70 Shore A, black"
+   ],
+   [
+    "Origin",
+    "Ring centre, mid-plane"
+   ]
+  ],
+  "tris": 4608,
+  "glb": "models/seals-as568-328.glb",
+  "thumb": "thumbs/seals-as568-328.jpg",
+  "orbit": "20deg 50deg auto",
+  "sources": [
+   {
+    "label": "Greene Tweed — AS568 standard O-ring sizing (PDF)",
+    "url": "https://www.gtweed.com/wp-content/uploads/AS568-standard-o-ring-sizing.pdf"
+   },
+   {
+    "label": "eFunda — AS568 O-ring size table",
+    "url": "https://www.efunda.com/designstandards/oring/oring_as568.cfm"
+   },
+   {
+    "label": "Global O-Ring — AS568 series cross-sections",
+    "url": "https://www.globaloring.com/as568-size-chart/"
+   }
+  ],
+  "reference": "AS568 actual ID and cross-section with tolerances (Greene Tweed AS568 sizing chart; -0xx also eFunda)."
+ },
+ {
+  "slug": "seals-as568-330",
+  "name": "AS568-330 O-ring",
+  "family": "O-rings (AS568)",
+  "standard": "SAE AS568 (ARP568)",
+  "category": "Hardware",
+  "key": "ID 2.100\" (53.34 mm) × CS 0.210\" (5.33 mm)",
+  "keywords": "o-ring oring as568 -330 330 dash nbr nitrile buna-n 70 durometer seal gasket 53.3mm",
+  "summary": "Standard AS568 dash -330 O-ring at nominal actual size, modelled as an exact torus (inside diameter 53.34 mm, round cross-section 5.33 mm). Black nitrile (NBR) 70 Shore A.",
+  "specs": [
+   [
+    "Dash number",
+    "-330"
+   ],
+   [
+    "Inside diameter",
+    "2.100\" ± 0.018\" (53.34 mm)"
+   ],
+   [
+    "Cross-section W",
+    "0.210\" ± 0.005\" (5.33 mm)"
+   ],
+   [
+    "Outside diameter",
+    "2.520\" (64.01 mm)"
+   ],
+   [
+    "Material",
+    "Nitrile rubber (NBR), 70 Shore A, black"
+   ],
+   [
+    "Origin",
+    "Ring centre, mid-plane"
+   ]
+  ],
+  "tris": 5184,
+  "glb": "models/seals-as568-330.glb",
+  "thumb": "thumbs/seals-as568-330.jpg",
+  "orbit": "20deg 50deg auto",
+  "sources": [
+   {
+    "label": "Greene Tweed — AS568 standard O-ring sizing (PDF)",
+    "url": "https://www.gtweed.com/wp-content/uploads/AS568-standard-o-ring-sizing.pdf"
+   },
+   {
+    "label": "eFunda — AS568 O-ring size table",
+    "url": "https://www.efunda.com/designstandards/oring/oring_as568.cfm"
+   },
+   {
+    "label": "Global O-Ring — AS568 series cross-sections",
+    "url": "https://www.globaloring.com/as568-size-chart/"
+   }
+  ],
+  "reference": "AS568 actual ID and cross-section with tolerances (Greene Tweed AS568 sizing chart; -0xx also eFunda)."
+ },
+ {
+  "slug": "seals-as568-332",
+  "name": "AS568-332 O-ring",
+  "family": "O-rings (AS568)",
+  "standard": "SAE AS568 (ARP568)",
+  "category": "Hardware",
+  "key": "ID 2.350\" (59.69 mm) × CS 0.210\" (5.33 mm)",
+  "keywords": "o-ring oring as568 -332 332 dash nbr nitrile buna-n 70 durometer seal gasket 59.7mm",
+  "summary": "Standard AS568 dash -332 O-ring at nominal actual size, modelled as an exact torus (inside diameter 59.69 mm, round cross-section 5.33 mm). Black nitrile (NBR) 70 Shore A.",
+  "specs": [
+   [
+    "Dash number",
+    "-332"
+   ],
+   [
+    "Inside diameter",
+    "2.350\" ± 0.018\" (59.69 mm)"
+   ],
+   [
+    "Cross-section W",
+    "0.210\" ± 0.005\" (5.33 mm)"
+   ],
+   [
+    "Outside diameter",
+    "2.770\" (70.36 mm)"
+   ],
+   [
+    "Material",
+    "Nitrile rubber (NBR), 70 Shore A, black"
+   ],
+   [
+    "Origin",
+    "Ring centre, mid-plane"
+   ]
+  ],
+  "tris": 5760,
+  "glb": "models/seals-as568-332.glb",
+  "thumb": "thumbs/seals-as568-332.jpg",
+  "orbit": "20deg 50deg auto",
+  "sources": [
+   {
+    "label": "Greene Tweed — AS568 standard O-ring sizing (PDF)",
+    "url": "https://www.gtweed.com/wp-content/uploads/AS568-standard-o-ring-sizing.pdf"
+   },
+   {
+    "label": "eFunda — AS568 O-ring size table",
+    "url": "https://www.efunda.com/designstandards/oring/oring_as568.cfm"
+   },
+   {
+    "label": "Global O-Ring — AS568 series cross-sections",
+    "url": "https://www.globaloring.com/as568-size-chart/"
+   }
+  ],
+  "reference": "AS568 actual ID and cross-section with tolerances (Greene Tweed AS568 sizing chart; -0xx also eFunda)."
+ },
+ {
+  "slug": "seals-as568-334",
+  "name": "AS568-334 O-ring",
+  "family": "O-rings (AS568)",
+  "standard": "SAE AS568 (ARP568)",
+  "category": "Hardware",
+  "key": "ID 2.600\" (66.04 mm) × CS 0.210\" (5.33 mm)",
+  "keywords": "o-ring oring as568 -334 334 dash nbr nitrile buna-n 70 durometer seal gasket 66.0mm",
+  "summary": "Standard AS568 dash -334 O-ring at nominal actual size, modelled as an exact torus (inside diameter 66.04 mm, round cross-section 5.33 mm). Black nitrile (NBR) 70 Shore A.",
+  "specs": [
+   [
+    "Dash number",
+    "-334"
+   ],
+   [
+    "Inside diameter",
+    "2.600\" ± 0.020\" (66.04 mm)"
+   ],
+   [
+    "Cross-section W",
+    "0.210\" ± 0.005\" (5.33 mm)"
+   ],
+   [
+    "Outside diameter",
+    "3.020\" (76.71 mm)"
+   ],
+   [
+    "Material",
+    "Nitrile rubber (NBR), 70 Shore A, black"
+   ],
+   [
+    "Origin",
+    "Ring centre, mid-plane"
+   ]
+  ],
+  "tris": 6144,
+  "glb": "models/seals-as568-334.glb",
+  "thumb": "thumbs/seals-as568-334.jpg",
+  "orbit": "20deg 50deg auto",
+  "sources": [
+   {
+    "label": "Greene Tweed — AS568 standard O-ring sizing (PDF)",
+    "url": "https://www.gtweed.com/wp-content/uploads/AS568-standard-o-ring-sizing.pdf"
+   },
+   {
+    "label": "eFunda — AS568 O-ring size table",
+    "url": "https://www.efunda.com/designstandards/oring/oring_as568.cfm"
+   },
+   {
+    "label": "Global O-Ring — AS568 series cross-sections",
+    "url": "https://www.globaloring.com/as568-size-chart/"
+   }
+  ],
+  "reference": "AS568 actual ID and cross-section with tolerances (Greene Tweed AS568 sizing chart; -0xx also eFunda)."
+ },
+ {
+  "slug": "seals-as568-336",
+  "name": "AS568-336 O-ring",
+  "family": "O-rings (AS568)",
+  "standard": "SAE AS568 (ARP568)",
+  "category": "Hardware",
+  "key": "ID 2.850\" (72.39 mm) × CS 0.210\" (5.33 mm)",
+  "keywords": "o-ring oring as568 -336 336 dash nbr nitrile buna-n 70 durometer seal gasket 72.4mm",
+  "summary": "Standard AS568 dash -336 O-ring at nominal actual size, modelled as an exact torus (inside diameter 72.39 mm, round cross-section 5.33 mm). Black nitrile (NBR) 70 Shore A.",
+  "specs": [
+   [
+    "Dash number",
+    "-336"
+   ],
+   [
+    "Inside diameter",
+    "2.850\" ± 0.020\" (72.39 mm)"
+   ],
+   [
+    "Cross-section W",
+    "0.210\" ± 0.005\" (5.33 mm)"
+   ],
+   [
+    "Outside diameter",
+    "3.270\" (83.06 mm)"
+   ],
+   [
+    "Material",
+    "Nitrile rubber (NBR), 70 Shore A, black"
+   ],
+   [
+    "Origin",
+    "Ring centre, mid-plane"
+   ]
+  ],
+  "tris": 6720,
+  "glb": "models/seals-as568-336.glb",
+  "thumb": "thumbs/seals-as568-336.jpg",
+  "orbit": "20deg 50deg auto",
+  "sources": [
+   {
+    "label": "Greene Tweed — AS568 standard O-ring sizing (PDF)",
+    "url": "https://www.gtweed.com/wp-content/uploads/AS568-standard-o-ring-sizing.pdf"
+   },
+   {
+    "label": "eFunda — AS568 O-ring size table",
+    "url": "https://www.efunda.com/designstandards/oring/oring_as568.cfm"
+   },
+   {
+    "label": "Global O-Ring — AS568 series cross-sections",
+    "url": "https://www.globaloring.com/as568-size-chart/"
+   }
+  ],
+  "reference": "AS568 actual ID and cross-section with tolerances (Greene Tweed AS568 sizing chart; -0xx also eFunda)."
+ },
+ {
+  "slug": "seals-as568-338",
+  "name": "AS568-338 O-ring",
+  "family": "O-rings (AS568)",
+  "standard": "SAE AS568 (ARP568)",
+  "category": "Hardware",
+  "key": "ID 3.100\" (78.74 mm) × CS 0.210\" (5.33 mm)",
+  "keywords": "o-ring oring as568 -338 338 dash nbr nitrile buna-n 70 durometer seal gasket 78.7mm",
+  "summary": "Standard AS568 dash -338 O-ring at nominal actual size, modelled as an exact torus (inside diameter 78.74 mm, round cross-section 5.33 mm). Black nitrile (NBR) 70 Shore A.",
+  "specs": [
+   [
+    "Dash number",
+    "-338"
+   ],
+   [
+    "Inside diameter",
+    "3.100\" ± 0.024\" (78.74 mm)"
+   ],
+   [
+    "Cross-section W",
+    "0.210\" ± 0.005\" (5.33 mm)"
+   ],
+   [
+    "Outside diameter",
+    "3.520\" (89.41 mm)"
+   ],
+   [
+    "Material",
+    "Nitrile rubber (NBR), 70 Shore A, black"
+   ],
+   [
+    "Origin",
+    "Ring centre, mid-plane"
+   ]
+  ],
+  "tris": 7296,
+  "glb": "models/seals-as568-338.glb",
+  "thumb": "thumbs/seals-as568-338.jpg",
+  "orbit": "20deg 50deg auto",
+  "sources": [
+   {
+    "label": "Greene Tweed — AS568 standard O-ring sizing (PDF)",
+    "url": "https://www.gtweed.com/wp-content/uploads/AS568-standard-o-ring-sizing.pdf"
+   },
+   {
+    "label": "eFunda — AS568 O-ring size table",
+    "url": "https://www.efunda.com/designstandards/oring/oring_as568.cfm"
+   },
+   {
+    "label": "Global O-Ring — AS568 series cross-sections",
+    "url": "https://www.globaloring.com/as568-size-chart/"
+   }
+  ],
+  "reference": "AS568 actual ID and cross-section with tolerances (Greene Tweed AS568 sizing chart; -0xx also eFunda)."
+ },
+ {
+  "slug": "seals-worm-clamp-sae6",
+  "name": "SAE 6 worm-drive hose clamp",
+  "family": "Worm-drive hose clamps",
+  "standard": "SAE J1508 Type F",
+  "category": "Hardware",
+  "key": "SAE 6 · 3/8\"–7/8\" (10–22 mm) · 1/2\" band · 5/16\" hex",
+  "keywords": "hose clamp worm drive worm gear jubilee clip sae 6 type f stainless 1/2 band 5/16 hex perforated",
+  "summary": "SAE size 6 worm-drive hose clamp (3/8\"–7/8\" range), shown closed at 15.9 mm, near mid-range, with the free end overlapping the band. Slotted 1/2\" stainless band, a formed housing and a slotted 5/16\" hex worm screw.",
+  "specs": [
+   [
+    "SAE size",
+    "6"
+   ],
+   [
+    "Clamping range",
+    "3/8\"–7/8\" (9.5–22.2 mm)"
+   ],
+   [
+    "Modelled closed diameter",
+    "15.9 mm"
+   ],
+   [
+    "Band",
+    "1/2\" (12.7 mm) × 0.022\" (0.56 mm), slotted"
+   ],
+   [
+    "Screw",
+    "5/16\" (7.94 mm) slotted hex head worm screw"
+   ],
+   [
+    "Housing",
+    "≈ 18 × 16.5 × 9.3 mm (L × W × H above hose)"
+   ],
+   [
+    "Material",
+    "Stainless steel band, housing and screw"
+   ]
+  ],
+  "tris": 6682,
+  "glb": "models/seals-worm-clamp-sae6.glb",
+  "thumb": "thumbs/seals-worm-clamp-sae6.jpg",
+  "orbit": "20deg 55deg auto",
+  "sources": [
+   {
+    "label": "Zoro — Hose clamp size chart (SAE sizes; Type F 1/2\" band, 5/16\" hex)",
+    "url": "https://www.zoro.com/resourcehub/hose-clamp-size-chart/"
+   },
+   {
+    "label": "Zoro — SAE 6 worm-gear clamp spec (1/2\" band, 0.022\" thick, 5/16\" slotted hex)",
+    "url": "https://www.zoro.com/zoro-select-hose-clamp-12-to-78-in-sae-6-ss-pk10-5306/i/G1832582/"
+   },
+   {
+    "label": "12 mm DIN 3017 worm-drive clamp data sheet (housing width/height)",
+    "url": "https://cdn.shopify.com/s/files/1/0269/1311/2141/files/worm-din3017-12mm.pdf"
+   }
+  ],
+  "reference": "SAE size ranges from the Zoro SAE chart; 1/2\" × 0.022\" slotted band and 5/16\" slotted hex from a stocked SAE worm-gear clamp spec; housing envelope sized within the 12 mm DIN 3017 data sheet (≤18 mm wide, ~11 mm high). Slot pitch (2.1 mm), worm-thread profile and housing length are representative and not from a standard."
+ },
+ {
+  "slug": "seals-worm-clamp-sae8",
+  "name": "SAE 8 worm-drive hose clamp",
+  "family": "Worm-drive hose clamps",
+  "standard": "SAE J1508 Type F",
+  "category": "Hardware",
+  "key": "SAE 8 · 7/16\"–1\" (11–25 mm) · 1/2\" band · 5/16\" hex",
+  "keywords": "hose clamp worm drive worm gear jubilee clip sae 8 type f stainless 1/2 band 5/16 hex perforated",
+  "summary": "SAE size 8 worm-drive hose clamp (7/16\"–1\" range), shown closed at 18.3 mm, near mid-range, with the free end overlapping the band. Slotted 1/2\" stainless band, a formed housing and a slotted 5/16\" hex worm screw.",
+  "specs": [
+   [
+    "SAE size",
+    "8"
+   ],
+   [
+    "Clamping range",
+    "7/16\"–1\" (11.1–25.4 mm)"
+   ],
+   [
+    "Modelled closed diameter",
+    "18.3 mm"
+   ],
+   [
+    "Band",
+    "1/2\" (12.7 mm) × 0.022\" (0.56 mm), slotted"
+   ],
+   [
+    "Screw",
+    "5/16\" (7.94 mm) slotted hex head worm screw"
+   ],
+   [
+    "Housing",
+    "≈ 18 × 16.5 × 9.3 mm (L × W × H above hose)"
+   ],
+   [
+    "Material",
+    "Stainless steel band, housing and screw"
+   ]
+  ],
+  "tris": 6934,
+  "glb": "models/seals-worm-clamp-sae8.glb",
+  "thumb": "thumbs/seals-worm-clamp-sae8.jpg",
+  "orbit": "20deg 55deg auto",
+  "sources": [
+   {
+    "label": "Zoro — Hose clamp size chart (SAE sizes; Type F 1/2\" band, 5/16\" hex)",
+    "url": "https://www.zoro.com/resourcehub/hose-clamp-size-chart/"
+   },
+   {
+    "label": "Zoro — SAE 6 worm-gear clamp spec (1/2\" band, 0.022\" thick, 5/16\" slotted hex)",
+    "url": "https://www.zoro.com/zoro-select-hose-clamp-12-to-78-in-sae-6-ss-pk10-5306/i/G1832582/"
+   },
+   {
+    "label": "12 mm DIN 3017 worm-drive clamp data sheet (housing width/height)",
+    "url": "https://cdn.shopify.com/s/files/1/0269/1311/2141/files/worm-din3017-12mm.pdf"
+   }
+  ],
+  "reference": "SAE size ranges from the Zoro SAE chart; 1/2\" × 0.022\" slotted band and 5/16\" slotted hex from a stocked SAE worm-gear clamp spec; housing envelope sized within the 12 mm DIN 3017 data sheet (≤18 mm wide, ~11 mm high). Slot pitch (2.1 mm), worm-thread profile and housing length are representative and not from a standard."
+ },
+ {
+  "slug": "seals-worm-clamp-sae10",
+  "name": "SAE 10 worm-drive hose clamp",
+  "family": "Worm-drive hose clamps",
+  "standard": "SAE J1508 Type F",
+  "category": "Hardware",
+  "key": "SAE 10 · 1/2\"–1-1/8\" (13–29 mm) · 1/2\" band · 5/16\" hex",
+  "keywords": "hose clamp worm drive worm gear jubilee clip sae 10 type f stainless 1/2 band 5/16 hex perforated",
+  "summary": "SAE size 10 worm-drive hose clamp (1/2\"–1-1/8\" range), shown closed at 20.6 mm, near mid-range, with the free end overlapping the band. Slotted 1/2\" stainless band, a formed housing and a slotted 5/16\" hex worm screw.",
+  "specs": [
+   [
+    "SAE size",
+    "10"
+   ],
+   [
+    "Clamping range",
+    "1/2\"–1-1/8\" (12.7–28.6 mm)"
+   ],
+   [
+    "Modelled closed diameter",
+    "20.6 mm"
+   ],
+   [
+    "Band",
+    "1/2\" (12.7 mm) × 0.022\" (0.56 mm), slotted"
+   ],
+   [
+    "Screw",
+    "5/16\" (7.94 mm) slotted hex head worm screw"
+   ],
+   [
+    "Housing",
+    "≈ 18 × 16.5 × 9.3 mm (L × W × H above hose)"
+   ],
+   [
+    "Material",
+    "Stainless steel band, housing and screw"
+   ]
+  ],
+  "tris": 7842,
+  "glb": "models/seals-worm-clamp-sae10.glb",
+  "thumb": "thumbs/seals-worm-clamp-sae10.jpg",
+  "orbit": "20deg 55deg auto",
+  "sources": [
+   {
+    "label": "Zoro — Hose clamp size chart (SAE sizes; Type F 1/2\" band, 5/16\" hex)",
+    "url": "https://www.zoro.com/resourcehub/hose-clamp-size-chart/"
+   },
+   {
+    "label": "Zoro — SAE 6 worm-gear clamp spec (1/2\" band, 0.022\" thick, 5/16\" slotted hex)",
+    "url": "https://www.zoro.com/zoro-select-hose-clamp-12-to-78-in-sae-6-ss-pk10-5306/i/G1832582/"
+   },
+   {
+    "label": "12 mm DIN 3017 worm-drive clamp data sheet (housing width/height)",
+    "url": "https://cdn.shopify.com/s/files/1/0269/1311/2141/files/worm-din3017-12mm.pdf"
+   }
+  ],
+  "reference": "SAE size ranges from the Zoro SAE chart; 1/2\" × 0.022\" slotted band and 5/16\" slotted hex from a stocked SAE worm-gear clamp spec; housing envelope sized within the 12 mm DIN 3017 data sheet (≤18 mm wide, ~11 mm high). Slot pitch (2.1 mm), worm-thread profile and housing length are representative and not from a standard."
+ },
+ {
+  "slug": "seals-worm-clamp-sae12",
+  "name": "SAE 12 worm-drive hose clamp",
+  "family": "Worm-drive hose clamps",
+  "standard": "SAE J1508 Type F",
+  "category": "Hardware",
+  "key": "SAE 12 · 1/2\"–1-1/4\" (13–32 mm) · 1/2\" band · 5/16\" hex",
+  "keywords": "hose clamp worm drive worm gear jubilee clip sae 12 type f stainless 1/2 band 5/16 hex perforated",
+  "summary": "SAE size 12 worm-drive hose clamp (1/2\"–1-1/4\" range), shown closed at 22.2 mm, near mid-range, with the free end overlapping the band. Slotted 1/2\" stainless band, a formed housing and a slotted 5/16\" hex worm screw.",
+  "specs": [
+   [
+    "SAE size",
+    "12"
+   ],
+   [
+    "Clamping range",
+    "1/2\"–1-1/4\" (12.7–31.8 mm)"
+   ],
+   [
+    "Modelled closed diameter",
+    "22.2 mm"
+   ],
+   [
+    "Band",
+    "1/2\" (12.7 mm) × 0.022\" (0.56 mm), slotted"
+   ],
+   [
+    "Screw",
+    "5/16\" (7.94 mm) slotted hex head worm screw"
+   ],
+   [
+    "Housing",
+    "≈ 18 × 16.5 × 9.3 mm (L × W × H above hose)"
+   ],
+   [
+    "Material",
+    "Stainless steel band, housing and screw"
+   ]
+  ],
+  "tris": 7486,
+  "glb": "models/seals-worm-clamp-sae12.glb",
+  "thumb": "thumbs/seals-worm-clamp-sae12.jpg",
+  "orbit": "20deg 55deg auto",
+  "sources": [
+   {
+    "label": "Zoro — Hose clamp size chart (SAE sizes; Type F 1/2\" band, 5/16\" hex)",
+    "url": "https://www.zoro.com/resourcehub/hose-clamp-size-chart/"
+   },
+   {
+    "label": "Zoro — SAE 6 worm-gear clamp spec (1/2\" band, 0.022\" thick, 5/16\" slotted hex)",
+    "url": "https://www.zoro.com/zoro-select-hose-clamp-12-to-78-in-sae-6-ss-pk10-5306/i/G1832582/"
+   },
+   {
+    "label": "12 mm DIN 3017 worm-drive clamp data sheet (housing width/height)",
+    "url": "https://cdn.shopify.com/s/files/1/0269/1311/2141/files/worm-din3017-12mm.pdf"
+   }
+  ],
+  "reference": "SAE size ranges from the Zoro SAE chart; 1/2\" × 0.022\" slotted band and 5/16\" slotted hex from a stocked SAE worm-gear clamp spec; housing envelope sized within the 12 mm DIN 3017 data sheet (≤18 mm wide, ~11 mm high). Slot pitch (2.1 mm), worm-thread profile and housing length are representative and not from a standard."
+ },
+ {
+  "slug": "seals-worm-clamp-sae16",
+  "name": "SAE 16 worm-drive hose clamp",
+  "family": "Worm-drive hose clamps",
+  "standard": "SAE J1508 Type F",
+  "category": "Hardware",
+  "key": "SAE 16 · 3/4\"–1-1/2\" (19–38 mm) · 1/2\" band · 5/16\" hex",
+  "keywords": "hose clamp worm drive worm gear jubilee clip sae 16 type f stainless 1/2 band 5/16 hex perforated",
+  "summary": "SAE size 16 worm-drive hose clamp (3/4\"–1-1/2\" range), shown closed at 28.6 mm, near mid-range, with the free end overlapping the band. Slotted 1/2\" stainless band, a formed housing and a slotted 5/16\" hex worm screw.",
+  "specs": [
+   [
+    "SAE size",
+    "16"
+   ],
+   [
+    "Clamping range",
+    "3/4\"–1-1/2\" (19.0–38.1 mm)"
+   ],
+   [
+    "Modelled closed diameter",
+    "28.6 mm"
+   ],
+   [
+    "Band",
+    "1/2\" (12.7 mm) × 0.022\" (0.56 mm), slotted"
+   ],
+   [
+    "Screw",
+    "5/16\" (7.94 mm) slotted hex head worm screw"
+   ],
+   [
+    "Housing",
+    "≈ 18 × 16.5 × 9.3 mm (L × W × H above hose)"
+   ],
+   [
+    "Material",
+    "Stainless steel band, housing and screw"
+   ]
+  ],
+  "tris": 8002,
+  "glb": "models/seals-worm-clamp-sae16.glb",
+  "thumb": "thumbs/seals-worm-clamp-sae16.jpg",
+  "orbit": "20deg 55deg auto",
+  "sources": [
+   {
+    "label": "Zoro — Hose clamp size chart (SAE sizes; Type F 1/2\" band, 5/16\" hex)",
+    "url": "https://www.zoro.com/resourcehub/hose-clamp-size-chart/"
+   },
+   {
+    "label": "Zoro — SAE 6 worm-gear clamp spec (1/2\" band, 0.022\" thick, 5/16\" slotted hex)",
+    "url": "https://www.zoro.com/zoro-select-hose-clamp-12-to-78-in-sae-6-ss-pk10-5306/i/G1832582/"
+   },
+   {
+    "label": "12 mm DIN 3017 worm-drive clamp data sheet (housing width/height)",
+    "url": "https://cdn.shopify.com/s/files/1/0269/1311/2141/files/worm-din3017-12mm.pdf"
+   }
+  ],
+  "reference": "SAE size ranges from the Zoro SAE chart; 1/2\" × 0.022\" slotted band and 5/16\" slotted hex from a stocked SAE worm-gear clamp spec; housing envelope sized within the 12 mm DIN 3017 data sheet (≤18 mm wide, ~11 mm high). Slot pitch (2.1 mm), worm-thread profile and housing length are representative and not from a standard."
+ },
+ {
+  "slug": "seals-worm-clamp-sae20",
+  "name": "SAE 20 worm-drive hose clamp",
+  "family": "Worm-drive hose clamps",
+  "standard": "SAE J1508 Type F",
+  "category": "Hardware",
+  "key": "SAE 20 · 3/4\"–1-3/4\" (19–44 mm) · 1/2\" band · 5/16\" hex",
+  "keywords": "hose clamp worm drive worm gear jubilee clip sae 20 type f stainless 1/2 band 5/16 hex perforated",
+  "summary": "SAE size 20 worm-drive hose clamp (3/4\"–1-3/4\" range), shown closed at 31.8 mm, near mid-range, with the free end overlapping the band. Slotted 1/2\" stainless band, a formed housing and a slotted 5/16\" hex worm screw.",
+  "specs": [
+   [
+    "SAE size",
+    "20"
+   ],
+   [
+    "Clamping range",
+    "3/4\"–1-3/4\" (19.0–44.4 mm)"
+   ],
+   [
+    "Modelled closed diameter",
+    "31.8 mm"
+   ],
+   [
+    "Band",
+    "1/2\" (12.7 mm) × 0.022\" (0.56 mm), slotted"
+   ],
+   [
+    "Screw",
+    "5/16\" (7.94 mm) slotted hex head worm screw"
+   ],
+   [
+    "Housing",
+    "≈ 18 × 16.5 × 9.3 mm (L × W × H above hose)"
+   ],
+   [
+    "Material",
+    "Stainless steel band, housing and screw"
+   ]
+  ],
+  "tris": 7714,
+  "glb": "models/seals-worm-clamp-sae20.glb",
+  "thumb": "thumbs/seals-worm-clamp-sae20.jpg",
+  "orbit": "20deg 55deg auto",
+  "sources": [
+   {
+    "label": "Zoro — Hose clamp size chart (SAE sizes; Type F 1/2\" band, 5/16\" hex)",
+    "url": "https://www.zoro.com/resourcehub/hose-clamp-size-chart/"
+   },
+   {
+    "label": "Zoro — SAE 6 worm-gear clamp spec (1/2\" band, 0.022\" thick, 5/16\" slotted hex)",
+    "url": "https://www.zoro.com/zoro-select-hose-clamp-12-to-78-in-sae-6-ss-pk10-5306/i/G1832582/"
+   },
+   {
+    "label": "12 mm DIN 3017 worm-drive clamp data sheet (housing width/height)",
+    "url": "https://cdn.shopify.com/s/files/1/0269/1311/2141/files/worm-din3017-12mm.pdf"
+   }
+  ],
+  "reference": "SAE size ranges from the Zoro SAE chart; 1/2\" × 0.022\" slotted band and 5/16\" slotted hex from a stocked SAE worm-gear clamp spec; housing envelope sized within the 12 mm DIN 3017 data sheet (≤18 mm wide, ~11 mm high). Slot pitch (2.1 mm), worm-thread profile and housing length are representative and not from a standard."
+ },
+ {
+  "slug": "seals-worm-clamp-sae24",
+  "name": "SAE 24 worm-drive hose clamp",
+  "family": "Worm-drive hose clamps",
+  "standard": "SAE J1508 Type F",
+  "category": "Hardware",
+  "key": "SAE 24 · 1\"–2\" (25–51 mm) · 1/2\" band · 5/16\" hex",
+  "keywords": "hose clamp worm drive worm gear jubilee clip sae 24 type f stainless 1/2 band 5/16 hex perforated",
+  "summary": "SAE size 24 worm-drive hose clamp (1\"–2\" range), shown closed at 38.1 mm, near mid-range, with the free end overlapping the band. Slotted 1/2\" stainless band, a formed housing and a slotted 5/16\" hex worm screw.",
+  "specs": [
+   [
+    "SAE size",
+    "24"
+   ],
+   [
+    "Clamping range",
+    "1\"–2\" (25.4–50.8 mm)"
+   ],
+   [
+    "Modelled closed diameter",
+    "38.1 mm"
+   ],
+   [
+    "Band",
+    "1/2\" (12.7 mm) × 0.022\" (0.56 mm), slotted"
+   ],
+   [
+    "Screw",
+    "5/16\" (7.94 mm) slotted hex head worm screw"
+   ],
+   [
+    "Housing",
+    "≈ 18 × 16.5 × 9.3 mm (L × W × H above hose)"
+   ],
+   [
+    "Material",
+    "Stainless steel band, housing and screw"
+   ]
+  ],
+  "tris": 9158,
+  "glb": "models/seals-worm-clamp-sae24.glb",
+  "thumb": "thumbs/seals-worm-clamp-sae24.jpg",
+  "orbit": "20deg 55deg auto",
+  "sources": [
+   {
+    "label": "Zoro — Hose clamp size chart (SAE sizes; Type F 1/2\" band, 5/16\" hex)",
+    "url": "https://www.zoro.com/resourcehub/hose-clamp-size-chart/"
+   },
+   {
+    "label": "Zoro — SAE 6 worm-gear clamp spec (1/2\" band, 0.022\" thick, 5/16\" slotted hex)",
+    "url": "https://www.zoro.com/zoro-select-hose-clamp-12-to-78-in-sae-6-ss-pk10-5306/i/G1832582/"
+   },
+   {
+    "label": "12 mm DIN 3017 worm-drive clamp data sheet (housing width/height)",
+    "url": "https://cdn.shopify.com/s/files/1/0269/1311/2141/files/worm-din3017-12mm.pdf"
+   }
+  ],
+  "reference": "SAE size ranges from the Zoro SAE chart; 1/2\" × 0.022\" slotted band and 5/16\" slotted hex from a stocked SAE worm-gear clamp spec; housing envelope sized within the 12 mm DIN 3017 data sheet (≤18 mm wide, ~11 mm high). Slot pitch (2.1 mm), worm-thread profile and housing length are representative and not from a standard."
+ },
+ {
+  "slug": "seals-worm-clamp-sae28",
+  "name": "SAE 28 worm-drive hose clamp",
+  "family": "Worm-drive hose clamps",
+  "standard": "SAE J1508 Type F",
+  "category": "Hardware",
+  "key": "SAE 28 · 1-1/4\"–2-1/4\" (32–57 mm) · 1/2\" band · 5/16\" hex",
+  "keywords": "hose clamp worm drive worm gear jubilee clip sae 28 type f stainless 1/2 band 5/16 hex perforated",
+  "summary": "SAE size 28 worm-drive hose clamp (1-1/4\"–2-1/4\" range), shown closed at 44.4 mm, near mid-range, with the free end overlapping the band. Slotted 1/2\" stainless band, a formed housing and a slotted 5/16\" hex worm screw.",
+  "specs": [
+   [
+    "SAE size",
+    "28"
+   ],
+   [
+    "Clamping range",
+    "1-1/4\"–2-1/4\" (31.8–57.1 mm)"
+   ],
+   [
+    "Modelled closed diameter",
+    "44.4 mm"
+   ],
+   [
+    "Band",
+    "1/2\" (12.7 mm) × 0.022\" (0.56 mm), slotted"
+   ],
+   [
+    "Screw",
+    "5/16\" (7.94 mm) slotted hex head worm screw"
+   ],
+   [
+    "Housing",
+    "≈ 18 × 16.5 × 9.3 mm (L × W × H above hose)"
+   ],
+   [
+    "Material",
+    "Stainless steel band, housing and screw"
+   ]
+  ],
+  "tris": 9706,
+  "glb": "models/seals-worm-clamp-sae28.glb",
+  "thumb": "thumbs/seals-worm-clamp-sae28.jpg",
+  "orbit": "20deg 55deg auto",
+  "sources": [
+   {
+    "label": "Zoro — Hose clamp size chart (SAE sizes; Type F 1/2\" band, 5/16\" hex)",
+    "url": "https://www.zoro.com/resourcehub/hose-clamp-size-chart/"
+   },
+   {
+    "label": "Zoro — SAE 6 worm-gear clamp spec (1/2\" band, 0.022\" thick, 5/16\" slotted hex)",
+    "url": "https://www.zoro.com/zoro-select-hose-clamp-12-to-78-in-sae-6-ss-pk10-5306/i/G1832582/"
+   },
+   {
+    "label": "12 mm DIN 3017 worm-drive clamp data sheet (housing width/height)",
+    "url": "https://cdn.shopify.com/s/files/1/0269/1311/2141/files/worm-din3017-12mm.pdf"
+   }
+  ],
+  "reference": "SAE size ranges from the Zoro SAE chart; 1/2\" × 0.022\" slotted band and 5/16\" slotted hex from a stocked SAE worm-gear clamp spec; housing envelope sized within the 12 mm DIN 3017 data sheet (≤18 mm wide, ~11 mm high). Slot pitch (2.1 mm), worm-thread profile and housing length are representative and not from a standard."
+ },
+ {
+  "slug": "seals-worm-clamp-sae32",
+  "name": "SAE 32 worm-drive hose clamp",
+  "family": "Worm-drive hose clamps",
+  "standard": "SAE J1508 Type F",
+  "category": "Hardware",
+  "key": "SAE 32 · 1-1/2\"–2-1/2\" (38–64 mm) · 1/2\" band · 5/16\" hex",
+  "keywords": "hose clamp worm drive worm gear jubilee clip sae 32 type f stainless 1/2 band 5/16 hex perforated",
+  "summary": "SAE size 32 worm-drive hose clamp (1-1/2\"–2-1/2\" range), shown closed at 50.8 mm, near mid-range, with the free end overlapping the band. Slotted 1/2\" stainless band, a formed housing and a slotted 5/16\" hex worm screw.",
+  "specs": [
+   [
+    "SAE size",
+    "32"
+   ],
+   [
+    "Clamping range",
+    "1-1/2\"–2-1/2\" (38.1–63.5 mm)"
+   ],
+   [
+    "Modelled closed diameter",
+    "50.8 mm"
+   ],
+   [
+    "Band",
+    "1/2\" (12.7 mm) × 0.022\" (0.56 mm), slotted"
+   ],
+   [
+    "Screw",
+    "5/16\" (7.94 mm) slotted hex head worm screw"
+   ],
+   [
+    "Housing",
+    "≈ 18 × 16.5 × 9.3 mm (L × W × H above hose)"
+   ],
+   [
+    "Material",
+    "Stainless steel band, housing and screw"
+   ]
+  ],
+  "tris": 10274,
+  "glb": "models/seals-worm-clamp-sae32.glb",
+  "thumb": "thumbs/seals-worm-clamp-sae32.jpg",
+  "orbit": "20deg 55deg auto",
+  "sources": [
+   {
+    "label": "Zoro — Hose clamp size chart (SAE sizes; Type F 1/2\" band, 5/16\" hex)",
+    "url": "https://www.zoro.com/resourcehub/hose-clamp-size-chart/"
+   },
+   {
+    "label": "Zoro — SAE 6 worm-gear clamp spec (1/2\" band, 0.022\" thick, 5/16\" slotted hex)",
+    "url": "https://www.zoro.com/zoro-select-hose-clamp-12-to-78-in-sae-6-ss-pk10-5306/i/G1832582/"
+   },
+   {
+    "label": "12 mm DIN 3017 worm-drive clamp data sheet (housing width/height)",
+    "url": "https://cdn.shopify.com/s/files/1/0269/1311/2141/files/worm-din3017-12mm.pdf"
+   }
+  ],
+  "reference": "SAE size ranges from the Zoro SAE chart; 1/2\" × 0.022\" slotted band and 5/16\" slotted hex from a stocked SAE worm-gear clamp spec; housing envelope sized within the 12 mm DIN 3017 data sheet (≤18 mm wide, ~11 mm high). Slot pitch (2.1 mm), worm-thread profile and housing length are representative and not from a standard."
+ }
+]
