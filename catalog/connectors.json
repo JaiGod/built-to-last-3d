@@ -1,0 +1,1168 @@
+[
+ {
+  "slug": "conn-usb-a-plug",
+  "name": "USB Type-A plug (USB 2.0) with overmold",
+  "family": "USB connectors",
+  "standard": "USB 2.0 Standard-A",
+  "category": "Electronics",
+  "key": "Shell 12.0 × 4.5 mm · 11.75 mm mating length",
+  "keywords": "usb a plug cable male usb 2.0 standard-a connector",
+  "summary": "USB Standard-A cable plug: nickel-plated steel shell 12.0 × 4.5 mm, black insulator with four gold contacts (VBUS/GND longer than D−/D+ so power mates first), latch windows, moulded strain relief and Ø4 mm cable stub.",
+  "specs": [
+   [
+    "Shell outside",
+    "12.0 × 4.5 mm"
+   ],
+   [
+    "Mating length",
+    "11.75 mm (min)"
+   ],
+   [
+    "Contacts",
+    "4 (1 VBUS, 2 D−, 3 D+, 4 GND)"
+   ],
+   [
+    "Contact pitch",
+    "3.5 / 1.0 mm from centre"
+   ],
+   [
+    "Cable",
+    "Ø4.0 mm stub"
+   ]
+  ],
+  "sources": [
+   {
+    "label": "Wikipedia — USB hardware (connector dimension table)",
+    "url": "https://en.wikipedia.org/wiki/USB_hardware"
+   },
+   {
+    "label": "Access Communications — USB connector dimensions",
+    "url": "https://www.accesscomms.com.au/usb-connector-dimensions/"
+   }
+  ],
+  "reference": "Plug face from the USB hardware dimension table (12.0 × 4.5, min length 11.75); overmold and contact layout are typical, not from a single drawing.",
+  "orbit": "25deg 65deg auto",
+  "tris": 840,
+  "glb": "models/conn-usb-a-plug.glb",
+  "thumb": "thumbs/conn-usb-a-plug.jpg"
+ },
+ {
+  "slug": "conn-usb-a-receptacle",
+  "name": "USB Type-A receptacle, PCB right-angle",
+  "family": "USB connectors",
+  "standard": "USB 2.0 Standard-A",
+  "category": "Electronics",
+  "key": "Opening 12.5 × 5.12 mm · 14 mm deep",
+  "keywords": "usb a receptacle socket female pcb through hole right angle port",
+  "summary": "Through-hole USB Standard-A receptacle: tin-plated shell with 12.5 × 5.12 mm opening, black tongue with four gold contacts underneath, two shell mounting legs and four signal pins.",
+  "specs": [
+   [
+    "Opening",
+    "12.5 × 5.12 mm"
+   ],
+   [
+    "Shell outside",
+    "13.1 × 5.72 mm"
+   ],
+   [
+    "Shell depth",
+    "14.0 mm"
+   ],
+   [
+    "Tongue",
+    "11.0 × 1.84 mm"
+   ],
+   [
+    "Mounting",
+    "2 shell legs + 4 pins"
+   ]
+  ],
+  "sources": [
+   {
+    "label": "Wikipedia — USB hardware (connector dimension table)",
+    "url": "https://en.wikipedia.org/wiki/USB_hardware"
+   },
+   {
+    "label": "Access Communications — USB connector dimensions",
+    "url": "https://www.accesscomms.com.au/usb-connector-dimensions/"
+   }
+  ],
+  "reference": "Opening from the USB hardware table; housing depth ~14 mm per Access Communications; leg/pin placement typical.",
+  "orbit": "25deg 65deg auto",
+  "tris": 716,
+  "glb": "models/conn-usb-a-receptacle.glb",
+  "thumb": "thumbs/conn-usb-a-receptacle.jpg"
+ },
+ {
+  "slug": "conn-usb-c-plug",
+  "name": "USB Type-C plug with overmold",
+  "family": "USB connectors",
+  "standard": "USB Type-C (24-pin)",
+  "category": "Electronics",
+  "key": "Shell 8.25 × 2.4 mm · 6.65 mm mating length",
+  "keywords": "usb c type-c plug cable male 24 pin reversible",
+  "summary": "Reversible USB Type-C cable plug: 8.25 × 2.40 mm stadium-shaped nickel shell, insulator with two rows of 12 gold contacts at 0.5 mm pitch, moulded overmold and Ø3.8 mm cable stub.",
+  "specs": [
+   [
+    "Shell outside",
+    "8.25 × 2.40 mm"
+   ],
+   [
+    "Mating length",
+    "6.65 mm (spec min 6.51)"
+   ],
+   [
+    "Contacts",
+    "2 × 12 @ 0.5 mm"
+   ],
+   [
+    "Overmold",
+    "12.0 × 6.6 mm"
+   ],
+   [
+    "Cable",
+    "Ø3.8 mm"
+   ]
+  ],
+  "sources": [
+   {
+    "label": "Wikipedia — USB hardware (connector dimension table)",
+    "url": "https://en.wikipedia.org/wiki/USB_hardware"
+   },
+   {
+    "label": "Access Communications — USB connector dimensions",
+    "url": "https://www.accesscomms.com.au/usb-connector-dimensions/"
+   },
+   {
+    "label": "Wikipedia — USB-C (receptacle 8.34 × 2.56 × 6.20 mm)",
+    "url": "https://en.wikipedia.org/wiki/USB-C"
+   }
+  ],
+  "reference": "Plug outline 8.25 × 2.4 and min length 6.51 (Wikipedia table), 6.65 insertion (Access Communications).",
+  "orbit": "25deg 65deg auto",
+  "tris": 2000,
+  "glb": "models/conn-usb-c-plug.glb",
+  "thumb": "thumbs/conn-usb-c-plug.jpg"
+ },
+ {
+  "slug": "conn-usb-c-receptacle",
+  "name": "USB Type-C receptacle, PCB horizontal",
+  "family": "USB connectors",
+  "standard": "USB Type-C (24-pin)",
+  "category": "Electronics",
+  "key": "Opening 8.34 × 2.56 × 6.2 mm",
+  "keywords": "usb c type-c receptacle socket female pcb smd port",
+  "summary": "Horizontal USB Type-C receptacle: nickel shell with 8.34 × 2.56 mm opening, 6.2 mm deep, centre tongue (6.69 × 0.70 mm) with 12 gold pads per side, four through-hole shell legs and 12 SMT tails.",
+  "specs": [
+   [
+    "Opening",
+    "8.34 × 2.56 mm"
+   ],
+   [
+    "Opening depth",
+    "6.20 mm"
+   ],
+   [
+    "Tongue",
+    "6.69 × 0.70 mm"
+   ],
+   [
+    "Pads",
+    "2 × 12 @ 0.5 mm"
+   ],
+   [
+    "Shell outside",
+    "8.94 × 3.26 × 7.35 mm"
+   ]
+  ],
+  "sources": [
+   {
+    "label": "Wikipedia — USB-C (receptacle 8.34 × 2.56 × 6.20 mm)",
+    "url": "https://en.wikipedia.org/wiki/USB-C"
+   },
+   {
+    "label": "Wikipedia — USB hardware (connector dimension table)",
+    "url": "https://en.wikipedia.org/wiki/USB_hardware"
+   }
+  ],
+  "reference": "Opening and depth from the USB-C / USB hardware tables; tongue per Type-C receptacle interface; shell length and footprint typical.",
+  "orbit": "25deg 65deg auto",
+  "tris": 2228,
+  "glb": "models/conn-usb-c-receptacle.glb",
+  "thumb": "thumbs/conn-usb-c-receptacle.jpg"
+ },
+ {
+  "slug": "conn-micro-usb-b-plug",
+  "name": "Micro-USB B plug with overmold",
+  "family": "USB connectors",
+  "standard": "USB 2.0 Micro-B",
+  "category": "Electronics",
+  "key": "Shell 6.85 × 1.8 mm trapezoid",
+  "keywords": "micro usb b plug cable male phone charger 5 pin",
+  "summary": "Micro-USB B cable plug: 6.85 × 1.80 mm trapezoidal nickel shell, insulator with five gold contacts at 0.65 mm pitch, moulded overmold and Ø3.2 mm cable stub.",
+  "specs": [
+   [
+    "Shell outside",
+    "6.85 × 1.80 mm"
+   ],
+   [
+    "Mating length",
+    "5.4 mm (min)"
+   ],
+   [
+    "Contacts",
+    "5 @ 0.65 mm"
+   ],
+   [
+    "Cable",
+    "Ø3.2 mm"
+   ]
+  ],
+  "sources": [
+   {
+    "label": "Wikipedia — USB hardware (connector dimension table)",
+    "url": "https://en.wikipedia.org/wiki/USB_hardware"
+   }
+  ],
+  "reference": "Plug outline and min length from the USB hardware table; chamfer size and overmold typical.",
+  "orbit": "25deg 65deg auto",
+  "tris": 1148,
+  "glb": "models/conn-micro-usb-b-plug.glb",
+  "thumb": "thumbs/conn-micro-usb-b-plug.jpg"
+ },
+ {
+  "slug": "conn-hdmi-a-plug",
+  "name": "HDMI Type A plug with overmold",
+  "family": "HDMI connectors",
+  "standard": "HDMI Type A (19-pin)",
+  "category": "Electronics",
+  "key": "Shell 13.9 × 4.45 mm",
+  "keywords": "hdmi type a plug cable male 19 pin full size",
+  "summary": "Full-size HDMI Type A plug: 13.9 × 4.45 mm nickel shell with chamfered lower corners, insulator slot with 19 gold contacts (10 upper, 9 lower, 0.5 mm staggered pitch), overmold and Ø7.2 mm cable.",
+  "specs": [
+   [
+    "Shell outside",
+    "13.9 × 4.45 mm"
+   ],
+   [
+    "Contacts",
+    "19 (10 + 9)"
+   ],
+   [
+    "Contact pitch",
+    "1.0 mm per row, 0.5 mm staggered"
+   ],
+   [
+    "Overmold",
+    "21 × 11 mm"
+   ],
+   [
+    "Cable",
+    "Ø7.2 mm"
+   ]
+  ],
+  "sources": [
+   {
+    "label": "Electronics Notes — HDMI connector types (Type A 13.9 × 4.45 / 14 × 4.55 mm)",
+    "url": "https://www.electronics-notes.com/articles/audio-video/hdmi/hdmi-connectors.php"
+   }
+  ],
+  "reference": "Outline from Electronics Notes (13.9 × 4.45 plug); chamfer size, mating length and overmold approximate.",
+  "orbit": "25deg 65deg auto",
+  "tris": 2740,
+  "glb": "models/conn-hdmi-a-plug.glb",
+  "thumb": "thumbs/conn-hdmi-a-plug.jpg"
+ },
+ {
+  "slug": "conn-hdmi-a-receptacle",
+  "name": "HDMI Type A receptacle, PCB",
+  "family": "HDMI connectors",
+  "standard": "HDMI Type A (19-pin)",
+  "category": "Electronics",
+  "key": "Opening 14.0 × 4.55 mm · 14.5 mm wide",
+  "keywords": "hdmi type a receptacle socket female pcb port",
+  "summary": "HDMI Type A board receptacle: nickel shell 14.5 mm wide with a 14.0 × 4.55 mm opening, centre tongue with 19 gold contacts, four shell legs and 19 SMT tails in two rows.",
+  "specs": [
+   [
+    "Opening",
+    "14.0 × 4.55 mm"
+   ],
+   [
+    "Shell width",
+    "14.5 mm"
+   ],
+   [
+    "Contacts",
+    "19"
+   ],
+   [
+    "Depth",
+    "11.0 mm (approx.)"
+   ]
+  ],
+  "sources": [
+   {
+    "label": "Electronics Notes — HDMI connector types (Type A 13.9 × 4.45 / 14 × 4.55 mm)",
+    "url": "https://www.electronics-notes.com/articles/audio-video/hdmi/hdmi-connectors.php"
+   },
+   {
+    "label": "Same Sky HD05-19-TH-TR HDMI Type A receptacle (14.5 mm wide)",
+    "url": "https://cuidevices.com/product/interconnect/connectors/hdmi-connectors/hd05-19-th-tr"
+   }
+  ],
+  "reference": "Opening from Electronics Notes; 14.5 mm body width from Same Sky HD05-19-TH-TR; depth and tongue approximate.",
+  "orbit": "25deg 65deg auto",
+  "tris": 2676,
+  "glb": "models/conn-hdmi-a-receptacle.glb",
+  "thumb": "thumbs/conn-hdmi-a-receptacle.jpg"
+ },
+ {
+  "slug": "conn-displayport-plug",
+  "name": "DisplayPort plug (latching) with overmold",
+  "family": "DisplayPort connectors",
+  "standard": "VESA DisplayPort (20-pin)",
+  "category": "Electronics",
+  "key": "Shell ≈15.9 × 4.6 mm · one chamfered corner",
+  "keywords": "displayport dp plug cable male 20 pin latch",
+  "summary": "Full-size DisplayPort plug: asymmetric shell with one chamfered corner, insulator with 20 gold contacts at 0.5 mm staggered pitch, two spring latch hooks through the shell and a release button on the overmold.",
+  "specs": [
+   [
+    "Mates",
+    "Receptacle 16.10 × 4.76 × 8.88 mm"
+   ],
+   [
+    "Plug shell",
+    "15.94 × 4.60 mm"
+   ],
+   [
+    "Contacts",
+    "20 @ 0.5 mm"
+   ],
+   [
+    "Latch",
+    "Dual hook, push-button release"
+   ]
+  ],
+  "sources": [
+   {
+    "label": "Wikipedia — DisplayPort (16.10 × 4.76 × 8.88 mm, 20 pins)",
+    "url": "https://en.wikipedia.org/wiki/DisplayPort"
+   },
+   {
+    "label": "Molex DisplayPort interconnect datasheet (0.50 mm pitch, dual latch)",
+    "url": "https://www.tti.com/content/dam/ttiinc/manufacturers/molex/doc/molex-displayport-interconnect-system-datasheet-specification.pdf"
+   }
+  ],
+  "reference": "Shell sized from the 16.10 × 4.76 receptacle (Wikipedia) less clearance; 0.5 mm pitch and dual latch from the Molex datasheet; chamfer size approximate.",
+  "orbit": "25deg 65deg auto",
+  "tris": 3116,
+  "glb": "models/conn-displayport-plug.glb",
+  "thumb": "thumbs/conn-displayport-plug.jpg"
+ },
+ {
+  "slug": "conn-rj45-plug",
+  "name": "RJ45 8P8C modular plug, clear",
+  "family": "Modular connectors",
+  "standard": "IEC 60603-7 / TIA-568 (8P8C)",
+  "category": "Electronics",
+  "key": "11.68 × 8.00 × 22.48 mm · 1.02 mm pitch",
+  "keywords": "rj45 8p8c ethernet plug clear crimp cat5e cat6 t568b",
+  "summary": "Clear polycarbonate 8P8C plug: 11.68 mm wide, 6.6 mm insertion height plus a 1.4 mm latch catch (8.00 mm overall), eight gold blades at 1.02 mm pitch in slots, T568B-coloured conductors fanned out of a slim Ø4.2 mm patch-cable jacket.",
+  "specs": [
+   [
+    "Width",
+    "11.68 mm"
+   ],
+   [
+    "Height",
+    "8.00 mm (6.60 body + latch)"
+   ],
+   [
+    "Length",
+    "22.48 mm"
+   ],
+   [
+    "Contacts",
+    "8 @ 1.02 mm"
+   ],
+   [
+    "Wiring",
+    "T568B"
+   ],
+   [
+    "Latch catch",
+    "1.4 mm"
+   ]
+  ],
+  "sources": [
+   {
+    "label": "Wikipedia — Modular connector (8P 11.68 × 8.00 × 22.48 mm, 1.02 mm pitch)",
+    "url": "https://en.wikipedia.org/wiki/Modular_connector"
+   },
+   {
+    "label": "IEEE 802.3 liaison — FCC/TIA modular plug & jack figures",
+    "url": "https://www.ieee802.org/3/minutes/jul03/2003-066a_IEEE802-3_Liaison_rev1_att2.pdf"
+   }
+  ],
+  "reference": "Body dims from Wikipedia's modular connector table; 1.397 mm catch projection from the FCC figures in the IEEE liaison PDF.",
+  "orbit": "25deg 65deg auto",
+  "tris": 1852,
+  "glb": "models/conn-rj45-plug.glb",
+  "thumb": "thumbs/conn-rj45-plug.jpg"
+ },
+ {
+  "slug": "conn-rj45-jack",
+  "name": "RJ45 8P8C jack, PCB right-angle (tab down)",
+  "family": "Modular connectors",
+  "standard": "IEC 60603-7 / FCC 68.500",
+  "category": "Electronics",
+  "key": "Opening 11.91 × 6.83 mm · 15.9 × 13.4 × 21.3 mm",
+  "keywords": "rj45 jack socket 8p8c ethernet pcb through hole unshielded",
+  "summary": "Unshielded through-hole RJ45 jack: black housing with the 11.91 × 6.83 mm plug opening and latch notch, eight Ø0.457 mm gold wire contacts, eight pins in two staggered rows and two plastic locating pegs.",
+  "specs": [
+   [
+    "Opening width",
+    "11.91 mm"
+   ],
+   [
+    "Opening height",
+    "6.83 mm"
+   ],
+   [
+    "Contact wire",
+    "Ø0.457 mm"
+   ],
+   [
+    "Contacts",
+    "8 @ 1.02 mm"
+   ],
+   [
+    "Housing",
+    "15.9 × 13.4 × 21.3 mm (typical)"
+   ]
+  ],
+  "sources": [
+   {
+    "label": "IEEE 802.3 liaison — FCC/TIA modular plug & jack figures",
+    "url": "https://www.ieee802.org/3/minutes/jul03/2003-066a_IEEE802-3_Liaison_rev1_att2.pdf"
+   },
+   {
+    "label": "Wikipedia — Modular connector (8P 11.68 × 8.00 × 22.48 mm, 1.02 mm pitch)",
+    "url": "https://en.wikipedia.org/wiki/Modular_connector"
+   }
+  ],
+  "reference": "Opening and contact-wire size from the FCC jack figure (IEEE liaison PDF); housing envelope and PCB pattern typical.",
+  "orbit": "25deg 65deg auto",
+  "tris": 1460,
+  "glb": "models/conn-rj45-jack.glb",
+  "thumb": "thumbs/conn-rj45-jack.jpg"
+ },
+ {
+  "slug": "conn-rj11-plug",
+  "name": "RJ11 6P4C modular plug, clear",
+  "family": "Modular connectors",
+  "standard": "FCC 68.500 (6P4C)",
+  "category": "Electronics",
+  "key": "9.65 mm wide · 6.6 mm · flat 4-wire cord",
+  "keywords": "rj11 6p4c telephone plug phone line clear crimp",
+  "summary": "Clear 6-position plug loaded with four contacts (RJ11/RJ14 style) on flat 2.54 × 5.08 mm telephone cordage with black, red, green and yellow conductors.",
+  "specs": [
+   [
+    "Width",
+    "9.65 mm"
+   ],
+   [
+    "Insertion height",
+    "6.60 mm"
+   ],
+   [
+    "Length",
+    "13.34 mm"
+   ],
+   [
+    "Positions / contacts",
+    "6 / 4"
+   ],
+   [
+    "Cordage",
+    "2.54 × 5.08 mm flat"
+   ]
+  ],
+  "sources": [
+   {
+    "label": "IEEE 802.3 liaison — FCC/TIA modular plug & jack figures",
+    "url": "https://www.ieee802.org/3/minutes/jul03/2003-066a_IEEE802-3_Liaison_rev1_att2.pdf"
+   },
+   {
+    "label": "Wikipedia — Modular connector (8P 11.68 × 8.00 × 22.48 mm, 1.02 mm pitch)",
+    "url": "https://en.wikipedia.org/wiki/Modular_connector"
+   }
+  ],
+  "reference": "6-position plug width 9.652 mm and flat cordage section from the FCC figures; length from Wikipedia's table.",
+  "orbit": "25deg 65deg auto",
+  "tris": 1204,
+  "glb": "models/conn-rj11-plug.glb",
+  "thumb": "thumbs/conn-rj11-plug.jpg"
+ },
+ {
+  "slug": "conn-trs-3_5-plug",
+  "name": "3.5 mm TRS stereo plug with overmold",
+  "family": "Audio connectors",
+  "standard": "IEC 60130-8 / JIS C 6560",
+  "category": "Electronics",
+  "key": "Ø3.5 mm · 14 mm shaft",
+  "keywords": "3.5mm aux headphone jack plug stereo trs mini jack",
+  "summary": "3.5 mm stereo (tip-ring-sleeve) plug: nickel-plated tip, ring and sleeve separated by black insulators, detent groove behind the tip, moulded body and Ø3 mm cable.",
+  "specs": [
+   [
+    "Diameter",
+    "3.5 mm"
+   ],
+   [
+    "Shaft length",
+    "14 mm"
+   ],
+   [
+    "Contacts",
+    "Tip L, Ring R, Sleeve GND"
+   ],
+   [
+    "Body",
+    "Ø6.0 mm"
+   ]
+  ],
+  "sources": [
+   {
+    "label": "Wikipedia — Phone connector (3.5 mm, ~15 mm long)",
+    "url": "https://en.wikipedia.org/wiki/Phone_connector_(audio)"
+   }
+  ],
+  "reference": "Diameter and ~15 mm overall length from Wikipedia; contact zone lengths approximate.",
+  "orbit": "25deg 65deg auto",
+  "tris": 2532,
+  "glb": "models/conn-trs-3_5-plug.glb",
+  "thumb": "thumbs/conn-trs-3_5-plug.jpg"
+ },
+ {
+  "slug": "conn-trs-3_5-jack",
+  "name": "3.5 mm stereo jack, PCB right-angle",
+  "family": "Audio connectors",
+  "standard": "IEC 60130-8",
+  "category": "Electronics",
+  "key": "6.0 × 5.0 × 13.4 mm · Ø3.6 hole",
+  "keywords": "3.5mm audio jack socket headphone pcb through hole",
+  "summary": "Board-mount 3.5 mm stereo jack: black housing 6.0 mm wide with Ø5 mm front nozzle and Ø3.6 mm bore, tin-plated spring contacts and three solder pins.",
+  "specs": [
+   [
+    "Hole",
+    "Ø3.6 mm"
+   ],
+   [
+    "Body",
+    "6.0 × 5.0 × 11.4 mm"
+   ],
+   [
+    "Nozzle",
+    "Ø5.0 × 2.0 mm"
+   ],
+   [
+    "Pins",
+    "3"
+   ]
+  ],
+  "sources": [
+   {
+    "label": "Same Sky SJ-353x 3.5 mm jack drawing",
+    "url": "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/368/SJ-353xNGS.pdf"
+   },
+   {
+    "label": "Wikipedia — Phone connector (3.5 mm, ~15 mm long)",
+    "url": "https://en.wikipedia.org/wiki/Phone_connector_(audio)"
+   }
+  ],
+  "reference": "Bore, width and length from Same Sky SJ-353x drawing values; pin positions approximate.",
+  "orbit": "25deg 65deg auto",
+  "tris": 1368,
+  "glb": "models/conn-trs-3_5-jack.glb",
+  "thumb": "thumbs/conn-trs-3_5-jack.jpg"
+ },
+ {
+  "slug": "conn-barrel-5_5x2_1-plug",
+  "name": "5.5 × 2.1 mm DC barrel plug",
+  "family": "DC power connectors",
+  "standard": "IEC 60130-10 Type A",
+  "category": "Electronics",
+  "key": "Ø5.5 OD / Ø2.1 ID · 9.5 mm",
+  "keywords": "dc barrel plug 5.5x2.1 power jack plug adapter arduino",
+  "summary": "Straight DC power plug: Ø5.5 mm outer sleeve, insulator, Ø2.1 mm inner contact, 9.5 mm mating length, moulded grip and Ø3.8 mm cable.",
+  "specs": [
+   [
+    "Outer diameter",
+    "5.5 mm"
+   ],
+   [
+    "Inner diameter",
+    "2.1 mm"
+   ],
+   [
+    "Mating length",
+    "9.5 mm"
+   ],
+   [
+    "Grip",
+    "Ø9.0 mm"
+   ]
+  ],
+  "sources": [
+   {
+    "label": "Wikipedia — Coaxial power connector (IEC 60130-10 Type A 5.5/2.1)",
+    "url": "https://en.wikipedia.org/wiki/Coaxial_power_connector"
+   },
+   {
+    "label": "DigiKey — PJ-002A power jack (5.5 mm OD, 9.5 mm mating length)",
+    "url": "https://www.digikey.ca/en/products/detail/cui-devices/PJ-002A/96962"
+   }
+  ],
+  "reference": "5.5/2.1 per IEC 60130-10 Type A (Wikipedia); 9.5 mm mating length from PJ-002A.",
+  "orbit": "25deg 65deg auto",
+  "tris": 1976,
+  "glb": "models/conn-barrel-5_5x2_1-plug.glb",
+  "thumb": "thumbs/conn-barrel-5_5x2_1-plug.jpg"
+ },
+ {
+  "slug": "conn-barrel-5_5x2_1-jack",
+  "name": "5.5 × 2.1 mm DC barrel jack, PCB",
+  "family": "DC power connectors",
+  "standard": "IEC 60130-10 Type A",
+  "category": "Electronics",
+  "key": "9.0 × 11.0 × 14.4 mm · Ø2.0 pin",
+  "keywords": "dc power jack barrel socket pcb 5.5mm 2.1mm through hole",
+  "summary": "Right-angle through-hole DC jack: black housing 9.0 × 11.0 × 14.4 mm, Ø6.4 mm bore 9.0 mm deep, Ø2.0 mm centre pin, sleeve spring and three solder lugs.",
+  "specs": [
+   [
+    "Body",
+    "9.0 × 11.0 × 14.4 mm"
+   ],
+   [
+    "Centre pin",
+    "Ø2.0 mm"
+   ],
+   [
+    "Insertion depth",
+    "9.0 mm"
+   ],
+   [
+    "Terminals",
+    "3 (pin, sleeve, switch)"
+   ]
+  ],
+  "sources": [
+   {
+    "label": "PJ-002A datasheet (Ø2.0 mm centre pin, 9.0 mm insertion depth)",
+    "url": "https://scl.engr.uconn.edu/courses/f2015-ece3411/preliminaries/DC_Power_Jack_Datasheet.pdf"
+   },
+   {
+    "label": "DigiKey — PJ-002A power jack (5.5 mm OD, 9.5 mm mating length)",
+    "url": "https://www.digikey.ca/en/products/detail/cui-devices/PJ-002A/96962"
+   },
+   {
+    "label": "Wikipedia — Coaxial power connector (IEC 60130-10 Type A 5.5/2.1)",
+    "url": "https://en.wikipedia.org/wiki/Coaxial_power_connector"
+   }
+  ],
+  "reference": "Centre pin and insertion depth from the PJ-002A datasheet; body envelope typical PJ-002A.",
+  "orbit": "25deg 65deg auto",
+  "tris": 936,
+  "glb": "models/conn-barrel-5_5x2_1-jack.glb",
+  "thumb": "thumbs/conn-barrel-5_5x2_1-jack.jpg"
+ },
+ {
+  "slug": "conn-iec-c13",
+  "name": "IEC 60320 C13 cord connector",
+  "family": "Mains connectors",
+  "standard": "IEC 60320-1 C13",
+  "category": "Electronics",
+  "key": "Face 24 × 15.5 mm · pins 14 / 4 mm",
+  "keywords": "iec c13 kettle lead power cord computer monitor cable",
+  "summary": "10 A appliance connector (C13): keyed face with the earth-side corners chamfered, three socket openings with tin-plated spring contacts, black PVC moulding and Ø7.2 mm mains cable.",
+  "specs": [
+   [
+    "Line–neutral spacing",
+    "14 mm"
+   ],
+   [
+    "Earth offset",
+    "4 mm"
+   ],
+   [
+    "Face",
+    "24 × 15.5 mm (approx.)"
+   ],
+   [
+    "Rating",
+    "10 A 250 V"
+   ]
+  ],
+  "sources": [
+   {
+    "label": "Wikipedia — IEC 60320 (C13/C14 pin spacing 14 mm / 4 mm)",
+    "url": "https://en.wikipedia.org/wiki/IEC_320"
+   },
+   {
+    "label": "RS — C14 chassis plug, depth 32.5 mm, cut-out 19.8 × 27.4 mm",
+    "url": "https://hkcn.rs-online.com/web/p/iec-connectors/3118031"
+   }
+  ],
+  "reference": "Contact spacing from IEC 60320 (Wikipedia); face sized to fit a 27.4 × 19.8 mm-cut-out C14 inlet; exact face outline approximate.",
+  "orbit": "25deg 65deg auto",
+  "tris": 808,
+  "glb": "models/conn-iec-c13.glb",
+  "thumb": "thumbs/conn-iec-c13.jpg"
+ },
+ {
+  "slug": "conn-iec-c14",
+  "name": "IEC 60320 C14 panel inlet (snap-in)",
+  "family": "Mains connectors",
+  "standard": "IEC 60320-1 C14",
+  "category": "Electronics",
+  "key": "Cut-out 27.4 × 19.8 mm · depth 32.5 mm",
+  "keywords": "iec c14 inlet chassis power socket panel mount",
+  "summary": "Snap-in C14 appliance inlet: flange, body for a 27.4 × 19.8 mm panel cut-out, recess with three nickel-plated pins (14 mm / 4 mm spacing), snap barbs and 6.3 × 0.8 mm quick-connect tabs; 32.5 mm deep.",
+  "specs": [
+   [
+    "Panel cut-out",
+    "27.4 × 19.8 mm"
+   ],
+   [
+    "Depth",
+    "32.5 mm"
+   ],
+   [
+    "Pins",
+    "2.0 × 4.0 mm, 14 / 4 mm spacing"
+   ],
+   [
+    "Terminals",
+    "6.3 × 0.8 mm tabs"
+   ]
+  ],
+  "sources": [
+   {
+    "label": "RS — C14 chassis plug, depth 32.5 mm, cut-out 19.8 × 27.4 mm",
+    "url": "https://hkcn.rs-online.com/web/p/iec-connectors/3118031"
+   },
+   {
+    "label": "Wikipedia — IEC 60320 (C13/C14 pin spacing 14 mm / 4 mm)",
+    "url": "https://en.wikipedia.org/wiki/IEC_320"
+   },
+   {
+    "label": "Schurter 1061 C14 inlet datasheet (6.3 × 0.8 mm tabs)",
+    "url": "https://www.schurter.com/pdf/english/typ_1061.pdf"
+   }
+  ],
+  "reference": "Cut-out and depth from RS listing; pin spacing from IEC 60320; tab size from Schurter 1061.",
+  "orbit": "25deg 65deg auto",
+  "tris": 750,
+  "glb": "models/conn-iec-c14.glb",
+  "thumb": "thumbs/conn-iec-c14.jpg"
+ },
+ {
+  "slug": "conn-xlr3-male",
+  "name": "XLR 3-pin male cable connector",
+  "family": "Audio connectors",
+  "standard": "IEC 61076-2-103",
+  "category": "Electronics",
+  "key": "Ø19 × 82 mm · Ø1.6 mm pins",
+  "keywords": "xlr 3 pin male plug microphone cable balanced audio",
+  "summary": "3-pin XLR male cable plug: Ø19 mm satin zinc shell with key slot and latch window, black insert with three silver-plated Ø1.6 mm pins (1 shield, 2 hot, 3 cold), boot and Ø6.5 mm mic cable.",
+  "specs": [
+   [
+    "Shell",
+    "Ø19 mm"
+   ],
+   [
+    "Overall",
+    "82 mm"
+   ],
+   [
+    "Pins",
+    "3 × Ø1.6 mm"
+   ],
+   [
+    "Pin roles",
+    "1 shield · 2 hot · 3 cold"
+   ],
+   [
+    "Cable",
+    "Ø6.5 mm"
+   ]
+  ],
+  "sources": [
+   {
+    "label": "Wikipedia — XLR connector (IEC 61076-2-103, pin 1/2/3 roles)",
+    "url": "https://en.wikipedia.org/wiki/XLR_connector"
+   },
+   {
+    "label": "Thomann — 3-pin XLR cable connector, 82 × 19 mm",
+    "url": "https://www.thomannmusic.com/amphenol_ac3f.htm"
+   }
+  ],
+  "reference": "82 × 19 mm envelope from Thomann listing; pin layout approximate.",
+  "orbit": "25deg 65deg auto",
+  "tris": 2362,
+  "glb": "models/conn-xlr3-male.glb",
+  "thumb": "thumbs/conn-xlr3-male.jpg"
+ },
+ {
+  "slug": "conn-xlr3-female",
+  "name": "XLR 3-pin female cable connector",
+  "family": "Audio connectors",
+  "standard": "IEC 61076-2-103",
+  "category": "Electronics",
+  "key": "Ø19 × 82 mm · latching",
+  "keywords": "xlr 3 pin female socket microphone cable balanced audio",
+  "summary": "3-pin XLR female cable socket: black insert with three silver-plated socket contacts, key rib, spring latch tooth and push button, Ø19 mm satin zinc shell, boot and Ø6.5 mm cable.",
+  "specs": [
+   [
+    "Shell",
+    "Ø19 mm"
+   ],
+   [
+    "Overall",
+    "82 mm"
+   ],
+   [
+    "Contacts",
+    "3 sockets"
+   ],
+   [
+    "Latch",
+    "Push-button release"
+   ]
+  ],
+  "sources": [
+   {
+    "label": "Wikipedia — XLR connector (IEC 61076-2-103, pin 1/2/3 roles)",
+    "url": "https://en.wikipedia.org/wiki/XLR_connector"
+   },
+   {
+    "label": "Thomann — 3-pin XLR cable connector, 82 × 19 mm",
+    "url": "https://www.thomannmusic.com/amphenol_ac3f.htm"
+   }
+  ],
+  "reference": "82 × 19 mm envelope from Thomann listing; insert/key details approximate.",
+  "orbit": "25deg 65deg auto",
+  "tris": 2710,
+  "glb": "models/conn-xlr3-female.glb",
+  "thumb": "thumbs/conn-xlr3-female.jpg"
+ },
+ {
+  "slug": "conn-jst-xh-housing-2p",
+  "name": "JST XH 2-pin crimp housing (XHP-2)",
+  "family": "JST XH (2.5 mm)",
+  "standard": "JST XH (XHP)",
+  "category": "Electronics",
+  "key": "7.3 × 4.1 × 7.75 mm · 2.5 mm pitch",
+  "keywords": "jst xh xhp-2 housing connector 2.5mm 2 pin battery balance",
+  "summary": "2-way XH crimp housing in natural nylon 66 with locking ramp, tin-plated crimp terminals and wire stubs. Note: XH pitch is 2.50 mm, not 2.54 mm.",
+  "specs": [
+   [
+    "Pitch",
+    "2.50 mm"
+   ],
+   [
+    "Width",
+    "7.3 mm"
+   ],
+   [
+    "Circuits",
+    "2"
+   ],
+   [
+    "Material",
+    "Nylon 66, UL94V-0"
+   ]
+  ],
+  "sources": [
+   {
+    "label": "JST XH connector datasheet (2.5 mm pitch, XHP & B#B-XH-A tables)",
+    "url": "https://pcb.mit.edu/labs/lab_01_KiCAD/eXH.pdf"
+   },
+   {
+    "label": "JST XH datasheet (Arrow copy) — XHP-n A/B/C table",
+    "url": "https://static6.arrow.com/aropdfconversion/1248257e9fc7b70c137bd836a2a561c241878792/exh-h.pdf"
+   }
+  ],
+  "reference": "Width C = 2.5n + 2.3 from the XHP table; thickness and height from the drawing callouts (approx.).",
+  "orbit": "25deg 55deg auto",
+  "tris": 560,
+  "glb": "models/conn-jst-xh-housing-2p.glb",
+  "thumb": "thumbs/conn-jst-xh-housing-2p.jpg"
+ },
+ {
+  "slug": "conn-jst-xh-housing-3p",
+  "name": "JST XH 3-pin crimp housing (XHP-3)",
+  "family": "JST XH (2.5 mm)",
+  "standard": "JST XH (XHP)",
+  "category": "Electronics",
+  "key": "9.8 × 4.1 × 7.75 mm · 2.5 mm pitch",
+  "keywords": "jst xh xhp-3 housing connector 2.5mm 3 pin battery balance",
+  "summary": "3-way XH crimp housing in natural nylon 66 with locking ramp, tin-plated crimp terminals and wire stubs. Note: XH pitch is 2.50 mm, not 2.54 mm.",
+  "specs": [
+   [
+    "Pitch",
+    "2.50 mm"
+   ],
+   [
+    "Width",
+    "9.8 mm"
+   ],
+   [
+    "Circuits",
+    "3"
+   ],
+   [
+    "Material",
+    "Nylon 66, UL94V-0"
+   ]
+  ],
+  "sources": [
+   {
+    "label": "JST XH connector datasheet (2.5 mm pitch, XHP & B#B-XH-A tables)",
+    "url": "https://pcb.mit.edu/labs/lab_01_KiCAD/eXH.pdf"
+   },
+   {
+    "label": "JST XH datasheet (Arrow copy) — XHP-n A/B/C table",
+    "url": "https://static6.arrow.com/aropdfconversion/1248257e9fc7b70c137bd836a2a561c241878792/exh-h.pdf"
+   }
+  ],
+  "reference": "Width C = 2.5n + 2.3 from the XHP table; thickness and height from the drawing callouts (approx.).",
+  "orbit": "25deg 55deg auto",
+  "tris": 798,
+  "glb": "models/conn-jst-xh-housing-3p.glb",
+  "thumb": "thumbs/conn-jst-xh-housing-3p.jpg"
+ },
+ {
+  "slug": "conn-jst-xh-housing-4p",
+  "name": "JST XH 4-pin crimp housing (XHP-4)",
+  "family": "JST XH (2.5 mm)",
+  "standard": "JST XH (XHP)",
+  "category": "Electronics",
+  "key": "12.3 × 4.1 × 7.75 mm · 2.5 mm pitch",
+  "keywords": "jst xh xhp-4 housing connector 2.5mm 4 pin battery balance",
+  "summary": "4-way XH crimp housing in natural nylon 66 with locking ramp, tin-plated crimp terminals and wire stubs. Note: XH pitch is 2.50 mm, not 2.54 mm.",
+  "specs": [
+   [
+    "Pitch",
+    "2.50 mm"
+   ],
+   [
+    "Width",
+    "12.3 mm"
+   ],
+   [
+    "Circuits",
+    "4"
+   ],
+   [
+    "Material",
+    "Nylon 66, UL94V-0"
+   ]
+  ],
+  "sources": [
+   {
+    "label": "JST XH connector datasheet (2.5 mm pitch, XHP & B#B-XH-A tables)",
+    "url": "https://pcb.mit.edu/labs/lab_01_KiCAD/eXH.pdf"
+   },
+   {
+    "label": "JST XH datasheet (Arrow copy) — XHP-n A/B/C table",
+    "url": "https://static6.arrow.com/aropdfconversion/1248257e9fc7b70c137bd836a2a561c241878792/exh-h.pdf"
+   }
+  ],
+  "reference": "Width C = 2.5n + 2.3 from the XHP table; thickness and height from the drawing callouts (approx.).",
+  "orbit": "25deg 55deg auto",
+  "tris": 1036,
+  "glb": "models/conn-jst-xh-housing-4p.glb",
+  "thumb": "thumbs/conn-jst-xh-housing-4p.jpg"
+ },
+ {
+  "slug": "conn-jst-xh-header-2p",
+  "name": "JST XH 2-pin PCB header (B2B-XH-A)",
+  "family": "JST XH (2.5 mm)",
+  "standard": "JST XH (B#B-XH-A)",
+  "category": "Electronics",
+  "key": "7.4 × 5.75 mm · 0.64 mm posts",
+  "keywords": "jst xh header b2b-xh-a pcb connector 2.5mm 2 pin",
+  "summary": "Top-entry 2-way XH header: nylon base with rear wall and front locking wall, 2 tin-plated 0.64 mm square posts at 2.50 mm pitch, 3.4 mm below the board.",
+  "specs": [
+   [
+    "Pitch",
+    "2.50 mm"
+   ],
+   [
+    "Length B",
+    "7.4 mm"
+   ],
+   [
+    "Depth",
+    "5.75 mm"
+   ],
+   [
+    "Post",
+    "0.64 mm square"
+   ],
+   [
+    "Tail",
+    "3.4 mm"
+   ]
+  ],
+  "sources": [
+   {
+    "label": "JST XH connector datasheet (2.5 mm pitch, XHP & B#B-XH-A tables)",
+    "url": "https://pcb.mit.edu/labs/lab_01_KiCAD/eXH.pdf"
+   },
+   {
+    "label": "JST XH datasheet (Arrow copy) — XHP-n A/B/C table",
+    "url": "https://static6.arrow.com/aropdfconversion/1248257e9fc7b70c137bd836a2a561c241878792/exh-h.pdf"
+   }
+  ],
+  "reference": "B = 2.5n + 2.4, 5.75 mm depth, 0.64 posts and 3.4 mm tail from the JST XH datasheet.",
+  "orbit": "25deg 55deg auto",
+  "tris": 240,
+  "glb": "models/conn-jst-xh-header-2p.glb",
+  "thumb": "thumbs/conn-jst-xh-header-2p.jpg"
+ },
+ {
+  "slug": "conn-jst-xh-header-3p",
+  "name": "JST XH 3-pin PCB header (B3B-XH-A)",
+  "family": "JST XH (2.5 mm)",
+  "standard": "JST XH (B#B-XH-A)",
+  "category": "Electronics",
+  "key": "9.9 × 5.75 mm · 0.64 mm posts",
+  "keywords": "jst xh header b3b-xh-a pcb connector 2.5mm 3 pin",
+  "summary": "Top-entry 3-way XH header: nylon base with rear wall and front locking wall, 3 tin-plated 0.64 mm square posts at 2.50 mm pitch, 3.4 mm below the board.",
+  "specs": [
+   [
+    "Pitch",
+    "2.50 mm"
+   ],
+   [
+    "Length B",
+    "9.9 mm"
+   ],
+   [
+    "Depth",
+    "5.75 mm"
+   ],
+   [
+    "Post",
+    "0.64 mm square"
+   ],
+   [
+    "Tail",
+    "3.4 mm"
+   ]
+  ],
+  "sources": [
+   {
+    "label": "JST XH connector datasheet (2.5 mm pitch, XHP & B#B-XH-A tables)",
+    "url": "https://pcb.mit.edu/labs/lab_01_KiCAD/eXH.pdf"
+   },
+   {
+    "label": "JST XH datasheet (Arrow copy) — XHP-n A/B/C table",
+    "url": "https://static6.arrow.com/aropdfconversion/1248257e9fc7b70c137bd836a2a561c241878792/exh-h.pdf"
+   }
+  ],
+  "reference": "B = 2.5n + 2.4, 5.75 mm depth, 0.64 posts and 3.4 mm tail from the JST XH datasheet.",
+  "orbit": "25deg 55deg auto",
+  "tris": 284,
+  "glb": "models/conn-jst-xh-header-3p.glb",
+  "thumb": "thumbs/conn-jst-xh-header-3p.jpg"
+ },
+ {
+  "slug": "conn-jst-xh-header-4p",
+  "name": "JST XH 4-pin PCB header (B4B-XH-A)",
+  "family": "JST XH (2.5 mm)",
+  "standard": "JST XH (B#B-XH-A)",
+  "category": "Electronics",
+  "key": "12.4 × 5.75 mm · 0.64 mm posts",
+  "keywords": "jst xh header b4b-xh-a pcb connector 2.5mm 4 pin",
+  "summary": "Top-entry 4-way XH header: nylon base with rear wall and front locking wall, 4 tin-plated 0.64 mm square posts at 2.50 mm pitch, 3.4 mm below the board.",
+  "specs": [
+   [
+    "Pitch",
+    "2.50 mm"
+   ],
+   [
+    "Length B",
+    "12.4 mm"
+   ],
+   [
+    "Depth",
+    "5.75 mm"
+   ],
+   [
+    "Post",
+    "0.64 mm square"
+   ],
+   [
+    "Tail",
+    "3.4 mm"
+   ]
+  ],
+  "sources": [
+   {
+    "label": "JST XH connector datasheet (2.5 mm pitch, XHP & B#B-XH-A tables)",
+    "url": "https://pcb.mit.edu/labs/lab_01_KiCAD/eXH.pdf"
+   },
+   {
+    "label": "JST XH datasheet (Arrow copy) — XHP-n A/B/C table",
+    "url": "https://static6.arrow.com/aropdfconversion/1248257e9fc7b70c137bd836a2a561c241878792/exh-h.pdf"
+   }
+  ],
+  "reference": "B = 2.5n + 2.4, 5.75 mm depth, 0.64 posts and 3.4 mm tail from the JST XH datasheet.",
+  "orbit": "25deg 55deg auto",
+  "tris": 328,
+  "glb": "models/conn-jst-xh-header-4p.glb",
+  "thumb": "thumbs/conn-jst-xh-header-4p.jpg"
+ },
+ {
+  "slug": "conn-dupont-1p-female",
+  "name": "Dupont 2.54 mm 1-pin female housing",
+  "family": "Pin-header jumpers",
+  "standard": "0.1\" (2.54 mm) crimp housing",
+  "category": "Electronics",
+  "key": "2.54 × 2.54 × 14 mm",
+  "keywords": "dupont jumper wire female housing 2.54mm 0.1 inch breadboard",
+  "summary": "Single-way 0.1\" crimp housing (black), with tin-plated female terminal, retention lance in the side window and a red wire stub.",
+  "specs": [
+   [
+    "Section",
+    "2.54 × 2.54 mm"
+   ],
+   [
+    "Length",
+    "14 mm"
+   ],
+   [
+    "Mates",
+    "0.64 mm square header pin"
+   ]
+  ],
+  "sources": [
+   {
+    "label": "ProtoSupplies — 2.54 mm 1-pin housing, 14 × 2.54 mm",
+    "url": "https://protosupplies.com/product/2-54mm-housing-1p/"
+   },
+   {
+    "label": "Pololu 1900 — 0.1\" crimp housing 1×1",
+    "url": "https://www.pololu.com/product/1900"
+   }
+  ],
+  "reference": "Section and length from ProtoSupplies listing.",
+  "orbit": "25deg 65deg auto",
+  "tris": 436,
+  "glb": "models/conn-dupont-1p-female.glb",
+  "thumb": "thumbs/conn-dupont-1p-female.jpg"
+ }
+]

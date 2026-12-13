@@ -1,0 +1,580 @@
+[
+ {
+  "slug": "logistics-iso-container-20ft",
+  "name": "20 ft standard ISO freight container",
+  "family": "ISO freight containers",
+  "standard": "ISO 668 / ISO 1496-1 / ISO 1161",
+  "category": "Logistics",
+  "key": "6058 × 2438 × 2591 mm · 1CC",
+  "keywords": "shipping container intermodal conex 20ft dry van 8ft6 iso 668 1CC corrugated steel",
+  "summary": "General-purpose steel dry freight container to ISO 668 type 1CC, exterior at exact standard size. Modelled with the real trapezoidal side/front corrugation, shallow-ribbed roof, eight ISO 1161 corner castings with apertures, double rear doors with four locking bars, cams, cam keepers, handles and hinges, and the two forklift pockets of a 20 ft box. Plain painted steel, no markings.",
+  "specs": [
+   [
+    "ISO type",
+    "1CC (20 ft)"
+   ],
+   [
+    "External length",
+    "6058 mm"
+   ],
+   [
+    "External width",
+    "2438 mm"
+   ],
+   [
+    "External height",
+    "2591 mm"
+   ],
+   [
+    "Corner castings",
+    "8 × ISO 1161, 178 × 162 × 118 mm, top aperture 124.5 × 63.5 mm"
+   ],
+   [
+    "Side / front walls",
+    "1.6 mm trapezoidal corrugation, 278 mm pitch, 36 mm deep"
+   ],
+   [
+    "Roof",
+    "2.0 mm, transverse corrugation 20 mm deep"
+   ],
+   [
+    "Doors",
+    "2 leaves, 4 locking bars Ø27 mm with Ø34 mm cams + keepers, 8 hinges"
+   ],
+   [
+    "Door opening height (approx.)",
+    "2280 mm"
+   ],
+   [
+    "Forklift pockets",
+    "2 × 360 × 115 mm at 2080 mm centres"
+   ]
+  ],
+  "tris": 7968,
+  "glb": "models/logistics-iso-container-20ft.glb",
+  "thumb": "thumbs/logistics-iso-container-20ft.jpg",
+  "orbit": "-35deg 70deg auto",
+  "sources": [
+   {
+    "label": "GDV / Uni Hamburg — Container specification (ISO 668 external dims 6058 / 12192 × 2438 × 2591 / 2896 mm)",
+    "url": "https://epub.sub.uni-hamburg.de/epub/volltexte/2018/78453/pdf/17038_Update_Container_Specification_engl_sRGB.pdf"
+   },
+   {
+    "label": "Wikipedia — ISO 668 (1AAA 12192 × 2438 × 2896 mm)",
+    "url": "https://en.wikipedia.org/wiki/ISO_668"
+   },
+   {
+    "label": "SeaCube — 20' dry spec sheet (fork pockets 360 × 115 mm at 2080 mm centres, door 2340 × 2280 mm)",
+    "url": "https://seacubecontainers.com/wp-content/uploads/SeaCube-20-Dry-Standard-Specs.pdf"
+   },
+   {
+    "label": "SHIPPED — 20DV ISO container technical drawings (side-wall corrugation 278 pitch / 72 / 68 / 36 mm)",
+    "url": "https://shipped.com/tech/20DV2_ISO_shipping_container_techincal_drawings_specifications_SHIPPED.pdf"
+   }
+  ],
+  "reference": "External dims: ISO 668 (GDV container spec / Wikipedia). Corner fittings 178×162×118 mm (ISO 1161), top aperture 124.5×63.5 mm; side/end apertures modelled at 63.5 mm width (nominal). Corrugation 278/72/68/36 mm from 20DV drawings; panel gauges, cam OD and locking-bar count from the 40' technical spec; fork pockets from the SeaCube 20' spec. Locking-bar tube Ø27 mm and hinge/keeper details are typical, not standard-defined."
+ },
+ {
+  "slug": "logistics-iso-container-40ft",
+  "name": "40 ft standard ISO freight container",
+  "family": "ISO freight containers",
+  "standard": "ISO 668 / ISO 1496-1 / ISO 1161",
+  "category": "Logistics",
+  "key": "12192 × 2438 × 2591 mm · 1AA",
+  "keywords": "shipping container intermodal conex 40ft dry van 8ft6 iso 668 1AA corrugated steel",
+  "summary": "General-purpose steel dry freight container to ISO 668 type 1AA, exterior at exact standard size. Modelled with the real trapezoidal side/front corrugation, shallow-ribbed roof, eight ISO 1161 corner castings with apertures, double rear doors with four locking bars, cams, cam keepers, handles and hinges. Plain painted steel, no markings.",
+  "specs": [
+   [
+    "ISO type",
+    "1AA (40 ft)"
+   ],
+   [
+    "External length",
+    "12192 mm"
+   ],
+   [
+    "External width",
+    "2438 mm"
+   ],
+   [
+    "External height",
+    "2591 mm"
+   ],
+   [
+    "Corner castings",
+    "8 × ISO 1161, 178 × 162 × 118 mm, top aperture 124.5 × 63.5 mm"
+   ],
+   [
+    "Side / front walls",
+    "1.6 mm trapezoidal corrugation, 278 mm pitch, 36 mm deep"
+   ],
+   [
+    "Roof",
+    "2.0 mm, transverse corrugation 20 mm deep"
+   ],
+   [
+    "Doors",
+    "2 leaves, 4 locking bars Ø27 mm with Ø34 mm cams + keepers, 8 hinges"
+   ],
+   [
+    "Door opening height (approx.)",
+    "2280 mm"
+   ]
+  ],
+  "tris": 10060,
+  "glb": "models/logistics-iso-container-40ft.glb",
+  "thumb": "thumbs/logistics-iso-container-40ft.jpg",
+  "orbit": "-35deg 70deg auto",
+  "sources": [
+   {
+    "label": "GDV / Uni Hamburg — Container specification (ISO 668 external dims 6058 / 12192 × 2438 × 2591 / 2896 mm)",
+    "url": "https://epub.sub.uni-hamburg.de/epub/volltexte/2018/78453/pdf/17038_Update_Container_Specification_engl_sRGB.pdf"
+   },
+   {
+    "label": "Wikipedia — ISO 668 (1AAA 12192 × 2438 × 2896 mm)",
+    "url": "https://en.wikipedia.org/wiki/ISO_668"
+   },
+   {
+    "label": "40' dry container technical specification (1.6 mm side panels, ≥20 mm roof corrugation, 2 locking bars per door, 34 mm cams)",
+    "url": "https://www.andrew.cmu.edu/course/48-205-gutschow/archive06/documents/projects/phase1/40%20ft%20Container%20Specs.pdf"
+   },
+   {
+    "label": "SHIPPED — 20DV ISO container technical drawings (side-wall corrugation 278 pitch / 72 / 68 / 36 mm)",
+    "url": "https://shipped.com/tech/20DV2_ISO_shipping_container_techincal_drawings_specifications_SHIPPED.pdf"
+   }
+  ],
+  "reference": "External dims: ISO 668 (GDV container spec / Wikipedia). Corner fittings 178×162×118 mm (ISO 1161), top aperture 124.5×63.5 mm; side/end apertures modelled at 63.5 mm width (nominal). Corrugation 278/72/68/36 mm from 20DV drawings; panel gauges, cam OD and locking-bar count from the 40' technical spec; fork pockets from the SeaCube 20' spec. Locking-bar tube Ø27 mm and hinge/keeper details are typical, not standard-defined."
+ },
+ {
+  "slug": "logistics-iso-container-40ft-high-cube",
+  "name": "40 ft high-cube ISO freight container",
+  "family": "ISO freight containers",
+  "standard": "ISO 668 / ISO 1496-1 / ISO 1161",
+  "category": "Logistics",
+  "key": "12192 × 2438 × 2896 mm · 1AAA",
+  "keywords": "shipping container intermodal conex 40ft high cube hc 9ft6 iso 668 1AAA corrugated steel",
+  "summary": "General-purpose steel dry freight container to ISO 668 type 1AAA, exterior at exact standard size. Modelled with the real trapezoidal side/front corrugation, shallow-ribbed roof, eight ISO 1161 corner castings with apertures, double rear doors with four locking bars, cams, cam keepers, handles and hinges. Plain painted steel, no markings.",
+  "specs": [
+   [
+    "ISO type",
+    "1AAA (40 ft high cube)"
+   ],
+   [
+    "External length",
+    "12192 mm"
+   ],
+   [
+    "External width",
+    "2438 mm"
+   ],
+   [
+    "External height",
+    "2896 mm"
+   ],
+   [
+    "Corner castings",
+    "8 × ISO 1161, 178 × 162 × 118 mm, top aperture 124.5 × 63.5 mm"
+   ],
+   [
+    "Side / front walls",
+    "1.6 mm trapezoidal corrugation, 278 mm pitch, 36 mm deep"
+   ],
+   [
+    "Roof",
+    "2.0 mm, transverse corrugation 20 mm deep"
+   ],
+   [
+    "Doors",
+    "2 leaves, 4 locking bars Ø27 mm with Ø34 mm cams + keepers, 8 hinges"
+   ],
+   [
+    "Door opening height (approx.)",
+    "2585 mm"
+   ]
+  ],
+  "tris": 10060,
+  "glb": "models/logistics-iso-container-40ft-high-cube.glb",
+  "thumb": "thumbs/logistics-iso-container-40ft-high-cube.jpg",
+  "orbit": "-35deg 70deg auto",
+  "sources": [
+   {
+    "label": "GDV / Uni Hamburg — Container specification (ISO 668 external dims 6058 / 12192 × 2438 × 2591 / 2896 mm)",
+    "url": "https://epub.sub.uni-hamburg.de/epub/volltexte/2018/78453/pdf/17038_Update_Container_Specification_engl_sRGB.pdf"
+   },
+   {
+    "label": "Wikipedia — ISO 668 (1AAA 12192 × 2438 × 2896 mm)",
+    "url": "https://en.wikipedia.org/wiki/ISO_668"
+   },
+   {
+    "label": "40' dry container technical specification (1.6 mm side panels, ≥20 mm roof corrugation, 2 locking bars per door, 34 mm cams)",
+    "url": "https://www.andrew.cmu.edu/course/48-205-gutschow/archive06/documents/projects/phase1/40%20ft%20Container%20Specs.pdf"
+   },
+   {
+    "label": "SHIPPED — 20DV ISO container technical drawings (side-wall corrugation 278 pitch / 72 / 68 / 36 mm)",
+    "url": "https://shipped.com/tech/20DV2_ISO_shipping_container_techincal_drawings_specifications_SHIPPED.pdf"
+   }
+  ],
+  "reference": "External dims: ISO 668 (GDV container spec / Wikipedia). Corner fittings 178×162×118 mm (ISO 1161), top aperture 124.5×63.5 mm; side/end apertures modelled at 63.5 mm width (nominal). Corrugation 278/72/68/36 mm from 20DV drawings; panel gauges, cam OD and locking-bar count from the 40' technical spec; fork pockets from the SeaCube 20' spec. Locking-bar tube Ø27 mm and hinge/keeper details are typical, not standard-defined."
+ },
+ {
+  "slug": "logistics-steel-drum-55gal-tight-head",
+  "name": "55 US gal (208 L) tight-head steel drum",
+  "family": "Drums & pails",
+  "standard": "UN 1A1 / ANSI MH2 (spec basis: manufacturer sheet)",
+  "category": "Logistics",
+  "key": "Ø596 × 883 mm · 2\" + 3/4\" NPT bungs",
+  "keywords": "55 gallon drum 208 litre barrel oil drum steel tight head closed head un 1a1 bung",
+  "summary": "Closed-head (tight-head) carbon-steel drum with rolled top and bottom chimes, two rolling hoops and recessed heads; a 2\" and a 3/4\" threaded bung with zinc plugs sit on opposite sides of the top head. Painted steel, no labels.",
+  "specs": [
+   [
+    "Nominal capacity",
+    "55 US gal / 208 L"
+   ],
+   [
+    "Outside diameter",
+    "596.1 mm (23.468\")"
+   ],
+   [
+    "Outside height",
+    "882.7 mm (34.75\")"
+   ],
+   [
+    "Inside diameter",
+    "571.5 mm (22.5\")"
+   ],
+   [
+    "Openings",
+    "2\" NPT + 3/4\" NPT bungs"
+   ],
+   [
+    "Rolling hoops",
+    "2"
+   ],
+   [
+    "Gauge (typical)",
+    "18/22/18 (top/body/bottom)"
+   ],
+   [
+    "UN marking (typical)",
+    "UN 1A1/X1.4/300"
+   ]
+  ],
+  "tris": 7736,
+  "glb": "models/logistics-steel-drum-55gal-tight-head.glb",
+  "thumb": "thumbs/logistics-steel-drum-55gal-tight-head.jpg",
+  "orbit": "20deg 65deg auto",
+  "sources": [
+   {
+    "label": "The Cary Company — 55 gal tight-head steel drum, UN1A1, 2\" & 3/4\" NPT (OD 23.468\", height 34.75\", ID 22.5\")",
+    "url": "https://www.thecarycompany.com/55-gallon-tight-head-steel-drum-26w54t"
+   },
+   {
+    "label": "Wikipedia — Drum (container): rolling hoops, chimes, 2\" DN50 and 3/4\" DN20 bungs on opposite sides",
+    "url": "https://en.wikipedia.org/wiki/Drum_(container)"
+   }
+  ],
+  "reference": "Dimensions from The Cary Company spec for a UN-rated tight-head drum; hoop/chime profile and bung radius (215 mm from centre) are typical, not standard-defined."
+ },
+ {
+  "slug": "logistics-hdpe-pail-5gal",
+  "name": "5 US gal HDPE bucket with lid and bail",
+  "family": "Drums & pails",
+  "standard": "Spec basis: 5 gal open-head HDPE pail (manufacturer sheet)",
+  "category": "Logistics",
+  "key": "Ø302.5 top / Ø262.4 base × 368 mm",
+  "keywords": "5 gallon bucket pail hdpe plastic lid handle bail 19 litre hardware store bucket",
+  "summary": "Tapered open-head HDPE pail with stacking ring, lid-locking hoops, snap-on lid, moulded bail ears and a zinc wire bail with plastic grip (shown raised). Wall thickness 1.9 mm as specified.",
+  "specs": [
+   [
+    "Nominal capacity",
+    "5 US gal (18.9 L)"
+   ],
+   [
+    "Height",
+    "368.3 mm (14.5\")"
+   ],
+   [
+    "Top OD",
+    "302.5 mm (11.91\")"
+   ],
+   [
+    "Bottom OD",
+    "262.4 mm (10.33\")"
+   ],
+   [
+    "Wall",
+    "1.9 mm (0.075\")"
+   ],
+   [
+    "Handle",
+    "Wire bail with plastic grip"
+   ]
+  ],
+  "tris": 8444,
+  "glb": "models/logistics-hdpe-pail-5gal.glb",
+  "thumb": "thumbs/logistics-hdpe-pail-5gal.jpg",
+  "orbit": "25deg 60deg auto",
+  "sources": [
+   {
+    "label": "U.S. Plastic Corp. — 5 gal HDPE pail (14.5\" tall, 11.91\" top OD, 10.33\" bottom OD, 0.075\" wall, wire bail)",
+    "url": "https://www.usplastic.com/catalog/item.aspx?itemid=43951"
+   }
+  ],
+  "reference": "Body dims from the U.S. Plastic Corp. 5 gal pail sheet; rim hoop and lid skirt profile are typical."
+ },
+ {
+  "slug": "logistics-ibc-tote-1000l",
+  "name": "1000 L IBC tote (caged, on steel pallet)",
+  "family": "IBC totes",
+  "standard": "UN 31HA1 composite IBC (spec basis: manufacturer sheets)",
+  "category": "Logistics",
+  "key": "1200 × 1000 × 1160 mm · DN50 valve · 150 mm cap",
+  "keywords": "ibc tote 1000 litre 275 gallon intermediate bulk container cage pallet water tank",
+  "summary": "Composite intermediate bulk container: blow-moulded HDPE bottle in a galvanised tubular steel cage on a four-way galvanised steel pallet, with a 2\" (DN50) butterfly drain valve, S60×6 outlet and screw cap, and a 150 mm screw fill cap on top.",
+  "specs": [
+   [
+    "Capacity",
+    "1000 L"
+   ],
+   [
+    "Overall L × W × H",
+    "1200 × 1000 × 1160 mm"
+   ],
+   [
+    "Outlet",
+    "DN50 butterfly valve, S60×6 thread + cap"
+   ],
+   [
+    "Fill opening",
+    "150 mm (6\") screw cap"
+   ],
+   [
+    "Cage",
+    "Galvanised Ø20 mm tubes (typical)"
+   ],
+   [
+    "Empty weight (typical)",
+    "58–64 kg"
+   ]
+  ],
+  "tris": 4404,
+  "glb": "models/logistics-ibc-tote-1000l.glb",
+  "thumb": "thumbs/logistics-ibc-tote-1000l.jpg",
+  "orbit": "-30deg 65deg auto",
+  "sources": [
+   {
+    "label": "Tanks Direct — 1000 L IBC: 1200 × 1000 × 1160 mm, 50 mm butterfly valve (S60×6), 150 mm top fill cap",
+    "url": "https://www.tanks-direct.co.uk/black-1000-litre-ibc/p1523"
+   },
+   {
+    "label": "IBC product sheet — 1200 × 1000 × 1160 mm, galvanised tubular cage, 2\" drain valve, 6\" cap",
+    "url": "https://global-uploads.webflow.com/5a1d3d77673619000126a918/5e2ec32a86f41765442dfdd9_ibc-new-product-sheet-ps.pdf"
+   }
+  ],
+  "reference": "Overall size, valve and cap sizes from the two manufacturer sheets; cage tube spacing, bottle radii and pallet layout are typical."
+ },
+ {
+  "slug": "logistics-vda-rl-klt-3147",
+  "name": "VDA RL-KLT 3147 small load carrier",
+  "family": "KLT stacking crates",
+  "standard": "VDA 4500 (RL-KLT)",
+  "category": "Logistics",
+  "key": "297 × 198 × 147 mm outside · 243 × 163 × 130 mm inside",
+  "keywords": "klt rl-klt 3147 vda 4500 euro crate stacking bin automotive small load carrier tote box polypropylene",
+  "summary": "VDA 4500 RL-KLT 3147 small load carrier with a smooth (single-wall) base: stacking foot, stepped stacking rim and hand grips in both short walls. Polypropylene, plain grey, no label plates or markings.",
+  "specs": [
+   [
+    "Outside L × W × H",
+    "297 × 198 × 147 mm"
+   ],
+   [
+    "Inside L × W × H",
+    "243 × 163 × 130 mm"
+   ],
+   [
+    "Footprint module",
+    "300 × 200 mm"
+   ],
+   [
+    "Tare (typical)",
+    "0.57 kg"
+   ],
+   [
+    "Material",
+    "PP"
+   ]
+  ],
+  "tris": 780,
+  "glb": "models/logistics-vda-rl-klt-3147.glb",
+  "thumb": "thumbs/logistics-vda-rl-klt-3147.jpg",
+  "orbit": "25deg 60deg auto",
+  "sources": [
+   {
+    "label": "Dräxlmaier — Summary of standard containers (RL-KLT outer/inner dims and tare)",
+    "url": "https://www.draexlmaier.com/fileadmin/Supplier_Portal_New/Documents/SLC/Logistic/EN/Container/Summary_Standard_Containers_English.pdf"
+   },
+   {
+    "label": "Schoeller Allibert — VDA RL-KLT 3147 300×200×147",
+    "url": "https://www.schoellerallibert.com/products/4170004"
+   },
+   {
+    "label": "IPL Schoeller — VDA RL-KLT 4147 400×300×147",
+    "url": "https://www.iplschoeller.com/products/4171004-vda-rl-klt-4147-400x300x147"
+   }
+  ],
+  "reference": "Outer/inner dimensions and tare from the Dräxlmaier standard-container summary; grip slot size and rim profile are typical."
+ },
+ {
+  "slug": "logistics-vda-rl-klt-4147",
+  "name": "VDA RL-KLT 4147 small load carrier",
+  "family": "KLT stacking crates",
+  "standard": "VDA 4500 (RL-KLT)",
+  "category": "Logistics",
+  "key": "396 × 297 × 147 mm outside · 345 × 260 × 130 mm inside",
+  "keywords": "klt rl-klt 4147 vda 4500 euro crate stacking bin automotive small load carrier tote box polypropylene",
+  "summary": "VDA 4500 RL-KLT 4147 small load carrier with a smooth (single-wall) base: stacking foot, stepped stacking rim and hand grips in both short walls. Polypropylene, plain grey, no label plates or markings.",
+  "specs": [
+   [
+    "Outside L × W × H",
+    "396 × 297 × 147 mm"
+   ],
+   [
+    "Inside L × W × H",
+    "345 × 260 × 130 mm"
+   ],
+   [
+    "Footprint module",
+    "400 × 300 mm"
+   ],
+   [
+    "Tare (typical)",
+    "1.08 kg"
+   ],
+   [
+    "Material",
+    "PP"
+   ]
+  ],
+  "tris": 780,
+  "glb": "models/logistics-vda-rl-klt-4147.glb",
+  "thumb": "thumbs/logistics-vda-rl-klt-4147.jpg",
+  "orbit": "25deg 60deg auto",
+  "sources": [
+   {
+    "label": "Dräxlmaier — Summary of standard containers (RL-KLT outer/inner dims and tare)",
+    "url": "https://www.draexlmaier.com/fileadmin/Supplier_Portal_New/Documents/SLC/Logistic/EN/Container/Summary_Standard_Containers_English.pdf"
+   },
+   {
+    "label": "Schoeller Allibert — VDA RL-KLT 3147 300×200×147",
+    "url": "https://www.schoellerallibert.com/products/4170004"
+   },
+   {
+    "label": "IPL Schoeller — VDA RL-KLT 4147 400×300×147",
+    "url": "https://www.iplschoeller.com/products/4171004-vda-rl-klt-4147-400x300x147"
+   }
+  ],
+  "reference": "Outer/inner dimensions and tare from the Dräxlmaier standard-container summary; grip slot size and rim profile are typical."
+ },
+ {
+  "slug": "logistics-vda-rl-klt-6147",
+  "name": "VDA RL-KLT 6147 small load carrier",
+  "family": "KLT stacking crates",
+  "standard": "VDA 4500 (RL-KLT)",
+  "category": "Logistics",
+  "key": "594 × 396 × 148 mm outside · 544 × 359 × 130 mm inside",
+  "keywords": "klt rl-klt 6147 vda 4500 euro crate stacking bin automotive small load carrier tote box polypropylene",
+  "summary": "VDA 4500 RL-KLT 6147 small load carrier with a smooth (single-wall) base: stacking foot, stepped stacking rim and hand grips in both short walls. Polypropylene, plain grey, no label plates or markings.",
+  "specs": [
+   [
+    "Outside L × W × H",
+    "594 × 396 × 148 mm"
+   ],
+   [
+    "Inside L × W × H",
+    "544 × 359 × 130 mm"
+   ],
+   [
+    "Footprint module",
+    "600 × 400 mm"
+   ],
+   [
+    "Tare (typical)",
+    "1.87 kg"
+   ],
+   [
+    "Material",
+    "PP"
+   ]
+  ],
+  "tris": 784,
+  "glb": "models/logistics-vda-rl-klt-6147.glb",
+  "thumb": "thumbs/logistics-vda-rl-klt-6147.jpg",
+  "orbit": "25deg 60deg auto",
+  "sources": [
+   {
+    "label": "Dräxlmaier — Summary of standard containers (RL-KLT outer/inner dims and tare)",
+    "url": "https://www.draexlmaier.com/fileadmin/Supplier_Portal_New/Documents/SLC/Logistic/EN/Container/Summary_Standard_Containers_English.pdf"
+   },
+   {
+    "label": "Schoeller Allibert — VDA RL-KLT 3147 300×200×147",
+    "url": "https://www.schoellerallibert.com/products/4170004"
+   },
+   {
+    "label": "IPL Schoeller — VDA RL-KLT 4147 400×300×147",
+    "url": "https://www.iplschoeller.com/products/4171004-vda-rl-klt-4147-400x300x147"
+   }
+  ],
+  "reference": "Outer/inner dimensions and tare from the Dräxlmaier standard-container summary; grip slot size and rim profile are typical."
+ },
+ {
+  "slug": "logistics-vda-rl-klt-6280",
+  "name": "VDA RL-KLT 6280 small load carrier",
+  "family": "KLT stacking crates",
+  "standard": "VDA 4500 (RL-KLT)",
+  "category": "Logistics",
+  "key": "594 × 396 × 280 mm outside · 541 × 360 × 262 mm inside",
+  "keywords": "klt rl-klt 6280 vda 4500 euro crate stacking bin automotive small load carrier tote box polypropylene",
+  "summary": "VDA 4500 RL-KLT 6280 small load carrier with a smooth (single-wall) base: stacking foot, stepped stacking rim and hand grips in both short walls. Polypropylene, plain grey, no label plates or markings.",
+  "specs": [
+   [
+    "Outside L × W × H",
+    "594 × 396 × 280 mm"
+   ],
+   [
+    "Inside L × W × H",
+    "541 × 360 × 262 mm"
+   ],
+   [
+    "Footprint module",
+    "600 × 400 mm"
+   ],
+   [
+    "Tare (typical)",
+    "2.67 kg"
+   ],
+   [
+    "Material",
+    "PP"
+   ]
+  ],
+  "tris": 784,
+  "glb": "models/logistics-vda-rl-klt-6280.glb",
+  "thumb": "thumbs/logistics-vda-rl-klt-6280.jpg",
+  "orbit": "25deg 60deg auto",
+  "sources": [
+   {
+    "label": "Dräxlmaier — Summary of standard containers (RL-KLT outer/inner dims and tare)",
+    "url": "https://www.draexlmaier.com/fileadmin/Supplier_Portal_New/Documents/SLC/Logistic/EN/Container/Summary_Standard_Containers_English.pdf"
+   },
+   {
+    "label": "Schoeller Allibert — VDA RL-KLT 3147 300×200×147",
+    "url": "https://www.schoellerallibert.com/products/4170004"
+   },
+   {
+    "label": "IPL Schoeller — VDA RL-KLT 4147 400×300×147",
+    "url": "https://www.iplschoeller.com/products/4171004-vda-rl-klt-4147-400x300x147"
+   }
+  ],
+  "reference": "Outer/inner dimensions and tare from the Dräxlmaier standard-container summary; grip slot size and rim profile are typical."
+ }
+]
