@@ -1,0 +1,1476 @@
+[
+ {
+  "slug": "cabinet-hinge-35mm-110-full-overlay",
+  "name": "35 mm concealed cup hinge, 110°, full overlay, clip-on",
+  "family": "Concealed cup hinges",
+  "standard": "32 mm system / Euro hinge: Ø35 cup, 48/6 cup screw pattern, 37 mm plate line",
+  "category": "Hardware",
+  "key": "Ø35 × 11.5 mm cup · screws 48 mm apart, 6 mm offset · 110° · crank 0 mm",
+  "keywords": "concealed hinge euro hinge cup hinge 35mm 110 degree clip on full overlay kitchen cabinet door hinge blind hinge 48/6",
+  "summary": "Nickel-plated steel concealed cabinet-door hinge, full overlay (door covers the side panel (≈13–18 mm overlay)): Ø35 mm drawn cup 11.5 mm deep with a two-tab flange for chipboard screws 48 mm apart, a crossed four-bar linkage on riveted pins, and a clip-on arm with side- and depth-adjustment screws and a rear release lever. Shown closed, as installed.",
+  "specs": [
+   [
+    "Cup",
+    "Ø35 mm, 11.5 mm drilling depth"
+   ],
+   [
+    "Cup screw pattern",
+    "48 mm apart, offset 6 mm from cup centre (48/6)"
+   ],
+   [
+    "Cup boring distance K",
+    "3–5 mm from door edge"
+   ],
+   [
+    "Opening angle",
+    "110°"
+   ],
+   [
+    "Arm crank",
+    "0 mm (Full overlay)"
+   ],
+   [
+    "Mounting",
+    "Clips onto a 32 mm-system plate on the 37 mm line"
+   ],
+   [
+    "Door thickness",
+    "≈15–22 mm"
+   ],
+   [
+    "Material",
+    "Nickel-plated steel"
+   ],
+   [
+    "Origin",
+    "Cup centre at the door's back face; cup axis +X, arm toward +X"
+   ]
+  ],
+  "tris": 4512,
+  "glb": "models/cabinet-hinge-35mm-110-full-overlay.glb",
+  "thumb": "thumbs/cabinet-hinge-35mm-110-full-overlay.jpg",
+  "orbit": "30deg 60deg auto",
+  "sources": [
+   {
+    "label": "Titus Ø35 concealed hinges catalogue (11.5 mm cup drilling depth, 48 mm cup screw interaxis, K 3–5 mm, 32 mm / 37 mm plate line, cranks 0 / 9 / 15–18)",
+    "url": "https://www.titustekform.com.au/file/open/17_86709d5c86bf8/stat/ConcealedHinges.pdf"
+   },
+   {
+    "label": "Häfele 23T9-16 — 110° hinge, Ø35 cup, drilling patterns 45/9.5 and 48/6, plates 0/2/4 mm",
+    "url": "https://files.hafele.co.uk/CatalogFiles/www/23T9-16.pdf"
+   },
+   {
+    "label": "Grass Tiomos 110 — overlay / cranking K0, K9.5, K19",
+    "url": "https://cdn.shopify.com/s/files/1/0616/3624/7751/files/Grass_Tiomos_110.pdf"
+   }
+  ],
+  "reference": "Cup Ø35, 11.5 mm depth, 48/6 screw pattern, K and 37 mm plate line from the Titus and Häfele catalogues; cranks from the Grass table. Arm length (≈70 mm), arm width (16 mm) and link layout are proportioned to sit on a 10 mm plate rail on the 37 mm line (not published)."
+ },
+ {
+  "slug": "cabinet-hinge-35mm-110-half-overlay",
+  "name": "35 mm concealed cup hinge, 110°, half overlay, clip-on",
+  "family": "Concealed cup hinges",
+  "standard": "32 mm system / Euro hinge: Ø35 cup, 48/6 cup screw pattern, 37 mm plate line",
+  "category": "Hardware",
+  "key": "Ø35 × 11.5 mm cup · screws 48 mm apart, 6 mm offset · 110° · crank 9.5 mm",
+  "keywords": "concealed hinge euro hinge cup hinge 35mm 110 degree clip on half overlay kitchen cabinet door hinge blind hinge 48/6",
+  "summary": "Nickel-plated steel concealed cabinet-door hinge, half overlay (two doors share one panel (≈4–9 mm overlay each)): Ø35 mm drawn cup 11.5 mm deep with a two-tab flange for chipboard screws 48 mm apart, a crossed four-bar linkage on riveted pins, and a clip-on arm with side- and depth-adjustment screws and a rear release lever. Shown closed, as installed.",
+  "specs": [
+   [
+    "Cup",
+    "Ø35 mm, 11.5 mm drilling depth"
+   ],
+   [
+    "Cup screw pattern",
+    "48 mm apart, offset 6 mm from cup centre (48/6)"
+   ],
+   [
+    "Cup boring distance K",
+    "3–5 mm from door edge"
+   ],
+   [
+    "Opening angle",
+    "110°"
+   ],
+   [
+    "Arm crank",
+    "9.5 mm (Half overlay)"
+   ],
+   [
+    "Mounting",
+    "Clips onto a 32 mm-system plate on the 37 mm line"
+   ],
+   [
+    "Door thickness",
+    "≈15–22 mm"
+   ],
+   [
+    "Material",
+    "Nickel-plated steel"
+   ],
+   [
+    "Origin",
+    "Cup centre at the door's back face; cup axis +X, arm toward +X"
+   ]
+  ],
+  "tris": 4512,
+  "glb": "models/cabinet-hinge-35mm-110-half-overlay.glb",
+  "thumb": "thumbs/cabinet-hinge-35mm-110-half-overlay.jpg",
+  "orbit": "30deg 60deg auto",
+  "sources": [
+   {
+    "label": "Titus Ø35 concealed hinges catalogue (11.5 mm cup drilling depth, 48 mm cup screw interaxis, K 3–5 mm, 32 mm / 37 mm plate line, cranks 0 / 9 / 15–18)",
+    "url": "https://www.titustekform.com.au/file/open/17_86709d5c86bf8/stat/ConcealedHinges.pdf"
+   },
+   {
+    "label": "Häfele 23T9-16 — 110° hinge, Ø35 cup, drilling patterns 45/9.5 and 48/6, plates 0/2/4 mm",
+    "url": "https://files.hafele.co.uk/CatalogFiles/www/23T9-16.pdf"
+   },
+   {
+    "label": "Grass Tiomos 110 — overlay / cranking K0, K9.5, K19",
+    "url": "https://cdn.shopify.com/s/files/1/0616/3624/7751/files/Grass_Tiomos_110.pdf"
+   }
+  ],
+  "reference": "Cup Ø35, 11.5 mm depth, 48/6 screw pattern, K and 37 mm plate line from the Titus and Häfele catalogues; cranks from the Grass table. Arm length (≈70 mm), arm width (16 mm) and link layout are proportioned to sit on a 10 mm plate rail on the 37 mm line (not published)."
+ },
+ {
+  "slug": "cabinet-hinge-35mm-110-inset",
+  "name": "35 mm concealed cup hinge, 110°, inset, clip-on",
+  "family": "Concealed cup hinges",
+  "standard": "32 mm system / Euro hinge: Ø35 cup, 48/6 cup screw pattern, 37 mm plate line",
+  "category": "Hardware",
+  "key": "Ø35 × 11.5 mm cup · screws 48 mm apart, 6 mm offset · 110° · crank 19 mm",
+  "keywords": "concealed hinge euro hinge cup hinge 35mm 110 degree clip on inset kitchen cabinet door hinge blind hinge 48/6",
+  "summary": "Nickel-plated steel concealed cabinet-door hinge, inset (door sits inside the carcase opening): Ø35 mm drawn cup 11.5 mm deep with a two-tab flange for chipboard screws 48 mm apart, a crossed four-bar linkage on riveted pins, and a clip-on arm with side- and depth-adjustment screws and a rear release lever. Shown closed, as installed.",
+  "specs": [
+   [
+    "Cup",
+    "Ø35 mm, 11.5 mm drilling depth"
+   ],
+   [
+    "Cup screw pattern",
+    "48 mm apart, offset 6 mm from cup centre (48/6)"
+   ],
+   [
+    "Cup boring distance K",
+    "3–5 mm from door edge"
+   ],
+   [
+    "Opening angle",
+    "110°"
+   ],
+   [
+    "Arm crank",
+    "19 mm (Inset)"
+   ],
+   [
+    "Mounting",
+    "Clips onto a 32 mm-system plate on the 37 mm line"
+   ],
+   [
+    "Door thickness",
+    "≈15–22 mm"
+   ],
+   [
+    "Material",
+    "Nickel-plated steel"
+   ],
+   [
+    "Origin",
+    "Cup centre at the door's back face; cup axis +X, arm toward +X"
+   ]
+  ],
+  "tris": 4512,
+  "glb": "models/cabinet-hinge-35mm-110-inset.glb",
+  "thumb": "thumbs/cabinet-hinge-35mm-110-inset.jpg",
+  "orbit": "30deg 60deg auto",
+  "sources": [
+   {
+    "label": "Titus Ø35 concealed hinges catalogue (11.5 mm cup drilling depth, 48 mm cup screw interaxis, K 3–5 mm, 32 mm / 37 mm plate line, cranks 0 / 9 / 15–18)",
+    "url": "https://www.titustekform.com.au/file/open/17_86709d5c86bf8/stat/ConcealedHinges.pdf"
+   },
+   {
+    "label": "Häfele 23T9-16 — 110° hinge, Ø35 cup, drilling patterns 45/9.5 and 48/6, plates 0/2/4 mm",
+    "url": "https://files.hafele.co.uk/CatalogFiles/www/23T9-16.pdf"
+   },
+   {
+    "label": "Grass Tiomos 110 — overlay / cranking K0, K9.5, K19",
+    "url": "https://cdn.shopify.com/s/files/1/0616/3624/7751/files/Grass_Tiomos_110.pdf"
+   }
+  ],
+  "reference": "Cup Ø35, 11.5 mm depth, 48/6 screw pattern, K and 37 mm plate line from the Titus and Häfele catalogues; cranks from the Grass table. Arm length (≈70 mm), arm width (16 mm) and link layout are proportioned to sit on a 10 mm plate rail on the 37 mm line (not published)."
+ },
+ {
+  "slug": "cabinet-hinge-plate-0mm",
+  "name": "Clip-on hinge mounting plate, 0 mm, cruciform",
+  "family": "Concealed cup hinges",
+  "standard": "32 mm system: 2 × Euro screw holes 32 mm apart on the 37 mm line",
+  "category": "Hardware",
+  "key": "0 mm plate · holes 32 mm apart · 37 mm from the carcase front",
+  "keywords": "hinge mounting plate 0mm cruciform clip plate euro hinge base plate 32mm system 37mm cabinet",
+  "summary": "Die-cast, nickel-plated cruciform base plate for clip-on concealed hinges (0 mm plate height): two wings with counterbored holes for Ø6.3 mm Euro screws 32 mm apart, a rail the hinge arm clips onto (front hook and rear catch), and an eccentric screw for ±2 mm height adjustment.",
+  "specs": [
+   [
+    "Plate height",
+    "0 mm"
+   ],
+   [
+    "Hole spacing",
+    "32 mm (vertical)"
+   ],
+   [
+    "Hole line",
+    "37 mm from carcase front edge"
+   ],
+   [
+    "Screws",
+    "2 × Ø6.3 mm Euro screws (Ø5 drill)"
+   ],
+   [
+    "Height adjustment",
+    "±2 mm (eccentric)"
+   ],
+   [
+    "Rail",
+    "40 × 12.8 × 10 mm"
+   ],
+   [
+    "Material",
+    "Nickel-plated zinc die-casting"
+   ],
+   [
+    "Origin",
+    "Carcase front edge on the side-panel face; X = depth, Y = vertical"
+   ]
+  ],
+  "tris": 1542,
+  "glb": "models/cabinet-hinge-plate-0mm.glb",
+  "thumb": "thumbs/cabinet-hinge-plate-0mm.jpg",
+  "orbit": "35deg 55deg auto",
+  "sources": [
+   {
+    "label": "Titus Ø35 concealed hinges catalogue (plate line 37 mm, 32 mm hole spacing, plate heights 0/2/3/9/18 mm, Ø6.3 Euro screws)",
+    "url": "https://www.titustekform.com.au/file/open/17_86709d5c86bf8/stat/ConcealedHinges.pdf"
+   },
+   {
+    "label": "Blum hinge mounting plates (0 mm and 3 mm plates, 32 / 37 mm, ±2 mm height adjustment)",
+    "url": "https://www.blum.org.uk/pdf/31220551-cat.pdf"
+   },
+   {
+    "label": "Häfele 23T9-52 — cruciform 4-point plate, 0 / 2 mm, worm-screw height adjustment",
+    "url": "https://files.hafele.co.uk/CatalogFiles/www/23T9-52.pdf"
+   }
+  ],
+  "reference": "32 mm hole spacing, 37 mm line, 0/3 mm heights and Ø6.3 Euro screws from the Titus/Blum catalogues; wing and rail outline proportioned to match the hinge arm (not published)."
+ },
+ {
+  "slug": "cabinet-hinge-plate-3mm",
+  "name": "Clip-on hinge mounting plate, 3 mm, cruciform",
+  "family": "Concealed cup hinges",
+  "standard": "32 mm system: 2 × Euro screw holes 32 mm apart on the 37 mm line",
+  "category": "Hardware",
+  "key": "3 mm plate · holes 32 mm apart · 37 mm from the carcase front",
+  "keywords": "hinge mounting plate 3mm cruciform clip plate euro hinge base plate 32mm system 37mm cabinet",
+  "summary": "Die-cast, nickel-plated cruciform base plate for clip-on concealed hinges (3 mm plate height): two wings with counterbored holes for Ø6.3 mm Euro screws 32 mm apart, a rail the hinge arm clips onto (front hook and rear catch), and an eccentric screw for ±2 mm height adjustment.",
+  "specs": [
+   [
+    "Plate height",
+    "3 mm"
+   ],
+   [
+    "Hole spacing",
+    "32 mm (vertical)"
+   ],
+   [
+    "Hole line",
+    "37 mm from carcase front edge"
+   ],
+   [
+    "Screws",
+    "2 × Ø6.3 mm Euro screws (Ø5 drill)"
+   ],
+   [
+    "Height adjustment",
+    "±2 mm (eccentric)"
+   ],
+   [
+    "Rail",
+    "40 × 12.8 × 13 mm"
+   ],
+   [
+    "Material",
+    "Nickel-plated zinc die-casting"
+   ],
+   [
+    "Origin",
+    "Carcase front edge on the side-panel face; X = depth, Y = vertical"
+   ]
+  ],
+  "tris": 1542,
+  "glb": "models/cabinet-hinge-plate-3mm.glb",
+  "thumb": "thumbs/cabinet-hinge-plate-3mm.jpg",
+  "orbit": "35deg 55deg auto",
+  "sources": [
+   {
+    "label": "Titus Ø35 concealed hinges catalogue (plate line 37 mm, 32 mm hole spacing, plate heights 0/2/3/9/18 mm, Ø6.3 Euro screws)",
+    "url": "https://www.titustekform.com.au/file/open/17_86709d5c86bf8/stat/ConcealedHinges.pdf"
+   },
+   {
+    "label": "Blum hinge mounting plates (0 mm and 3 mm plates, 32 / 37 mm, ±2 mm height adjustment)",
+    "url": "https://www.blum.org.uk/pdf/31220551-cat.pdf"
+   },
+   {
+    "label": "Häfele 23T9-52 — cruciform 4-point plate, 0 / 2 mm, worm-screw height adjustment",
+    "url": "https://files.hafele.co.uk/CatalogFiles/www/23T9-52.pdf"
+   }
+  ],
+  "reference": "32 mm hole spacing, 37 mm line, 0/3 mm heights and Ø6.3 Euro screws from the Titus/Blum catalogues; wing and rail outline proportioned to match the hinge arm (not published)."
+ },
+ {
+  "slug": "cabinet-drawer-slide-45mm-250",
+  "name": "45 mm full-extension ball-bearing drawer slide, 250 mm",
+  "family": "Ball-bearing drawer slides",
+  "standard": "45 mm series side-mount slide, 12.7 mm (1/2\") side clearance, 3-member full extension",
+  "category": "Hardware",
+  "key": "250 mm closed · 45 × 12.7 mm · 254 mm travel · 45 kg/pair",
+  "keywords": "drawer slide drawer runner ball bearing full extension 45mm 250mm 10 inch side mount telescopic 3 section 12.7mm 1/2 inch kitchen",
+  "summary": "Three-member telescopic drawer slide, 250 mm long closed: cabinet member, intermediate and drawer member rolled from zinc-plated steel, running on two pairs of recirculating-free ball rows in steel retainers, with a black lever disconnect on the drawer member. Full extension to 254 mm. Shown closed.",
+  "specs": [
+   [
+    "Closed length",
+    "250 mm"
+   ],
+   [
+    "Drawer member length L2",
+    "246 mm"
+   ],
+   [
+    "Travel",
+    "254 mm (full extension)"
+   ],
+   [
+    "Height × thickness",
+    "45 × 12.7 mm (½\" side space)"
+   ],
+   [
+    "Load",
+    "45 kg (100 lb) per pair"
+   ],
+   [
+    "Members",
+    "3 (cabinet, intermediate, drawer)"
+   ],
+   [
+    "Balls",
+    "Ø4 mm steel, 4 rows in retainers"
+   ],
+   [
+    "Cabinet member holes",
+    "Ø4.5×9.5 slot @ 35, Ø4.5 @ 227 mm"
+   ],
+   [
+    "Drawer member holes",
+    "Ø4.5×9.5 slot @ 10, Ø4.5 @ 138 mm"
+   ],
+   [
+    "Screws",
+    "M4 or #8 pan / flat head"
+   ],
+   [
+    "Material",
+    "Cold-rolled steel, zinc plated"
+   ],
+   [
+    "Origin",
+    "Front bottom corner line of the cabinet member, length along +X, web against the cabinet at y = 0"
+   ]
+  ],
+  "tris": 5796,
+  "glb": "models/cabinet-drawer-slide-45mm-250.glb",
+  "thumb": "thumbs/cabinet-drawer-slide-45mm-250.jpg",
+  "orbit": "60deg 70deg auto",
+  "sources": [
+   {
+    "label": "45 kg ball-bearing slide data sheet — 46 mm × 12.7 mm, lengths 250–750 mm, travel, L2 and hole table",
+    "url": "https://cdn.shopify.com/s/files/1/1403/2071/files/DS53000.pdf"
+   },
+   {
+    "label": "45 mm series full-extension ball-bearing slides (travel 254.4–507.8 mm, Ø4.5 × 9.5 slots, 100 lb)",
+    "url": "https://zoro.com/static/cms/enhanced_pdf/Charles McMurray Co_DTCxxCATALOGxxBBxx316da5.pdf"
+   },
+   {
+    "label": "Fulterer FR 5000 — 45.7 mm high, 12.8 mm build-in width, zinc-plated steel, full extension",
+    "url": "https://www.fulterer.com/sites/default/files/product-sheets/EN_EU/FR_5000_SMT_20220926_EN_EU.pdf"
+   }
+  ],
+  "reference": "Height (45 mm series, 46 mm on one sheet), 12.7 mm thickness, travel and L2 from the cited data sheets; hole positions are the sheet's A–F values, assigned to the cabinet member from a 35 mm front slot and to the drawer member from a 10 mm front slot (my reading of the drawing); a drawer hole that would fall inside a cabinet-screw access hole is omitted. Sheet gauges (1.0 mm) and race layout proportioned."
+ },
+ {
+  "slug": "cabinet-drawer-slide-45mm-300",
+  "name": "45 mm full-extension ball-bearing drawer slide, 300 mm",
+  "family": "Ball-bearing drawer slides",
+  "standard": "45 mm series side-mount slide, 12.7 mm (1/2\") side clearance, 3-member full extension",
+  "category": "Hardware",
+  "key": "300 mm closed · 45 × 12.7 mm · 305 mm travel · 45 kg/pair",
+  "keywords": "drawer slide drawer runner ball bearing full extension 45mm 300mm 12 inch side mount telescopic 3 section 12.7mm 1/2 inch kitchen",
+  "summary": "Three-member telescopic drawer slide, 300 mm long closed: cabinet member, intermediate and drawer member rolled from zinc-plated steel, running on two pairs of recirculating-free ball rows in steel retainers, with a black lever disconnect on the drawer member. Full extension to 305 mm. Shown closed.",
+  "specs": [
+   [
+    "Closed length",
+    "300 mm"
+   ],
+   [
+    "Drawer member length L2",
+    "296 mm"
+   ],
+   [
+    "Travel",
+    "305 mm (full extension)"
+   ],
+   [
+    "Height × thickness",
+    "45 × 12.7 mm (½\" side space)"
+   ],
+   [
+    "Load",
+    "45 kg (100 lb) per pair"
+   ],
+   [
+    "Members",
+    "3 (cabinet, intermediate, drawer)"
+   ],
+   [
+    "Balls",
+    "Ø4 mm steel, 4 rows in retainers"
+   ],
+   [
+    "Cabinet member holes",
+    "Ø4.5×9.5 slot @ 35, Ø4.5 @ 259 mm"
+   ],
+   [
+    "Drawer member holes",
+    "Ø4.5×9.5 slot @ 10, Ø4.5 @ 138, Ø4.5 @ 252 mm"
+   ],
+   [
+    "Screws",
+    "M4 or #8 pan / flat head"
+   ],
+   [
+    "Material",
+    "Cold-rolled steel, zinc plated"
+   ],
+   [
+    "Origin",
+    "Front bottom corner line of the cabinet member, length along +X, web against the cabinet at y = 0"
+   ]
+  ],
+  "tris": 7096,
+  "glb": "models/cabinet-drawer-slide-45mm-300.glb",
+  "thumb": "thumbs/cabinet-drawer-slide-45mm-300.jpg",
+  "orbit": "60deg 70deg auto",
+  "sources": [
+   {
+    "label": "45 kg ball-bearing slide data sheet — 46 mm × 12.7 mm, lengths 250–750 mm, travel, L2 and hole table",
+    "url": "https://cdn.shopify.com/s/files/1/1403/2071/files/DS53000.pdf"
+   },
+   {
+    "label": "45 mm series full-extension ball-bearing slides (travel 254.4–507.8 mm, Ø4.5 × 9.5 slots, 100 lb)",
+    "url": "https://zoro.com/static/cms/enhanced_pdf/Charles McMurray Co_DTCxxCATALOGxxBBxx316da5.pdf"
+   },
+   {
+    "label": "Fulterer FR 5000 — 45.7 mm high, 12.8 mm build-in width, zinc-plated steel, full extension",
+    "url": "https://www.fulterer.com/sites/default/files/product-sheets/EN_EU/FR_5000_SMT_20220926_EN_EU.pdf"
+   }
+  ],
+  "reference": "Height (45 mm series, 46 mm on one sheet), 12.7 mm thickness, travel and L2 from the cited data sheets; hole positions are the sheet's A–F values, assigned to the cabinet member from a 35 mm front slot and to the drawer member from a 10 mm front slot (my reading of the drawing); a drawer hole that would fall inside a cabinet-screw access hole is omitted. Sheet gauges (1.0 mm) and race layout proportioned."
+ },
+ {
+  "slug": "cabinet-drawer-slide-45mm-350",
+  "name": "45 mm full-extension ball-bearing drawer slide, 350 mm",
+  "family": "Ball-bearing drawer slides",
+  "standard": "45 mm series side-mount slide, 12.7 mm (1/2\") side clearance, 3-member full extension",
+  "category": "Hardware",
+  "key": "350 mm closed · 45 × 12.7 mm · 356 mm travel · 45 kg/pair",
+  "keywords": "drawer slide drawer runner ball bearing full extension 45mm 350mm 14 inch side mount telescopic 3 section 12.7mm 1/2 inch kitchen",
+  "summary": "Three-member telescopic drawer slide, 350 mm long closed: cabinet member, intermediate and drawer member rolled from zinc-plated steel, running on two pairs of recirculating-free ball rows in steel retainers, with a black lever disconnect on the drawer member. Full extension to 356 mm. Shown closed.",
+  "specs": [
+   [
+    "Closed length",
+    "350 mm"
+   ],
+   [
+    "Drawer member length L2",
+    "346 mm"
+   ],
+   [
+    "Travel",
+    "356 mm (full extension)"
+   ],
+   [
+    "Height × thickness",
+    "45 × 12.7 mm (½\" side space)"
+   ],
+   [
+    "Load",
+    "45 kg (100 lb) per pair"
+   ],
+   [
+    "Members",
+    "3 (cabinet, intermediate, drawer)"
+   ],
+   [
+    "Balls",
+    "Ø4 mm steel, 4 rows in retainers"
+   ],
+   [
+    "Cabinet member holes",
+    "Ø4.5×9.5 slot @ 35, Ø4.5 @ 259 mm"
+   ],
+   [
+    "Drawer member holes",
+    "Ø4.5×9.5 slot @ 10, Ø4.5 @ 138, Ø4.5 @ 302 mm"
+   ],
+   [
+    "Screws",
+    "M4 or #8 pan / flat head"
+   ],
+   [
+    "Material",
+    "Cold-rolled steel, zinc plated"
+   ],
+   [
+    "Origin",
+    "Front bottom corner line of the cabinet member, length along +X, web against the cabinet at y = 0"
+   ]
+  ],
+  "tris": 7900,
+  "glb": "models/cabinet-drawer-slide-45mm-350.glb",
+  "thumb": "thumbs/cabinet-drawer-slide-45mm-350.jpg",
+  "orbit": "60deg 70deg auto",
+  "sources": [
+   {
+    "label": "45 kg ball-bearing slide data sheet — 46 mm × 12.7 mm, lengths 250–750 mm, travel, L2 and hole table",
+    "url": "https://cdn.shopify.com/s/files/1/1403/2071/files/DS53000.pdf"
+   },
+   {
+    "label": "45 mm series full-extension ball-bearing slides (travel 254.4–507.8 mm, Ø4.5 × 9.5 slots, 100 lb)",
+    "url": "https://zoro.com/static/cms/enhanced_pdf/Charles McMurray Co_DTCxxCATALOGxxBBxx316da5.pdf"
+   },
+   {
+    "label": "Fulterer FR 5000 — 45.7 mm high, 12.8 mm build-in width, zinc-plated steel, full extension",
+    "url": "https://www.fulterer.com/sites/default/files/product-sheets/EN_EU/FR_5000_SMT_20220926_EN_EU.pdf"
+   }
+  ],
+  "reference": "Height (45 mm series, 46 mm on one sheet), 12.7 mm thickness, travel and L2 from the cited data sheets; hole positions are the sheet's A–F values, assigned to the cabinet member from a 35 mm front slot and to the drawer member from a 10 mm front slot (my reading of the drawing); a drawer hole that would fall inside a cabinet-screw access hole is omitted. Sheet gauges (1.0 mm) and race layout proportioned."
+ },
+ {
+  "slug": "cabinet-drawer-slide-45mm-400",
+  "name": "45 mm full-extension ball-bearing drawer slide, 400 mm",
+  "family": "Ball-bearing drawer slides",
+  "standard": "45 mm series side-mount slide, 12.7 mm (1/2\") side clearance, 3-member full extension",
+  "category": "Hardware",
+  "key": "400 mm closed · 45 × 12.7 mm · 406 mm travel · 45 kg/pair",
+  "keywords": "drawer slide drawer runner ball bearing full extension 45mm 400mm 16 inch side mount telescopic 3 section 12.7mm 1/2 inch kitchen",
+  "summary": "Three-member telescopic drawer slide, 400 mm long closed: cabinet member, intermediate and drawer member rolled from zinc-plated steel, running on two pairs of recirculating-free ball rows in steel retainers, with a black lever disconnect on the drawer member. Full extension to 406 mm. Shown closed.",
+  "specs": [
+   [
+    "Closed length",
+    "400 mm"
+   ],
+   [
+    "Drawer member length L2",
+    "396 mm"
+   ],
+   [
+    "Travel",
+    "406 mm (full extension)"
+   ],
+   [
+    "Height × thickness",
+    "45 × 12.7 mm (½\" side space)"
+   ],
+   [
+    "Load",
+    "45 kg (100 lb) per pair"
+   ],
+   [
+    "Members",
+    "3 (cabinet, intermediate, drawer)"
+   ],
+   [
+    "Balls",
+    "Ø4 mm steel, 4 rows in retainers"
+   ],
+   [
+    "Cabinet member holes",
+    "Ø4.5×9.5 slot @ 35, Ø4.5 @ 259, Ø4.5 @ 355 mm"
+   ],
+   [
+    "Drawer member holes",
+    "Ø4.5×9.5 slot @ 10, Ø4.5 @ 138, Ø4.5 @ 330 mm"
+   ],
+   [
+    "Screws",
+    "M4 or #8 pan / flat head"
+   ],
+   [
+    "Material",
+    "Cold-rolled steel, zinc plated"
+   ],
+   [
+    "Origin",
+    "Front bottom corner line of the cabinet member, length along +X, web against the cabinet at y = 0"
+   ]
+  ],
+  "tris": 9006,
+  "glb": "models/cabinet-drawer-slide-45mm-400.glb",
+  "thumb": "thumbs/cabinet-drawer-slide-45mm-400.jpg",
+  "orbit": "60deg 70deg auto",
+  "sources": [
+   {
+    "label": "45 kg ball-bearing slide data sheet — 46 mm × 12.7 mm, lengths 250–750 mm, travel, L2 and hole table",
+    "url": "https://cdn.shopify.com/s/files/1/1403/2071/files/DS53000.pdf"
+   },
+   {
+    "label": "45 mm series full-extension ball-bearing slides (travel 254.4–507.8 mm, Ø4.5 × 9.5 slots, 100 lb)",
+    "url": "https://zoro.com/static/cms/enhanced_pdf/Charles McMurray Co_DTCxxCATALOGxxBBxx316da5.pdf"
+   },
+   {
+    "label": "Fulterer FR 5000 — 45.7 mm high, 12.8 mm build-in width, zinc-plated steel, full extension",
+    "url": "https://www.fulterer.com/sites/default/files/product-sheets/EN_EU/FR_5000_SMT_20220926_EN_EU.pdf"
+   }
+  ],
+  "reference": "Height (45 mm series, 46 mm on one sheet), 12.7 mm thickness, travel and L2 from the cited data sheets; hole positions are the sheet's A–F values, assigned to the cabinet member from a 35 mm front slot and to the drawer member from a 10 mm front slot (my reading of the drawing); a drawer hole that would fall inside a cabinet-screw access hole is omitted. Sheet gauges (1.0 mm) and race layout proportioned."
+ },
+ {
+  "slug": "cabinet-drawer-slide-45mm-450",
+  "name": "45 mm full-extension ball-bearing drawer slide, 450 mm",
+  "family": "Ball-bearing drawer slides",
+  "standard": "45 mm series side-mount slide, 12.7 mm (1/2\") side clearance, 3-member full extension",
+  "category": "Hardware",
+  "key": "450 mm closed · 45 × 12.7 mm · 457 mm travel · 45 kg/pair",
+  "keywords": "drawer slide drawer runner ball bearing full extension 45mm 450mm 18 inch side mount telescopic 3 section 12.7mm 1/2 inch kitchen",
+  "summary": "Three-member telescopic drawer slide, 450 mm long closed: cabinet member, intermediate and drawer member rolled from zinc-plated steel, running on two pairs of recirculating-free ball rows in steel retainers, with a black lever disconnect on the drawer member. Full extension to 457 mm. Shown closed.",
+  "specs": [
+   [
+    "Closed length",
+    "450 mm"
+   ],
+   [
+    "Drawer member length L2",
+    "446 mm"
+   ],
+   [
+    "Travel",
+    "457 mm (full extension)"
+   ],
+   [
+    "Height × thickness",
+    "45 × 12.7 mm (½\" side space)"
+   ],
+   [
+    "Load",
+    "45 kg (100 lb) per pair"
+   ],
+   [
+    "Members",
+    "3 (cabinet, intermediate, drawer)"
+   ],
+   [
+    "Balls",
+    "Ø4 mm steel, 4 rows in retainers"
+   ],
+   [
+    "Cabinet member holes",
+    "Ø4.5×9.5 slot @ 35, Ø4.5 @ 259, Ø4.5 @ 387 mm"
+   ],
+   [
+    "Drawer member holes",
+    "Ø4.5×9.5 slot @ 10, Ø4.5 @ 138, Ø4.5 @ 330, Ø4.5 @ 402 mm"
+   ],
+   [
+    "Screws",
+    "M4 or #8 pan / flat head"
+   ],
+   [
+    "Material",
+    "Cold-rolled steel, zinc plated"
+   ],
+   [
+    "Origin",
+    "Front bottom corner line of the cabinet member, length along +X, web against the cabinet at y = 0"
+   ]
+  ],
+  "tris": 10316,
+  "glb": "models/cabinet-drawer-slide-45mm-450.glb",
+  "thumb": "thumbs/cabinet-drawer-slide-45mm-450.jpg",
+  "orbit": "60deg 70deg auto",
+  "sources": [
+   {
+    "label": "45 kg ball-bearing slide data sheet — 46 mm × 12.7 mm, lengths 250–750 mm, travel, L2 and hole table",
+    "url": "https://cdn.shopify.com/s/files/1/1403/2071/files/DS53000.pdf"
+   },
+   {
+    "label": "45 mm series full-extension ball-bearing slides (travel 254.4–507.8 mm, Ø4.5 × 9.5 slots, 100 lb)",
+    "url": "https://zoro.com/static/cms/enhanced_pdf/Charles McMurray Co_DTCxxCATALOGxxBBxx316da5.pdf"
+   },
+   {
+    "label": "Fulterer FR 5000 — 45.7 mm high, 12.8 mm build-in width, zinc-plated steel, full extension",
+    "url": "https://www.fulterer.com/sites/default/files/product-sheets/EN_EU/FR_5000_SMT_20220926_EN_EU.pdf"
+   }
+  ],
+  "reference": "Height (45 mm series, 46 mm on one sheet), 12.7 mm thickness, travel and L2 from the cited data sheets; hole positions are the sheet's A–F values, assigned to the cabinet member from a 35 mm front slot and to the drawer member from a 10 mm front slot (my reading of the drawing); a drawer hole that would fall inside a cabinet-screw access hole is omitted. Sheet gauges (1.0 mm) and race layout proportioned."
+ },
+ {
+  "slug": "cabinet-drawer-slide-45mm-500",
+  "name": "45 mm full-extension ball-bearing drawer slide, 500 mm",
+  "family": "Ball-bearing drawer slides",
+  "standard": "45 mm series side-mount slide, 12.7 mm (1/2\") side clearance, 3-member full extension",
+  "category": "Hardware",
+  "key": "500 mm closed · 45 × 12.7 mm · 508 mm travel · 45 kg/pair",
+  "keywords": "drawer slide drawer runner ball bearing full extension 45mm 500mm 20 inch side mount telescopic 3 section 12.7mm 1/2 inch kitchen",
+  "summary": "Three-member telescopic drawer slide, 500 mm long closed: cabinet member, intermediate and drawer member rolled from zinc-plated steel, running on two pairs of recirculating-free ball rows in steel retainers, with a black lever disconnect on the drawer member. Full extension to 508 mm. Shown closed.",
+  "specs": [
+   [
+    "Closed length",
+    "500 mm"
+   ],
+   [
+    "Drawer member length L2",
+    "496 mm"
+   ],
+   [
+    "Travel",
+    "508 mm (full extension)"
+   ],
+   [
+    "Height × thickness",
+    "45 × 12.7 mm (½\" side space)"
+   ],
+   [
+    "Load",
+    "45 kg (100 lb) per pair"
+   ],
+   [
+    "Members",
+    "3 (cabinet, intermediate, drawer)"
+   ],
+   [
+    "Balls",
+    "Ø4 mm steel, 4 rows in retainers"
+   ],
+   [
+    "Cabinet member holes",
+    "Ø4.5×9.5 slot @ 35, Ø4.5 @ 259, Ø4.5 @ 451 mm"
+   ],
+   [
+    "Drawer member holes",
+    "Ø4.5×9.5 slot @ 10, Ø4.5 @ 138, Ø4.5 @ 202, Ø4.5 @ 362 mm"
+   ],
+   [
+    "Screws",
+    "M4 or #8 pan / flat head"
+   ],
+   [
+    "Material",
+    "Cold-rolled steel, zinc plated"
+   ],
+   [
+    "Origin",
+    "Front bottom corner line of the cabinet member, length along +X, web against the cabinet at y = 0"
+   ]
+  ],
+  "tris": 11134,
+  "glb": "models/cabinet-drawer-slide-45mm-500.glb",
+  "thumb": "thumbs/cabinet-drawer-slide-45mm-500.jpg",
+  "orbit": "60deg 70deg auto",
+  "sources": [
+   {
+    "label": "45 kg ball-bearing slide data sheet — 46 mm × 12.7 mm, lengths 250–750 mm, travel, L2 and hole table",
+    "url": "https://cdn.shopify.com/s/files/1/1403/2071/files/DS53000.pdf"
+   },
+   {
+    "label": "45 mm series full-extension ball-bearing slides (travel 254.4–507.8 mm, Ø4.5 × 9.5 slots, 100 lb)",
+    "url": "https://zoro.com/static/cms/enhanced_pdf/Charles McMurray Co_DTCxxCATALOGxxBBxx316da5.pdf"
+   },
+   {
+    "label": "Fulterer FR 5000 — 45.7 mm high, 12.8 mm build-in width, zinc-plated steel, full extension",
+    "url": "https://www.fulterer.com/sites/default/files/product-sheets/EN_EU/FR_5000_SMT_20220926_EN_EU.pdf"
+   }
+  ],
+  "reference": "Height (45 mm series, 46 mm on one sheet), 12.7 mm thickness, travel and L2 from the cited data sheets; hole positions are the sheet's A–F values, assigned to the cabinet member from a 35 mm front slot and to the drawer member from a 10 mm front slot (my reading of the drawing); a drawer hole that would fall inside a cabinet-screw access hole is omitted. Sheet gauges (1.0 mm) and race layout proportioned."
+ },
+ {
+  "slug": "cabinet-shelf-pin-5mm",
+  "name": "5 mm spoon shelf support pin",
+  "family": "Shelf supports",
+  "standard": "32 mm system Ø5 mm shelf-pin holes",
+  "category": "Hardware",
+  "key": "Ø5 × 9.5 mm stem · spoon 17.9 × 6.7 mm",
+  "keywords": "shelf pin shelf support peg spoon 5mm adjustable shelf cabinet bookcase line boring",
+  "summary": "Nickel-plated steel spoon-style shelf support for 5 mm line-bored holes: a Ø5 mm stem 9.5 mm long with a chamfered tip, a back shoulder that bears on the cabinet side, and a flat 17.9 mm spoon whose top is level with the top of the stem so the shelf sits flat.",
+  "specs": [
+   [
+    "Stem",
+    "Ø5 × 9.5 mm"
+   ],
+   [
+    "Spoon length",
+    "17.9 mm"
+   ],
+   [
+    "Spoon width",
+    "6.7 mm"
+   ],
+   [
+    "Spoon thickness",
+    "1.6 mm"
+   ],
+   [
+    "Hole",
+    "Ø5 mm, ≥10 mm deep"
+   ],
+   [
+    "Material",
+    "Nickel-plated steel"
+   ],
+   [
+    "Origin",
+    "Stem axis at the panel face; spoon toward +X"
+   ]
+  ],
+  "tris": 420,
+  "glb": "models/cabinet-shelf-pin-5mm.glb",
+  "thumb": "thumbs/cabinet-shelf-pin-5mm.jpg",
+  "orbit": "30deg 60deg auto",
+  "sources": [
+   {
+    "label": "Richelieu 5 mm flat spoon shelf support — spoon 45/64\" long × 17/64\" wide, nickel-plated steel",
+    "url": "https://woodcraft.com/products/shelf-support-pin-flat-spoon-style-nickel-5mm-25-pack-richelieu"
+   },
+   {
+    "label": "5 mm steel spoon shelf support — 9.5 mm stem",
+    "url": "https://wurthlac.com/product/139641/5mm-Steel-Shelf-Support-Spoon-Nickel-Finish"
+   }
+  ],
+  "reference": "Stem diameter and 9.5 mm stem length, spoon length and width from the cited listings; spoon thickness and shoulder proportioned."
+ },
+ {
+  "slug": "cabinet-shelf-pin-1-4in",
+  "name": "1/4\" spoon shelf support pin",
+  "family": "Shelf supports",
+  "standard": "Ø1/4\" (6.35 mm) shelf-pin holes",
+  "category": "Hardware",
+  "key": "Ø6.35 × 9.5 mm stem · spoon 22.2 × 9.1 mm",
+  "keywords": "shelf pin shelf support peg spoon 1/4 inch 6.35mm adjustable shelf cabinet bookcase line boring",
+  "summary": "Nickel-plated steel spoon-style shelf support for 1/4\" line-bored holes: a Ø6.35 mm stem 9.5 mm long with a chamfered tip, a back shoulder that bears on the cabinet side, and a flat 22.2 mm spoon whose top is level with the top of the stem so the shelf sits flat.",
+  "specs": [
+   [
+    "Stem",
+    "Ø6.35 × 9.5 mm"
+   ],
+   [
+    "Spoon length",
+    "22.2 mm"
+   ],
+   [
+    "Spoon width",
+    "9.1 mm"
+   ],
+   [
+    "Spoon thickness",
+    "1.6 mm"
+   ],
+   [
+    "Hole",
+    "Ø6.35 mm, ≥10 mm deep"
+   ],
+   [
+    "Material",
+    "Nickel-plated steel"
+   ],
+   [
+    "Origin",
+    "Stem axis at the panel face; spoon toward +X"
+   ]
+  ],
+  "tris": 420,
+  "glb": "models/cabinet-shelf-pin-1-4in.glb",
+  "thumb": "thumbs/cabinet-shelf-pin-1-4in.jpg",
+  "orbit": "30deg 60deg auto",
+  "sources": [
+   {
+    "label": "1/4\" flat spoon shelf support — spoon 7/8\" long × 23/64\" wide, nickel-plated steel",
+    "url": "https://woodcraft.com/products/hafele-shelf-supports-flat-spoon-style-nickel-1-4-25-pack"
+   },
+   {
+    "label": "1/4\" steel spoon shelf support — 9.5 mm stem",
+    "url": "https://wurthlac.com/product/139639/1-4-Steel-Spoon-Shelf-Support-Nickel-Finish"
+   }
+  ],
+  "reference": "Stem diameter and 9.5 mm stem length, spoon length and width from the cited listings; spoon thickness and shoulder proportioned."
+ },
+ {
+  "slug": "cabinet-cam-lock-15mm",
+  "name": "15 mm cam lock connector housing (with rim)",
+  "family": "Knock-down fittings",
+  "standard": "Ø15 mm eccentric cam connector (Minifix-15 type), 32 mm system",
+  "category": "Hardware",
+  "key": "Ø15 body · Ø16.5 × 0.5 rim · 12.5 mm bore · bolt axis 8 mm deep",
+  "keywords": "cam lock cam connector minifix 15mm eccentric cam knock down fitting flat pack furniture connector housing",
+  "summary": "Nickel-plated zinc die-cast cam housing for flat-pack furniture: a Ø15 mm body that drops into a 12.5 mm deep bore with a 0.5 mm rim, a side mouth for the connecting bolt 8 mm below the panel face, an eccentric chamber that draws the bolt head in as it turns, and a combined slot / PZ2 drive with an arrow mark.",
+  "specs": [
+   [
+    "Housing",
+    "Ø15 mm"
+   ],
+   [
+    "Rim",
+    "Ø16.5 × 0.5 mm"
+   ],
+   [
+    "Bore",
+    "Ø15 × 12.5 (+0.5) mm"
+   ],
+   [
+    "Bolt axis depth A",
+    "8 mm (16 mm board)"
+   ],
+   [
+    "Bolt mouth",
+    "Ø7.6 mm"
+   ],
+   [
+    "Drive",
+    "Slot + PZ2"
+   ],
+   [
+    "Panel thickness",
+    "≥16 mm (from 12 mm)"
+   ],
+   [
+    "Material",
+    "Zinc alloy, nickel plated"
+   ],
+   [
+    "Origin",
+    "Centre of the bore at the panel face; bolt enters from +X"
+   ]
+  ],
+  "tris": 1924,
+  "glb": "models/cabinet-cam-lock-15mm.glb",
+  "thumb": "thumbs/cabinet-cam-lock-15mm.jpg",
+  "orbit": "35deg 60deg auto",
+  "sources": [
+   {
+    "label": "Häfele Minifix 15 housing 262.25.533 — Ø15 drill, rim Ø16.5, 12.5 (+0.5) mm drilling depth, A = 8 mm, 16 mm panels",
+    "url": "https://www.dkhardware.com/hafele-26225533-connector-housing-minifix-15-8-mm-125-mm-05-mm-16-mm-nickel-plated-nickel-plated-product-6530899.html"
+   },
+   {
+    "label": "15 mm cam dowel — 12.5 mm drilling depth, 16 mm+ boards",
+    "url": "https://www.bunnings.co.nz/hafele-15mm-cam-dowel-minifix-8-pack_p0413636"
+   }
+  ],
+  "reference": "Bore Ø15, rim Ø16.5 × 0.5, 12.5 mm drilling depth and A = 8 mm from the cited Häfele listing; the internal eccentric chamber is simplified (the real cam is a spiral ramp)."
+ },
+ {
+  "slug": "cabinet-cam-bolt-24mm",
+  "name": "Cam lock connecting bolt, B = 24 mm",
+  "family": "Knock-down fittings",
+  "standard": "Connecting bolt for Ø15 mm cam housings, drilling distance B = 24 mm",
+  "category": "Hardware",
+  "key": "35 mm long · 8 mm screw-in thread for Ø5 hole · Ø7 shank · head centre 24 mm from panel",
+  "keywords": "cam bolt connecting bolt cam dowel minifix bolt 24mm knock down fitting flat pack furniture screw-in bolt",
+  "summary": "Zinc-plated turned-steel connecting bolt for 15 mm cam housings: a coarse screw-in thread for a Ø5 mm hole, a Ø7 mm shank that passes through the Ø8 mm edge bore, and a necked head that the cam grabs 24 mm from the panel face, with a cross drive for screwing it in.",
+  "specs": [
+   [
+    "Screw-in thread",
+    "Coarse special thread, Ø6.0 mm, 2 mm pitch, for Ø5 mm hole"
+   ],
+   [
+    "Thread length",
+    "≈8 mm (+1 mm run-out)"
+   ],
+   [
+    "Shank",
+    "Ø7 mm (Ø8 mm bolt hole)"
+   ],
+   [
+    "Head",
+    "Ø7.3 mm, centre 24 mm above the panel face"
+   ],
+   [
+    "Overall length",
+    "35.3 mm"
+   ],
+   [
+    "Drive",
+    "Cross slot on head"
+   ],
+   [
+    "Material",
+    "Steel, zinc plated"
+   ],
+   [
+    "Origin",
+    "Thread tip on axis; bolt along +Z"
+   ]
+  ],
+  "tris": 2722,
+  "glb": "models/cabinet-cam-bolt-24mm.glb",
+  "thumb": "thumbs/cabinet-cam-bolt-24mm.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "Häfele 262.27.920 connecting bolt for Minifix 15 — B = 24 mm, Ø5 mm drill, 8 mm thread, Ø8 mm bolt hole",
+    "url": "https://homedecorhardware.com/hf-262-27-920.html"
+   },
+   {
+    "label": "Minifix 15 complete set — bolt Ø8 drilling, thread length 8 mm",
+    "url": "https://www.hwt-pro.com/en/furniture-fittings/ersatzteile-ikea/haefele-furniture-connector-complete-set-minifix-15-mm-eccentric-connector-for-furniture-1006279"
+   }
+  ],
+  "reference": "B = 24 mm, Ø5 pilot, 8 mm thread and Ø8 bolt hole from the Häfele listing; shank, neck and head diameters proportioned to that bore and the Ø15 housing (not published)."
+ },
+ {
+  "slug": "cabinet-dowel-8x30",
+  "name": "Fluted beech dowel 8 × 30 mm",
+  "family": "Wood dowels",
+  "standard": "DIN 68150 fluted (multi-groove) dowel",
+  "category": "Hardware",
+  "key": "Ø8 × 30 mm · 20 flutes · 1.6 mm chamfers",
+  "keywords": "dowel pin wood dowel fluted grooved multigroove beech 8mm 8x30 30mm joinery 32mm system carcase",
+  "summary": "Kiln-dried beech joinery dowel, Ø8 × 30 mm, with 20 straight glue flutes that let air and surplus glue escape, and 60° chamfers on both ends to start it in the hole.",
+  "specs": [
+   [
+    "Diameter",
+    "8 mm (±0.2)"
+   ],
+   [
+    "Length",
+    "30 mm (±1)"
+   ],
+   [
+    "Flutes",
+    "20 straight, ≈0.4 mm deep"
+   ],
+   [
+    "End chamfer",
+    "≈1.6 mm at 60°"
+   ],
+   [
+    "Drill",
+    "Ø8 mm, 16 mm each side"
+   ],
+   [
+    "Wood",
+    "Beech, 8–10 % moisture"
+   ],
+   [
+    "Pieces per kg (supplier)",
+    "≈1055"
+   ],
+   [
+    "Solid volume",
+    "1.51 cm³"
+   ],
+   [
+    "Origin",
+    "One end face on axis; length along +Z"
+   ]
+  ],
+  "tris": 1920,
+  "glb": "models/cabinet-dowel-8x30.glb",
+  "thumb": "thumbs/cabinet-dowel-8x30.jpg",
+  "orbit": "0deg 75deg auto",
+  "sources": [
+   {
+    "label": "Ostermann REDOCOL fluted beech dowels — Ø8 ±0.2, 30/35/40 mm, chamfer ≈1.6 mm at 60°, 20 grooves, DIN 68150",
+    "url": "https://web.ostermann.eu/mamdata/PDF_Daten/Technische_Merkblaetter/Verbindungstechnik/Riffelduebel/REDOCOL_Riffelduebel_EN.pdf"
+   },
+   {
+    "label": "Würth serrated beech dowel 8 × 30 (chamfered both ends, 8–10 % moisture, 1,055 pcs/kg)",
+    "url": "https://eshop.wuerth.de/Serrated-dowel-DWL-WO-BEECH-1KG-8X30/090700830.sku/en/US/EUR"
+   },
+   {
+    "label": "Würth serrated beech dowel 10 × 40 (chamfered both ends, 490 pcs/kg)",
+    "url": "https://eshop.wuerth.de/Serrated-dowel-DWL-WO-BEECH-1KG-10X40/090701040.sku/en/US/EUR"
+   }
+  ],
+  "reference": "Diameter, length, chamfer (~d/5, 60°) and 20-groove fluting from the Ostermann sheet; 10 × 40 size from Würth. Flute depth proportioned. Pieces/kg cross-checks the volume (beech ≈0.7 g/cm³)."
+ },
+ {
+  "slug": "cabinet-dowel-10x40",
+  "name": "Fluted beech dowel 10 × 40 mm",
+  "family": "Wood dowels",
+  "standard": "DIN 68150 fluted (multi-groove) dowel",
+  "category": "Hardware",
+  "key": "Ø10 × 40 mm · 20 flutes · 2.0 mm chamfers",
+  "keywords": "dowel pin wood dowel fluted grooved multigroove beech 10mm 10x40 40mm joinery 32mm system carcase",
+  "summary": "Kiln-dried beech joinery dowel, Ø10 × 40 mm, with 20 straight glue flutes that let air and surplus glue escape, and 60° chamfers on both ends to start it in the hole.",
+  "specs": [
+   [
+    "Diameter",
+    "10 mm (±0.2)"
+   ],
+   [
+    "Length",
+    "40 mm (±1)"
+   ],
+   [
+    "Flutes",
+    "20 straight, ≈0.4 mm deep"
+   ],
+   [
+    "End chamfer",
+    "≈2.0 mm at 60°"
+   ],
+   [
+    "Drill",
+    "Ø10 mm, 21 mm each side"
+   ],
+   [
+    "Wood",
+    "Beech, 8–10 % moisture"
+   ],
+   [
+    "Pieces per kg (supplier)",
+    "≈490"
+   ],
+   [
+    "Solid volume",
+    "3.14 cm³"
+   ],
+   [
+    "Origin",
+    "One end face on axis; length along +Z"
+   ]
+  ],
+  "tris": 1920,
+  "glb": "models/cabinet-dowel-10x40.glb",
+  "thumb": "thumbs/cabinet-dowel-10x40.jpg",
+  "orbit": "0deg 75deg auto",
+  "sources": [
+   {
+    "label": "Ostermann REDOCOL fluted beech dowels — Ø8 ±0.2, 30/35/40 mm, chamfer ≈1.6 mm at 60°, 20 grooves, DIN 68150",
+    "url": "https://web.ostermann.eu/mamdata/PDF_Daten/Technische_Merkblaetter/Verbindungstechnik/Riffelduebel/REDOCOL_Riffelduebel_EN.pdf"
+   },
+   {
+    "label": "Würth serrated beech dowel 8 × 30 (chamfered both ends, 8–10 % moisture, 1,055 pcs/kg)",
+    "url": "https://eshop.wuerth.de/Serrated-dowel-DWL-WO-BEECH-1KG-8X30/090700830.sku/en/US/EUR"
+   },
+   {
+    "label": "Würth serrated beech dowel 10 × 40 (chamfered both ends, 490 pcs/kg)",
+    "url": "https://eshop.wuerth.de/Serrated-dowel-DWL-WO-BEECH-1KG-10X40/090701040.sku/en/US/EUR"
+   }
+  ],
+  "reference": "Diameter, length, chamfer (~d/5, 60°) and 20-groove fluting from the Ostermann sheet; 10 × 40 size from Würth. Flute depth proportioned. Pieces/kg cross-checks the volume (beech ≈0.7 g/cm³)."
+ },
+ {
+  "slug": "cabinet-tee-nut-1-4-20",
+  "name": "1/4\"-20 four-prong tee nut",
+  "family": "Threaded inserts",
+  "standard": "1/4\"-20 UNC internal thread (60° unified form), 4-prong T-nut",
+  "category": "Hardware",
+  "key": "1/4\"-20 · Ø19 mm (3/4\") flange · Ø7.75 barrel · 11.1 mm tall · 5/16\" drill",
+  "keywords": "tee nut t-nut t nut 1/4-20 four prong hammer in insert wood furniture leg leveler",
+  "summary": "Zinc-plated steel tee nut for wood: a 3/4\" flange with four prongs that bite into the board, a 0.305\" barrel that hammers into a 5/16\" hole, and a true helical 1/4\"-20 UNC thread inside.",
+  "specs": [
+   [
+    "Thread",
+    "1/4\"-20 UNC (Ø6.35 × 1.27 mm)"
+   ],
+   [
+    "Flange",
+    "Ø19.05 mm (3/4\") × 1.2 mm"
+   ],
+   [
+    "Barrel",
+    "Ø7.75 mm (0.305\")"
+   ],
+   [
+    "Overall height",
+    "11.1 mm (7/16\")"
+   ],
+   [
+    "Prongs",
+    "4, ≈6.4 mm"
+   ],
+   [
+    "Drill",
+    "5/16\" (7.9 mm)"
+   ],
+   [
+    "Material",
+    "Steel, zinc plated"
+   ],
+   [
+    "Origin",
+    "Thread axis at the flange underside; barrel toward +Z"
+   ]
+  ],
+  "tris": 4376,
+  "glb": "models/cabinet-tee-nut-1-4-20.glb",
+  "thumb": "thumbs/cabinet-tee-nut-1-4-20.jpg",
+  "orbit": "30deg 60deg auto",
+  "sources": [
+   {
+    "label": "1/4\"-20 four-prong tee nut — 0.305\" barrel, 7/16\" barrel height, 3/4\" base, 5/16\" drill, zinc-plated steel",
+    "url": "https://www.zoro.com/zoro-select-t-nut-14-20-4-prongs-pk100-tnuti0250-4-100p/i/G3381883/"
+   }
+  ],
+  "reference": "Barrel Ø0.305\", 7/16\" height, 3/4\" base and 5/16\" drill from the cited listing; thread to the 60° unified profile; flange thickness and prong length proportioned."
+ },
+ {
+  "slug": "cabinet-leveler-3-8-16-2in",
+  "name": "Cabinet leveller foot, 3/8\"-16 × 2\"",
+  "family": "Levellers",
+  "standard": "3/8\"-16 UNC swivel leveller (60° unified thread)",
+  "category": "Hardware",
+  "key": "3/8\"-16 × 2\" stud · Ø38 mm (1 1/2\") cowl · 9/16\" hex · top slot",
+  "keywords": "cabinet leveler leveller foot levelling foot glide swivel 3/8-16 2 inch adjustable foot kitchen cabinet base leveling",
+  "summary": "Swivel cabinet leveller: a 2\" zinc-plated 3/8\"-16 stud with a true helical thread, an integral hex just above the cowl and a screwdriver slot on top so it can be adjusted from inside the cabinet, on a 1 1/2\" metal cowl with a nylon floor pad.",
+  "specs": [
+   [
+    "Thread",
+    "3/8\"-16 UNC (Ø9.53 × 1.59 mm)"
+   ],
+   [
+    "Stud length above cowl",
+    "50.8 mm (2\")"
+   ],
+   [
+    "Cowl",
+    "Ø38.1 mm (1 1/2\") steel"
+   ],
+   [
+    "Pad",
+    "Nylon, Ø36 × 3 mm"
+   ],
+   [
+    "Hex",
+    "9/16\" across flats"
+   ],
+   [
+    "Adjust",
+    "Hex near cowl or top screwdriver slot"
+   ],
+   [
+    "Typical use",
+    "Into a 3/8\"-16 tee nut or panel bracket"
+   ],
+   [
+    "Origin",
+    "Floor contact, centre of the pad"
+   ]
+  ],
+  "tris": 16742,
+  "glb": "models/cabinet-leveler-3-8-16-2in.glb",
+  "thumb": "thumbs/cabinet-leveler-3-8-16-2in.jpg",
+  "orbit": "20deg 70deg auto",
+  "sources": [
+   {
+    "label": "Lee Valley cabinet leveller feet — 3/8\"-16 thread, 2\"/3\" length, 1 1/2\" metal cowl, nylon pad, integral hex + top slot",
+    "url": "https://www.leevalley.com/en-us/shop/hardware/feet/levellers/40045-cabinet-leveller-feet"
+   }
+  ],
+  "reference": "Thread, 2\" length, 1 1/2\" cowl, nylon pad, integral hex and top slot from the cited listing; hex size (standard 3/8\" nut AF), pad and cowl profile proportioned."
+ },
+ {
+  "slug": "cabinet-bar-pull-96mm",
+  "name": "Stainless bar pull, 96 mm centres, with M4 screws",
+  "family": "Cabinet pulls",
+  "standard": "32 mm-system hole centres; M4 mounting thread",
+  "category": "Hardware",
+  "key": "96 mm centres · 136 × 35 mm · Ø12 bar · 2 × M4 × 25",
+  "keywords": "bar pull cabinet handle drawer pull t bar 96mm centres 136mm stainless steel kitchen handle m4 screw",
+  "summary": "Brushed stainless bar pull: a Ø12 mm bar 136 mm long with eased ends on two Ø10 mm posts at 96 mm centres, 35 mm projection, each post tapped M4 8 mm deep. Includes two M4 × 25 pan-head screws positioned as installed through a 19 mm door or drawer front (the front itself is not modelled).",
+  "specs": [
+   [
+    "Hole centres",
+    "96 mm"
+   ],
+   [
+    "Overall length",
+    "136 mm"
+   ],
+   [
+    "Bar",
+    "Ø12 mm"
+   ],
+   [
+    "Projection",
+    "35 mm"
+   ],
+   [
+    "Posts",
+    "Ø10 mm"
+   ],
+   [
+    "Mounting thread",
+    "M4, 8 mm deep (Ø3.3 tap drill shown)"
+   ],
+   [
+    "Screws",
+    "2 × ISO 7045 M4 × 25 pan head, PH2"
+   ],
+   [
+    "Front thickness",
+    "19 mm (for 25 mm screws)"
+   ],
+   [
+    "Material",
+    "Brushed stainless steel"
+   ],
+   [
+    "Origin",
+    "Mounting face, midway between the posts"
+   ]
+  ],
+  "tris": 30876,
+  "glb": "models/cabinet-bar-pull-96mm.glb",
+  "thumb": "thumbs/cabinet-bar-pull-96mm.jpg",
+  "orbit": "20deg 65deg auto",
+  "sources": [
+   {
+    "label": "Lee Valley stainless steel bar handles — 96 → 136 mm, 128 → 168 mm, Ø12 mm, 35 mm projection, 10 mm base",
+    "url": "https://www.leevalley.com/en-us/shop/hardware/handles/cabinet/46331-stainless-steel-bar-handles"
+   },
+   {
+    "label": "Hettich bar handle 128 mm, Ø12 × 35 mm, stainless — 8 mm thread depth",
+    "url": "https://shop.hettich.com/tn_FR/ProDecor-Griffkollektion/Stilwelt-NEW-MODERN/Stangengriff-Salvia%2C-Bohrabstand-128-mm%2C-L-188-mm%2C-H-35-mm%2C-%C3%B8-12-mm%2C-Edelstahl-geb%C3%BCrstet/p/9071005"
+   },
+   {
+    "label": "Bar handle 128 mm, 168 × 35 mm, Ø12, M4 mounting screws",
+    "url": "https://www.dkhardware.com/hafele-15599016-bar-handle-steel-1-3-8-5-1-32-128-6-5-8-168-x-35-mm-m4-cosmopolitan-collection-brushed-nickel--product-8180539.html"
+   },
+   {
+    "label": "fasten.it — DIN EN ISO 7045 pan head screws (M4: dk 8, k 3.1, PH2)",
+    "url": "https://fasten.it/norms/norm/din_en_iso_7045"
+   }
+  ],
+  "reference": "Centres, length, Ø12 bar, 35 mm projection and 10 mm posts from Lee Valley; 8 mm thread depth from Hettich; M4 from the cited listing; screw head per ISO 7045."
+ },
+ {
+  "slug": "cabinet-bar-pull-128mm",
+  "name": "Stainless bar pull, 128 mm centres, with M4 screws",
+  "family": "Cabinet pulls",
+  "standard": "32 mm-system hole centres; M4 mounting thread",
+  "category": "Hardware",
+  "key": "128 mm centres · 168 × 35 mm · Ø12 bar · 2 × M4 × 25",
+  "keywords": "bar pull cabinet handle drawer pull t bar 128mm centres 168mm stainless steel kitchen handle m4 screw",
+  "summary": "Brushed stainless bar pull: a Ø12 mm bar 168 mm long with eased ends on two Ø10 mm posts at 128 mm centres, 35 mm projection, each post tapped M4 8 mm deep. Includes two M4 × 25 pan-head screws positioned as installed through a 19 mm door or drawer front (the front itself is not modelled).",
+  "specs": [
+   [
+    "Hole centres",
+    "128 mm"
+   ],
+   [
+    "Overall length",
+    "168 mm"
+   ],
+   [
+    "Bar",
+    "Ø12 mm"
+   ],
+   [
+    "Projection",
+    "35 mm"
+   ],
+   [
+    "Posts",
+    "Ø10 mm"
+   ],
+   [
+    "Mounting thread",
+    "M4, 8 mm deep (Ø3.3 tap drill shown)"
+   ],
+   [
+    "Screws",
+    "2 × ISO 7045 M4 × 25 pan head, PH2"
+   ],
+   [
+    "Front thickness",
+    "19 mm (for 25 mm screws)"
+   ],
+   [
+    "Material",
+    "Brushed stainless steel"
+   ],
+   [
+    "Origin",
+    "Mounting face, midway between the posts"
+   ]
+  ],
+  "tris": 30876,
+  "glb": "models/cabinet-bar-pull-128mm.glb",
+  "thumb": "thumbs/cabinet-bar-pull-128mm.jpg",
+  "orbit": "20deg 65deg auto",
+  "sources": [
+   {
+    "label": "Lee Valley stainless steel bar handles — 96 → 136 mm, 128 → 168 mm, Ø12 mm, 35 mm projection, 10 mm base",
+    "url": "https://www.leevalley.com/en-us/shop/hardware/handles/cabinet/46331-stainless-steel-bar-handles"
+   },
+   {
+    "label": "Hettich bar handle 128 mm, Ø12 × 35 mm, stainless — 8 mm thread depth",
+    "url": "https://shop.hettich.com/tn_FR/ProDecor-Griffkollektion/Stilwelt-NEW-MODERN/Stangengriff-Salvia%2C-Bohrabstand-128-mm%2C-L-188-mm%2C-H-35-mm%2C-%C3%B8-12-mm%2C-Edelstahl-geb%C3%BCrstet/p/9071005"
+   },
+   {
+    "label": "Bar handle 128 mm, 168 × 35 mm, Ø12, M4 mounting screws",
+    "url": "https://www.dkhardware.com/hafele-15599016-bar-handle-steel-1-3-8-5-1-32-128-6-5-8-168-x-35-mm-m4-cosmopolitan-collection-brushed-nickel--product-8180539.html"
+   },
+   {
+    "label": "fasten.it — DIN EN ISO 7045 pan head screws (M4: dk 8, k 3.1, PH2)",
+    "url": "https://fasten.it/norms/norm/din_en_iso_7045"
+   }
+  ],
+  "reference": "Centres, length, Ø12 bar, 35 mm projection and 10 mm posts from Lee Valley; 8 mm thread depth from Hettich; M4 from the cited listing; screw head per ISO 7045."
+ },
+ {
+  "slug": "cabinet-pull-screw-m4x25",
+  "name": "M4 × 25 pan head screw (pull / knob screw)",
+  "family": "Cabinet pulls",
+  "standard": "ISO 7045 (cross recess H, PH2)",
+  "category": "Hardware",
+  "key": "M4 × 0.7 · 25 mm · Ø8 × 3.1 mm head · PH2",
+  "keywords": "m4 x 25 pan head screw handle screw pull screw knob screw iso 7045 din 7985 phillips cabinet",
+  "summary": "Stainless M4 × 25 pan head screw with a PH2 cross recess, the standard fixing for cabinet pulls through a 19 mm front; true ISO 68-1 helical thread.",
+  "specs": [
+   [
+    "Thread",
+    "M4 × 0.7"
+   ],
+   [
+    "Length",
+    "25 mm"
+   ],
+   [
+    "Head",
+    "Ø8.0 × 3.1 mm"
+   ],
+   [
+    "Recess",
+    "PH2"
+   ],
+   [
+    "Material",
+    "A2 stainless"
+   ],
+   [
+    "Origin",
+    "Underside of head (bearing face); thread toward -Z"
+   ]
+  ],
+  "tris": 14750,
+  "glb": "models/cabinet-pull-screw-m4x25.glb",
+  "thumb": "thumbs/cabinet-pull-screw-m4x25.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "fasten.it — DIN EN ISO 7045 pan head screws (M4: dk 8, k 3.1, PH2)",
+    "url": "https://fasten.it/norms/norm/din_en_iso_7045"
+   }
+  ],
+  "reference": "Head dk 8 / k 3.1 and PH2 from the ISO 7045 table; thread to ISO 68-1."
+ }
+]
