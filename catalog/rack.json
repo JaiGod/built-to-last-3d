@@ -1,0 +1,980 @@
+[
+ {
+  "slug": "rack-4post-42u",
+  "name": "42U 4-post open frame rack",
+  "family": "19-inch rack & accessories",
+  "standard": "EIA-310-E 19-inch",
+  "category": "Computer",
+  "key": "42U · 572 W × 1981 H mm · square holes · 737 mm rail depth",
+  "keywords": "42u 4 post open frame server rack 19 inch eia-310 square hole cage nut network rack",
+  "summary": "Four-post open-frame 19-inch rack, 42U of square-hole (9.5 mm) mounting rails punched to the EIA-310 1/2-5/8-5/8 in pattern at 465.1 mm centres. Modelled with the rails set to 737 mm front-to-rear (23.5-41 in adjustable on the real rack). Black powder-coated steel.",
+  "specs": [
+   [
+    "Rack units",
+    "42U (1866.9 mm of rail)"
+   ],
+   [
+    "Overall height",
+    "1981.2 mm"
+   ],
+   [
+    "Overall width",
+    "571.5 mm"
+   ],
+   [
+    "Base depth",
+    "800.1 mm"
+   ],
+   [
+    "Rail depth (modelled)",
+    "736.6 mm (23.5-41 in adjustable)"
+   ],
+   [
+    "Mounting holes",
+    "9.5 mm square, 465.1 mm centres, 3 per U"
+   ],
+   [
+    "Material",
+    "2 mm steel, black powder coat"
+   ],
+   [
+    "Origin",
+    "Floor, centre of rack; front faces -Y"
+   ]
+  ],
+  "tris": 11492,
+  "glb": "models/rack-4post-42u.glb",
+  "thumb": "thumbs/rack-4post-42u.jpg",
+  "orbit": "-30deg 72deg auto",
+  "sources": [
+   {
+    "label": "42U adjustable 4-post open rack spec (78 x 22.5 x 31.5 in, 73.5 in mount height, 2 mm steel)",
+    "url": "https://www.cdw.ca/product/startech.com-42u-adjustable-4-post-open-server-rack-cabinet-black/620967"
+   },
+   {
+    "label": "RackSolutions - EIA-310 definition (1U 1.75 in, 1/2-5/8-5/8 in hole pattern, 465.1 mm hole spacing, 450 mm opening)",
+    "url": "https://www.racksolutions.com/news/data-center-optimization/eia-310-definition/"
+   }
+  ],
+  "reference": "Overall size from the cited manufacturer sheet; rail hole positions from EIA-310-E. Channel flange widths and foot pads are modelled estimates."
+ },
+ {
+  "slug": "rack-4post-24u",
+  "name": "24U 4-post open frame rack",
+  "family": "19-inch rack & accessories",
+  "standard": "EIA-310-E 19-inch",
+  "category": "Computer",
+  "key": "24U · 521 W × 1222 H mm · square holes · 762 mm rail depth",
+  "keywords": "24u 4 post open frame server rack 19 inch eia-310 square hole cage nut network rack",
+  "summary": "Four-post open-frame 19-inch rack, 24U of square-hole (9.5 mm) mounting rails punched to the EIA-310 1/2-5/8-5/8 in pattern at 465.1 mm centres. Modelled with the rails set to 762 mm front-to-rear (24-36 in adjustable on the real rack). Black powder-coated steel.",
+  "specs": [
+   [
+    "Rack units",
+    "24U (1066.8 mm of rail)"
+   ],
+   [
+    "Overall height",
+    "1222.2 mm"
+   ],
+   [
+    "Overall width",
+    "520.7 mm"
+   ],
+   [
+    "Base depth",
+    "1066.8 mm"
+   ],
+   [
+    "Rail depth (modelled)",
+    "762.0 mm (24-36 in adjustable)"
+   ],
+   [
+    "Mounting holes",
+    "9.5 mm square, 465.1 mm centres, 3 per U"
+   ],
+   [
+    "Material",
+    "2.66 mm steel, black powder coat"
+   ],
+   [
+    "Origin",
+    "Floor, centre of rack; front faces -Y"
+   ]
+  ],
+  "tris": 7688,
+  "glb": "models/rack-4post-24u.glb",
+  "thumb": "thumbs/rack-4post-24u.jpg",
+  "orbit": "-30deg 72deg auto",
+  "sources": [
+   {
+    "label": "Open frame 4-post rack DC4R series (24U: 48.12 x 20.50 in, 24-36 in depth, 12 ga rails, 1/4 in base angles, RAL9005)",
+    "url": "https://www.hammfg.com/dci/products/open-frame/dc4r"
+   },
+   {
+    "label": "RackSolutions - EIA-310 definition (1U 1.75 in, 1/2-5/8-5/8 in hole pattern, 465.1 mm hole spacing, 450 mm opening)",
+    "url": "https://www.racksolutions.com/news/data-center-optimization/eia-310-definition/"
+   }
+  ],
+  "reference": "Overall size from the cited manufacturer sheet; rail hole positions from EIA-310-E. Channel flange widths and foot pads are modelled estimates."
+ },
+ {
+  "slug": "rack-4post-12u",
+  "name": "12U 4-post open frame rack",
+  "family": "19-inch rack & accessories",
+  "standard": "EIA-310-E 19-inch",
+  "category": "Computer",
+  "key": "12U · 572 W × 648 H mm · square holes · 737 mm rail depth",
+  "keywords": "12u 4 post open frame server rack 19 inch eia-310 square hole cage nut network rack",
+  "summary": "Four-post open-frame 19-inch rack, 12U of square-hole (9.5 mm) mounting rails punched to the EIA-310 1/2-5/8-5/8 in pattern at 465.1 mm centres. Modelled with the rails set to 737 mm front-to-rear (18.3-39.4 in adjustable on the real rack). Black powder-coated steel.",
+  "specs": [
+   [
+    "Rack units",
+    "12U (533.4 mm of rail)"
+   ],
+   [
+    "Overall height",
+    "647.7 mm"
+   ],
+   [
+    "Overall width",
+    "571.5 mm"
+   ],
+   [
+    "Base depth",
+    "800.1 mm"
+   ],
+   [
+    "Rail depth (modelled)",
+    "736.6 mm (18.3-39.4 in adjustable)"
+   ],
+   [
+    "Mounting holes",
+    "9.5 mm square, 465.1 mm centres, 3 per U"
+   ],
+   [
+    "Material",
+    "2 mm steel, black powder coat"
+   ],
+   [
+    "Origin",
+    "Floor, centre of rack; front faces -Y"
+   ]
+  ],
+  "tris": 3536,
+  "glb": "models/rack-4post-12u.glb",
+  "thumb": "thumbs/rack-4post-12u.jpg",
+  "orbit": "-30deg 72deg auto",
+  "sources": [
+   {
+    "label": "12U 4-post open frame rack datasheet (25.5 x 22.5 x 31.5 in, 18.3-39.4 in depth, square holes)",
+    "url": "https://media.startech.com/cms/pdfs/4postrack12_datasheet.pdf"
+   },
+   {
+    "label": "RackSolutions - EIA-310 definition (1U 1.75 in, 1/2-5/8-5/8 in hole pattern, 465.1 mm hole spacing, 450 mm opening)",
+    "url": "https://www.racksolutions.com/news/data-center-optimization/eia-310-definition/"
+   }
+  ],
+  "reference": "Overall size from the cited manufacturer sheet; rail hole positions from EIA-310-E. Channel flange widths and foot pads are modelled estimates."
+ },
+ {
+  "slug": "rack-2post-42u",
+  "name": "42U 2-post relay rack",
+  "family": "19-inch rack & accessories",
+  "standard": "EIA-310-E 19-inch",
+  "category": "Computer",
+  "key": "42U · 1997 H × 514 W × 381 D mm · 3 in channel · tapped holes",
+  "keywords": "42u 2 post relay rack telecom rack open frame 19 inch eia-310 10-32 tapped",
+  "summary": "Two-post relay rack with 3 in (76.2 mm) deep channel uprights tapped 10-32 on both flanges to the EIA-310 universal pattern, bolted to L-angle feet and tied by a bottom channel and top member. Black powder-coated 4 mm steel.",
+  "specs": [
+   [
+    "Rack units",
+    "42U"
+   ],
+   [
+    "Overall height",
+    "1996.9 mm (78.62 in)"
+   ],
+   [
+    "Overall width",
+    "514.4 mm (20.25 in)"
+   ],
+   [
+    "Base depth",
+    "381 mm (15 in)"
+   ],
+   [
+    "Channel depth",
+    "76.2 mm (3 in)"
+   ],
+   [
+    "Mounting holes",
+    "10-32 tapped (Ø4.0 mm bore modelled), 465.1 mm centres"
+   ],
+   [
+    "Material",
+    "4 mm steel, black powder coat"
+   ],
+   [
+    "Origin",
+    "Floor, centre of rack; front faces -Y"
+   ]
+  ],
+  "tris": 30448,
+  "glb": "models/rack-2post-42u.glb",
+  "thumb": "thumbs/rack-2post-42u.jpg",
+  "orbit": "-30deg 72deg auto",
+  "sources": [
+   {
+    "label": "2-post relay rack spec sheet (42U: 78.62 x 20.25 x 15.00 in, 4 mm steel, 10-32 tapped)",
+    "url": "https://cdn.shopify.com/s/files/1/0020/4433/0057/files/2Post-Rack-Official-Spec-2018.pdf"
+   },
+   {
+    "label": "2-post rack datasheet (3 in channel depth, EIA universal spacing)",
+    "url": "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/8897/R2P-Datasheet.pdf"
+   },
+   {
+    "label": "RackSolutions - EIA-310 definition (1U 1.75 in, 1/2-5/8-5/8 in hole pattern, 465.1 mm hole spacing, 450 mm opening)",
+    "url": "https://www.racksolutions.com/news/data-center-optimization/eia-310-definition/"
+   }
+  ],
+  "reference": "Overall size from the 2-post rack spec sheet; channel depth from the R2P datasheet; hole pattern from EIA-310-E. Foot and top-member profiles are modelled estimates."
+ },
+ {
+  "slug": "rack-blank-1u",
+  "name": "1U blank filler panel",
+  "family": "19-inch rack & accessories",
+  "standard": "EIA-310-E 19-inch",
+  "category": "Computer",
+  "key": "482.6 × 43.66 mm · 16 ga steel · 4 M6 slots",
+  "keywords": "1u blank panel filler panel rack blanking plate 19 inch",
+  "summary": "Formed 16-gauge steel blanking panel, 1U, with top and bottom returns and four M6 clearance slots on the EIA hole positions. Closes unused rack space so cold air can't bypass the equipment. Black powder coat.",
+  "specs": [
+   [
+    "Height",
+    "43.66 mm (44.45×1 − 0.794)"
+   ],
+   [
+    "Width",
+    "482.6 mm"
+   ],
+   [
+    "Thickness",
+    "1.52 mm (16 ga)"
+   ],
+   [
+    "Return depth",
+    "9.5 mm"
+   ],
+   [
+    "Mounting slots",
+    "4 × 6.6 × 10 mm at 465.1 mm centres"
+   ],
+   [
+    "Origin",
+    "Front face, bottom edge, centre"
+   ]
+  ],
+  "tris": 276,
+  "glb": "models/rack-blank-1u.glb",
+  "thumb": "thumbs/rack-blank-1u.jpg",
+  "orbit": "-25deg 75deg auto",
+  "sources": [
+   {
+    "label": "Steel blank panels - 16 ga formed steel, 4 mounting points 1U-5U, RAL9005",
+    "url": "https://www.hammfg.com/product/pbfs"
+   },
+   {
+    "label": "Rack unit - panel height h = 44.45n - 0.794 mm",
+    "url": "https://handwiki.org/wiki/Rack_unit"
+   },
+   {
+    "label": "RackSolutions - EIA-310 definition (1U 1.75 in, 1/2-5/8-5/8 in hole pattern, 465.1 mm hole spacing, 450 mm opening)",
+    "url": "https://www.racksolutions.com/news/data-center-optimization/eia-310-definition/"
+   }
+  ],
+  "reference": "Height formula and hole centres from EIA-310; gauge and 4-point mounting from the blank panel spec; return depth and slot length are modelled estimates."
+ },
+ {
+  "slug": "rack-blank-2u",
+  "name": "2U blank filler panel",
+  "family": "19-inch rack & accessories",
+  "standard": "EIA-310-E 19-inch",
+  "category": "Computer",
+  "key": "482.6 × 88.11 mm · 16 ga steel · 4 M6 slots",
+  "keywords": "2u blank panel filler panel rack blanking plate 19 inch",
+  "summary": "Formed 16-gauge steel blanking panel, 2U, with top and bottom returns and four M6 clearance slots on the EIA hole positions. Closes unused rack space so cold air can't bypass the equipment. Black powder coat.",
+  "specs": [
+   [
+    "Height",
+    "88.11 mm (44.45×2 − 0.794)"
+   ],
+   [
+    "Width",
+    "482.6 mm"
+   ],
+   [
+    "Thickness",
+    "1.52 mm (16 ga)"
+   ],
+   [
+    "Return depth",
+    "9.5 mm"
+   ],
+   [
+    "Mounting slots",
+    "4 × 6.6 × 10 mm at 465.1 mm centres"
+   ],
+   [
+    "Origin",
+    "Front face, bottom edge, centre"
+   ]
+  ],
+  "tris": 276,
+  "glb": "models/rack-blank-2u.glb",
+  "thumb": "thumbs/rack-blank-2u.jpg",
+  "orbit": "-25deg 75deg auto",
+  "sources": [
+   {
+    "label": "Steel blank panels - 16 ga formed steel, 4 mounting points 1U-5U, RAL9005",
+    "url": "https://www.hammfg.com/product/pbfs"
+   },
+   {
+    "label": "Rack unit - panel height h = 44.45n - 0.794 mm",
+    "url": "https://handwiki.org/wiki/Rack_unit"
+   },
+   {
+    "label": "RackSolutions - EIA-310 definition (1U 1.75 in, 1/2-5/8-5/8 in hole pattern, 465.1 mm hole spacing, 450 mm opening)",
+    "url": "https://www.racksolutions.com/news/data-center-optimization/eia-310-definition/"
+   }
+  ],
+  "reference": "Height formula and hole centres from EIA-310; gauge and 4-point mounting from the blank panel spec; return depth and slot length are modelled estimates."
+ },
+ {
+  "slug": "rack-blank-3u",
+  "name": "3U blank filler panel",
+  "family": "19-inch rack & accessories",
+  "standard": "EIA-310-E 19-inch",
+  "category": "Computer",
+  "key": "482.6 × 132.56 mm · 16 ga steel · 4 M6 slots",
+  "keywords": "3u blank panel filler panel rack blanking plate 19 inch",
+  "summary": "Formed 16-gauge steel blanking panel, 3U, with top and bottom returns and four M6 clearance slots on the EIA hole positions. Closes unused rack space so cold air can't bypass the equipment. Black powder coat.",
+  "specs": [
+   [
+    "Height",
+    "132.56 mm (44.45×3 − 0.794)"
+   ],
+   [
+    "Width",
+    "482.6 mm"
+   ],
+   [
+    "Thickness",
+    "1.52 mm (16 ga)"
+   ],
+   [
+    "Return depth",
+    "9.5 mm"
+   ],
+   [
+    "Mounting slots",
+    "4 × 6.6 × 10 mm at 465.1 mm centres"
+   ],
+   [
+    "Origin",
+    "Front face, bottom edge, centre"
+   ]
+  ],
+  "tris": 276,
+  "glb": "models/rack-blank-3u.glb",
+  "thumb": "thumbs/rack-blank-3u.jpg",
+  "orbit": "-25deg 75deg auto",
+  "sources": [
+   {
+    "label": "Steel blank panels - 16 ga formed steel, 4 mounting points 1U-5U, RAL9005",
+    "url": "https://www.hammfg.com/product/pbfs"
+   },
+   {
+    "label": "Rack unit - panel height h = 44.45n - 0.794 mm",
+    "url": "https://handwiki.org/wiki/Rack_unit"
+   },
+   {
+    "label": "RackSolutions - EIA-310 definition (1U 1.75 in, 1/2-5/8-5/8 in hole pattern, 465.1 mm hole spacing, 450 mm opening)",
+    "url": "https://www.racksolutions.com/news/data-center-optimization/eia-310-definition/"
+   }
+  ],
+  "reference": "Height formula and hole centres from EIA-310; gauge and 4-point mounting from the blank panel spec; return depth and slot length are modelled estimates."
+ },
+ {
+  "slug": "rack-blank-4u",
+  "name": "4U blank filler panel",
+  "family": "19-inch rack & accessories",
+  "standard": "EIA-310-E 19-inch",
+  "category": "Computer",
+  "key": "482.6 × 177.01 mm · 16 ga steel · 4 M6 slots",
+  "keywords": "4u blank panel filler panel rack blanking plate 19 inch",
+  "summary": "Formed 16-gauge steel blanking panel, 4U, with top and bottom returns and four M6 clearance slots on the EIA hole positions. Closes unused rack space so cold air can't bypass the equipment. Black powder coat.",
+  "specs": [
+   [
+    "Height",
+    "177.01 mm (44.45×4 − 0.794)"
+   ],
+   [
+    "Width",
+    "482.6 mm"
+   ],
+   [
+    "Thickness",
+    "1.52 mm (16 ga)"
+   ],
+   [
+    "Return depth",
+    "9.5 mm"
+   ],
+   [
+    "Mounting slots",
+    "4 × 6.6 × 10 mm at 465.1 mm centres"
+   ],
+   [
+    "Origin",
+    "Front face, bottom edge, centre"
+   ]
+  ],
+  "tris": 276,
+  "glb": "models/rack-blank-4u.glb",
+  "thumb": "thumbs/rack-blank-4u.jpg",
+  "orbit": "-25deg 75deg auto",
+  "sources": [
+   {
+    "label": "Steel blank panels - 16 ga formed steel, 4 mounting points 1U-5U, RAL9005",
+    "url": "https://www.hammfg.com/product/pbfs"
+   },
+   {
+    "label": "Rack unit - panel height h = 44.45n - 0.794 mm",
+    "url": "https://handwiki.org/wiki/Rack_unit"
+   },
+   {
+    "label": "RackSolutions - EIA-310 definition (1U 1.75 in, 1/2-5/8-5/8 in hole pattern, 465.1 mm hole spacing, 450 mm opening)",
+    "url": "https://www.racksolutions.com/news/data-center-optimization/eia-310-definition/"
+   }
+  ],
+  "reference": "Height formula and hole centres from EIA-310; gauge and 4-point mounting from the blank panel spec; return depth and slot length are modelled estimates."
+ },
+ {
+  "slug": "rack-vented-1u",
+  "name": "1U vented blank panel",
+  "family": "19-inch rack & accessories",
+  "standard": "EIA-310-E 19-inch",
+  "category": "Computer",
+  "key": "482.6 × 43.66 mm · 4.5 mm vent slots at 9 mm pitch",
+  "keywords": "1u vented panel perforated blank rack vent plate 19 inch",
+  "summary": "1U formed-steel filler panel with one row of 4.5 mm obround vent slots for passive airflow, plus four M6 mounting slots. Black powder coat.",
+  "specs": [
+   [
+    "Height",
+    "43.66 mm"
+   ],
+   [
+    "Width",
+    "482.6 mm"
+   ],
+   [
+    "Thickness",
+    "1.52 mm (16 ga)"
+   ],
+   [
+    "Vents",
+    "45 × 4.5 mm obround slots, 9 mm pitch"
+   ],
+   [
+    "Mounting slots",
+    "4 × 6.6 × 10 mm"
+   ],
+   [
+    "Origin",
+    "Front face, bottom edge, centre"
+   ]
+  ],
+  "tris": 2264,
+  "glb": "models/rack-vented-1u.glb",
+  "thumb": "thumbs/rack-vented-1u.jpg",
+  "orbit": "-25deg 75deg auto",
+  "sources": [
+   {
+    "label": "Steel blank panels - 16 ga formed steel, 4 mounting points 1U-5U, RAL9005",
+    "url": "https://www.hammfg.com/product/pbfs"
+   },
+   {
+    "label": "Rack unit - panel height h = 44.45n - 0.794 mm",
+    "url": "https://handwiki.org/wiki/Rack_unit"
+   },
+   {
+    "label": "RackSolutions - EIA-310 definition (1U 1.75 in, 1/2-5/8-5/8 in hole pattern, 465.1 mm hole spacing, 450 mm opening)",
+    "url": "https://www.racksolutions.com/news/data-center-optimization/eia-310-definition/"
+   }
+  ],
+  "reference": "Panel envelope from EIA-310; vent pattern is a modelled generic layout."
+ },
+ {
+  "slug": "rack-vented-2u",
+  "name": "2U vented blank panel",
+  "family": "19-inch rack & accessories",
+  "standard": "EIA-310-E 19-inch",
+  "category": "Computer",
+  "key": "482.6 × 88.11 mm · 4.5 mm vent slots at 9 mm pitch",
+  "keywords": "2u vented panel perforated blank rack vent plate 19 inch",
+  "summary": "2U formed-steel filler panel with two rows of 4.5 mm obround vent slots for passive airflow, plus four M6 mounting slots. Black powder coat.",
+  "specs": [
+   [
+    "Height",
+    "88.11 mm"
+   ],
+   [
+    "Width",
+    "482.6 mm"
+   ],
+   [
+    "Thickness",
+    "1.52 mm (16 ga)"
+   ],
+   [
+    "Vents",
+    "90 × 4.5 mm obround slots, 9 mm pitch"
+   ],
+   [
+    "Mounting slots",
+    "4 × 6.6 × 10 mm"
+   ],
+   [
+    "Origin",
+    "Front face, bottom edge, centre"
+   ]
+  ],
+  "tris": 4244,
+  "glb": "models/rack-vented-2u.glb",
+  "thumb": "thumbs/rack-vented-2u.jpg",
+  "orbit": "-25deg 75deg auto",
+  "sources": [
+   {
+    "label": "Steel blank panels - 16 ga formed steel, 4 mounting points 1U-5U, RAL9005",
+    "url": "https://www.hammfg.com/product/pbfs"
+   },
+   {
+    "label": "Rack unit - panel height h = 44.45n - 0.794 mm",
+    "url": "https://handwiki.org/wiki/Rack_unit"
+   },
+   {
+    "label": "RackSolutions - EIA-310 definition (1U 1.75 in, 1/2-5/8-5/8 in hole pattern, 465.1 mm hole spacing, 450 mm opening)",
+    "url": "https://www.racksolutions.com/news/data-center-optimization/eia-310-definition/"
+   }
+  ],
+  "reference": "Panel envelope from EIA-310; vent pattern is a modelled generic layout."
+ },
+ {
+  "slug": "rack-patch-panel-24-keystone-1u",
+  "name": "1U 24-port blank keystone patch panel",
+  "family": "19-inch rack & accessories",
+  "standard": "EIA-310-E / keystone",
+  "category": "Computer",
+  "key": "482.6 × 43.66 × 10 mm · 24 keystone ports",
+  "keywords": "24 port patch panel keystone cat6 cat5e 1u blank unloaded rj45",
+  "summary": "Unloaded flat patch panel with 24 keystone openings in four groups of six, sized for the 14.5 × 16.0 mm keystone jack face (Cat6 jacks snap in). Black powder-coated steel.",
+  "specs": [
+   [
+    "Ports",
+    "24 keystone (4 × 6)"
+   ],
+   [
+    "Opening",
+    "14.9 × 16.4 mm (14.5 × 16.0 mm keystone face + clearance)"
+   ],
+   [
+    "Port pitch",
+    "17 mm, 8 mm between groups"
+   ],
+   [
+    "Height",
+    "43.66 mm (1U)"
+   ],
+   [
+    "Depth",
+    "10 mm"
+   ],
+   [
+    "Origin",
+    "Front face, bottom edge, centre"
+   ]
+  ],
+  "tris": 756,
+  "glb": "models/rack-patch-panel-24-keystone-1u.glb",
+  "thumb": "thumbs/rack-patch-panel-24-keystone-1u.jpg",
+  "orbit": "-25deg 75deg auto",
+  "sources": [
+   {
+    "label": "24-port blank keystone patch panel datasheet (483 x 45 x 10 mm, SPCC steel)",
+    "url": "https://downloads.trendnet.com/TC-KP24/datasheet/UK_datasheet_TC-KP24_(v1.0R).pdf"
+   },
+   {
+    "label": "Keystone module face 14.5 x 16.0 mm",
+    "url": "https://en.wikipedia.org/wiki/Keystone_module"
+   },
+   {
+    "label": "RackSolutions - EIA-310 definition (1U 1.75 in, 1/2-5/8-5/8 in hole pattern, 465.1 mm hole spacing, 450 mm opening)",
+    "url": "https://www.racksolutions.com/news/data-center-optimization/eia-310-definition/"
+   }
+  ],
+  "reference": "Envelope from the patch panel datasheet; keystone face size from the keystone standard module; port pitch is a modelled layout."
+ },
+ {
+  "slug": "rack-brush-panel-1u",
+  "name": "1U brush cable pass-through panel",
+  "family": "19-inch rack & accessories",
+  "standard": "EIA-310-E 19-inch",
+  "category": "Computer",
+  "key": "482.6 × 43.66 × 9.5 mm · 400 × 20 mm brush slot",
+  "keywords": "1u brush panel cable pass through brush strip rack grommet airflow",
+  "summary": "1U steel panel with a 400 × 20 mm cable slot closed by two opposing nylon bristle strips, so cables pass through while air leakage is limited. Bristle mass is modelled as a solid band.",
+  "specs": [
+   [
+    "Height",
+    "43.66 mm (1U)"
+   ],
+   [
+    "Width",
+    "482.6 mm"
+   ],
+   [
+    "Depth",
+    "9.5 mm"
+   ],
+   [
+    "Brush",
+    "Nylon, two strips meeting on centre line"
+   ],
+   [
+    "Origin",
+    "Front face, bottom edge, centre"
+   ]
+  ],
+  "tris": 344,
+  "glb": "models/rack-brush-panel-1u.glb",
+  "thumb": "thumbs/rack-brush-panel-1u.jpg",
+  "orbit": "-25deg 75deg auto",
+  "sources": [
+   {
+    "label": "1U brush panel datasheet (482.6 x 44 x 9.5 mm, nylon brush, SPCC)",
+    "url": "https://img-en.fs.com//file/datasheet/cmh-b1u-datasheet.pdf"
+   },
+   {
+    "label": "RackSolutions - EIA-310 definition (1U 1.75 in, 1/2-5/8-5/8 in hole pattern, 465.1 mm hole spacing, 450 mm opening)",
+    "url": "https://www.racksolutions.com/news/data-center-optimization/eia-310-definition/"
+   }
+  ],
+  "reference": "Envelope and brush material from the brush panel datasheet; slot size is a modelled estimate."
+ },
+ {
+  "slug": "rack-dring-cable-manager-2u",
+  "name": "2U horizontal D-ring cable manager",
+  "family": "19-inch rack & accessories",
+  "standard": "EIA-310-E 19-inch",
+  "category": "Computer",
+  "key": "482.6 × 88.1 mm · 5 rings 76.2 H × 50.8 D mm · 4 pass-throughs",
+  "keywords": "2u cable manager d ring horizontal cable management panel rack",
+  "summary": "2U steel panel carrying five D-shaped cable rings (3 in high, 2 in deep) with four 1.5 × 2 in pass-through cut-outs between them for routing patch cords to the rear. Black powder coat.",
+  "specs": [
+   [
+    "Height",
+    "88.11 mm (2U)"
+   ],
+   [
+    "Width",
+    "482.6 mm"
+   ],
+   [
+    "Rings",
+    "5 × 76.2 H × 50.8 D mm, 3 × 12.7 mm strip"
+   ],
+   [
+    "Cut-outs",
+    "4 × 38.1 × 50.8 mm"
+   ],
+   [
+    "Origin",
+    "Front face, bottom edge, centre"
+   ]
+  ],
+  "tris": 1196,
+  "glb": "models/rack-dring-cable-manager-2u.glb",
+  "thumb": "thumbs/rack-dring-cable-manager-2u.jpg",
+  "orbit": "-35deg 70deg auto",
+  "sources": [
+   {
+    "label": "2RU cable management panel: five rings 3 in H x 2 in D, four 1.5 x 2 in cutouts",
+    "url": "https://www.legrand.us/network-infrastructure/racks-and-physical-support/rack-cable-management/cable-management-panel-five-horizontal-distribution-rings-3-in-h-x-2-in-d-four-1-5-in-x-2-in-cutouts-2-rack-units-3-5-in-x-19-in-black/p/808044916"
+   },
+   {
+    "label": "RackSolutions - EIA-310 definition (1U 1.75 in, 1/2-5/8-5/8 in hole pattern, 465.1 mm hole spacing, 450 mm opening)",
+    "url": "https://www.racksolutions.com/news/data-center-optimization/eia-310-definition/"
+   },
+   {
+    "label": "Rack unit - panel height h = 44.45n - 0.794 mm",
+    "url": "https://handwiki.org/wiki/Rack_unit"
+   }
+  ],
+  "reference": "Ring and cut-out sizes from the cable management panel listing; strip section is a modelled estimate."
+ },
+ {
+  "slug": "rack-shelf-vented-1u",
+  "name": "1U vented cantilever shelf, 10 in deep",
+  "family": "19-inch rack & accessories",
+  "standard": "EIA-310-E 19-inch",
+  "category": "Computer",
+  "key": "482.6 W × 43.2 H × 250 D mm · 435 mm inside width",
+  "keywords": "1u cantilever shelf vented rack shelf tray 19 inch 10 inch",
+  "summary": "Front-mount (cantilever) shelf, 1U, 250 mm deep, 16-gauge cold-rolled steel tray with slotted vents, tapered side gussets and front/rear lips. Black powder coat.",
+  "specs": [
+   [
+    "Height",
+    "43.2 mm (1U)"
+   ],
+   [
+    "Width",
+    "482.6 mm over ears, 435 mm inside"
+   ],
+   [
+    "Depth",
+    "250 mm"
+   ],
+   [
+    "Capacity (ref. product)",
+    "20 kg"
+   ],
+   [
+    "Material",
+    "1.52 mm (16 ga) SPCC steel"
+   ],
+   [
+    "Origin",
+    "Front face of ears, bottom, centre"
+   ]
+  ],
+  "tris": 6328,
+  "glb": "models/rack-shelf-vented-1u.glb",
+  "thumb": "thumbs/rack-shelf-vented-1u.jpg",
+  "orbit": "-35deg 65deg auto",
+  "sources": [
+   {
+    "label": "1U vented cantilever shelf datasheet (10 in deep, 435 mm internal width, 43.2 mm, SPCC)",
+    "url": "https://www.mouser.com/datasheet/3/6177/1/cabshelfv1u_datasheet.pdf"
+   },
+   {
+    "label": "1U 10 in rack shelf datasheet (16 gauge SPCC)",
+    "url": "https://media.startech.com/cms/pdfs/cabshelf1u10_datasheet.pdf"
+   },
+   {
+    "label": "RackSolutions - EIA-310 definition (1U 1.75 in, 1/2-5/8-5/8 in hole pattern, 465.1 mm hole spacing, 450 mm opening)",
+    "url": "https://www.racksolutions.com/news/data-center-optimization/eia-310-definition/"
+   }
+  ],
+  "reference": "Size and capacity from the cited shelf datasheets; vent pattern and gusset shape are modelled estimates."
+ },
+ {
+  "slug": "rack-shelf-vented-2u",
+  "name": "2U vented cantilever shelf, 16 in deep",
+  "family": "19-inch rack & accessories",
+  "standard": "EIA-310-E 19-inch",
+  "category": "Computer",
+  "key": "482.6 W × 88 H × 406.4 D mm · 435 mm inside width",
+  "keywords": "2u cantilever shelf vented rack shelf tray 19 inch 16 inch",
+  "summary": "Front-mount (cantilever) shelf, 2U, 406.4 mm deep, 16-gauge cold-rolled steel tray with slotted vents, tapered side gussets and front/rear lips. Black powder coat.",
+  "specs": [
+   [
+    "Height",
+    "88 mm (2U)"
+   ],
+   [
+    "Width",
+    "482.6 mm over ears, 435 mm inside"
+   ],
+   [
+    "Depth",
+    "406.4 mm"
+   ],
+   [
+    "Capacity (ref. product)",
+    "22.6 kg"
+   ],
+   [
+    "Material",
+    "1.52 mm (16 ga) SPCC steel"
+   ],
+   [
+    "Origin",
+    "Front face of ears, bottom, centre"
+   ]
+  ],
+  "tris": 9322,
+  "glb": "models/rack-shelf-vented-2u.glb",
+  "thumb": "thumbs/rack-shelf-vented-2u.jpg",
+  "orbit": "-35deg 65deg auto",
+  "sources": [
+   {
+    "label": "2U 16 in vented cantilever shelf datasheet (88 mm high, 16 in deep, SPCC)",
+    "url": "https://www.mouser.com/datasheet/3/6177/1/cabshelfv_datasheet.pdf"
+   },
+   {
+    "label": "1U vented cantilever shelf datasheet (10 in deep, 435 mm internal width, 43.2 mm, SPCC)",
+    "url": "https://www.mouser.com/datasheet/3/6177/1/cabshelfv1u_datasheet.pdf"
+   },
+   {
+    "label": "RackSolutions - EIA-310 definition (1U 1.75 in, 1/2-5/8-5/8 in hole pattern, 465.1 mm hole spacing, 450 mm opening)",
+    "url": "https://www.racksolutions.com/news/data-center-optimization/eia-310-definition/"
+   }
+  ],
+  "reference": "Size and capacity from the cited shelf datasheets; vent pattern and gusset shape are modelled estimates."
+ },
+ {
+  "slug": "rack-cage-nut-m6",
+  "name": "M6 cage nut (9.5 mm square hole)",
+  "family": "19-inch rack & accessories",
+  "standard": "EIA-310 square hole / ISO 68-1 M6",
+  "category": "Computer",
+  "key": "M6×1 · 13.2 mm wide · fits 9.5 mm square holes, 1.7–2.6 mm rail",
+  "keywords": "m6 cage nut rack nut square hole server rack captive nut snap in",
+  "summary": "Square M6 nut with a true helical ISO 68-1 internal thread, held in a spring-steel cage whose two snap wings pass through the rail's 9.5 mm square hole. Zinc-plated steel.",
+  "specs": [
+   [
+    "Thread",
+    "M6 × 1"
+   ],
+   [
+    "Width",
+    "13.2 mm"
+   ],
+   [
+    "Nut",
+    "12.2 mm square × 4 mm"
+   ],
+   [
+    "Hole",
+    "9.5 mm square"
+   ],
+   [
+    "Rail thickness",
+    "1.7–2.6 mm"
+   ],
+   [
+    "Origin",
+    "Nut front face, thread axis = Z"
+   ]
+  ],
+  "tris": 2996,
+  "glb": "models/rack-cage-nut-m6.glb",
+  "thumb": "thumbs/rack-cage-nut-m6.jpg",
+  "orbit": "20deg 60deg auto",
+  "sources": [
+   {
+    "label": "M6 snap-in (cage) nuts for 0.375-0.38 in square holes (Wd 0.52 in, head ht 0.25 in, 1.7-2.6 mm panel)",
+    "url": "https://www.mcmaster.com/products/snap-in-nuts/thread-size~m6/"
+   },
+   {
+    "label": "M6 cage nut datasheet (9.53 mm square cut-out, 13.72 mm wide, 1.83-2.64 mm panel, zinc plated)",
+    "url": "https://nonprod.docs.rs-online.com/1c63/0900766b815835f2.pdf"
+   }
+  ],
+  "reference": "Width, hole and panel range from the cage nut tables; cage sheet details are modelled."
+ },
+ {
+  "slug": "rack-screw-m6x16",
+  "name": "M6 × 16 pan head rack screw",
+  "family": "19-inch rack & accessories",
+  "standard": "ISO 7045",
+  "category": "Computer",
+  "key": "M6×1 · L 16 mm · Ø12 × 4.6 mm pan head · H3 recess",
+  "keywords": "m6 rack screw m6x16 pan head phillips cage nut screw iso 7045",
+  "summary": "Cross-recessed pan head machine screw, M6 × 16, the usual partner for rack cage nuts. Thread is the true ISO 68-1 helix. Zinc-plated steel.",
+  "specs": [
+   [
+    "Thread",
+    "M6 × 1"
+   ],
+   [
+    "Length",
+    "16 mm"
+   ],
+   [
+    "Head Ø dk",
+    "12 mm"
+   ],
+   [
+    "Head height k",
+    "4.6 mm"
+   ],
+   [
+    "Recess",
+    "Cross H3, m ≈ 6.9 mm"
+   ],
+   [
+    "Origin",
+    "Underside of head"
+   ]
+  ],
+  "tris": 10794,
+  "glb": "models/rack-screw-m6x16.glb",
+  "thumb": "thumbs/rack-screw-m6x16.jpg",
+  "orbit": "0deg 75deg auto",
+  "sources": [
+   {
+    "label": "DIN EN ISO 7045 pan head cross-recess screw table (M6: dk 12, k 4.6, H3 recess m 6.9)",
+    "url": "https://fasten.it/norms/norm/din_en_iso_7045"
+   }
+  ],
+  "reference": "ISO 7045 nominal dimensions; thread to ISO 68-1 basic profile; recess shape simplified."
+ },
+ {
+  "slug": "rack-server-1u-700mm",
+  "name": "Generic 1U server chassis, 700 mm deep",
+  "family": "19-inch rack & accessories",
+  "standard": "EIA-310-E 19-inch 1U",
+  "category": "Computer",
+  "key": "437 W × 43 H × 700 D mm · 4 × 3.5 in hot-swap bays",
+  "keywords": "1u server chassis rackmount server 19 inch 4 bay hot swap",
+  "summary": "Unbranded 1U rack server: 437 × 43 mm chassis, 700 mm deep, with rack ears, four 3.5 in hot-swap drive carriers, control buttons/LEDs, and at the rear a 54.5 × 40.25 mm hot-swap PSU, network/USB/VGA ports and a horizontal expansion-slot cover.",
+  "specs": [
+   [
+    "Chassis",
+    "437 × 43 × 700 mm"
+   ],
+   [
+    "Width over ears",
+    "482.6 mm"
+   ],
+   [
+    "Drive bays",
+    "4 × 3.5 in hot-swap"
+   ],
+   [
+    "PSU face",
+    "54.5 × 40.25 mm"
+   ],
+   [
+    "Origin",
+    "Front face of ears, bottom, centre"
+   ]
+  ],
+  "tris": 1080,
+  "glb": "models/rack-server-1u-700mm.glb",
+  "thumb": "thumbs/rack-server-1u-700mm.jpg",
+  "orbit": "-30deg 70deg auto",
+  "sources": [
+   {
+    "label": "1U chassis spec (437 x 43 mm, 4 x 3.5 in hot-swap bays, PSU 54.5 x 40.25 mm)",
+    "url": "https://www.supermicro.com/products/chassis/1U/815/SC815TQC-R706CB"
+   },
+   {
+    "label": "RackSolutions - EIA-310 definition (1U 1.75 in, 1/2-5/8-5/8 in hole pattern, 465.1 mm hole spacing, 450 mm opening)",
+    "url": "https://www.racksolutions.com/news/data-center-optimization/eia-310-definition/"
+   }
+  ],
+  "reference": "Width, height, bay count and PSU face from the 1U chassis spec; 700 mm depth per the generic brief; port positions are modelled."
+ }
+]
