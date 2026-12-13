@@ -1,0 +1,678 @@
+[
+ {
+  "slug": "measure-rule-150mm",
+  "name": "150 mm stainless steel rule",
+  "family": "Steel rules",
+  "standard": "Rigid rule, EC/EG class-style metric graduation",
+  "category": "Tools",
+  "key": "150 × 19 × 1.19 mm · 1 mm / 0.5 mm",
+  "keywords": "steel rule ruler 150mm stainless metric engineer's rule scale 15cm",
+  "summary": "Rigid stainless rule, 150 mm long, end-reading. The upper edge carries 1 mm graduations (5 and 10 mm lines longer, numbered every 10 mm), the lower edge 0.5 mm graduations. Every line is modelled at its exact nominal position as a black-filled engraving.",
+  "specs": [
+   [
+    "Length",
+    "150 mm"
+   ],
+   [
+    "Width",
+    "19 mm"
+   ],
+   [
+    "Thickness",
+    "1.19 mm (3/64 in)"
+   ],
+   [
+    "Upper edge",
+    "1 mm, numbered every 10 mm"
+   ],
+   [
+    "Lower edge",
+    "0.5 mm"
+   ],
+   [
+    "Line width",
+    "0.15 mm / 0.12 mm"
+   ],
+   [
+    "Material",
+    "Stainless steel, satin"
+   ]
+  ],
+  "tris": 8500,
+  "glb": "models/measure-rule-150mm.glb",
+  "thumb": "thumbs/measure-rule-150mm.jpg",
+  "orbit": "0deg 35deg auto",
+  "sources": [
+   {
+    "label": "Mitutoyo 182 wide rigid rules datasheet (widths, 3/64\" thickness)",
+    "url": "https://res.cloudinary.com/iwh/image/upload/q_auto,g_center/assets/1/26/Mitutoyo182_Wide_Rigid_Rules-Datasheet.pdf"
+   },
+   {
+    "label": "Farnell — Mitutoyo steel rules datasheet (182-111/131/151/171 metric wide rigid)",
+    "url": "https://www.farnell.com/datasheets/2000093.pdf"
+   },
+   {
+    "label": "Hoffmann/BMI 461630 stainless rule — 1 mm upper edge, 1/2 mm lower edge",
+    "url": "https://www.hoffmann-group.com/US/en/hus/p/461630-600"
+   }
+  ],
+  "reference": "Width and thickness from the Mitutoyo 182 wide rigid rule table (150×19, 300×25, 450×30, 600×30, 3/64 in); edge graduation layout as Hoffmann/BMI 461630. Line lengths (3/4.5/6 mm) are typical engraving proportions, not tabulated."
+ },
+ {
+  "slug": "measure-rule-300mm",
+  "name": "300 mm stainless steel rule",
+  "family": "Steel rules",
+  "standard": "Rigid rule, EC/EG class-style metric graduation",
+  "category": "Tools",
+  "key": "300 × 25 × 1.19 mm · 1 mm / 0.5 mm",
+  "keywords": "steel rule ruler 300mm stainless metric engineer's rule scale 30cm",
+  "summary": "Rigid stainless rule, 300 mm long, end-reading. The upper edge carries 1 mm graduations (5 and 10 mm lines longer, numbered every 10 mm), the lower edge 0.5 mm graduations. Every line is modelled at its exact nominal position as a black-filled engraving.",
+  "specs": [
+   [
+    "Length",
+    "300 mm"
+   ],
+   [
+    "Width",
+    "25 mm"
+   ],
+   [
+    "Thickness",
+    "1.19 mm (3/64 in)"
+   ],
+   [
+    "Upper edge",
+    "1 mm, numbered every 10 mm"
+   ],
+   [
+    "Lower edge",
+    "0.5 mm"
+   ],
+   [
+    "Line width",
+    "0.15 mm / 0.12 mm"
+   ],
+   [
+    "Material",
+    "Stainless steel, satin"
+   ]
+  ],
+  "tris": 17956,
+  "glb": "models/measure-rule-300mm.glb",
+  "thumb": "thumbs/measure-rule-300mm.jpg",
+  "orbit": "0deg 35deg auto",
+  "sources": [
+   {
+    "label": "Mitutoyo 182 wide rigid rules datasheet (widths, 3/64\" thickness)",
+    "url": "https://res.cloudinary.com/iwh/image/upload/q_auto,g_center/assets/1/26/Mitutoyo182_Wide_Rigid_Rules-Datasheet.pdf"
+   },
+   {
+    "label": "Farnell — Mitutoyo steel rules datasheet (182-111/131/151/171 metric wide rigid)",
+    "url": "https://www.farnell.com/datasheets/2000093.pdf"
+   },
+   {
+    "label": "Hoffmann/BMI 461630 stainless rule — 1 mm upper edge, 1/2 mm lower edge",
+    "url": "https://www.hoffmann-group.com/US/en/hus/p/461630-600"
+   }
+  ],
+  "reference": "Width and thickness from the Mitutoyo 182 wide rigid rule table (150×19, 300×25, 450×30, 600×30, 3/64 in); edge graduation layout as Hoffmann/BMI 461630. Line lengths (3/4.5/6 mm) are typical engraving proportions, not tabulated."
+ },
+ {
+  "slug": "measure-rule-450mm",
+  "name": "450 mm stainless steel rule",
+  "family": "Steel rules",
+  "standard": "Rigid rule, EC/EG class-style metric graduation",
+  "category": "Tools",
+  "key": "450 × 30 × 1.19 mm · 1 mm / 0.5 mm",
+  "keywords": "steel rule ruler 450mm stainless metric engineer's rule scale 45cm",
+  "summary": "Rigid stainless rule, 450 mm long, end-reading. The upper edge carries 1 mm graduations (5 and 10 mm lines longer, numbered every 10 mm), the lower edge 0.5 mm graduations. Every line is modelled at its exact nominal position as a black-filled engraving.",
+  "specs": [
+   [
+    "Length",
+    "450 mm"
+   ],
+   [
+    "Width",
+    "30 mm"
+   ],
+   [
+    "Thickness",
+    "1.19 mm (3/64 in)"
+   ],
+   [
+    "Upper edge",
+    "1 mm, numbered every 10 mm"
+   ],
+   [
+    "Lower edge",
+    "0.5 mm"
+   ],
+   [
+    "Line width",
+    "0.15 mm / 0.12 mm"
+   ],
+   [
+    "Material",
+    "Stainless steel, satin"
+   ]
+  ],
+  "tris": 28024,
+  "glb": "models/measure-rule-450mm.glb",
+  "thumb": "thumbs/measure-rule-450mm.jpg",
+  "orbit": "0deg 35deg auto",
+  "sources": [
+   {
+    "label": "Mitutoyo 182 wide rigid rules datasheet (widths, 3/64\" thickness)",
+    "url": "https://res.cloudinary.com/iwh/image/upload/q_auto,g_center/assets/1/26/Mitutoyo182_Wide_Rigid_Rules-Datasheet.pdf"
+   },
+   {
+    "label": "Farnell — Mitutoyo steel rules datasheet (182-111/131/151/171 metric wide rigid)",
+    "url": "https://www.farnell.com/datasheets/2000093.pdf"
+   },
+   {
+    "label": "Hoffmann/BMI 461630 stainless rule — 1 mm upper edge, 1/2 mm lower edge",
+    "url": "https://www.hoffmann-group.com/US/en/hus/p/461630-600"
+   }
+  ],
+  "reference": "Width and thickness from the Mitutoyo 182 wide rigid rule table (150×19, 300×25, 450×30, 600×30, 3/64 in); edge graduation layout as Hoffmann/BMI 461630. Line lengths (3/4.5/6 mm) are typical engraving proportions, not tabulated."
+ },
+ {
+  "slug": "measure-rule-600mm",
+  "name": "600 mm stainless steel rule",
+  "family": "Steel rules",
+  "standard": "Rigid rule, EC/EG class-style metric graduation",
+  "category": "Tools",
+  "key": "600 × 30 × 1.19 mm · 1 mm / 0.5 mm",
+  "keywords": "steel rule ruler 600mm stainless metric engineer's rule scale 60cm",
+  "summary": "Rigid stainless rule, 600 mm long, end-reading. The upper edge carries 1 mm graduations (5 and 10 mm lines longer, numbered every 10 mm), the lower edge 0.5 mm graduations. Every line is modelled at its exact nominal position as a black-filled engraving.",
+  "specs": [
+   [
+    "Length",
+    "600 mm"
+   ],
+   [
+    "Width",
+    "30 mm"
+   ],
+   [
+    "Thickness",
+    "1.19 mm (3/64 in)"
+   ],
+   [
+    "Upper edge",
+    "1 mm, numbered every 10 mm"
+   ],
+   [
+    "Lower edge",
+    "0.5 mm"
+   ],
+   [
+    "Line width",
+    "0.15 mm / 0.12 mm"
+   ],
+   [
+    "Material",
+    "Stainless steel, satin"
+   ]
+  ],
+  "tris": 37640,
+  "glb": "models/measure-rule-600mm.glb",
+  "thumb": "thumbs/measure-rule-600mm.jpg",
+  "orbit": "0deg 35deg auto",
+  "sources": [
+   {
+    "label": "Mitutoyo 182 wide rigid rules datasheet (widths, 3/64\" thickness)",
+    "url": "https://res.cloudinary.com/iwh/image/upload/q_auto,g_center/assets/1/26/Mitutoyo182_Wide_Rigid_Rules-Datasheet.pdf"
+   },
+   {
+    "label": "Farnell — Mitutoyo steel rules datasheet (182-111/131/151/171 metric wide rigid)",
+    "url": "https://www.farnell.com/datasheets/2000093.pdf"
+   },
+   {
+    "label": "Hoffmann/BMI 461630 stainless rule — 1 mm upper edge, 1/2 mm lower edge",
+    "url": "https://www.hoffmann-group.com/US/en/hus/p/461630-600"
+   }
+  ],
+  "reference": "Width and thickness from the Mitutoyo 182 wide rigid rule table (150×19, 300×25, 450×30, 600×30, 3/64 in); edge graduation layout as Hoffmann/BMI 461630. Line lengths (3/4.5/6 mm) are typical engraving proportions, not tabulated."
+ },
+ {
+  "slug": "measure-vernier-caliper-150mm",
+  "name": "0–150 mm vernier caliper, 0.02 mm",
+  "family": "Vernier calipers",
+  "standard": "ISO 13385-1 type vernier caliper",
+  "category": "Tools",
+  "key": "L 229 mm · jaws 40 / 21 mm · 0.02 mm vernier",
+  "keywords": "vernier caliper 150mm 0.02 slide caliper calliper depth gauge inside outside jaws",
+  "summary": "Stainless vernier caliper, 0–150 mm. Main scale in 1 mm, vernier of 50 divisions over 49 mm (0.02 mm), outside and inside jaws, flat depth rod in a back-face groove, top lock screw and thumb grip. The slider is set to a reading of 23.46 mm, so the vernier line 23 coincides with a main-scale line and the depth rod stands out by exactly that amount.",
+  "specs": [
+   [
+    "Range",
+    "0–150 mm"
+   ],
+   [
+    "Resolution",
+    "0.02 mm (50 div / 49 mm)"
+   ],
+   [
+    "Overall length L",
+    "229 mm"
+   ],
+   [
+    "Outside jaw depth a",
+    "40 mm"
+   ],
+   [
+    "Inside jaw length b",
+    "21 mm"
+   ],
+   [
+    "Beam width d",
+    "16 mm"
+   ],
+   [
+    "Beam thickness",
+    "3.5 mm (proportioned)"
+   ],
+   [
+    "Mass (ref.)",
+    "143 g"
+   ],
+   [
+    "Shown reading",
+    "23.46 mm"
+   ]
+  ],
+  "tris": 7976,
+  "glb": "models/measure-vernier-caliper-150mm.glb",
+  "thumb": "thumbs/measure-vernier-caliper-150mm.jpg",
+  "orbit": "0deg 30deg auto",
+  "sources": [
+   {
+    "label": "Mitutoyo 530 series vernier calipers — dimension table (L, a, b, c, d)",
+    "url": "https://cdn.shopify.com/s/files/1/0808/8462/9830/files/MITUTOYO_530_series.pdf"
+   },
+   {
+    "label": "Mitutoyo 530-312 datasheet (0-150 mm, 0.02 mm)",
+    "url": "https://www.tester.co.uk/files/get/download/id/10253/mitutoyo-series-530-vernier-caliper-530-312-datasheet.pdf"
+   },
+   {
+    "label": "Accu — How to read vernier calipers (0.02 mm: 50 divisions over 49 mm)",
+    "url": "https://accu-components.com/p/445-how-to-read-vernier-calipers"
+   }
+  ],
+  "reference": "L, a, b, d from the Mitutoyo 530-series table (letters read as overall length, outside jaw depth, inside jaw length, beam width); vernier per the 0.02 mm convention. Beam/slider thickness and jaw outline are proportioned, not tabulated."
+ },
+ {
+  "slug": "measure-vernier-caliper-200mm",
+  "name": "0–200 mm vernier caliper, 0.02 mm",
+  "family": "Vernier calipers",
+  "standard": "ISO 13385-1 type vernier caliper",
+  "category": "Tools",
+  "key": "L 288 mm · jaws 50 / 24.5 mm · 0.02 mm vernier",
+  "keywords": "vernier caliper 200mm 0.02 slide caliper calliper depth gauge inside outside jaws",
+  "summary": "Stainless vernier caliper, 0–200 mm. Main scale in 1 mm, vernier of 50 divisions over 49 mm (0.02 mm), outside and inside jaws, flat depth rod in a back-face groove, top lock screw and thumb grip. The slider is set to a reading of 47.82 mm, so the vernier line 41 coincides with a main-scale line and the depth rod stands out by exactly that amount.",
+  "specs": [
+   [
+    "Range",
+    "0–200 mm"
+   ],
+   [
+    "Resolution",
+    "0.02 mm (50 div / 49 mm)"
+   ],
+   [
+    "Overall length L",
+    "288 mm"
+   ],
+   [
+    "Outside jaw depth a",
+    "50 mm"
+   ],
+   [
+    "Inside jaw length b",
+    "24.5 mm"
+   ],
+   [
+    "Beam width d",
+    "16 mm"
+   ],
+   [
+    "Beam thickness",
+    "3.5 mm (proportioned)"
+   ],
+   [
+    "Mass (ref.)",
+    "180 g"
+   ],
+   [
+    "Shown reading",
+    "47.82 mm"
+   ]
+  ],
+  "tris": 9492,
+  "glb": "models/measure-vernier-caliper-200mm.glb",
+  "thumb": "thumbs/measure-vernier-caliper-200mm.jpg",
+  "orbit": "0deg 30deg auto",
+  "sources": [
+   {
+    "label": "Mitutoyo 530 series vernier calipers — dimension table (L, a, b, c, d)",
+    "url": "https://cdn.shopify.com/s/files/1/0808/8462/9830/files/MITUTOYO_530_series.pdf"
+   },
+   {
+    "label": "Mitutoyo 530-312 datasheet (0-150 mm, 0.02 mm)",
+    "url": "https://www.tester.co.uk/files/get/download/id/10253/mitutoyo-series-530-vernier-caliper-530-312-datasheet.pdf"
+   },
+   {
+    "label": "Accu — How to read vernier calipers (0.02 mm: 50 divisions over 49 mm)",
+    "url": "https://accu-components.com/p/445-how-to-read-vernier-calipers"
+   }
+  ],
+  "reference": "L, a, b, d from the Mitutoyo 530-series table (letters read as overall length, outside jaw depth, inside jaw length, beam width); vernier per the 0.02 mm convention. Beam/slider thickness and jaw outline are proportioned, not tabulated."
+ },
+ {
+  "slug": "measure-outside-micrometer-0-25mm",
+  "name": "0–25 mm outside micrometer, 0.01 mm",
+  "family": "Outside micrometers",
+  "standard": "DIN 863-1 / ISO 3611 type outside micrometer",
+  "category": "Tools",
+  "key": "0–25 mm · ø6.35 spindle · 0.5 mm pitch · 50-div thimble",
+  "keywords": "outside micrometer 0-25mm 0.01mm screw gauge thimble sleeve ratchet",
+  "summary": "Outside micrometer with C-frame, ø6.35 mm carbide-faced anvil and spindle, sleeve scale (1 mm above the datum, 0.5 mm below) and a 50-division thimble. Set to 7.38 mm: the 7 mm line is exposed, the 7.5 mm line is still covered, and thimble line 38 sits on the datum.",
+  "specs": [
+   [
+    "Range",
+    "0–25 mm"
+   ],
+   [
+    "Graduation",
+    "0.01 mm"
+   ],
+   [
+    "Spindle / anvil",
+    "ø6.35 mm, carbide faces"
+   ],
+   [
+    "Spindle pitch",
+    "0.5 mm (50 thimble divisions)"
+   ],
+   [
+    "Frame opening",
+    "30.3 mm"
+   ],
+   [
+    "Anvil protrusion",
+    "2.8 mm"
+   ],
+   [
+    "Throat depth",
+    "28 mm from axis"
+   ],
+   [
+    "Frame thickness",
+    "9 mm"
+   ],
+   [
+    "Thimble",
+    "ø18 mm"
+   ],
+   [
+    "Shown reading",
+    "7.38 mm"
+   ]
+  ],
+  "tris": 8356,
+  "glb": "models/measure-outside-micrometer-0-25mm.glb",
+  "thumb": "thumbs/measure-outside-micrometer-0-25mm.jpg",
+  "orbit": "0deg 75deg auto",
+  "sources": [
+   {
+    "label": "Mitutoyo catalogue section B — 103-137 dimensions (L 30.3, a 2.8, b 9, c 28)",
+    "url": "https://www.mitutoyo.com/webfoo/wp-content/uploads/B_section.pdf"
+   },
+   {
+    "label": "Mitutoyo 103-137 datasheet (spindle ø6.35, scale ø18, 175 g)",
+    "url": "https://static.raptorsupplies.com/catalog/product/datasheet/mitutoyo-103-137.pdf"
+   },
+   {
+    "label": "McMaster-Carr — 103-137 listing (1\" throat, 1/4\" spindle & anvil)",
+    "url": "https://www.mcmaster.com/mitutoyo-103-137-micrometers"
+   }
+  ],
+  "reference": "L 30.3, a 2.8, b 9, c 28 from the Mitutoyo 103-137 table (read as frame opening, anvil protrusion, frame thickness, throat depth); ø6.35 spindle and ø18 scale from the datasheet. Ratchet and frame outer outline are proportioned."
+ },
+ {
+  "slug": "measure-combination-square-300mm",
+  "name": "300 mm combination square",
+  "family": "Squares",
+  "standard": "Combination square (Fed. Spec. GGG-R-791 type)",
+  "category": "Tools",
+  "key": "blade 300 × 25.4 × 2.38 mm · head 92 mm · 90°/45°",
+  "keywords": "combination square 300mm 12 inch try square mitre 45 degree spirit level scriber grooved blade",
+  "summary": "Combination square with a hardened, grooved 300 mm blade (1 mm graduations numbered every 10 mm on one edge, 0.5 mm on the other) and a cast-iron head with 90° and 45° faces, a spirit vial, a stored scriber and a knurled lock nut.",
+  "specs": [
+   [
+    "Blade",
+    "300 × 25.4 × 2.38 mm (12 × 1 × 3/32 in)"
+   ],
+   [
+    "Graduations",
+    "1 mm / 0.5 mm"
+   ],
+   [
+    "Head length",
+    "92 mm (3 5/8 in)"
+   ],
+   [
+    "Faces",
+    "90° and 45°"
+   ],
+   [
+    "Head",
+    "cast iron, black wrinkle finish"
+   ],
+   [
+    "Extras",
+    "vial, scriber, reversible lock bolt"
+   ]
+  ],
+  "tris": 19974,
+  "glb": "models/measure-combination-square-300mm.glb",
+  "thumb": "thumbs/measure-combination-square-300mm.jpg",
+  "orbit": "0deg 75deg auto",
+  "sources": [
+   {
+    "label": "McMaster-Carr 2107A23 — 12\" combination square (blade 1\" x 3/32\", head 3 5/8\")",
+    "url": "https://www.mcmaster.com/product/2107A23/"
+   },
+   {
+    "label": "RS 0218493 — 300 mm combination square (cast-iron head, vial, scriber, reversible lock bolt)",
+    "url": "https://uk.rs-online.com/web/p/combination-squares/0218493"
+   }
+  ],
+  "reference": "Blade section and head length from the McMaster 2107A23 listing; feature set from RS 0218493. Head height (57 mm) and thickness (22 mm) are proportioned."
+ },
+ {
+  "slug": "measure-try-square-150mm",
+  "name": "150 × 100 mm try square",
+  "family": "Squares",
+  "standard": "DIN 875 (engineer's square with stock)",
+  "category": "Tools",
+  "key": "blade 150 × 20 × 5 mm · stock 100 × 20 × 20 mm",
+  "keywords": "try square engineers square 150mm din 875 machinist square stock blade",
+  "summary": "Engineer's try square: ground tool-steel blade 150 × 20 × 5 mm set into a black-oxide stock 100 × 20 mm and riveted, with a relief hole in the inside corner.",
+  "specs": [
+   [
+    "Blade",
+    "150 × 20 × 5 mm"
+   ],
+   [
+    "Stock",
+    "100 × 20 × 20 mm"
+   ],
+   [
+    "Standard",
+    "DIN 875"
+   ],
+   [
+    "Corner relief",
+    "ø3.2 mm"
+   ]
+  ],
+  "tris": 464,
+  "glb": "models/measure-try-square-150mm.glb",
+  "thumb": "thumbs/measure-try-square-150mm.jpg",
+  "orbit": "0deg 75deg auto",
+  "sources": [
+   {
+    "label": "RS 3006449 — 150 mm DIN 875 try square (blade 150x20x5, stock 100, 20 mm)",
+    "url": "https://de.rs-online.com/web/p/anschlagwinkel/3006449"
+   },
+   {
+    "label": "RS 3048437 — 150 x 100 mm engineer's try square, DIN 875/2",
+    "url": "https://uk.rs-online.com/web/p/engineers-squares/3048437"
+   }
+  ],
+  "reference": "Blade and stock sizes from the RS 3006449 DIN 875 listing; rivet positions and corner relief are modelling choices."
+ },
+ {
+  "slug": "measure-tape-7_5m",
+  "name": "7.5 m tape measure, 25 mm blade",
+  "family": "Tape measures",
+  "standard": "EC class II style tape (metric)",
+  "category": "Tools",
+  "key": "case 87 × 87 × 47 mm · blade 25 mm · 300 mm drawn out",
+  "keywords": "tape measure 7.5m 25ft tape rule retractable 25mm blade hook",
+  "summary": "Pocket tape with ABS case, rubber side pads, front lock, belt clip and an end hook riveted to a curved 25 mm steel blade. 300 mm of blade is drawn out, graduated in mm on both edges with cm numbers (10 and 20 cm in red), measured from the hook face.",
+  "specs": [
+   [
+    "Length",
+    "7.5 m"
+   ],
+   [
+    "Blade width",
+    "25 mm, curved (R30 section)"
+   ],
+   [
+    "Case",
+    "87 × 87 × 47 mm"
+   ],
+   [
+    "Shown",
+    "300 mm drawn out"
+   ],
+   [
+    "Graduation",
+    "1 mm both edges, cm numbered"
+   ],
+   [
+    "Hook",
+    "1.0 mm lip, 2 rivets"
+   ]
+  ],
+  "tris": 11884,
+  "glb": "models/measure-tape-7_5m.glb",
+  "thumb": "thumbs/measure-tape-7_5m.jpg",
+  "orbit": "10deg 60deg auto",
+  "sources": [
+   {
+    "label": "Draper/Yesss datasheet — 7.5 m x 25 mm tape, metric graduations",
+    "url": "https://cdn.yesss.co.uk/documents/489113_03_75882_Datasheet_10b7bce5cbc30133be2f58cee7c24ac8.pdf"
+   },
+   {
+    "label": "Klein Tools — 7.5 m tape measure, case 8.7 x 8.7 cm",
+    "url": "https://www.kleintools.com/catalog/tape-measures/tape-measure-75-meter-magnetic-double-hook"
+   },
+   {
+    "label": "Extol 3147 — 7.5 m x 25 mm tape, packed 9 x 9 x 5 cm",
+    "url": "https://extoltools.com/product/3147-retractable-tape-measure-7-5-m-tape-width-25-mm/"
+   }
+  ],
+  "reference": "Blade size from the Draper 7.5 m × 25 mm datasheet; case 87 × 87 mm from the Klein 7.5 m tape and width within the Extol 90 × 90 × 50 mm pack. Blade curvature, hook and overmold shapes are proportioned."
+ },
+ {
+  "slug": "measure-box-level-24in",
+  "name": "24 in (610 mm) box beam level",
+  "family": "Spirit levels",
+  "standard": "Box-section spirit level, 0.5 mm/m vials",
+  "category": "Tools",
+  "key": "610 × 64 × 30 mm · 3 vials",
+  "keywords": "spirit level box level 24 inch 600mm 610mm bubble level plumb vial aluminium",
+  "summary": "Aluminium box-section level with rubber end caps, a central level vial (side and top read) and two plumb vials near the ends, each in a window through both walls.",
+  "specs": [
+   [
+    "Length",
+    "610 mm (24 in)"
+   ],
+   [
+    "Profile",
+    "64 × 30 mm box, 1.8 mm walls"
+   ],
+   [
+    "Vials",
+    "3 (1 level, 2 plumb)"
+   ],
+   [
+    "Accuracy (ref.)",
+    "0.5 mm/m"
+   ],
+   [
+    "Material",
+    "aluminium, rubber end caps"
+   ]
+  ],
+  "tris": 5564,
+  "glb": "models/measure-box-level-24in.glb",
+  "thumb": "thumbs/measure-box-level-24in.jpg",
+  "orbit": "10deg 65deg auto",
+  "sources": [
+   {
+    "label": "Klein Tools 93524 datasheet — 24 in box beam level, 61 x 6.4 x 3 cm, 3 vials",
+    "url": "https://data.kleintools.com/sites/all/product_assets/documents/brochures/klein/kleintools_datasheet_93524.pdf"
+   }
+  ],
+  "reference": "Overall length, height, width and vial count from the Klein 93524 datasheet; wall thickness, window and vial sizes are proportioned."
+ },
+ {
+  "slug": "measure-feeler-gauge-set-0_05-1mm",
+  "name": "Feeler gauge set 0.05–1.00 mm, 20 blades",
+  "family": "Feeler gauges",
+  "standard": "DIN 2275 style feeler gauge set",
+  "category": "Tools",
+  "key": "20 blades · 0.05–1.00 mm in 0.05 steps · 100 × 12.7 mm",
+  "keywords": "feeler gauge set 0.05 1.00 mm 20 blades thickness gauge spark plug valve clearance",
+  "summary": "Twenty spring-steel blades from 0.05 to 1.00 mm in 0.05 mm steps, each at its true thickness and etched with its size, fanned out on a pivot screw between plated cover plates.",
+  "specs": [
+   [
+    "Blades",
+    "20: 0.05, 0.10, 0.15, 0.20, 0.25, 0.30, 0.35, 0.40, 0.45, 0.50, 0.55, 0.60, 0.65, 0.70, 0.75, 0.80, 0.85, 0.90, 0.95, 1.00 mm"
+   ],
+   [
+    "Blade size",
+    "100 × 12.7 mm"
+   ],
+   [
+    "Stack",
+    "10.50 mm total"
+   ],
+   [
+    "Material",
+    "hardened spring steel"
+   ]
+  ],
+  "tris": 12008,
+  "glb": "models/measure-feeler-gauge-set-0_05-1mm.glb",
+  "thumb": "thumbs/measure-feeler-gauge-set-0_05-1mm.jpg",
+  "orbit": "0deg 40deg auto",
+  "sources": [
+   {
+    "label": "Global Industrial — 20-blade metric feeler set 0.05-1.00 mm, 1/2\" blades",
+    "url": "https://www.globalindustrial.com/p/20-piece-metric-steel-feeler-gage-poc-kitassortment-12-inch-x-5-inch-blades"
+   },
+   {
+    "label": "RS 0642057 — Vogel 411007 feeler gauge 0.05-1 mm, 20 blades, 100 mm, DIN 2275",
+    "url": "https://uk.rs-online.com/web/p/feeler-gauges/0642057"
+   }
+  ],
+  "reference": "Thickness series and 1/2 in width from the Global Industrial 20-piece metric set; 100 mm length and DIN 2275 from the Vogel 411007 listing. Holder shape is proportioned."
+ }
+]
