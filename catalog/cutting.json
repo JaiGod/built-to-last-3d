@@ -1,0 +1,2040 @@
+[
+ {
+  "slug": "cutting-din338-drill-1mm",
+  "name": "Ø1 mm HSS jobber drill",
+  "family": "Twist drills (jobber)",
+  "standard": "DIN 338 type N",
+  "category": "Tools",
+  "key": "Ø1 × 34 mm · flutes 12 mm · 118° point",
+  "keywords": "twist drill bit 1mm jobber din 338 hss metal drill 118 degree",
+  "summary": "Jobber-length HSS twist drill, Ø1 mm, to the DIN 338 length table. Modelled with two right-hand ~30° helical flutes, straight cutting lips on a 118° point with 12° lip relief, ground margins with body clearance behind them, flute run-out and a plain cylindrical shank.",
+  "specs": [
+   [
+    "Diameter d",
+    "1 mm"
+   ],
+   [
+    "Overall length l1",
+    "34 mm"
+   ],
+   [
+    "Flute length l2",
+    "12 mm"
+   ],
+   [
+    "Point angle",
+    "118°"
+   ],
+   [
+    "Helix",
+    "≈30° right-hand (type N)"
+   ],
+   [
+    "Flutes",
+    "2"
+   ],
+   [
+    "Shank",
+    "Cylindrical, Ø1 mm"
+   ],
+   [
+    "Web / margin (modelled)",
+    "0.18 / 0.12 mm"
+   ],
+   [
+    "Material",
+    "HSS, bright ground"
+   ],
+   [
+    "Origin",
+    "Drill point (tip) at 0, shank up"
+   ]
+  ],
+  "sources": [
+   {
+    "label": "RS / Rapid datasheet — DIN 338 jobber drill table (l1, l2 per diameter)",
+    "url": "https://static.rapidonline.com/pdf/06-4891_v1.pdf"
+   },
+   {
+    "label": "Hoffmann Group — HSS jobber drill DIN 338 type N (118° point, 34/12 mm for Ø1)",
+    "url": "https://www.hoffmann-group.com/MY/en/hmy/Mono-machining/HSS-drills/HSS-jobber-drill-Precision-roll-forged-N/p/114020"
+   }
+  ],
+  "reference": "DIN 338 jobber series l1/l2 table (RS/Rapid datasheet); 118° point and type N per Hoffmann DIN 338 type N listing. Web 0.18 d, margin and body clearance are typical proportions, not tabulated.",
+  "tris": 25476,
+  "glb": "models/cutting-din338-drill-1mm.glb",
+  "thumb": "thumbs/cutting-din338-drill-1mm.jpg",
+  "orbit": "0deg 80deg auto"
+ },
+ {
+  "slug": "cutting-din338-drill-1_5mm",
+  "name": "Ø1.5 mm HSS jobber drill",
+  "family": "Twist drills (jobber)",
+  "standard": "DIN 338 type N",
+  "category": "Tools",
+  "key": "Ø1.5 × 40 mm · flutes 18 mm · 118° point",
+  "keywords": "twist drill bit 1.5mm jobber din 338 hss metal drill 118 degree",
+  "summary": "Jobber-length HSS twist drill, Ø1.5 mm, to the DIN 338 length table. Modelled with two right-hand ~30° helical flutes, straight cutting lips on a 118° point with 12° lip relief, ground margins with body clearance behind them, flute run-out and a plain cylindrical shank.",
+  "specs": [
+   [
+    "Diameter d",
+    "1.5 mm"
+   ],
+   [
+    "Overall length l1",
+    "40 mm"
+   ],
+   [
+    "Flute length l2",
+    "18 mm"
+   ],
+   [
+    "Point angle",
+    "118°"
+   ],
+   [
+    "Helix",
+    "≈30° right-hand (type N)"
+   ],
+   [
+    "Flutes",
+    "2"
+   ],
+   [
+    "Shank",
+    "Cylindrical, Ø1.5 mm"
+   ],
+   [
+    "Web / margin (modelled)",
+    "0.27 / 0.16 mm"
+   ],
+   [
+    "Material",
+    "HSS, bright ground"
+   ],
+   [
+    "Origin",
+    "Drill point (tip) at 0, shank up"
+   ]
+  ],
+  "sources": [
+   {
+    "label": "RS / Rapid datasheet — DIN 338 jobber drill table (l1, l2 per diameter)",
+    "url": "https://static.rapidonline.com/pdf/06-4891_v1.pdf"
+   },
+   {
+    "label": "Hoffmann Group — HSS jobber drill DIN 338 type N (118° point, 34/12 mm for Ø1)",
+    "url": "https://www.hoffmann-group.com/MY/en/hmy/Mono-machining/HSS-drills/HSS-jobber-drill-Precision-roll-forged-N/p/114020"
+   }
+  ],
+  "reference": "DIN 338 jobber series l1/l2 table (RS/Rapid datasheet); 118° point and type N per Hoffmann DIN 338 type N listing. Web 0.18 d, margin and body clearance are typical proportions, not tabulated.",
+  "tris": 25476,
+  "glb": "models/cutting-din338-drill-1_5mm.glb",
+  "thumb": "thumbs/cutting-din338-drill-1_5mm.jpg",
+  "orbit": "0deg 80deg auto"
+ },
+ {
+  "slug": "cutting-din338-drill-2mm",
+  "name": "Ø2 mm HSS jobber drill",
+  "family": "Twist drills (jobber)",
+  "standard": "DIN 338 type N",
+  "category": "Tools",
+  "key": "Ø2 × 49 mm · flutes 24 mm · 118° point",
+  "keywords": "twist drill bit 2mm jobber din 338 hss metal drill 118 degree",
+  "summary": "Jobber-length HSS twist drill, Ø2 mm, to the DIN 338 length table. Modelled with two right-hand ~30° helical flutes, straight cutting lips on a 118° point with 12° lip relief, ground margins with body clearance behind them, flute run-out and a plain cylindrical shank.",
+  "specs": [
+   [
+    "Diameter d",
+    "2 mm"
+   ],
+   [
+    "Overall length l1",
+    "49 mm"
+   ],
+   [
+    "Flute length l2",
+    "24 mm"
+   ],
+   [
+    "Point angle",
+    "118°"
+   ],
+   [
+    "Helix",
+    "≈30° right-hand (type N)"
+   ],
+   [
+    "Flutes",
+    "2"
+   ],
+   [
+    "Shank",
+    "Cylindrical, Ø2 mm"
+   ],
+   [
+    "Web / margin (modelled)",
+    "0.36 / 0.20 mm"
+   ],
+   [
+    "Material",
+    "HSS, bright ground"
+   ],
+   [
+    "Origin",
+    "Drill point (tip) at 0, shank up"
+   ]
+  ],
+  "sources": [
+   {
+    "label": "RS / Rapid datasheet — DIN 338 jobber drill table (l1, l2 per diameter)",
+    "url": "https://static.rapidonline.com/pdf/06-4891_v1.pdf"
+   },
+   {
+    "label": "Hoffmann Group — HSS jobber drill DIN 338 type N (118° point, 34/12 mm for Ø1)",
+    "url": "https://www.hoffmann-group.com/MY/en/hmy/Mono-machining/HSS-drills/HSS-jobber-drill-Precision-roll-forged-N/p/114020"
+   }
+  ],
+  "reference": "DIN 338 jobber series l1/l2 table (RS/Rapid datasheet); 118° point and type N per Hoffmann DIN 338 type N listing. Web 0.18 d, margin and body clearance are typical proportions, not tabulated.",
+  "tris": 25476,
+  "glb": "models/cutting-din338-drill-2mm.glb",
+  "thumb": "thumbs/cutting-din338-drill-2mm.jpg",
+  "orbit": "0deg 80deg auto"
+ },
+ {
+  "slug": "cutting-din338-drill-2_5mm",
+  "name": "Ø2.5 mm HSS jobber drill",
+  "family": "Twist drills (jobber)",
+  "standard": "DIN 338 type N",
+  "category": "Tools",
+  "key": "Ø2.5 × 57 mm · flutes 30 mm · 118° point",
+  "keywords": "twist drill bit 2.5mm jobber din 338 hss metal drill 118 degree tap drill M3",
+  "summary": "Jobber-length HSS twist drill, Ø2.5 mm, to the DIN 338 length table. Modelled with two right-hand ~30° helical flutes, straight cutting lips on a 118° point with 12° lip relief, ground margins with body clearance behind them, flute run-out and a plain cylindrical shank. Standard tap drill for M3.",
+  "specs": [
+   [
+    "Diameter d",
+    "2.5 mm"
+   ],
+   [
+    "Overall length l1",
+    "57 mm"
+   ],
+   [
+    "Flute length l2",
+    "30 mm"
+   ],
+   [
+    "Point angle",
+    "118°"
+   ],
+   [
+    "Helix",
+    "≈30° right-hand (type N)"
+   ],
+   [
+    "Flutes",
+    "2"
+   ],
+   [
+    "Shank",
+    "Cylindrical, Ø2.5 mm"
+   ],
+   [
+    "Web / margin (modelled)",
+    "0.45 / 0.24 mm"
+   ],
+   [
+    "Material",
+    "HSS, bright ground"
+   ],
+   [
+    "Tap drill for",
+    "M3"
+   ],
+   [
+    "Origin",
+    "Drill point (tip) at 0, shank up"
+   ]
+  ],
+  "sources": [
+   {
+    "label": "RS / Rapid datasheet — DIN 338 jobber drill table (l1, l2 per diameter)",
+    "url": "https://static.rapidonline.com/pdf/06-4891_v1.pdf"
+   },
+   {
+    "label": "Hoffmann Group — HSS jobber drill DIN 338 type N (118° point, 34/12 mm for Ø1)",
+    "url": "https://www.hoffmann-group.com/MY/en/hmy/Mono-machining/HSS-drills/HSS-jobber-drill-Precision-roll-forged-N/p/114020"
+   }
+  ],
+  "reference": "DIN 338 jobber series l1/l2 table (RS/Rapid datasheet); 118° point and type N per Hoffmann DIN 338 type N listing. Web 0.18 d, margin and body clearance are typical proportions, not tabulated.",
+  "tris": 25476,
+  "glb": "models/cutting-din338-drill-2_5mm.glb",
+  "thumb": "thumbs/cutting-din338-drill-2_5mm.jpg",
+  "orbit": "0deg 80deg auto"
+ },
+ {
+  "slug": "cutting-din338-drill-3mm",
+  "name": "Ø3 mm HSS jobber drill",
+  "family": "Twist drills (jobber)",
+  "standard": "DIN 338 type N",
+  "category": "Tools",
+  "key": "Ø3 × 61 mm · flutes 33 mm · 118° point",
+  "keywords": "twist drill bit 3mm jobber din 338 hss metal drill 118 degree",
+  "summary": "Jobber-length HSS twist drill, Ø3 mm, to the DIN 338 length table. Modelled with two right-hand ~30° helical flutes, straight cutting lips on a 118° point with 12° lip relief, ground margins with body clearance behind them, flute run-out and a plain cylindrical shank.",
+  "specs": [
+   [
+    "Diameter d",
+    "3 mm"
+   ],
+   [
+    "Overall length l1",
+    "61 mm"
+   ],
+   [
+    "Flute length l2",
+    "33 mm"
+   ],
+   [
+    "Point angle",
+    "118°"
+   ],
+   [
+    "Helix",
+    "≈30° right-hand (type N)"
+   ],
+   [
+    "Flutes",
+    "2"
+   ],
+   [
+    "Shank",
+    "Cylindrical, Ø3 mm"
+   ],
+   [
+    "Web / margin (modelled)",
+    "0.54 / 0.27 mm"
+   ],
+   [
+    "Material",
+    "HSS, bright ground"
+   ],
+   [
+    "Origin",
+    "Drill point (tip) at 0, shank up"
+   ]
+  ],
+  "sources": [
+   {
+    "label": "RS / Rapid datasheet — DIN 338 jobber drill table (l1, l2 per diameter)",
+    "url": "https://static.rapidonline.com/pdf/06-4891_v1.pdf"
+   },
+   {
+    "label": "Hoffmann Group — HSS jobber drill DIN 338 type N (118° point, 34/12 mm for Ø1)",
+    "url": "https://www.hoffmann-group.com/MY/en/hmy/Mono-machining/HSS-drills/HSS-jobber-drill-Precision-roll-forged-N/p/114020"
+   }
+  ],
+  "reference": "DIN 338 jobber series l1/l2 table (RS/Rapid datasheet); 118° point and type N per Hoffmann DIN 338 type N listing. Web 0.18 d, margin and body clearance are typical proportions, not tabulated.",
+  "tris": 23364,
+  "glb": "models/cutting-din338-drill-3mm.glb",
+  "thumb": "thumbs/cutting-din338-drill-3mm.jpg",
+  "orbit": "0deg 80deg auto"
+ },
+ {
+  "slug": "cutting-din338-drill-3_3mm",
+  "name": "Ø3.3 mm HSS jobber drill",
+  "family": "Twist drills (jobber)",
+  "standard": "DIN 338 type N",
+  "category": "Tools",
+  "key": "Ø3.3 × 65 mm · flutes 36 mm · 118° point",
+  "keywords": "twist drill bit 3.3mm jobber din 338 hss metal drill 118 degree tap drill M4",
+  "summary": "Jobber-length HSS twist drill, Ø3.3 mm, to the DIN 338 length table. Modelled with two right-hand ~30° helical flutes, straight cutting lips on a 118° point with 12° lip relief, ground margins with body clearance behind them, flute run-out and a plain cylindrical shank. Standard tap drill for M4.",
+  "specs": [
+   [
+    "Diameter d",
+    "3.3 mm"
+   ],
+   [
+    "Overall length l1",
+    "65 mm"
+   ],
+   [
+    "Flute length l2",
+    "36 mm"
+   ],
+   [
+    "Point angle",
+    "118°"
+   ],
+   [
+    "Helix",
+    "≈30° right-hand (type N)"
+   ],
+   [
+    "Flutes",
+    "2"
+   ],
+   [
+    "Shank",
+    "Cylindrical, Ø3.3 mm"
+   ],
+   [
+    "Web / margin (modelled)",
+    "0.59 / 0.30 mm"
+   ],
+   [
+    "Material",
+    "HSS, bright ground"
+   ],
+   [
+    "Tap drill for",
+    "M4"
+   ],
+   [
+    "Origin",
+    "Drill point (tip) at 0, shank up"
+   ]
+  ],
+  "sources": [
+   {
+    "label": "RS / Rapid datasheet — DIN 338 jobber drill table (l1, l2 per diameter)",
+    "url": "https://static.rapidonline.com/pdf/06-4891_v1.pdf"
+   },
+   {
+    "label": "Hoffmann Group — HSS jobber drill DIN 338 type N (118° point, 34/12 mm for Ø1)",
+    "url": "https://www.hoffmann-group.com/MY/en/hmy/Mono-machining/HSS-drills/HSS-jobber-drill-Precision-roll-forged-N/p/114020"
+   }
+  ],
+  "reference": "DIN 338 jobber series l1/l2 table (RS/Rapid datasheet); 118° point and type N per Hoffmann DIN 338 type N listing. Web 0.18 d, margin and body clearance are typical proportions, not tabulated.",
+  "tris": 23100,
+  "glb": "models/cutting-din338-drill-3_3mm.glb",
+  "thumb": "thumbs/cutting-din338-drill-3_3mm.jpg",
+  "orbit": "0deg 80deg auto"
+ },
+ {
+  "slug": "cutting-din338-drill-4mm",
+  "name": "Ø4 mm HSS jobber drill",
+  "family": "Twist drills (jobber)",
+  "standard": "DIN 338 type N",
+  "category": "Tools",
+  "key": "Ø4 × 75 mm · flutes 43 mm · 118° point",
+  "keywords": "twist drill bit 4mm jobber din 338 hss metal drill 118 degree",
+  "summary": "Jobber-length HSS twist drill, Ø4 mm, to the DIN 338 length table. Modelled with two right-hand ~30° helical flutes, straight cutting lips on a 118° point with 12° lip relief, ground margins with body clearance behind them, flute run-out and a plain cylindrical shank.",
+  "specs": [
+   [
+    "Diameter d",
+    "4 mm"
+   ],
+   [
+    "Overall length l1",
+    "75 mm"
+   ],
+   [
+    "Flute length l2",
+    "43 mm"
+   ],
+   [
+    "Point angle",
+    "118°"
+   ],
+   [
+    "Helix",
+    "≈30° right-hand (type N)"
+   ],
+   [
+    "Flutes",
+    "2"
+   ],
+   [
+    "Shank",
+    "Cylindrical, Ø4 mm"
+   ],
+   [
+    "Web / margin (modelled)",
+    "0.72 / 0.35 mm"
+   ],
+   [
+    "Material",
+    "HSS, bright ground"
+   ],
+   [
+    "Origin",
+    "Drill point (tip) at 0, shank up"
+   ]
+  ],
+  "sources": [
+   {
+    "label": "RS / Rapid datasheet — DIN 338 jobber drill table (l1, l2 per diameter)",
+    "url": "https://static.rapidonline.com/pdf/06-4891_v1.pdf"
+   },
+   {
+    "label": "Hoffmann Group — HSS jobber drill DIN 338 type N (118° point, 34/12 mm for Ø1)",
+    "url": "https://www.hoffmann-group.com/MY/en/hmy/Mono-machining/HSS-drills/HSS-jobber-drill-Precision-roll-forged-N/p/114020"
+   }
+  ],
+  "reference": "DIN 338 jobber series l1/l2 table (RS/Rapid datasheet); 118° point and type N per Hoffmann DIN 338 type N listing. Web 0.18 d, margin and body clearance are typical proportions, not tabulated.",
+  "tris": 22704,
+  "glb": "models/cutting-din338-drill-4mm.glb",
+  "thumb": "thumbs/cutting-din338-drill-4mm.jpg",
+  "orbit": "0deg 80deg auto"
+ },
+ {
+  "slug": "cutting-din338-drill-4_2mm",
+  "name": "Ø4.2 mm HSS jobber drill",
+  "family": "Twist drills (jobber)",
+  "standard": "DIN 338 type N",
+  "category": "Tools",
+  "key": "Ø4.2 × 75 mm · flutes 43 mm · 118° point",
+  "keywords": "twist drill bit 4.2mm jobber din 338 hss metal drill 118 degree tap drill M5",
+  "summary": "Jobber-length HSS twist drill, Ø4.2 mm, to the DIN 338 length table. Modelled with two right-hand ~30° helical flutes, straight cutting lips on a 118° point with 12° lip relief, ground margins with body clearance behind them, flute run-out and a plain cylindrical shank. Standard tap drill for M5.",
+  "specs": [
+   [
+    "Diameter d",
+    "4.2 mm"
+   ],
+   [
+    "Overall length l1",
+    "75 mm"
+   ],
+   [
+    "Flute length l2",
+    "43 mm"
+   ],
+   [
+    "Point angle",
+    "118°"
+   ],
+   [
+    "Helix",
+    "≈30° right-hand (type N)"
+   ],
+   [
+    "Flutes",
+    "2"
+   ],
+   [
+    "Shank",
+    "Cylindrical, Ø4.2 mm"
+   ],
+   [
+    "Web / margin (modelled)",
+    "0.76 / 0.36 mm"
+   ],
+   [
+    "Material",
+    "HSS, bright ground"
+   ],
+   [
+    "Tap drill for",
+    "M5"
+   ],
+   [
+    "Origin",
+    "Drill point (tip) at 0, shank up"
+   ]
+  ],
+  "sources": [
+   {
+    "label": "RS / Rapid datasheet — DIN 338 jobber drill table (l1, l2 per diameter)",
+    "url": "https://static.rapidonline.com/pdf/06-4891_v1.pdf"
+   },
+   {
+    "label": "Hoffmann Group — HSS jobber drill DIN 338 type N (118° point, 34/12 mm for Ø1)",
+    "url": "https://www.hoffmann-group.com/MY/en/hmy/Mono-machining/HSS-drills/HSS-jobber-drill-Precision-roll-forged-N/p/114020"
+   }
+  ],
+  "reference": "DIN 338 jobber series l1/l2 table (RS/Rapid datasheet); 118° point and type N per Hoffmann DIN 338 type N listing. Web 0.18 d, margin and body clearance are typical proportions, not tabulated.",
+  "tris": 21648,
+  "glb": "models/cutting-din338-drill-4_2mm.glb",
+  "thumb": "thumbs/cutting-din338-drill-4_2mm.jpg",
+  "orbit": "0deg 80deg auto"
+ },
+ {
+  "slug": "cutting-din338-drill-5mm",
+  "name": "Ø5 mm HSS jobber drill",
+  "family": "Twist drills (jobber)",
+  "standard": "DIN 338 type N",
+  "category": "Tools",
+  "key": "Ø5 × 86 mm · flutes 52 mm · 118° point",
+  "keywords": "twist drill bit 5mm jobber din 338 hss metal drill 118 degree tap drill M6",
+  "summary": "Jobber-length HSS twist drill, Ø5 mm, to the DIN 338 length table. Modelled with two right-hand ~30° helical flutes, straight cutting lips on a 118° point with 12° lip relief, ground margins with body clearance behind them, flute run-out and a plain cylindrical shank. Standard tap drill for M6.",
+  "specs": [
+   [
+    "Diameter d",
+    "5 mm"
+   ],
+   [
+    "Overall length l1",
+    "86 mm"
+   ],
+   [
+    "Flute length l2",
+    "52 mm"
+   ],
+   [
+    "Point angle",
+    "118°"
+   ],
+   [
+    "Helix",
+    "≈30° right-hand (type N)"
+   ],
+   [
+    "Flutes",
+    "2"
+   ],
+   [
+    "Shank",
+    "Cylindrical, Ø5 mm"
+   ],
+   [
+    "Web / margin (modelled)",
+    "0.90 / 0.42 mm"
+   ],
+   [
+    "Material",
+    "HSS, bright ground"
+   ],
+   [
+    "Tap drill for",
+    "M6"
+   ],
+   [
+    "Origin",
+    "Drill point (tip) at 0, shank up"
+   ]
+  ],
+  "sources": [
+   {
+    "label": "RS / Rapid datasheet — DIN 338 jobber drill table (l1, l2 per diameter)",
+    "url": "https://static.rapidonline.com/pdf/06-4891_v1.pdf"
+   },
+   {
+    "label": "Hoffmann Group — HSS jobber drill DIN 338 type N (118° point, 34/12 mm for Ø1)",
+    "url": "https://www.hoffmann-group.com/MY/en/hmy/Mono-machining/HSS-drills/HSS-jobber-drill-Precision-roll-forged-N/p/114020"
+   }
+  ],
+  "reference": "DIN 338 jobber series l1/l2 table (RS/Rapid datasheet); 118° point and type N per Hoffmann DIN 338 type N listing. Web 0.18 d, margin and body clearance are typical proportions, not tabulated.",
+  "tris": 22044,
+  "glb": "models/cutting-din338-drill-5mm.glb",
+  "thumb": "thumbs/cutting-din338-drill-5mm.jpg",
+  "orbit": "0deg 80deg auto"
+ },
+ {
+  "slug": "cutting-din338-drill-6mm",
+  "name": "Ø6 mm HSS jobber drill",
+  "family": "Twist drills (jobber)",
+  "standard": "DIN 338 type N",
+  "category": "Tools",
+  "key": "Ø6 × 93 mm · flutes 57 mm · 118° point",
+  "keywords": "twist drill bit 6mm jobber din 338 hss metal drill 118 degree",
+  "summary": "Jobber-length HSS twist drill, Ø6 mm, to the DIN 338 length table. Modelled with two right-hand ~30° helical flutes, straight cutting lips on a 118° point with 12° lip relief, ground margins with body clearance behind them, flute run-out and a plain cylindrical shank.",
+  "specs": [
+   [
+    "Diameter d",
+    "6 mm"
+   ],
+   [
+    "Overall length l1",
+    "93 mm"
+   ],
+   [
+    "Flute length l2",
+    "57 mm"
+   ],
+   [
+    "Point angle",
+    "118°"
+   ],
+   [
+    "Helix",
+    "≈30° right-hand (type N)"
+   ],
+   [
+    "Flutes",
+    "2"
+   ],
+   [
+    "Shank",
+    "Cylindrical, Ø6 mm"
+   ],
+   [
+    "Web / margin (modelled)",
+    "1.08 / 0.50 mm"
+   ],
+   [
+    "Material",
+    "HSS, bright ground"
+   ],
+   [
+    "Origin",
+    "Drill point (tip) at 0, shank up"
+   ]
+  ],
+  "sources": [
+   {
+    "label": "RS / Rapid datasheet — DIN 338 jobber drill table (l1, l2 per diameter)",
+    "url": "https://static.rapidonline.com/pdf/06-4891_v1.pdf"
+   },
+   {
+    "label": "Hoffmann Group — HSS jobber drill DIN 338 type N (118° point, 34/12 mm for Ø1)",
+    "url": "https://www.hoffmann-group.com/MY/en/hmy/Mono-machining/HSS-drills/HSS-jobber-drill-Precision-roll-forged-N/p/114020"
+   }
+  ],
+  "reference": "DIN 338 jobber series l1/l2 table (RS/Rapid datasheet); 118° point and type N per Hoffmann DIN 338 type N listing. Web 0.18 d, margin and body clearance are typical proportions, not tabulated.",
+  "tris": 20064,
+  "glb": "models/cutting-din338-drill-6mm.glb",
+  "thumb": "thumbs/cutting-din338-drill-6mm.jpg",
+  "orbit": "0deg 80deg auto"
+ },
+ {
+  "slug": "cutting-din338-drill-6_8mm",
+  "name": "Ø6.8 mm HSS jobber drill",
+  "family": "Twist drills (jobber)",
+  "standard": "DIN 338 type N",
+  "category": "Tools",
+  "key": "Ø6.8 × 109 mm · flutes 69 mm · 118° point",
+  "keywords": "twist drill bit 6.8mm jobber din 338 hss metal drill 118 degree tap drill M8",
+  "summary": "Jobber-length HSS twist drill, Ø6.8 mm, to the DIN 338 length table. Modelled with two right-hand ~30° helical flutes, straight cutting lips on a 118° point with 12° lip relief, ground margins with body clearance behind them, flute run-out and a plain cylindrical shank. Standard tap drill for M8.",
+  "specs": [
+   [
+    "Diameter d",
+    "6.8 mm"
+   ],
+   [
+    "Overall length l1",
+    "109 mm"
+   ],
+   [
+    "Flute length l2",
+    "69 mm"
+   ],
+   [
+    "Point angle",
+    "118°"
+   ],
+   [
+    "Helix",
+    "≈30° right-hand (type N)"
+   ],
+   [
+    "Flutes",
+    "2"
+   ],
+   [
+    "Shank",
+    "Cylindrical, Ø6.8 mm"
+   ],
+   [
+    "Web / margin (modelled)",
+    "1.22 / 0.56 mm"
+   ],
+   [
+    "Material",
+    "HSS, bright ground"
+   ],
+   [
+    "Tap drill for",
+    "M8"
+   ],
+   [
+    "Origin",
+    "Drill point (tip) at 0, shank up"
+   ]
+  ],
+  "sources": [
+   {
+    "label": "RS / Rapid datasheet — DIN 338 jobber drill table (l1, l2 per diameter)",
+    "url": "https://static.rapidonline.com/pdf/06-4891_v1.pdf"
+   },
+   {
+    "label": "Hoffmann Group — HSS jobber drill DIN 338 type N (118° point, 34/12 mm for Ø1)",
+    "url": "https://www.hoffmann-group.com/MY/en/hmy/Mono-machining/HSS-drills/HSS-jobber-drill-Precision-roll-forged-N/p/114020"
+   }
+  ],
+  "reference": "DIN 338 jobber series l1/l2 table (RS/Rapid datasheet); 118° point and type N per Hoffmann DIN 338 type N listing. Web 0.18 d, margin and body clearance are typical proportions, not tabulated.",
+  "tris": 21516,
+  "glb": "models/cutting-din338-drill-6_8mm.glb",
+  "thumb": "thumbs/cutting-din338-drill-6_8mm.jpg",
+  "orbit": "0deg 80deg auto"
+ },
+ {
+  "slug": "cutting-din338-drill-8mm",
+  "name": "Ø8 mm HSS jobber drill",
+  "family": "Twist drills (jobber)",
+  "standard": "DIN 338 type N",
+  "category": "Tools",
+  "key": "Ø8 × 117 mm · flutes 75 mm · 118° point",
+  "keywords": "twist drill bit 8mm jobber din 338 hss metal drill 118 degree",
+  "summary": "Jobber-length HSS twist drill, Ø8 mm, to the DIN 338 length table. Modelled with two right-hand ~30° helical flutes, straight cutting lips on a 118° point with 12° lip relief, ground margins with body clearance behind them, flute run-out and a plain cylindrical shank.",
+  "specs": [
+   [
+    "Diameter d",
+    "8 mm"
+   ],
+   [
+    "Overall length l1",
+    "117 mm"
+   ],
+   [
+    "Flute length l2",
+    "75 mm"
+   ],
+   [
+    "Point angle",
+    "118°"
+   ],
+   [
+    "Helix",
+    "≈30° right-hand (type N)"
+   ],
+   [
+    "Flutes",
+    "2"
+   ],
+   [
+    "Shank",
+    "Cylindrical, Ø8 mm"
+   ],
+   [
+    "Web / margin (modelled)",
+    "1.44 / 0.65 mm"
+   ],
+   [
+    "Material",
+    "HSS, bright ground"
+   ],
+   [
+    "Origin",
+    "Drill point (tip) at 0, shank up"
+   ]
+  ],
+  "sources": [
+   {
+    "label": "RS / Rapid datasheet — DIN 338 jobber drill table (l1, l2 per diameter)",
+    "url": "https://static.rapidonline.com/pdf/06-4891_v1.pdf"
+   },
+   {
+    "label": "Hoffmann Group — HSS jobber drill DIN 338 type N (118° point, 34/12 mm for Ø1)",
+    "url": "https://www.hoffmann-group.com/MY/en/hmy/Mono-machining/HSS-drills/HSS-jobber-drill-Precision-roll-forged-N/p/114020"
+   }
+  ],
+  "reference": "DIN 338 jobber series l1/l2 table (RS/Rapid datasheet); 118° point and type N per Hoffmann DIN 338 type N listing. Web 0.18 d, margin and body clearance are typical proportions, not tabulated.",
+  "tris": 19800,
+  "glb": "models/cutting-din338-drill-8mm.glb",
+  "thumb": "thumbs/cutting-din338-drill-8mm.jpg",
+  "orbit": "0deg 80deg auto"
+ },
+ {
+  "slug": "cutting-din338-drill-8_5mm",
+  "name": "Ø8.5 mm HSS jobber drill",
+  "family": "Twist drills (jobber)",
+  "standard": "DIN 338 type N",
+  "category": "Tools",
+  "key": "Ø8.5 × 117 mm · flutes 75 mm · 118° point",
+  "keywords": "twist drill bit 8.5mm jobber din 338 hss metal drill 118 degree tap drill M10",
+  "summary": "Jobber-length HSS twist drill, Ø8.5 mm, to the DIN 338 length table. Modelled with two right-hand ~30° helical flutes, straight cutting lips on a 118° point with 12° lip relief, ground margins with body clearance behind them, flute run-out and a plain cylindrical shank. Standard tap drill for M10.",
+  "specs": [
+   [
+    "Diameter d",
+    "8.5 mm"
+   ],
+   [
+    "Overall length l1",
+    "117 mm"
+   ],
+   [
+    "Flute length l2",
+    "75 mm"
+   ],
+   [
+    "Point angle",
+    "118°"
+   ],
+   [
+    "Helix",
+    "≈30° right-hand (type N)"
+   ],
+   [
+    "Flutes",
+    "2"
+   ],
+   [
+    "Shank",
+    "Cylindrical, Ø8.5 mm"
+   ],
+   [
+    "Web / margin (modelled)",
+    "1.53 / 0.69 mm"
+   ],
+   [
+    "Material",
+    "HSS, bright ground"
+   ],
+   [
+    "Tap drill for",
+    "M10"
+   ],
+   [
+    "Origin",
+    "Drill point (tip) at 0, shank up"
+   ]
+  ],
+  "sources": [
+   {
+    "label": "RS / Rapid datasheet — DIN 338 jobber drill table (l1, l2 per diameter)",
+    "url": "https://static.rapidonline.com/pdf/06-4891_v1.pdf"
+   },
+   {
+    "label": "Hoffmann Group — HSS jobber drill DIN 338 type N (118° point, 34/12 mm for Ø1)",
+    "url": "https://www.hoffmann-group.com/MY/en/hmy/Mono-machining/HSS-drills/HSS-jobber-drill-Precision-roll-forged-N/p/114020"
+   }
+  ],
+  "reference": "DIN 338 jobber series l1/l2 table (RS/Rapid datasheet); 118° point and type N per Hoffmann DIN 338 type N listing. Web 0.18 d, margin and body clearance are typical proportions, not tabulated.",
+  "tris": 18612,
+  "glb": "models/cutting-din338-drill-8_5mm.glb",
+  "thumb": "thumbs/cutting-din338-drill-8_5mm.jpg",
+  "orbit": "0deg 80deg auto"
+ },
+ {
+  "slug": "cutting-din338-drill-10mm",
+  "name": "Ø10 mm HSS jobber drill",
+  "family": "Twist drills (jobber)",
+  "standard": "DIN 338 type N",
+  "category": "Tools",
+  "key": "Ø10 × 133 mm · flutes 87 mm · 118° point",
+  "keywords": "twist drill bit 10mm jobber din 338 hss metal drill 118 degree",
+  "summary": "Jobber-length HSS twist drill, Ø10 mm, to the DIN 338 length table. Modelled with two right-hand ~30° helical flutes, straight cutting lips on a 118° point with 12° lip relief, ground margins with body clearance behind them, flute run-out and a plain cylindrical shank.",
+  "specs": [
+   [
+    "Diameter d",
+    "10 mm"
+   ],
+   [
+    "Overall length l1",
+    "133 mm"
+   ],
+   [
+    "Flute length l2",
+    "87 mm"
+   ],
+   [
+    "Point angle",
+    "118°"
+   ],
+   [
+    "Helix",
+    "≈30° right-hand (type N)"
+   ],
+   [
+    "Flutes",
+    "2"
+   ],
+   [
+    "Shank",
+    "Cylindrical, Ø10 mm"
+   ],
+   [
+    "Web / margin (modelled)",
+    "1.80 / 0.80 mm"
+   ],
+   [
+    "Material",
+    "HSS, bright ground"
+   ],
+   [
+    "Origin",
+    "Drill point (tip) at 0, shank up"
+   ]
+  ],
+  "sources": [
+   {
+    "label": "RS / Rapid datasheet — DIN 338 jobber drill table (l1, l2 per diameter)",
+    "url": "https://static.rapidonline.com/pdf/06-4891_v1.pdf"
+   },
+   {
+    "label": "Hoffmann Group — HSS jobber drill DIN 338 type N (118° point, 34/12 mm for Ø1)",
+    "url": "https://www.hoffmann-group.com/MY/en/hmy/Mono-machining/HSS-drills/HSS-jobber-drill-Precision-roll-forged-N/p/114020"
+   }
+  ],
+  "reference": "DIN 338 jobber series l1/l2 table (RS/Rapid datasheet); 118° point and type N per Hoffmann DIN 338 type N listing. Web 0.18 d, margin and body clearance are typical proportions, not tabulated.",
+  "tris": 18348,
+  "glb": "models/cutting-din338-drill-10mm.glb",
+  "thumb": "thumbs/cutting-din338-drill-10mm.jpg",
+  "orbit": "0deg 80deg auto"
+ },
+ {
+  "slug": "cutting-din338-drill-10_2mm",
+  "name": "Ø10.2 mm HSS jobber drill",
+  "family": "Twist drills (jobber)",
+  "standard": "DIN 338 type N",
+  "category": "Tools",
+  "key": "Ø10.2 × 133 mm · flutes 87 mm · 118° point",
+  "keywords": "twist drill bit 10.2mm jobber din 338 hss metal drill 118 degree tap drill M12",
+  "summary": "Jobber-length HSS twist drill, Ø10.2 mm, to the DIN 338 length table. Modelled with two right-hand ~30° helical flutes, straight cutting lips on a 118° point with 12° lip relief, ground margins with body clearance behind them, flute run-out and a plain cylindrical shank. Standard tap drill for M12.",
+  "specs": [
+   [
+    "Diameter d",
+    "10.2 mm"
+   ],
+   [
+    "Overall length l1",
+    "133 mm"
+   ],
+   [
+    "Flute length l2",
+    "87 mm"
+   ],
+   [
+    "Point angle",
+    "118°"
+   ],
+   [
+    "Helix",
+    "≈30° right-hand (type N)"
+   ],
+   [
+    "Flutes",
+    "2"
+   ],
+   [
+    "Shank",
+    "Cylindrical, Ø10.2 mm"
+   ],
+   [
+    "Web / margin (modelled)",
+    "1.84 / 0.81 mm"
+   ],
+   [
+    "Material",
+    "HSS, bright ground"
+   ],
+   [
+    "Tap drill for",
+    "M12"
+   ],
+   [
+    "Origin",
+    "Drill point (tip) at 0, shank up"
+   ]
+  ],
+  "sources": [
+   {
+    "label": "RS / Rapid datasheet — DIN 338 jobber drill table (l1, l2 per diameter)",
+    "url": "https://static.rapidonline.com/pdf/06-4891_v1.pdf"
+   },
+   {
+    "label": "Hoffmann Group — HSS jobber drill DIN 338 type N (118° point, 34/12 mm for Ø1)",
+    "url": "https://www.hoffmann-group.com/MY/en/hmy/Mono-machining/HSS-drills/HSS-jobber-drill-Precision-roll-forged-N/p/114020"
+   }
+  ],
+  "reference": "DIN 338 jobber series l1/l2 table (RS/Rapid datasheet); 118° point and type N per Hoffmann DIN 338 type N listing. Web 0.18 d, margin and body clearance are typical proportions, not tabulated.",
+  "tris": 17952,
+  "glb": "models/cutting-din338-drill-10_2mm.glb",
+  "thumb": "thumbs/cutting-din338-drill-10_2mm.jpg",
+  "orbit": "0deg 80deg auto"
+ },
+ {
+  "slug": "cutting-din338-drill-12mm",
+  "name": "Ø12 mm HSS jobber drill",
+  "family": "Twist drills (jobber)",
+  "standard": "DIN 338 type N",
+  "category": "Tools",
+  "key": "Ø12 × 151 mm · flutes 101 mm · 118° point",
+  "keywords": "twist drill bit 12mm jobber din 338 hss metal drill 118 degree",
+  "summary": "Jobber-length HSS twist drill, Ø12 mm, to the DIN 338 length table. Modelled with two right-hand ~30° helical flutes, straight cutting lips on a 118° point with 12° lip relief, ground margins with body clearance behind them, flute run-out and a plain cylindrical shank.",
+  "specs": [
+   [
+    "Diameter d",
+    "12 mm"
+   ],
+   [
+    "Overall length l1",
+    "151 mm"
+   ],
+   [
+    "Flute length l2",
+    "101 mm"
+   ],
+   [
+    "Point angle",
+    "118°"
+   ],
+   [
+    "Helix",
+    "≈30° right-hand (type N)"
+   ],
+   [
+    "Flutes",
+    "2"
+   ],
+   [
+    "Shank",
+    "Cylindrical, Ø12 mm"
+   ],
+   [
+    "Web / margin (modelled)",
+    "2.16 / 0.95 mm"
+   ],
+   [
+    "Material",
+    "HSS, bright ground"
+   ],
+   [
+    "Origin",
+    "Drill point (tip) at 0, shank up"
+   ]
+  ],
+  "sources": [
+   {
+    "label": "RS / Rapid datasheet — DIN 338 jobber drill table (l1, l2 per diameter)",
+    "url": "https://static.rapidonline.com/pdf/06-4891_v1.pdf"
+   },
+   {
+    "label": "Hoffmann Group — HSS jobber drill DIN 338 type N (118° point, 34/12 mm for Ø1)",
+    "url": "https://www.hoffmann-group.com/MY/en/hmy/Mono-machining/HSS-drills/HSS-jobber-drill-Precision-roll-forged-N/p/114020"
+   }
+  ],
+  "reference": "DIN 338 jobber series l1/l2 table (RS/Rapid datasheet); 118° point and type N per Hoffmann DIN 338 type N listing. Web 0.18 d, margin and body clearance are typical proportions, not tabulated.",
+  "tris": 17688,
+  "glb": "models/cutting-din338-drill-12mm.glb",
+  "thumb": "thumbs/cutting-din338-drill-12mm.jpg",
+  "orbit": "0deg 80deg auto"
+ },
+ {
+  "slug": "cutting-din338-drill-13mm",
+  "name": "Ø13 mm HSS jobber drill",
+  "family": "Twist drills (jobber)",
+  "standard": "DIN 338 type N",
+  "category": "Tools",
+  "key": "Ø13 × 151 mm · flutes 101 mm · 118° point",
+  "keywords": "twist drill bit 13mm jobber din 338 hss metal drill 118 degree",
+  "summary": "Jobber-length HSS twist drill, Ø13 mm, to the DIN 338 length table. Modelled with two right-hand ~30° helical flutes, straight cutting lips on a 118° point with 12° lip relief, ground margins with body clearance behind them, flute run-out and a plain cylindrical shank.",
+  "specs": [
+   [
+    "Diameter d",
+    "13 mm"
+   ],
+   [
+    "Overall length l1",
+    "151 mm"
+   ],
+   [
+    "Flute length l2",
+    "101 mm"
+   ],
+   [
+    "Point angle",
+    "118°"
+   ],
+   [
+    "Helix",
+    "≈30° right-hand (type N)"
+   ],
+   [
+    "Flutes",
+    "2"
+   ],
+   [
+    "Shank",
+    "Cylindrical, Ø13 mm"
+   ],
+   [
+    "Web / margin (modelled)",
+    "2.34 / 1.02 mm"
+   ],
+   [
+    "Material",
+    "HSS, bright ground"
+   ],
+   [
+    "Origin",
+    "Drill point (tip) at 0, shank up"
+   ]
+  ],
+  "sources": [
+   {
+    "label": "RS / Rapid datasheet — DIN 338 jobber drill table (l1, l2 per diameter)",
+    "url": "https://static.rapidonline.com/pdf/06-4891_v1.pdf"
+   },
+   {
+    "label": "Hoffmann Group — HSS jobber drill DIN 338 type N (118° point, 34/12 mm for Ø1)",
+    "url": "https://www.hoffmann-group.com/MY/en/hmy/Mono-machining/HSS-drills/HSS-jobber-drill-Precision-roll-forged-N/p/114020"
+   }
+  ],
+  "reference": "DIN 338 jobber series l1/l2 table (RS/Rapid datasheet); 118° point and type N per Hoffmann DIN 338 type N listing. Web 0.18 d, margin and body clearance are typical proportions, not tabulated.",
+  "tris": 16236,
+  "glb": "models/cutting-din338-drill-13mm.glb",
+  "thumb": "thumbs/cutting-din338-drill-13mm.jpg",
+  "orbit": "0deg 80deg auto"
+ },
+ {
+  "slug": "cutting-din371-tap-m3",
+  "name": "M3 × 0.5 machine tap (spiral point)",
+  "family": "Machine taps",
+  "standard": "DIN 371 form B",
+  "category": "Tools",
+  "key": "M3×0.5 · l1 56 mm · thread 9 mm · shank Ø3.5 / □2.7",
+  "keywords": "tap m3 machine tap thread tapping spiral point gun nose din371 hsse tin through hole",
+  "summary": "Straight-flute spiral-point (gun-nose) machine tap for through holes, M3 coarse. Three flutes, true helical ISO 68-1 thread with a 4.5-thread form B chamfer, neck with flute run-out, reinforced shank Ø3.5 mm and DIN 10 square drive. TiN-coated HSS-E.",
+  "specs": [
+   [
+    "Thread",
+    "M3 × 0.5 (coarse, right-hand)"
+   ],
+   [
+    "Overall length l1",
+    "56 mm"
+   ],
+   [
+    "Thread length l2",
+    "9 mm"
+   ],
+   [
+    "Shank d1",
+    "3.5 mm"
+   ],
+   [
+    "Square a × length",
+    "2.7 × 5 mm"
+   ],
+   [
+    "Chamfer",
+    "Form B, 4.5 threads + spiral point"
+   ],
+   [
+    "Flutes",
+    "3, straight"
+   ],
+   [
+    "Tap drill",
+    "2.5 mm"
+   ],
+   [
+    "Material",
+    "HSS-E, TiN coated"
+   ],
+   [
+    "Origin",
+    "Tap tip at 0, square up"
+   ]
+  ],
+  "sources": [
+   {
+    "label": "RUKO catalogue (Farnell datasheet) — DIN 371 / DIN 376 form B machine taps, L1/L2/shank",
+    "url": "https://www.farnell.com/datasheets/2787589.pdf"
+   },
+   {
+    "label": "Threading Tools Guide — tap shank diameter × square (DIN 371 / DIN 376), DIN 10 squares",
+    "url": "https://threadingtoolsguide.com/en/blog/which-tool-holder-is-suitable-for-which-tap"
+   }
+  ],
+  "reference": "DIN 371 L1/L2/shank from RUKO DIN 371 / DIN 376 form B tables; shank × square per DIN 371/376 (Threading Tools Guide). Square lengths per DIN 10 nominal; neck, core and gun-nose proportions typical.",
+  "tris": 33406,
+  "glb": "models/cutting-din371-tap-m3.glb",
+  "thumb": "thumbs/cutting-din371-tap-m3.jpg",
+  "orbit": "0deg 80deg auto"
+ },
+ {
+  "slug": "cutting-din371-tap-m4",
+  "name": "M4 × 0.7 machine tap (spiral point)",
+  "family": "Machine taps",
+  "standard": "DIN 371 form B",
+  "category": "Tools",
+  "key": "M4×0.7 · l1 63 mm · thread 12 mm · shank Ø4.5 / □3.4",
+  "keywords": "tap m4 machine tap thread tapping spiral point gun nose din371 hsse tin through hole",
+  "summary": "Straight-flute spiral-point (gun-nose) machine tap for through holes, M4 coarse. Three flutes, true helical ISO 68-1 thread with a 4.5-thread form B chamfer, neck with flute run-out, reinforced shank Ø4.5 mm and DIN 10 square drive. TiN-coated HSS-E.",
+  "specs": [
+   [
+    "Thread",
+    "M4 × 0.7 (coarse, right-hand)"
+   ],
+   [
+    "Overall length l1",
+    "63 mm"
+   ],
+   [
+    "Thread length l2",
+    "12 mm"
+   ],
+   [
+    "Shank d1",
+    "4.5 mm"
+   ],
+   [
+    "Square a × length",
+    "3.4 × 6 mm"
+   ],
+   [
+    "Chamfer",
+    "Form B, 4.5 threads + spiral point"
+   ],
+   [
+    "Flutes",
+    "3, straight"
+   ],
+   [
+    "Tap drill",
+    "3.3 mm"
+   ],
+   [
+    "Material",
+    "HSS-E, TiN coated"
+   ],
+   [
+    "Origin",
+    "Tap tip at 0, square up"
+   ]
+  ],
+  "sources": [
+   {
+    "label": "RUKO catalogue (Farnell datasheet) — DIN 371 / DIN 376 form B machine taps, L1/L2/shank",
+    "url": "https://www.farnell.com/datasheets/2787589.pdf"
+   },
+   {
+    "label": "Threading Tools Guide — tap shank diameter × square (DIN 371 / DIN 376), DIN 10 squares",
+    "url": "https://threadingtoolsguide.com/en/blog/which-tool-holder-is-suitable-for-which-tap"
+   }
+  ],
+  "reference": "DIN 371 L1/L2/shank from RUKO DIN 371 / DIN 376 form B tables; shank × square per DIN 371/376 (Threading Tools Guide). Square lengths per DIN 10 nominal; neck, core and gun-nose proportions typical.",
+  "tris": 31932,
+  "glb": "models/cutting-din371-tap-m4.glb",
+  "thumb": "thumbs/cutting-din371-tap-m4.jpg",
+  "orbit": "0deg 80deg auto"
+ },
+ {
+  "slug": "cutting-din371-tap-m5",
+  "name": "M5 × 0.8 machine tap (spiral point)",
+  "family": "Machine taps",
+  "standard": "DIN 371 form B",
+  "category": "Tools",
+  "key": "M5×0.8 · l1 70 mm · thread 13 mm · shank Ø6 / □4.9",
+  "keywords": "tap m5 machine tap thread tapping spiral point gun nose din371 hsse tin through hole",
+  "summary": "Straight-flute spiral-point (gun-nose) machine tap for through holes, M5 coarse. Three flutes, true helical ISO 68-1 thread with a 4.5-thread form B chamfer, neck with flute run-out, reinforced shank Ø6 mm and DIN 10 square drive. TiN-coated HSS-E.",
+  "specs": [
+   [
+    "Thread",
+    "M5 × 0.8 (coarse, right-hand)"
+   ],
+   [
+    "Overall length l1",
+    "70 mm"
+   ],
+   [
+    "Thread length l2",
+    "13 mm"
+   ],
+   [
+    "Shank d1",
+    "6 mm"
+   ],
+   [
+    "Square a × length",
+    "4.9 × 8 mm"
+   ],
+   [
+    "Chamfer",
+    "Form B, 4.5 threads + spiral point"
+   ],
+   [
+    "Flutes",
+    "3, straight"
+   ],
+   [
+    "Tap drill",
+    "4.2 mm"
+   ],
+   [
+    "Material",
+    "HSS-E, TiN coated"
+   ],
+   [
+    "Origin",
+    "Tap tip at 0, square up"
+   ]
+  ],
+  "sources": [
+   {
+    "label": "RUKO catalogue (Farnell datasheet) — DIN 371 / DIN 376 form B machine taps, L1/L2/shank",
+    "url": "https://www.farnell.com/datasheets/2787589.pdf"
+   },
+   {
+    "label": "Threading Tools Guide — tap shank diameter × square (DIN 371 / DIN 376), DIN 10 squares",
+    "url": "https://threadingtoolsguide.com/en/blog/which-tool-holder-is-suitable-for-which-tap"
+   }
+  ],
+  "reference": "DIN 371 L1/L2/shank from RUKO DIN 371 / DIN 376 form B tables; shank × square per DIN 371/376 (Threading Tools Guide). Square lengths per DIN 10 nominal; neck, core and gun-nose proportions typical.",
+  "tris": 30722,
+  "glb": "models/cutting-din371-tap-m5.glb",
+  "thumb": "thumbs/cutting-din371-tap-m5.jpg",
+  "orbit": "0deg 80deg auto"
+ },
+ {
+  "slug": "cutting-din371-tap-m6",
+  "name": "M6 × 1 machine tap (spiral point)",
+  "family": "Machine taps",
+  "standard": "DIN 371 form B",
+  "category": "Tools",
+  "key": "M6×1 · l1 80 mm · thread 15 mm · shank Ø6 / □4.9",
+  "keywords": "tap m6 machine tap thread tapping spiral point gun nose din371 hsse tin through hole",
+  "summary": "Straight-flute spiral-point (gun-nose) machine tap for through holes, M6 coarse. Three flutes, true helical ISO 68-1 thread with a 4.5-thread form B chamfer, neck with flute run-out, reinforced shank Ø6 mm and DIN 10 square drive. TiN-coated HSS-E.",
+  "specs": [
+   [
+    "Thread",
+    "M6 × 1 (coarse, right-hand)"
+   ],
+   [
+    "Overall length l1",
+    "80 mm"
+   ],
+   [
+    "Thread length l2",
+    "15 mm"
+   ],
+   [
+    "Shank d1",
+    "6 mm"
+   ],
+   [
+    "Square a × length",
+    "4.9 × 8 mm"
+   ],
+   [
+    "Chamfer",
+    "Form B, 4.5 threads + spiral point"
+   ],
+   [
+    "Flutes",
+    "3, straight"
+   ],
+   [
+    "Tap drill",
+    "5 mm"
+   ],
+   [
+    "Material",
+    "HSS-E, TiN coated"
+   ],
+   [
+    "Origin",
+    "Tap tip at 0, square up"
+   ]
+  ],
+  "sources": [
+   {
+    "label": "RUKO catalogue (Farnell datasheet) — DIN 371 / DIN 376 form B machine taps, L1/L2/shank",
+    "url": "https://www.farnell.com/datasheets/2787589.pdf"
+   },
+   {
+    "label": "Threading Tools Guide — tap shank diameter × square (DIN 371 / DIN 376), DIN 10 squares",
+    "url": "https://threadingtoolsguide.com/en/blog/which-tool-holder-is-suitable-for-which-tap"
+   }
+  ],
+  "reference": "DIN 371 L1/L2/shank from RUKO DIN 371 / DIN 376 form B tables; shank × square per DIN 371/376 (Threading Tools Guide). Square lengths per DIN 10 nominal; neck, core and gun-nose proportions typical.",
+  "tris": 28798,
+  "glb": "models/cutting-din371-tap-m6.glb",
+  "thumb": "thumbs/cutting-din371-tap-m6.jpg",
+  "orbit": "0deg 80deg auto"
+ },
+ {
+  "slug": "cutting-din371-tap-m8",
+  "name": "M8 × 1.25 machine tap (spiral point)",
+  "family": "Machine taps",
+  "standard": "DIN 371 form B",
+  "category": "Tools",
+  "key": "M8×1.25 · l1 90 mm · thread 18 mm · shank Ø8 / □6.2",
+  "keywords": "tap m8 machine tap thread tapping spiral point gun nose din371 hsse tin through hole",
+  "summary": "Straight-flute spiral-point (gun-nose) machine tap for through holes, M8 coarse. Three flutes, true helical ISO 68-1 thread with a 4.5-thread form B chamfer, neck with flute run-out, reinforced shank Ø8 mm and DIN 10 square drive. TiN-coated HSS-E.",
+  "specs": [
+   [
+    "Thread",
+    "M8 × 1.25 (coarse, right-hand)"
+   ],
+   [
+    "Overall length l1",
+    "90 mm"
+   ],
+   [
+    "Thread length l2",
+    "18 mm"
+   ],
+   [
+    "Shank d1",
+    "8 mm"
+   ],
+   [
+    "Square a × length",
+    "6.2 × 9 mm"
+   ],
+   [
+    "Chamfer",
+    "Form B, 4.5 threads + spiral point"
+   ],
+   [
+    "Flutes",
+    "3, straight"
+   ],
+   [
+    "Tap drill",
+    "6.8 mm"
+   ],
+   [
+    "Material",
+    "HSS-E, TiN coated"
+   ],
+   [
+    "Origin",
+    "Tap tip at 0, square up"
+   ]
+  ],
+  "sources": [
+   {
+    "label": "RUKO catalogue (Farnell datasheet) — DIN 371 / DIN 376 form B machine taps, L1/L2/shank",
+    "url": "https://www.farnell.com/datasheets/2787589.pdf"
+   },
+   {
+    "label": "Threading Tools Guide — tap shank diameter × square (DIN 371 / DIN 376), DIN 10 squares",
+    "url": "https://threadingtoolsguide.com/en/blog/which-tool-holder-is-suitable-for-which-tap"
+   }
+  ],
+  "reference": "DIN 371 L1/L2/shank from RUKO DIN 371 / DIN 376 form B tables; shank × square per DIN 371/376 (Threading Tools Guide). Square lengths per DIN 10 nominal; neck, core and gun-nose proportions typical.",
+  "tris": 27876,
+  "glb": "models/cutting-din371-tap-m8.glb",
+  "thumb": "thumbs/cutting-din371-tap-m8.jpg",
+  "orbit": "0deg 80deg auto"
+ },
+ {
+  "slug": "cutting-din371-tap-m10",
+  "name": "M10 × 1.5 machine tap (spiral point)",
+  "family": "Machine taps",
+  "standard": "DIN 371 form B",
+  "category": "Tools",
+  "key": "M10×1.5 · l1 100 mm · thread 20 mm · shank Ø10 / □8",
+  "keywords": "tap m10 machine tap thread tapping spiral point gun nose din371 hsse tin through hole",
+  "summary": "Straight-flute spiral-point (gun-nose) machine tap for through holes, M10 coarse. Three flutes, true helical ISO 68-1 thread with a 4.5-thread form B chamfer, neck with flute run-out, reinforced shank Ø10 mm and DIN 10 square drive. TiN-coated HSS-E.",
+  "specs": [
+   [
+    "Thread",
+    "M10 × 1.5 (coarse, right-hand)"
+   ],
+   [
+    "Overall length l1",
+    "100 mm"
+   ],
+   [
+    "Thread length l2",
+    "20 mm"
+   ],
+   [
+    "Shank d1",
+    "10 mm"
+   ],
+   [
+    "Square a × length",
+    "8 × 11 mm"
+   ],
+   [
+    "Chamfer",
+    "Form B, 4.5 threads + spiral point"
+   ],
+   [
+    "Flutes",
+    "3, straight"
+   ],
+   [
+    "Tap drill",
+    "8.5 mm"
+   ],
+   [
+    "Material",
+    "HSS-E, TiN coated"
+   ],
+   [
+    "Origin",
+    "Tap tip at 0, square up"
+   ]
+  ],
+  "sources": [
+   {
+    "label": "RUKO catalogue (Farnell datasheet) — DIN 371 / DIN 376 form B machine taps, L1/L2/shank",
+    "url": "https://www.farnell.com/datasheets/2787589.pdf"
+   },
+   {
+    "label": "Threading Tools Guide — tap shank diameter × square (DIN 371 / DIN 376), DIN 10 squares",
+    "url": "https://threadingtoolsguide.com/en/blog/which-tool-holder-is-suitable-for-which-tap"
+   }
+  ],
+  "reference": "DIN 371 L1/L2/shank from RUKO DIN 371 / DIN 376 form B tables; shank × square per DIN 371/376 (Threading Tools Guide). Square lengths per DIN 10 nominal; neck, core and gun-nose proportions typical.",
+  "tris": 26238,
+  "glb": "models/cutting-din371-tap-m10.glb",
+  "thumb": "thumbs/cutting-din371-tap-m10.jpg",
+  "orbit": "0deg 80deg auto"
+ },
+ {
+  "slug": "cutting-din376-tap-m12",
+  "name": "M12 × 1.75 machine tap (spiral point)",
+  "family": "Machine taps",
+  "standard": "DIN 376 form B",
+  "category": "Tools",
+  "key": "M12×1.75 · l1 110 mm · thread 23 mm · shank Ø9 / □7",
+  "keywords": "tap m12 machine tap thread tapping spiral point gun nose din376 hsse tin through hole",
+  "summary": "Straight-flute spiral-point (gun-nose) machine tap for through holes, M12 coarse. Three flutes, true helical ISO 68-1 thread with a 4.5-thread form B chamfer, neck with flute run-out, reduced (overflow) shank Ø9 mm and DIN 10 square drive. TiN-coated HSS-E.",
+  "specs": [
+   [
+    "Thread",
+    "M12 × 1.75 (coarse, right-hand)"
+   ],
+   [
+    "Overall length l1",
+    "110 mm"
+   ],
+   [
+    "Thread length l2",
+    "23 mm"
+   ],
+   [
+    "Shank d1",
+    "9 mm"
+   ],
+   [
+    "Square a × length",
+    "7 × 10 mm"
+   ],
+   [
+    "Chamfer",
+    "Form B, 4.5 threads + spiral point"
+   ],
+   [
+    "Flutes",
+    "3, straight"
+   ],
+   [
+    "Tap drill",
+    "10.2 mm"
+   ],
+   [
+    "Material",
+    "HSS-E, TiN coated"
+   ],
+   [
+    "Origin",
+    "Tap tip at 0, square up"
+   ]
+  ],
+  "sources": [
+   {
+    "label": "RUKO catalogue (Farnell datasheet) — DIN 371 / DIN 376 form B machine taps, L1/L2/shank",
+    "url": "https://www.farnell.com/datasheets/2787589.pdf"
+   },
+   {
+    "label": "Threading Tools Guide — tap shank diameter × square (DIN 371 / DIN 376), DIN 10 squares",
+    "url": "https://threadingtoolsguide.com/en/blog/which-tool-holder-is-suitable-for-which-tap"
+   }
+  ],
+  "reference": "DIN 376 L1/L2/shank from RUKO DIN 371 / DIN 376 form B tables; shank × square per DIN 371/376 (Threading Tools Guide). Square lengths per DIN 10 nominal; neck, core and gun-nose proportions typical.",
+  "tris": 25436,
+  "glb": "models/cutting-din376-tap-m12.glb",
+  "thumb": "thumbs/cutting-din376-tap-m12.jpg",
+  "orbit": "0deg 80deg auto"
+ },
+ {
+  "slug": "cutting-din6527-endmill-3mm",
+  "name": "Ø3 mm 4-flute carbide end mill",
+  "family": "End mills (solid carbide)",
+  "standard": "DIN 6527 L",
+  "category": "Tools",
+  "key": "Ø3 × 57 mm · cut 8 mm · shank Ø6 h6",
+  "keywords": "end mill 3mm 4 flute carbide din 6527 milling cutter cnc square end slot drill",
+  "summary": "Long-series solid-carbide square end mill, Ø3 mm, four right-hand 30° helical flutes with primary/secondary peripheral relief, relieved end teeth with 2° dish, 0.13 mm corner chamfer, stepped neck to a Ø6 shank and a plain h6 shank (DIN 6535 HA).",
+  "specs": [
+   [
+    "Cutting Ø d1",
+    "3 mm"
+   ],
+   [
+    "Shank Ø d2",
+    "6 mm (h6)"
+   ],
+   [
+    "Overall length l1",
+    "57 mm"
+   ],
+   [
+    "Cutting length l2",
+    "8 mm"
+   ],
+   [
+    "Flutes",
+    "4, 30° right-hand helix"
+   ],
+   [
+    "Corner chamfer",
+    "0.13 mm × 45°"
+   ],
+   [
+    "Neck Ø (modelled)",
+    "2.85 mm"
+   ],
+   [
+    "Material",
+    "Micro-grain carbide, uncoated"
+   ],
+   [
+    "Origin",
+    "End face at 0, shank up"
+   ]
+  ],
+  "sources": [
+   {
+    "label": "Hoffmann Group — solid carbide end mill DIN 6527 Ø6 (57/13 mm, 30° helix, recess Ø5.8, 0.1 mm chamfer)",
+    "url": "https://cdn.hoffmann-group.com/dsh/en-GB/dsh_en-gb_664410.pdf"
+   },
+   {
+    "label": "Hoffmann Group — DIN 6527 end mill Ø12 (83/26 mm, 0.3 mm chamfer); same series Ø3/8/10",
+    "url": "https://www.hoffmann-group.com/US/en/hus/p/202299-12"
+   },
+   {
+    "label": "Fabory — end mill DIN 6527 L Ø4, 4 flutes (shank 6, 57/11 mm)",
+    "url": "https://www.fabory.com/en/promat-end-mill-din-6527-l-type-nf-nominal-diameter-4-mm/p/0H565080"
+   }
+  ],
+  "reference": "DIN 6527 L d1/d2/l1/l2 per Hoffmann & Fabory DIN 6527 listings; shank lengths DIN 6535 HA; core 0.58 d and relief angles typical.",
+  "tris": 9504,
+  "glb": "models/cutting-din6527-endmill-3mm.glb",
+  "thumb": "thumbs/cutting-din6527-endmill-3mm.jpg",
+  "orbit": "0deg 80deg auto"
+ },
+ {
+  "slug": "cutting-din6527-endmill-4mm",
+  "name": "Ø4 mm 4-flute carbide end mill",
+  "family": "End mills (solid carbide)",
+  "standard": "DIN 6527 L",
+  "category": "Tools",
+  "key": "Ø4 × 57 mm · cut 11 mm · shank Ø6 h6",
+  "keywords": "end mill 4mm 4 flute carbide din 6527 milling cutter cnc square end slot drill",
+  "summary": "Long-series solid-carbide square end mill, Ø4 mm, four right-hand 30° helical flutes with primary/secondary peripheral relief, relieved end teeth with 2° dish, 0.13 mm corner chamfer, stepped neck to a Ø6 shank and a plain h6 shank (DIN 6535 HA).",
+  "specs": [
+   [
+    "Cutting Ø d1",
+    "4 mm"
+   ],
+   [
+    "Shank Ø d2",
+    "6 mm (h6)"
+   ],
+   [
+    "Overall length l1",
+    "57 mm"
+   ],
+   [
+    "Cutting length l2",
+    "11 mm"
+   ],
+   [
+    "Flutes",
+    "4, 30° right-hand helix"
+   ],
+   [
+    "Corner chamfer",
+    "0.13 mm × 45°"
+   ],
+   [
+    "Neck Ø (modelled)",
+    "3.80 mm"
+   ],
+   [
+    "Material",
+    "Micro-grain carbide, uncoated"
+   ],
+   [
+    "Origin",
+    "End face at 0, shank up"
+   ]
+  ],
+  "sources": [
+   {
+    "label": "Hoffmann Group — solid carbide end mill DIN 6527 Ø6 (57/13 mm, 30° helix, recess Ø5.8, 0.1 mm chamfer)",
+    "url": "https://cdn.hoffmann-group.com/dsh/en-GB/dsh_en-gb_664410.pdf"
+   },
+   {
+    "label": "Hoffmann Group — DIN 6527 end mill Ø12 (83/26 mm, 0.3 mm chamfer); same series Ø3/8/10",
+    "url": "https://www.hoffmann-group.com/US/en/hus/p/202299-12"
+   },
+   {
+    "label": "Fabory — end mill DIN 6527 L Ø4, 4 flutes (shank 6, 57/11 mm)",
+    "url": "https://www.fabory.com/en/promat-end-mill-din-6527-l-type-nf-nominal-diameter-4-mm/p/0H565080"
+   }
+  ],
+  "reference": "DIN 6527 L d1/d2/l1/l2 per Hoffmann & Fabory DIN 6527 listings; shank lengths DIN 6535 HA; core 0.58 d and relief angles typical.",
+  "tris": 9856,
+  "glb": "models/cutting-din6527-endmill-4mm.glb",
+  "thumb": "thumbs/cutting-din6527-endmill-4mm.jpg",
+  "orbit": "0deg 80deg auto"
+ },
+ {
+  "slug": "cutting-din6527-endmill-6mm",
+  "name": "Ø6 mm 4-flute carbide end mill",
+  "family": "End mills (solid carbide)",
+  "standard": "DIN 6527 L",
+  "category": "Tools",
+  "key": "Ø6 × 57 mm · cut 13 mm · shank Ø6 h6",
+  "keywords": "end mill 6mm 4 flute carbide din 6527 milling cutter cnc square end slot drill",
+  "summary": "Long-series solid-carbide square end mill, Ø6 mm, four right-hand 30° helical flutes with primary/secondary peripheral relief, relieved end teeth with 2° dish, 0.1 mm corner chamfer, relieved neck and a plain h6 shank (DIN 6535 HA).",
+  "specs": [
+   [
+    "Cutting Ø d1",
+    "6 mm"
+   ],
+   [
+    "Shank Ø d2",
+    "6 mm (h6)"
+   ],
+   [
+    "Overall length l1",
+    "57 mm"
+   ],
+   [
+    "Cutting length l2",
+    "13 mm"
+   ],
+   [
+    "Flutes",
+    "4, 30° right-hand helix"
+   ],
+   [
+    "Corner chamfer",
+    "0.1 mm × 45°"
+   ],
+   [
+    "Neck Ø (modelled)",
+    "5.80 mm"
+   ],
+   [
+    "Material",
+    "Micro-grain carbide, uncoated"
+   ],
+   [
+    "Origin",
+    "End face at 0, shank up"
+   ]
+  ],
+  "sources": [
+   {
+    "label": "Hoffmann Group — solid carbide end mill DIN 6527 Ø6 (57/13 mm, 30° helix, recess Ø5.8, 0.1 mm chamfer)",
+    "url": "https://cdn.hoffmann-group.com/dsh/en-GB/dsh_en-gb_664410.pdf"
+   },
+   {
+    "label": "Hoffmann Group — DIN 6527 end mill Ø12 (83/26 mm, 0.3 mm chamfer); same series Ø3/8/10",
+    "url": "https://www.hoffmann-group.com/US/en/hus/p/202299-12"
+   },
+   {
+    "label": "Fabory — end mill DIN 6527 L Ø4, 4 flutes (shank 6, 57/11 mm)",
+    "url": "https://www.fabory.com/en/promat-end-mill-din-6527-l-type-nf-nominal-diameter-4-mm/p/0H565080"
+   }
+  ],
+  "reference": "DIN 6527 L d1/d2/l1/l2 per Hoffmann & Fabory DIN 6527 listings; shank lengths DIN 6535 HA; core 0.58 d and relief angles typical.",
+  "tris": 8272,
+  "glb": "models/cutting-din6527-endmill-6mm.glb",
+  "thumb": "thumbs/cutting-din6527-endmill-6mm.jpg",
+  "orbit": "0deg 80deg auto"
+ },
+ {
+  "slug": "cutting-din6527-endmill-8mm",
+  "name": "Ø8 mm 4-flute carbide end mill",
+  "family": "End mills (solid carbide)",
+  "standard": "DIN 6527 L",
+  "category": "Tools",
+  "key": "Ø8 × 63 mm · cut 19 mm · shank Ø8 h6",
+  "keywords": "end mill 8mm 4 flute carbide din 6527 milling cutter cnc square end slot drill",
+  "summary": "Long-series solid-carbide square end mill, Ø8 mm, four right-hand 30° helical flutes with primary/secondary peripheral relief, relieved end teeth with 2° dish, 0.2 mm corner chamfer, relieved neck and a plain h6 shank (DIN 6535 HA).",
+  "specs": [
+   [
+    "Cutting Ø d1",
+    "8 mm"
+   ],
+   [
+    "Shank Ø d2",
+    "8 mm (h6)"
+   ],
+   [
+    "Overall length l1",
+    "63 mm"
+   ],
+   [
+    "Cutting length l2",
+    "19 mm"
+   ],
+   [
+    "Flutes",
+    "4, 30° right-hand helix"
+   ],
+   [
+    "Corner chamfer",
+    "0.2 mm × 45°"
+   ],
+   [
+    "Neck Ø (modelled)",
+    "7.74 mm"
+   ],
+   [
+    "Material",
+    "Micro-grain carbide, uncoated"
+   ],
+   [
+    "Origin",
+    "End face at 0, shank up"
+   ]
+  ],
+  "sources": [
+   {
+    "label": "Hoffmann Group — solid carbide end mill DIN 6527 Ø6 (57/13 mm, 30° helix, recess Ø5.8, 0.1 mm chamfer)",
+    "url": "https://cdn.hoffmann-group.com/dsh/en-GB/dsh_en-gb_664410.pdf"
+   },
+   {
+    "label": "Hoffmann Group — DIN 6527 end mill Ø12 (83/26 mm, 0.3 mm chamfer); same series Ø3/8/10",
+    "url": "https://www.hoffmann-group.com/US/en/hus/p/202299-12"
+   },
+   {
+    "label": "Fabory — end mill DIN 6527 L Ø4, 4 flutes (shank 6, 57/11 mm)",
+    "url": "https://www.fabory.com/en/promat-end-mill-din-6527-l-type-nf-nominal-diameter-4-mm/p/0H565080"
+   }
+  ],
+  "reference": "DIN 6527 L d1/d2/l1/l2 per Hoffmann & Fabory DIN 6527 listings; shank lengths DIN 6535 HA; core 0.58 d and relief angles typical.",
+  "tris": 8976,
+  "glb": "models/cutting-din6527-endmill-8mm.glb",
+  "thumb": "thumbs/cutting-din6527-endmill-8mm.jpg",
+  "orbit": "0deg 80deg auto"
+ },
+ {
+  "slug": "cutting-din6527-endmill-10mm",
+  "name": "Ø10 mm 4-flute carbide end mill",
+  "family": "End mills (solid carbide)",
+  "standard": "DIN 6527 L",
+  "category": "Tools",
+  "key": "Ø10 × 72 mm · cut 22 mm · shank Ø10 h6",
+  "keywords": "end mill 10mm 4 flute carbide din 6527 milling cutter cnc square end slot drill",
+  "summary": "Long-series solid-carbide square end mill, Ø10 mm, four right-hand 30° helical flutes with primary/secondary peripheral relief, relieved end teeth with 2° dish, 0.3 mm corner chamfer, relieved neck and a plain h6 shank (DIN 6535 HA).",
+  "specs": [
+   [
+    "Cutting Ø d1",
+    "10 mm"
+   ],
+   [
+    "Shank Ø d2",
+    "10 mm (h6)"
+   ],
+   [
+    "Overall length l1",
+    "72 mm"
+   ],
+   [
+    "Cutting length l2",
+    "22 mm"
+   ],
+   [
+    "Flutes",
+    "4, 30° right-hand helix"
+   ],
+   [
+    "Corner chamfer",
+    "0.3 mm × 45°"
+   ],
+   [
+    "Neck Ø (modelled)",
+    "9.67 mm"
+   ],
+   [
+    "Material",
+    "Micro-grain carbide, uncoated"
+   ],
+   [
+    "Origin",
+    "End face at 0, shank up"
+   ]
+  ],
+  "sources": [
+   {
+    "label": "Hoffmann Group — solid carbide end mill DIN 6527 Ø6 (57/13 mm, 30° helix, recess Ø5.8, 0.1 mm chamfer)",
+    "url": "https://cdn.hoffmann-group.com/dsh/en-GB/dsh_en-gb_664410.pdf"
+   },
+   {
+    "label": "Hoffmann Group — DIN 6527 end mill Ø12 (83/26 mm, 0.3 mm chamfer); same series Ø3/8/10",
+    "url": "https://www.hoffmann-group.com/US/en/hus/p/202299-12"
+   },
+   {
+    "label": "Fabory — end mill DIN 6527 L Ø4, 4 flutes (shank 6, 57/11 mm)",
+    "url": "https://www.fabory.com/en/promat-end-mill-din-6527-l-type-nf-nominal-diameter-4-mm/p/0H565080"
+   }
+  ],
+  "reference": "DIN 6527 L d1/d2/l1/l2 per Hoffmann & Fabory DIN 6527 listings; shank lengths DIN 6535 HA; core 0.58 d and relief angles typical.",
+  "tris": 8448,
+  "glb": "models/cutting-din6527-endmill-10mm.glb",
+  "thumb": "thumbs/cutting-din6527-endmill-10mm.jpg",
+  "orbit": "0deg 80deg auto"
+ },
+ {
+  "slug": "cutting-din6527-endmill-12mm",
+  "name": "Ø12 mm 4-flute carbide end mill",
+  "family": "End mills (solid carbide)",
+  "standard": "DIN 6527 L",
+  "category": "Tools",
+  "key": "Ø12 × 83 mm · cut 26 mm · shank Ø12 h6",
+  "keywords": "end mill 12mm 4 flute carbide din 6527 milling cutter cnc square end slot drill",
+  "summary": "Long-series solid-carbide square end mill, Ø12 mm, four right-hand 30° helical flutes with primary/secondary peripheral relief, relieved end teeth with 2° dish, 0.3 mm corner chamfer, relieved neck and a plain h6 shank (DIN 6535 HA).",
+  "specs": [
+   [
+    "Cutting Ø d1",
+    "12 mm"
+   ],
+   [
+    "Shank Ø d2",
+    "12 mm (h6)"
+   ],
+   [
+    "Overall length l1",
+    "83 mm"
+   ],
+   [
+    "Cutting length l2",
+    "26 mm"
+   ],
+   [
+    "Flutes",
+    "4, 30° right-hand helix"
+   ],
+   [
+    "Corner chamfer",
+    "0.3 mm × 45°"
+   ],
+   [
+    "Neck Ø (modelled)",
+    "11.60 mm"
+   ],
+   [
+    "Material",
+    "Micro-grain carbide, uncoated"
+   ],
+   [
+    "Origin",
+    "End face at 0, shank up"
+   ]
+  ],
+  "sources": [
+   {
+    "label": "Hoffmann Group — solid carbide end mill DIN 6527 Ø6 (57/13 mm, 30° helix, recess Ø5.8, 0.1 mm chamfer)",
+    "url": "https://cdn.hoffmann-group.com/dsh/en-GB/dsh_en-gb_664410.pdf"
+   },
+   {
+    "label": "Hoffmann Group — DIN 6527 end mill Ø12 (83/26 mm, 0.3 mm chamfer); same series Ø3/8/10",
+    "url": "https://www.hoffmann-group.com/US/en/hus/p/202299-12"
+   },
+   {
+    "label": "Fabory — end mill DIN 6527 L Ø4, 4 flutes (shank 6, 57/11 mm)",
+    "url": "https://www.fabory.com/en/promat-end-mill-din-6527-l-type-nf-nominal-diameter-4-mm/p/0H565080"
+   }
+  ],
+  "reference": "DIN 6527 L d1/d2/l1/l2 per Hoffmann & Fabory DIN 6527 listings; shank lengths DIN 6535 HA; core 0.58 d and relief angles typical.",
+  "tris": 8272,
+  "glb": "models/cutting-din6527-endmill-12mm.glb",
+  "thumb": "thumbs/cutting-din6527-endmill-12mm.jpg",
+  "orbit": "0deg 80deg auto"
+ }
+]
