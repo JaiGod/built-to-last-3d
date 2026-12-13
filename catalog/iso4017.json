@@ -1,0 +1,4546 @@
+[
+ {
+  "slug": "iso4017-m3x6",
+  "name": "M3 × 6 hex head screw (fully threaded)",
+  "family": "Hex head screws",
+  "standard": "ISO 4017 / DIN 933",
+  "category": "Hardware",
+  "key": "M3×0.5 · L 6 mm · 5.5 mm AF · head 2 mm",
+  "keywords": "m3 hex set screw hexagon head bolt fully threaded din 933 iso 4017 6mm zinc 8.8 tap bolt",
+  "summary": "Hexagon head screw threaded to the head, M3 coarse thread, 6 mm long. True ISO 68-1 helical thread with chamfered tip and a short runout under the head; hex head with 30° top chamfer and a washer face. Zinc-plated steel, property class 8.8.",
+  "specs": [
+   [
+    "Thread",
+    "M3 × 0.5 (coarse)"
+   ],
+   [
+    "Length (under head) l",
+    "6 mm"
+   ],
+   [
+    "Width across flats s",
+    "5.5 mm"
+   ],
+   [
+    "Width across corners e (min)",
+    "6.01 mm"
+   ],
+   [
+    "Head height k",
+    "2 mm"
+   ],
+   [
+    "Washer face dia. dw (min)",
+    "4.57 mm"
+   ],
+   [
+    "Washer face height c",
+    "0.275 mm"
+   ],
+   [
+    "Unthreaded under head a (max)",
+    "1.5 mm"
+   ],
+   [
+    "Material",
+    "Steel, class 8.8, zinc plated"
+   ],
+   [
+    "Origin",
+    "Underside of head (bearing face)"
+   ]
+  ],
+  "tris": 5366,
+  "glb": "models/iso4017-m3x6.glb",
+  "thumb": "thumbs/iso4017-m3x6.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "Westfield Fasteners — ISO 4017 hexagon head screw table (s, k, e, dw, c, a)",
+    "url": "https://westfieldfasteners.co.uk/Standards/ScrewBolt-HexHd4017-M-THRfull.pdf"
+   },
+   {
+    "label": "BOLTS open library — ISO 4017 dimensions",
+    "url": "https://boltsparts.github.io/en/parts/standards/ISO4017.html"
+   },
+   {
+    "label": "Engineers Edge — ISO hex head screw (ISO 4014/4017)",
+    "url": "https://engineersedge.com/iso_hex_head_screw.htm"
+   }
+  ],
+  "reference": "ISO 4017 Table 1 nominal s, k; grade A minimums for e and dw; mean of c min/max; thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "iso4017-m3x8",
+  "name": "M3 × 8 hex head screw (fully threaded)",
+  "family": "Hex head screws",
+  "standard": "ISO 4017 / DIN 933",
+  "category": "Hardware",
+  "key": "M3×0.5 · L 8 mm · 5.5 mm AF · head 2 mm",
+  "keywords": "m3 hex set screw hexagon head bolt fully threaded din 933 iso 4017 8mm zinc 8.8 tap bolt",
+  "summary": "Hexagon head screw threaded to the head, M3 coarse thread, 8 mm long. True ISO 68-1 helical thread with chamfered tip and a short runout under the head; hex head with 30° top chamfer and a washer face. Zinc-plated steel, property class 8.8.",
+  "specs": [
+   [
+    "Thread",
+    "M3 × 0.5 (coarse)"
+   ],
+   [
+    "Length (under head) l",
+    "8 mm"
+   ],
+   [
+    "Width across flats s",
+    "5.5 mm"
+   ],
+   [
+    "Width across corners e (min)",
+    "6.01 mm"
+   ],
+   [
+    "Head height k",
+    "2 mm"
+   ],
+   [
+    "Washer face dia. dw (min)",
+    "4.57 mm"
+   ],
+   [
+    "Washer face height c",
+    "0.275 mm"
+   ],
+   [
+    "Unthreaded under head a (max)",
+    "1.5 mm"
+   ],
+   [
+    "Material",
+    "Steel, class 8.8, zinc plated"
+   ],
+   [
+    "Origin",
+    "Underside of head (bearing face)"
+   ]
+  ],
+  "tris": 6902,
+  "glb": "models/iso4017-m3x8.glb",
+  "thumb": "thumbs/iso4017-m3x8.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "Westfield Fasteners — ISO 4017 hexagon head screw table (s, k, e, dw, c, a)",
+    "url": "https://westfieldfasteners.co.uk/Standards/ScrewBolt-HexHd4017-M-THRfull.pdf"
+   },
+   {
+    "label": "BOLTS open library — ISO 4017 dimensions",
+    "url": "https://boltsparts.github.io/en/parts/standards/ISO4017.html"
+   },
+   {
+    "label": "Engineers Edge — ISO hex head screw (ISO 4014/4017)",
+    "url": "https://engineersedge.com/iso_hex_head_screw.htm"
+   }
+  ],
+  "reference": "ISO 4017 Table 1 nominal s, k; grade A minimums for e and dw; mean of c min/max; thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "iso4017-m3x10",
+  "name": "M3 × 10 hex head screw (fully threaded)",
+  "family": "Hex head screws",
+  "standard": "ISO 4017 / DIN 933",
+  "category": "Hardware",
+  "key": "M3×0.5 · L 10 mm · 5.5 mm AF · head 2 mm",
+  "keywords": "m3 hex set screw hexagon head bolt fully threaded din 933 iso 4017 10mm zinc 8.8 tap bolt",
+  "summary": "Hexagon head screw threaded to the head, M3 coarse thread, 10 mm long. True ISO 68-1 helical thread with chamfered tip and a short runout under the head; hex head with 30° top chamfer and a washer face. Zinc-plated steel, property class 8.8.",
+  "specs": [
+   [
+    "Thread",
+    "M3 × 0.5 (coarse)"
+   ],
+   [
+    "Length (under head) l",
+    "10 mm"
+   ],
+   [
+    "Width across flats s",
+    "5.5 mm"
+   ],
+   [
+    "Width across corners e (min)",
+    "6.01 mm"
+   ],
+   [
+    "Head height k",
+    "2 mm"
+   ],
+   [
+    "Washer face dia. dw (min)",
+    "4.57 mm"
+   ],
+   [
+    "Washer face height c",
+    "0.275 mm"
+   ],
+   [
+    "Unthreaded under head a (max)",
+    "1.5 mm"
+   ],
+   [
+    "Material",
+    "Steel, class 8.8, zinc plated"
+   ],
+   [
+    "Origin",
+    "Underside of head (bearing face)"
+   ]
+  ],
+  "tris": 8438,
+  "glb": "models/iso4017-m3x10.glb",
+  "thumb": "thumbs/iso4017-m3x10.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "Westfield Fasteners — ISO 4017 hexagon head screw table (s, k, e, dw, c, a)",
+    "url": "https://westfieldfasteners.co.uk/Standards/ScrewBolt-HexHd4017-M-THRfull.pdf"
+   },
+   {
+    "label": "BOLTS open library — ISO 4017 dimensions",
+    "url": "https://boltsparts.github.io/en/parts/standards/ISO4017.html"
+   },
+   {
+    "label": "Engineers Edge — ISO hex head screw (ISO 4014/4017)",
+    "url": "https://engineersedge.com/iso_hex_head_screw.htm"
+   }
+  ],
+  "reference": "ISO 4017 Table 1 nominal s, k; grade A minimums for e and dw; mean of c min/max; thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "iso4017-m3x12",
+  "name": "M3 × 12 hex head screw (fully threaded)",
+  "family": "Hex head screws",
+  "standard": "ISO 4017 / DIN 933",
+  "category": "Hardware",
+  "key": "M3×0.5 · L 12 mm · 5.5 mm AF · head 2 mm",
+  "keywords": "m3 hex set screw hexagon head bolt fully threaded din 933 iso 4017 12mm zinc 8.8 tap bolt",
+  "summary": "Hexagon head screw threaded to the head, M3 coarse thread, 12 mm long. True ISO 68-1 helical thread with chamfered tip and a short runout under the head; hex head with 30° top chamfer and a washer face. Zinc-plated steel, property class 8.8.",
+  "specs": [
+   [
+    "Thread",
+    "M3 × 0.5 (coarse)"
+   ],
+   [
+    "Length (under head) l",
+    "12 mm"
+   ],
+   [
+    "Width across flats s",
+    "5.5 mm"
+   ],
+   [
+    "Width across corners e (min)",
+    "6.01 mm"
+   ],
+   [
+    "Head height k",
+    "2 mm"
+   ],
+   [
+    "Washer face dia. dw (min)",
+    "4.57 mm"
+   ],
+   [
+    "Washer face height c",
+    "0.275 mm"
+   ],
+   [
+    "Unthreaded under head a (max)",
+    "1.5 mm"
+   ],
+   [
+    "Material",
+    "Steel, class 8.8, zinc plated"
+   ],
+   [
+    "Origin",
+    "Underside of head (bearing face)"
+   ]
+  ],
+  "tris": 9974,
+  "glb": "models/iso4017-m3x12.glb",
+  "thumb": "thumbs/iso4017-m3x12.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "Westfield Fasteners — ISO 4017 hexagon head screw table (s, k, e, dw, c, a)",
+    "url": "https://westfieldfasteners.co.uk/Standards/ScrewBolt-HexHd4017-M-THRfull.pdf"
+   },
+   {
+    "label": "BOLTS open library — ISO 4017 dimensions",
+    "url": "https://boltsparts.github.io/en/parts/standards/ISO4017.html"
+   },
+   {
+    "label": "Engineers Edge — ISO hex head screw (ISO 4014/4017)",
+    "url": "https://engineersedge.com/iso_hex_head_screw.htm"
+   }
+  ],
+  "reference": "ISO 4017 Table 1 nominal s, k; grade A minimums for e and dw; mean of c min/max; thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "iso4017-m3x16",
+  "name": "M3 × 16 hex head screw (fully threaded)",
+  "family": "Hex head screws",
+  "standard": "ISO 4017 / DIN 933",
+  "category": "Hardware",
+  "key": "M3×0.5 · L 16 mm · 5.5 mm AF · head 2 mm",
+  "keywords": "m3 hex set screw hexagon head bolt fully threaded din 933 iso 4017 16mm zinc 8.8 tap bolt",
+  "summary": "Hexagon head screw threaded to the head, M3 coarse thread, 16 mm long. True ISO 68-1 helical thread with chamfered tip and a short runout under the head; hex head with 30° top chamfer and a washer face. Zinc-plated steel, property class 8.8.",
+  "specs": [
+   [
+    "Thread",
+    "M3 × 0.5 (coarse)"
+   ],
+   [
+    "Length (under head) l",
+    "16 mm"
+   ],
+   [
+    "Width across flats s",
+    "5.5 mm"
+   ],
+   [
+    "Width across corners e (min)",
+    "6.01 mm"
+   ],
+   [
+    "Head height k",
+    "2 mm"
+   ],
+   [
+    "Washer face dia. dw (min)",
+    "4.57 mm"
+   ],
+   [
+    "Washer face height c",
+    "0.275 mm"
+   ],
+   [
+    "Unthreaded under head a (max)",
+    "1.5 mm"
+   ],
+   [
+    "Material",
+    "Steel, class 8.8, zinc plated"
+   ],
+   [
+    "Origin",
+    "Underside of head (bearing face)"
+   ]
+  ],
+  "tris": 13046,
+  "glb": "models/iso4017-m3x16.glb",
+  "thumb": "thumbs/iso4017-m3x16.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "Westfield Fasteners — ISO 4017 hexagon head screw table (s, k, e, dw, c, a)",
+    "url": "https://westfieldfasteners.co.uk/Standards/ScrewBolt-HexHd4017-M-THRfull.pdf"
+   },
+   {
+    "label": "BOLTS open library — ISO 4017 dimensions",
+    "url": "https://boltsparts.github.io/en/parts/standards/ISO4017.html"
+   },
+   {
+    "label": "Engineers Edge — ISO hex head screw (ISO 4014/4017)",
+    "url": "https://engineersedge.com/iso_hex_head_screw.htm"
+   }
+  ],
+  "reference": "ISO 4017 Table 1 nominal s, k; grade A minimums for e and dw; mean of c min/max; thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "iso4017-m3x20",
+  "name": "M3 × 20 hex head screw (fully threaded)",
+  "family": "Hex head screws",
+  "standard": "ISO 4017 / DIN 933",
+  "category": "Hardware",
+  "key": "M3×0.5 · L 20 mm · 5.5 mm AF · head 2 mm",
+  "keywords": "m3 hex set screw hexagon head bolt fully threaded din 933 iso 4017 20mm zinc 8.8 tap bolt",
+  "summary": "Hexagon head screw threaded to the head, M3 coarse thread, 20 mm long. True ISO 68-1 helical thread with chamfered tip and a short runout under the head; hex head with 30° top chamfer and a washer face. Zinc-plated steel, property class 8.8.",
+  "specs": [
+   [
+    "Thread",
+    "M3 × 0.5 (coarse)"
+   ],
+   [
+    "Length (under head) l",
+    "20 mm"
+   ],
+   [
+    "Width across flats s",
+    "5.5 mm"
+   ],
+   [
+    "Width across corners e (min)",
+    "6.01 mm"
+   ],
+   [
+    "Head height k",
+    "2 mm"
+   ],
+   [
+    "Washer face dia. dw (min)",
+    "4.57 mm"
+   ],
+   [
+    "Washer face height c",
+    "0.275 mm"
+   ],
+   [
+    "Unthreaded under head a (max)",
+    "1.5 mm"
+   ],
+   [
+    "Material",
+    "Steel, class 8.8, zinc plated"
+   ],
+   [
+    "Origin",
+    "Underside of head (bearing face)"
+   ]
+  ],
+  "tris": 16118,
+  "glb": "models/iso4017-m3x20.glb",
+  "thumb": "thumbs/iso4017-m3x20.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "Westfield Fasteners — ISO 4017 hexagon head screw table (s, k, e, dw, c, a)",
+    "url": "https://westfieldfasteners.co.uk/Standards/ScrewBolt-HexHd4017-M-THRfull.pdf"
+   },
+   {
+    "label": "BOLTS open library — ISO 4017 dimensions",
+    "url": "https://boltsparts.github.io/en/parts/standards/ISO4017.html"
+   },
+   {
+    "label": "Engineers Edge — ISO hex head screw (ISO 4014/4017)",
+    "url": "https://engineersedge.com/iso_hex_head_screw.htm"
+   }
+  ],
+  "reference": "ISO 4017 Table 1 nominal s, k; grade A minimums for e and dw; mean of c min/max; thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "iso4017-m4x8",
+  "name": "M4 × 8 hex head screw (fully threaded)",
+  "family": "Hex head screws",
+  "standard": "ISO 4017 / DIN 933",
+  "category": "Hardware",
+  "key": "M4×0.7 · L 8 mm · 7 mm AF · head 2.8 mm",
+  "keywords": "m4 hex set screw hexagon head bolt fully threaded din 933 iso 4017 8mm zinc 8.8 tap bolt",
+  "summary": "Hexagon head screw threaded to the head, M4 coarse thread, 8 mm long. True ISO 68-1 helical thread with chamfered tip and a short runout under the head; hex head with 30° top chamfer and a washer face. Zinc-plated steel, property class 8.8.",
+  "specs": [
+   [
+    "Thread",
+    "M4 × 0.7 (coarse)"
+   ],
+   [
+    "Length (under head) l",
+    "8 mm"
+   ],
+   [
+    "Width across flats s",
+    "7 mm"
+   ],
+   [
+    "Width across corners e (min)",
+    "7.66 mm"
+   ],
+   [
+    "Head height k",
+    "2.8 mm"
+   ],
+   [
+    "Washer face dia. dw (min)",
+    "5.88 mm"
+   ],
+   [
+    "Washer face height c",
+    "0.275 mm"
+   ],
+   [
+    "Unthreaded under head a (max)",
+    "2.1 mm"
+   ],
+   [
+    "Material",
+    "Steel, class 8.8, zinc plated"
+   ],
+   [
+    "Origin",
+    "Underside of head (bearing face)"
+   ]
+  ],
+  "tris": 5150,
+  "glb": "models/iso4017-m4x8.glb",
+  "thumb": "thumbs/iso4017-m4x8.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "Westfield Fasteners — ISO 4017 hexagon head screw table (s, k, e, dw, c, a)",
+    "url": "https://westfieldfasteners.co.uk/Standards/ScrewBolt-HexHd4017-M-THRfull.pdf"
+   },
+   {
+    "label": "BOLTS open library — ISO 4017 dimensions",
+    "url": "https://boltsparts.github.io/en/parts/standards/ISO4017.html"
+   },
+   {
+    "label": "Engineers Edge — ISO hex head screw (ISO 4014/4017)",
+    "url": "https://engineersedge.com/iso_hex_head_screw.htm"
+   }
+  ],
+  "reference": "ISO 4017 Table 1 nominal s, k; grade A minimums for e and dw; mean of c min/max; thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "iso4017-m4x10",
+  "name": "M4 × 10 hex head screw (fully threaded)",
+  "family": "Hex head screws",
+  "standard": "ISO 4017 / DIN 933",
+  "category": "Hardware",
+  "key": "M4×0.7 · L 10 mm · 7 mm AF · head 2.8 mm",
+  "keywords": "m4 hex set screw hexagon head bolt fully threaded din 933 iso 4017 10mm zinc 8.8 tap bolt",
+  "summary": "Hexagon head screw threaded to the head, M4 coarse thread, 10 mm long. True ISO 68-1 helical thread with chamfered tip and a short runout under the head; hex head with 30° top chamfer and a washer face. Zinc-plated steel, property class 8.8.",
+  "specs": [
+   [
+    "Thread",
+    "M4 × 0.7 (coarse)"
+   ],
+   [
+    "Length (under head) l",
+    "10 mm"
+   ],
+   [
+    "Width across flats s",
+    "7 mm"
+   ],
+   [
+    "Width across corners e (min)",
+    "7.66 mm"
+   ],
+   [
+    "Head height k",
+    "2.8 mm"
+   ],
+   [
+    "Washer face dia. dw (min)",
+    "5.88 mm"
+   ],
+   [
+    "Washer face height c",
+    "0.275 mm"
+   ],
+   [
+    "Unthreaded under head a (max)",
+    "2.1 mm"
+   ],
+   [
+    "Material",
+    "Steel, class 8.8, zinc plated"
+   ],
+   [
+    "Origin",
+    "Underside of head (bearing face)"
+   ]
+  ],
+  "tris": 6246,
+  "glb": "models/iso4017-m4x10.glb",
+  "thumb": "thumbs/iso4017-m4x10.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "Westfield Fasteners — ISO 4017 hexagon head screw table (s, k, e, dw, c, a)",
+    "url": "https://westfieldfasteners.co.uk/Standards/ScrewBolt-HexHd4017-M-THRfull.pdf"
+   },
+   {
+    "label": "BOLTS open library — ISO 4017 dimensions",
+    "url": "https://boltsparts.github.io/en/parts/standards/ISO4017.html"
+   },
+   {
+    "label": "Engineers Edge — ISO hex head screw (ISO 4014/4017)",
+    "url": "https://engineersedge.com/iso_hex_head_screw.htm"
+   }
+  ],
+  "reference": "ISO 4017 Table 1 nominal s, k; grade A minimums for e and dw; mean of c min/max; thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "iso4017-m4x12",
+  "name": "M4 × 12 hex head screw (fully threaded)",
+  "family": "Hex head screws",
+  "standard": "ISO 4017 / DIN 933",
+  "category": "Hardware",
+  "key": "M4×0.7 · L 12 mm · 7 mm AF · head 2.8 mm",
+  "keywords": "m4 hex set screw hexagon head bolt fully threaded din 933 iso 4017 12mm zinc 8.8 tap bolt",
+  "summary": "Hexagon head screw threaded to the head, M4 coarse thread, 12 mm long. True ISO 68-1 helical thread with chamfered tip and a short runout under the head; hex head with 30° top chamfer and a washer face. Zinc-plated steel, property class 8.8.",
+  "specs": [
+   [
+    "Thread",
+    "M4 × 0.7 (coarse)"
+   ],
+   [
+    "Length (under head) l",
+    "12 mm"
+   ],
+   [
+    "Width across flats s",
+    "7 mm"
+   ],
+   [
+    "Width across corners e (min)",
+    "7.66 mm"
+   ],
+   [
+    "Head height k",
+    "2.8 mm"
+   ],
+   [
+    "Washer face dia. dw (min)",
+    "5.88 mm"
+   ],
+   [
+    "Washer face height c",
+    "0.275 mm"
+   ],
+   [
+    "Unthreaded under head a (max)",
+    "2.1 mm"
+   ],
+   [
+    "Material",
+    "Steel, class 8.8, zinc plated"
+   ],
+   [
+    "Origin",
+    "Underside of head (bearing face)"
+   ]
+  ],
+  "tris": 7342,
+  "glb": "models/iso4017-m4x12.glb",
+  "thumb": "thumbs/iso4017-m4x12.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "Westfield Fasteners — ISO 4017 hexagon head screw table (s, k, e, dw, c, a)",
+    "url": "https://westfieldfasteners.co.uk/Standards/ScrewBolt-HexHd4017-M-THRfull.pdf"
+   },
+   {
+    "label": "BOLTS open library — ISO 4017 dimensions",
+    "url": "https://boltsparts.github.io/en/parts/standards/ISO4017.html"
+   },
+   {
+    "label": "Engineers Edge — ISO hex head screw (ISO 4014/4017)",
+    "url": "https://engineersedge.com/iso_hex_head_screw.htm"
+   }
+  ],
+  "reference": "ISO 4017 Table 1 nominal s, k; grade A minimums for e and dw; mean of c min/max; thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "iso4017-m4x16",
+  "name": "M4 × 16 hex head screw (fully threaded)",
+  "family": "Hex head screws",
+  "standard": "ISO 4017 / DIN 933",
+  "category": "Hardware",
+  "key": "M4×0.7 · L 16 mm · 7 mm AF · head 2.8 mm",
+  "keywords": "m4 hex set screw hexagon head bolt fully threaded din 933 iso 4017 16mm zinc 8.8 tap bolt",
+  "summary": "Hexagon head screw threaded to the head, M4 coarse thread, 16 mm long. True ISO 68-1 helical thread with chamfered tip and a short runout under the head; hex head with 30° top chamfer and a washer face. Zinc-plated steel, property class 8.8.",
+  "specs": [
+   [
+    "Thread",
+    "M4 × 0.7 (coarse)"
+   ],
+   [
+    "Length (under head) l",
+    "16 mm"
+   ],
+   [
+    "Width across flats s",
+    "7 mm"
+   ],
+   [
+    "Width across corners e (min)",
+    "7.66 mm"
+   ],
+   [
+    "Head height k",
+    "2.8 mm"
+   ],
+   [
+    "Washer face dia. dw (min)",
+    "5.88 mm"
+   ],
+   [
+    "Washer face height c",
+    "0.275 mm"
+   ],
+   [
+    "Unthreaded under head a (max)",
+    "2.1 mm"
+   ],
+   [
+    "Material",
+    "Steel, class 8.8, zinc plated"
+   ],
+   [
+    "Origin",
+    "Underside of head (bearing face)"
+   ]
+  ],
+  "tris": 9542,
+  "glb": "models/iso4017-m4x16.glb",
+  "thumb": "thumbs/iso4017-m4x16.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "Westfield Fasteners — ISO 4017 hexagon head screw table (s, k, e, dw, c, a)",
+    "url": "https://westfieldfasteners.co.uk/Standards/ScrewBolt-HexHd4017-M-THRfull.pdf"
+   },
+   {
+    "label": "BOLTS open library — ISO 4017 dimensions",
+    "url": "https://boltsparts.github.io/en/parts/standards/ISO4017.html"
+   },
+   {
+    "label": "Engineers Edge — ISO hex head screw (ISO 4014/4017)",
+    "url": "https://engineersedge.com/iso_hex_head_screw.htm"
+   }
+  ],
+  "reference": "ISO 4017 Table 1 nominal s, k; grade A minimums for e and dw; mean of c min/max; thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "iso4017-m4x20",
+  "name": "M4 × 20 hex head screw (fully threaded)",
+  "family": "Hex head screws",
+  "standard": "ISO 4017 / DIN 933",
+  "category": "Hardware",
+  "key": "M4×0.7 · L 20 mm · 7 mm AF · head 2.8 mm",
+  "keywords": "m4 hex set screw hexagon head bolt fully threaded din 933 iso 4017 20mm zinc 8.8 tap bolt",
+  "summary": "Hexagon head screw threaded to the head, M4 coarse thread, 20 mm long. True ISO 68-1 helical thread with chamfered tip and a short runout under the head; hex head with 30° top chamfer and a washer face. Zinc-plated steel, property class 8.8.",
+  "specs": [
+   [
+    "Thread",
+    "M4 × 0.7 (coarse)"
+   ],
+   [
+    "Length (under head) l",
+    "20 mm"
+   ],
+   [
+    "Width across flats s",
+    "7 mm"
+   ],
+   [
+    "Width across corners e (min)",
+    "7.66 mm"
+   ],
+   [
+    "Head height k",
+    "2.8 mm"
+   ],
+   [
+    "Washer face dia. dw (min)",
+    "5.88 mm"
+   ],
+   [
+    "Washer face height c",
+    "0.275 mm"
+   ],
+   [
+    "Unthreaded under head a (max)",
+    "2.1 mm"
+   ],
+   [
+    "Material",
+    "Steel, class 8.8, zinc plated"
+   ],
+   [
+    "Origin",
+    "Underside of head (bearing face)"
+   ]
+  ],
+  "tris": 11734,
+  "glb": "models/iso4017-m4x20.glb",
+  "thumb": "thumbs/iso4017-m4x20.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "Westfield Fasteners — ISO 4017 hexagon head screw table (s, k, e, dw, c, a)",
+    "url": "https://westfieldfasteners.co.uk/Standards/ScrewBolt-HexHd4017-M-THRfull.pdf"
+   },
+   {
+    "label": "BOLTS open library — ISO 4017 dimensions",
+    "url": "https://boltsparts.github.io/en/parts/standards/ISO4017.html"
+   },
+   {
+    "label": "Engineers Edge — ISO hex head screw (ISO 4014/4017)",
+    "url": "https://engineersedge.com/iso_hex_head_screw.htm"
+   }
+  ],
+  "reference": "ISO 4017 Table 1 nominal s, k; grade A minimums for e and dw; mean of c min/max; thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "iso4017-m4x25",
+  "name": "M4 × 25 hex head screw (fully threaded)",
+  "family": "Hex head screws",
+  "standard": "ISO 4017 / DIN 933",
+  "category": "Hardware",
+  "key": "M4×0.7 · L 25 mm · 7 mm AF · head 2.8 mm",
+  "keywords": "m4 hex set screw hexagon head bolt fully threaded din 933 iso 4017 25mm zinc 8.8 tap bolt",
+  "summary": "Hexagon head screw threaded to the head, M4 coarse thread, 25 mm long. True ISO 68-1 helical thread with chamfered tip and a short runout under the head; hex head with 30° top chamfer and a washer face. Zinc-plated steel, property class 8.8.",
+  "specs": [
+   [
+    "Thread",
+    "M4 × 0.7 (coarse)"
+   ],
+   [
+    "Length (under head) l",
+    "25 mm"
+   ],
+   [
+    "Width across flats s",
+    "7 mm"
+   ],
+   [
+    "Width across corners e (min)",
+    "7.66 mm"
+   ],
+   [
+    "Head height k",
+    "2.8 mm"
+   ],
+   [
+    "Washer face dia. dw (min)",
+    "5.88 mm"
+   ],
+   [
+    "Washer face height c",
+    "0.275 mm"
+   ],
+   [
+    "Unthreaded under head a (max)",
+    "2.1 mm"
+   ],
+   [
+    "Material",
+    "Steel, class 8.8, zinc plated"
+   ],
+   [
+    "Origin",
+    "Underside of head (bearing face)"
+   ]
+  ],
+  "tris": 14478,
+  "glb": "models/iso4017-m4x25.glb",
+  "thumb": "thumbs/iso4017-m4x25.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "Westfield Fasteners — ISO 4017 hexagon head screw table (s, k, e, dw, c, a)",
+    "url": "https://westfieldfasteners.co.uk/Standards/ScrewBolt-HexHd4017-M-THRfull.pdf"
+   },
+   {
+    "label": "BOLTS open library — ISO 4017 dimensions",
+    "url": "https://boltsparts.github.io/en/parts/standards/ISO4017.html"
+   },
+   {
+    "label": "Engineers Edge — ISO hex head screw (ISO 4014/4017)",
+    "url": "https://engineersedge.com/iso_hex_head_screw.htm"
+   }
+  ],
+  "reference": "ISO 4017 Table 1 nominal s, k; grade A minimums for e and dw; mean of c min/max; thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "iso4017-m4x30",
+  "name": "M4 × 30 hex head screw (fully threaded)",
+  "family": "Hex head screws",
+  "standard": "ISO 4017 / DIN 933",
+  "category": "Hardware",
+  "key": "M4×0.7 · L 30 mm · 7 mm AF · head 2.8 mm",
+  "keywords": "m4 hex set screw hexagon head bolt fully threaded din 933 iso 4017 30mm zinc 8.8 tap bolt",
+  "summary": "Hexagon head screw threaded to the head, M4 coarse thread, 30 mm long. True ISO 68-1 helical thread with chamfered tip and a short runout under the head; hex head with 30° top chamfer and a washer face. Zinc-plated steel, property class 8.8.",
+  "specs": [
+   [
+    "Thread",
+    "M4 × 0.7 (coarse)"
+   ],
+   [
+    "Length (under head) l",
+    "30 mm"
+   ],
+   [
+    "Width across flats s",
+    "7 mm"
+   ],
+   [
+    "Width across corners e (min)",
+    "7.66 mm"
+   ],
+   [
+    "Head height k",
+    "2.8 mm"
+   ],
+   [
+    "Washer face dia. dw (min)",
+    "5.88 mm"
+   ],
+   [
+    "Washer face height c",
+    "0.275 mm"
+   ],
+   [
+    "Unthreaded under head a (max)",
+    "2.1 mm"
+   ],
+   [
+    "Material",
+    "Steel, class 8.8, zinc plated"
+   ],
+   [
+    "Origin",
+    "Underside of head (bearing face)"
+   ]
+  ],
+  "tris": 17222,
+  "glb": "models/iso4017-m4x30.glb",
+  "thumb": "thumbs/iso4017-m4x30.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "Westfield Fasteners — ISO 4017 hexagon head screw table (s, k, e, dw, c, a)",
+    "url": "https://westfieldfasteners.co.uk/Standards/ScrewBolt-HexHd4017-M-THRfull.pdf"
+   },
+   {
+    "label": "BOLTS open library — ISO 4017 dimensions",
+    "url": "https://boltsparts.github.io/en/parts/standards/ISO4017.html"
+   },
+   {
+    "label": "Engineers Edge — ISO hex head screw (ISO 4014/4017)",
+    "url": "https://engineersedge.com/iso_hex_head_screw.htm"
+   }
+  ],
+  "reference": "ISO 4017 Table 1 nominal s, k; grade A minimums for e and dw; mean of c min/max; thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "iso4017-m5x10",
+  "name": "M5 × 10 hex head screw (fully threaded)",
+  "family": "Hex head screws",
+  "standard": "ISO 4017 / DIN 933",
+  "category": "Hardware",
+  "key": "M5×0.8 · L 10 mm · 8 mm AF · head 3.5 mm",
+  "keywords": "m5 hex set screw hexagon head bolt fully threaded din 933 iso 4017 10mm zinc 8.8 tap bolt",
+  "summary": "Hexagon head screw threaded to the head, M5 coarse thread, 10 mm long. True ISO 68-1 helical thread with chamfered tip and a short runout under the head; hex head with 30° top chamfer and a washer face. Zinc-plated steel, property class 8.8.",
+  "specs": [
+   [
+    "Thread",
+    "M5 × 0.8 (coarse)"
+   ],
+   [
+    "Length (under head) l",
+    "10 mm"
+   ],
+   [
+    "Width across flats s",
+    "8 mm"
+   ],
+   [
+    "Width across corners e (min)",
+    "8.79 mm"
+   ],
+   [
+    "Head height k",
+    "3.5 mm"
+   ],
+   [
+    "Washer face dia. dw (min)",
+    "6.88 mm"
+   ],
+   [
+    "Washer face height c",
+    "0.325 mm"
+   ],
+   [
+    "Unthreaded under head a (max)",
+    "2.4 mm"
+   ],
+   [
+    "Material",
+    "Steel, class 8.8, zinc plated"
+   ],
+   [
+    "Origin",
+    "Underside of head (bearing face)"
+   ]
+  ],
+  "tris": 5558,
+  "glb": "models/iso4017-m5x10.glb",
+  "thumb": "thumbs/iso4017-m5x10.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "Westfield Fasteners — ISO 4017 hexagon head screw table (s, k, e, dw, c, a)",
+    "url": "https://westfieldfasteners.co.uk/Standards/ScrewBolt-HexHd4017-M-THRfull.pdf"
+   },
+   {
+    "label": "BOLTS open library — ISO 4017 dimensions",
+    "url": "https://boltsparts.github.io/en/parts/standards/ISO4017.html"
+   },
+   {
+    "label": "Engineers Edge — ISO hex head screw (ISO 4014/4017)",
+    "url": "https://engineersedge.com/iso_hex_head_screw.htm"
+   }
+  ],
+  "reference": "ISO 4017 Table 1 nominal s, k; grade A minimums for e and dw; mean of c min/max; thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "iso4017-m5x12",
+  "name": "M5 × 12 hex head screw (fully threaded)",
+  "family": "Hex head screws",
+  "standard": "ISO 4017 / DIN 933",
+  "category": "Hardware",
+  "key": "M5×0.8 · L 12 mm · 8 mm AF · head 3.5 mm",
+  "keywords": "m5 hex set screw hexagon head bolt fully threaded din 933 iso 4017 12mm zinc 8.8 tap bolt",
+  "summary": "Hexagon head screw threaded to the head, M5 coarse thread, 12 mm long. True ISO 68-1 helical thread with chamfered tip and a short runout under the head; hex head with 30° top chamfer and a washer face. Zinc-plated steel, property class 8.8.",
+  "specs": [
+   [
+    "Thread",
+    "M5 × 0.8 (coarse)"
+   ],
+   [
+    "Length (under head) l",
+    "12 mm"
+   ],
+   [
+    "Width across flats s",
+    "8 mm"
+   ],
+   [
+    "Width across corners e (min)",
+    "8.79 mm"
+   ],
+   [
+    "Head height k",
+    "3.5 mm"
+   ],
+   [
+    "Washer face dia. dw (min)",
+    "6.88 mm"
+   ],
+   [
+    "Washer face height c",
+    "0.325 mm"
+   ],
+   [
+    "Unthreaded under head a (max)",
+    "2.4 mm"
+   ],
+   [
+    "Material",
+    "Steel, class 8.8, zinc plated"
+   ],
+   [
+    "Origin",
+    "Underside of head (bearing face)"
+   ]
+  ],
+  "tris": 6518,
+  "glb": "models/iso4017-m5x12.glb",
+  "thumb": "thumbs/iso4017-m5x12.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "Westfield Fasteners — ISO 4017 hexagon head screw table (s, k, e, dw, c, a)",
+    "url": "https://westfieldfasteners.co.uk/Standards/ScrewBolt-HexHd4017-M-THRfull.pdf"
+   },
+   {
+    "label": "BOLTS open library — ISO 4017 dimensions",
+    "url": "https://boltsparts.github.io/en/parts/standards/ISO4017.html"
+   },
+   {
+    "label": "Engineers Edge — ISO hex head screw (ISO 4014/4017)",
+    "url": "https://engineersedge.com/iso_hex_head_screw.htm"
+   }
+  ],
+  "reference": "ISO 4017 Table 1 nominal s, k; grade A minimums for e and dw; mean of c min/max; thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "iso4017-m5x16",
+  "name": "M5 × 16 hex head screw (fully threaded)",
+  "family": "Hex head screws",
+  "standard": "ISO 4017 / DIN 933",
+  "category": "Hardware",
+  "key": "M5×0.8 · L 16 mm · 8 mm AF · head 3.5 mm",
+  "keywords": "m5 hex set screw hexagon head bolt fully threaded din 933 iso 4017 16mm zinc 8.8 tap bolt",
+  "summary": "Hexagon head screw threaded to the head, M5 coarse thread, 16 mm long. True ISO 68-1 helical thread with chamfered tip and a short runout under the head; hex head with 30° top chamfer and a washer face. Zinc-plated steel, property class 8.8.",
+  "specs": [
+   [
+    "Thread",
+    "M5 × 0.8 (coarse)"
+   ],
+   [
+    "Length (under head) l",
+    "16 mm"
+   ],
+   [
+    "Width across flats s",
+    "8 mm"
+   ],
+   [
+    "Width across corners e (min)",
+    "8.79 mm"
+   ],
+   [
+    "Head height k",
+    "3.5 mm"
+   ],
+   [
+    "Washer face dia. dw (min)",
+    "6.88 mm"
+   ],
+   [
+    "Washer face height c",
+    "0.325 mm"
+   ],
+   [
+    "Unthreaded under head a (max)",
+    "2.4 mm"
+   ],
+   [
+    "Material",
+    "Steel, class 8.8, zinc plated"
+   ],
+   [
+    "Origin",
+    "Underside of head (bearing face)"
+   ]
+  ],
+  "tris": 8438,
+  "glb": "models/iso4017-m5x16.glb",
+  "thumb": "thumbs/iso4017-m5x16.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "Westfield Fasteners — ISO 4017 hexagon head screw table (s, k, e, dw, c, a)",
+    "url": "https://westfieldfasteners.co.uk/Standards/ScrewBolt-HexHd4017-M-THRfull.pdf"
+   },
+   {
+    "label": "BOLTS open library — ISO 4017 dimensions",
+    "url": "https://boltsparts.github.io/en/parts/standards/ISO4017.html"
+   },
+   {
+    "label": "Engineers Edge — ISO hex head screw (ISO 4014/4017)",
+    "url": "https://engineersedge.com/iso_hex_head_screw.htm"
+   }
+  ],
+  "reference": "ISO 4017 Table 1 nominal s, k; grade A minimums for e and dw; mean of c min/max; thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "iso4017-m5x20",
+  "name": "M5 × 20 hex head screw (fully threaded)",
+  "family": "Hex head screws",
+  "standard": "ISO 4017 / DIN 933",
+  "category": "Hardware",
+  "key": "M5×0.8 · L 20 mm · 8 mm AF · head 3.5 mm",
+  "keywords": "m5 hex set screw hexagon head bolt fully threaded din 933 iso 4017 20mm zinc 8.8 tap bolt",
+  "summary": "Hexagon head screw threaded to the head, M5 coarse thread, 20 mm long. True ISO 68-1 helical thread with chamfered tip and a short runout under the head; hex head with 30° top chamfer and a washer face. Zinc-plated steel, property class 8.8.",
+  "specs": [
+   [
+    "Thread",
+    "M5 × 0.8 (coarse)"
+   ],
+   [
+    "Length (under head) l",
+    "20 mm"
+   ],
+   [
+    "Width across flats s",
+    "8 mm"
+   ],
+   [
+    "Width across corners e (min)",
+    "8.79 mm"
+   ],
+   [
+    "Head height k",
+    "3.5 mm"
+   ],
+   [
+    "Washer face dia. dw (min)",
+    "6.88 mm"
+   ],
+   [
+    "Washer face height c",
+    "0.325 mm"
+   ],
+   [
+    "Unthreaded under head a (max)",
+    "2.4 mm"
+   ],
+   [
+    "Material",
+    "Steel, class 8.8, zinc plated"
+   ],
+   [
+    "Origin",
+    "Underside of head (bearing face)"
+   ]
+  ],
+  "tris": 10358,
+  "glb": "models/iso4017-m5x20.glb",
+  "thumb": "thumbs/iso4017-m5x20.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "Westfield Fasteners — ISO 4017 hexagon head screw table (s, k, e, dw, c, a)",
+    "url": "https://westfieldfasteners.co.uk/Standards/ScrewBolt-HexHd4017-M-THRfull.pdf"
+   },
+   {
+    "label": "BOLTS open library — ISO 4017 dimensions",
+    "url": "https://boltsparts.github.io/en/parts/standards/ISO4017.html"
+   },
+   {
+    "label": "Engineers Edge — ISO hex head screw (ISO 4014/4017)",
+    "url": "https://engineersedge.com/iso_hex_head_screw.htm"
+   }
+  ],
+  "reference": "ISO 4017 Table 1 nominal s, k; grade A minimums for e and dw; mean of c min/max; thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "iso4017-m5x25",
+  "name": "M5 × 25 hex head screw (fully threaded)",
+  "family": "Hex head screws",
+  "standard": "ISO 4017 / DIN 933",
+  "category": "Hardware",
+  "key": "M5×0.8 · L 25 mm · 8 mm AF · head 3.5 mm",
+  "keywords": "m5 hex set screw hexagon head bolt fully threaded din 933 iso 4017 25mm zinc 8.8 tap bolt",
+  "summary": "Hexagon head screw threaded to the head, M5 coarse thread, 25 mm long. True ISO 68-1 helical thread with chamfered tip and a short runout under the head; hex head with 30° top chamfer and a washer face. Zinc-plated steel, property class 8.8.",
+  "specs": [
+   [
+    "Thread",
+    "M5 × 0.8 (coarse)"
+   ],
+   [
+    "Length (under head) l",
+    "25 mm"
+   ],
+   [
+    "Width across flats s",
+    "8 mm"
+   ],
+   [
+    "Width across corners e (min)",
+    "8.79 mm"
+   ],
+   [
+    "Head height k",
+    "3.5 mm"
+   ],
+   [
+    "Washer face dia. dw (min)",
+    "6.88 mm"
+   ],
+   [
+    "Washer face height c",
+    "0.325 mm"
+   ],
+   [
+    "Unthreaded under head a (max)",
+    "2.4 mm"
+   ],
+   [
+    "Material",
+    "Steel, class 8.8, zinc plated"
+   ],
+   [
+    "Origin",
+    "Underside of head (bearing face)"
+   ]
+  ],
+  "tris": 12758,
+  "glb": "models/iso4017-m5x25.glb",
+  "thumb": "thumbs/iso4017-m5x25.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "Westfield Fasteners — ISO 4017 hexagon head screw table (s, k, e, dw, c, a)",
+    "url": "https://westfieldfasteners.co.uk/Standards/ScrewBolt-HexHd4017-M-THRfull.pdf"
+   },
+   {
+    "label": "BOLTS open library — ISO 4017 dimensions",
+    "url": "https://boltsparts.github.io/en/parts/standards/ISO4017.html"
+   },
+   {
+    "label": "Engineers Edge — ISO hex head screw (ISO 4014/4017)",
+    "url": "https://engineersedge.com/iso_hex_head_screw.htm"
+   }
+  ],
+  "reference": "ISO 4017 Table 1 nominal s, k; grade A minimums for e and dw; mean of c min/max; thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "iso4017-m5x30",
+  "name": "M5 × 30 hex head screw (fully threaded)",
+  "family": "Hex head screws",
+  "standard": "ISO 4017 / DIN 933",
+  "category": "Hardware",
+  "key": "M5×0.8 · L 30 mm · 8 mm AF · head 3.5 mm",
+  "keywords": "m5 hex set screw hexagon head bolt fully threaded din 933 iso 4017 30mm zinc 8.8 tap bolt",
+  "summary": "Hexagon head screw threaded to the head, M5 coarse thread, 30 mm long. True ISO 68-1 helical thread with chamfered tip and a short runout under the head; hex head with 30° top chamfer and a washer face. Zinc-plated steel, property class 8.8.",
+  "specs": [
+   [
+    "Thread",
+    "M5 × 0.8 (coarse)"
+   ],
+   [
+    "Length (under head) l",
+    "30 mm"
+   ],
+   [
+    "Width across flats s",
+    "8 mm"
+   ],
+   [
+    "Width across corners e (min)",
+    "8.79 mm"
+   ],
+   [
+    "Head height k",
+    "3.5 mm"
+   ],
+   [
+    "Washer face dia. dw (min)",
+    "6.88 mm"
+   ],
+   [
+    "Washer face height c",
+    "0.325 mm"
+   ],
+   [
+    "Unthreaded under head a (max)",
+    "2.4 mm"
+   ],
+   [
+    "Material",
+    "Steel, class 8.8, zinc plated"
+   ],
+   [
+    "Origin",
+    "Underside of head (bearing face)"
+   ]
+  ],
+  "tris": 15158,
+  "glb": "models/iso4017-m5x30.glb",
+  "thumb": "thumbs/iso4017-m5x30.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "Westfield Fasteners — ISO 4017 hexagon head screw table (s, k, e, dw, c, a)",
+    "url": "https://westfieldfasteners.co.uk/Standards/ScrewBolt-HexHd4017-M-THRfull.pdf"
+   },
+   {
+    "label": "BOLTS open library — ISO 4017 dimensions",
+    "url": "https://boltsparts.github.io/en/parts/standards/ISO4017.html"
+   },
+   {
+    "label": "Engineers Edge — ISO hex head screw (ISO 4014/4017)",
+    "url": "https://engineersedge.com/iso_hex_head_screw.htm"
+   }
+  ],
+  "reference": "ISO 4017 Table 1 nominal s, k; grade A minimums for e and dw; mean of c min/max; thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "iso4017-m5x40",
+  "name": "M5 × 40 hex head screw (fully threaded)",
+  "family": "Hex head screws",
+  "standard": "ISO 4017 / DIN 933",
+  "category": "Hardware",
+  "key": "M5×0.8 · L 40 mm · 8 mm AF · head 3.5 mm",
+  "keywords": "m5 hex set screw hexagon head bolt fully threaded din 933 iso 4017 40mm zinc 8.8 tap bolt",
+  "summary": "Hexagon head screw threaded to the head, M5 coarse thread, 40 mm long. True ISO 68-1 helical thread with chamfered tip and a short runout under the head; hex head with 30° top chamfer and a washer face. Zinc-plated steel, property class 8.8.",
+  "specs": [
+   [
+    "Thread",
+    "M5 × 0.8 (coarse)"
+   ],
+   [
+    "Length (under head) l",
+    "40 mm"
+   ],
+   [
+    "Width across flats s",
+    "8 mm"
+   ],
+   [
+    "Width across corners e (min)",
+    "8.79 mm"
+   ],
+   [
+    "Head height k",
+    "3.5 mm"
+   ],
+   [
+    "Washer face dia. dw (min)",
+    "6.88 mm"
+   ],
+   [
+    "Washer face height c",
+    "0.325 mm"
+   ],
+   [
+    "Unthreaded under head a (max)",
+    "2.4 mm"
+   ],
+   [
+    "Material",
+    "Steel, class 8.8, zinc plated"
+   ],
+   [
+    "Origin",
+    "Underside of head (bearing face)"
+   ]
+  ],
+  "tris": 19958,
+  "glb": "models/iso4017-m5x40.glb",
+  "thumb": "thumbs/iso4017-m5x40.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "Westfield Fasteners — ISO 4017 hexagon head screw table (s, k, e, dw, c, a)",
+    "url": "https://westfieldfasteners.co.uk/Standards/ScrewBolt-HexHd4017-M-THRfull.pdf"
+   },
+   {
+    "label": "BOLTS open library — ISO 4017 dimensions",
+    "url": "https://boltsparts.github.io/en/parts/standards/ISO4017.html"
+   },
+   {
+    "label": "Engineers Edge — ISO hex head screw (ISO 4014/4017)",
+    "url": "https://engineersedge.com/iso_hex_head_screw.htm"
+   }
+  ],
+  "reference": "ISO 4017 Table 1 nominal s, k; grade A minimums for e and dw; mean of c min/max; thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "iso4017-m6x10",
+  "name": "M6 × 10 hex head screw (fully threaded)",
+  "family": "Hex head screws",
+  "standard": "ISO 4017 / DIN 933",
+  "category": "Hardware",
+  "key": "M6×1 · L 10 mm · 10 mm AF · head 4 mm",
+  "keywords": "m6 hex set screw hexagon head bolt fully threaded din 933 iso 4017 10mm zinc 8.8 tap bolt",
+  "summary": "Hexagon head screw threaded to the head, M6 coarse thread, 10 mm long. True ISO 68-1 helical thread with chamfered tip and a short runout under the head; hex head with 30° top chamfer and a washer face. Zinc-plated steel, property class 8.8.",
+  "specs": [
+   [
+    "Thread",
+    "M6 × 1 (coarse)"
+   ],
+   [
+    "Length (under head) l",
+    "10 mm"
+   ],
+   [
+    "Width across flats s",
+    "10 mm"
+   ],
+   [
+    "Width across corners e (min)",
+    "11.05 mm"
+   ],
+   [
+    "Head height k",
+    "4 mm"
+   ],
+   [
+    "Washer face dia. dw (min)",
+    "8.88 mm"
+   ],
+   [
+    "Washer face height c",
+    "0.325 mm"
+   ],
+   [
+    "Unthreaded under head a (max)",
+    "3 mm"
+   ],
+   [
+    "Material",
+    "Steel, class 8.8, zinc plated"
+   ],
+   [
+    "Origin",
+    "Underside of head (bearing face)"
+   ]
+  ],
+  "tris": 6906,
+  "glb": "models/iso4017-m6x10.glb",
+  "thumb": "thumbs/iso4017-m6x10.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "Westfield Fasteners — ISO 4017 hexagon head screw table (s, k, e, dw, c, a)",
+    "url": "https://westfieldfasteners.co.uk/Standards/ScrewBolt-HexHd4017-M-THRfull.pdf"
+   },
+   {
+    "label": "BOLTS open library — ISO 4017 dimensions",
+    "url": "https://boltsparts.github.io/en/parts/standards/ISO4017.html"
+   },
+   {
+    "label": "Engineers Edge — ISO hex head screw (ISO 4014/4017)",
+    "url": "https://engineersedge.com/iso_hex_head_screw.htm"
+   }
+  ],
+  "reference": "ISO 4017 Table 1 nominal s, k; grade A minimums for e and dw; mean of c min/max; thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "iso4017-m6x12",
+  "name": "M6 × 12 hex head screw (fully threaded)",
+  "family": "Hex head screws",
+  "standard": "ISO 4017 / DIN 933",
+  "category": "Hardware",
+  "key": "M6×1 · L 12 mm · 10 mm AF · head 4 mm",
+  "keywords": "m6 hex set screw hexagon head bolt fully threaded din 933 iso 4017 12mm zinc 8.8 tap bolt",
+  "summary": "Hexagon head screw threaded to the head, M6 coarse thread, 12 mm long. True ISO 68-1 helical thread with chamfered tip and a short runout under the head; hex head with 30° top chamfer and a washer face. Zinc-plated steel, property class 8.8.",
+  "specs": [
+   [
+    "Thread",
+    "M6 × 1 (coarse)"
+   ],
+   [
+    "Length (under head) l",
+    "12 mm"
+   ],
+   [
+    "Width across flats s",
+    "10 mm"
+   ],
+   [
+    "Width across corners e (min)",
+    "11.05 mm"
+   ],
+   [
+    "Head height k",
+    "4 mm"
+   ],
+   [
+    "Washer face dia. dw (min)",
+    "8.88 mm"
+   ],
+   [
+    "Washer face height c",
+    "0.325 mm"
+   ],
+   [
+    "Unthreaded under head a (max)",
+    "3 mm"
+   ],
+   [
+    "Material",
+    "Steel, class 8.8, zinc plated"
+   ],
+   [
+    "Origin",
+    "Underside of head (bearing face)"
+   ]
+  ],
+  "tris": 8058,
+  "glb": "models/iso4017-m6x12.glb",
+  "thumb": "thumbs/iso4017-m6x12.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "Westfield Fasteners — ISO 4017 hexagon head screw table (s, k, e, dw, c, a)",
+    "url": "https://westfieldfasteners.co.uk/Standards/ScrewBolt-HexHd4017-M-THRfull.pdf"
+   },
+   {
+    "label": "BOLTS open library — ISO 4017 dimensions",
+    "url": "https://boltsparts.github.io/en/parts/standards/ISO4017.html"
+   },
+   {
+    "label": "Engineers Edge — ISO hex head screw (ISO 4014/4017)",
+    "url": "https://engineersedge.com/iso_hex_head_screw.htm"
+   }
+  ],
+  "reference": "ISO 4017 Table 1 nominal s, k; grade A minimums for e and dw; mean of c min/max; thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "iso4017-m6x16",
+  "name": "M6 × 16 hex head screw (fully threaded)",
+  "family": "Hex head screws",
+  "standard": "ISO 4017 / DIN 933",
+  "category": "Hardware",
+  "key": "M6×1 · L 16 mm · 10 mm AF · head 4 mm",
+  "keywords": "m6 hex set screw hexagon head bolt fully threaded din 933 iso 4017 16mm zinc 8.8 tap bolt",
+  "summary": "Hexagon head screw threaded to the head, M6 coarse thread, 16 mm long. True ISO 68-1 helical thread with chamfered tip and a short runout under the head; hex head with 30° top chamfer and a washer face. Zinc-plated steel, property class 8.8.",
+  "specs": [
+   [
+    "Thread",
+    "M6 × 1 (coarse)"
+   ],
+   [
+    "Length (under head) l",
+    "16 mm"
+   ],
+   [
+    "Width across flats s",
+    "10 mm"
+   ],
+   [
+    "Width across corners e (min)",
+    "11.05 mm"
+   ],
+   [
+    "Head height k",
+    "4 mm"
+   ],
+   [
+    "Washer face dia. dw (min)",
+    "8.88 mm"
+   ],
+   [
+    "Washer face height c",
+    "0.325 mm"
+   ],
+   [
+    "Unthreaded under head a (max)",
+    "3 mm"
+   ],
+   [
+    "Material",
+    "Steel, class 8.8, zinc plated"
+   ],
+   [
+    "Origin",
+    "Underside of head (bearing face)"
+   ]
+  ],
+  "tris": 10362,
+  "glb": "models/iso4017-m6x16.glb",
+  "thumb": "thumbs/iso4017-m6x16.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "Westfield Fasteners — ISO 4017 hexagon head screw table (s, k, e, dw, c, a)",
+    "url": "https://westfieldfasteners.co.uk/Standards/ScrewBolt-HexHd4017-M-THRfull.pdf"
+   },
+   {
+    "label": "BOLTS open library — ISO 4017 dimensions",
+    "url": "https://boltsparts.github.io/en/parts/standards/ISO4017.html"
+   },
+   {
+    "label": "Engineers Edge — ISO hex head screw (ISO 4014/4017)",
+    "url": "https://engineersedge.com/iso_hex_head_screw.htm"
+   }
+  ],
+  "reference": "ISO 4017 Table 1 nominal s, k; grade A minimums for e and dw; mean of c min/max; thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "iso4017-m6x20",
+  "name": "M6 × 20 hex head screw (fully threaded)",
+  "family": "Hex head screws",
+  "standard": "ISO 4017 / DIN 933",
+  "category": "Hardware",
+  "key": "M6×1 · L 20 mm · 10 mm AF · head 4 mm",
+  "keywords": "m6 hex set screw hexagon head bolt fully threaded din 933 iso 4017 20mm zinc 8.8 tap bolt",
+  "summary": "Hexagon head screw threaded to the head, M6 coarse thread, 20 mm long. True ISO 68-1 helical thread with chamfered tip and a short runout under the head; hex head with 30° top chamfer and a washer face. Zinc-plated steel, property class 8.8.",
+  "specs": [
+   [
+    "Thread",
+    "M6 × 1 (coarse)"
+   ],
+   [
+    "Length (under head) l",
+    "20 mm"
+   ],
+   [
+    "Width across flats s",
+    "10 mm"
+   ],
+   [
+    "Width across corners e (min)",
+    "11.05 mm"
+   ],
+   [
+    "Head height k",
+    "4 mm"
+   ],
+   [
+    "Washer face dia. dw (min)",
+    "8.88 mm"
+   ],
+   [
+    "Washer face height c",
+    "0.325 mm"
+   ],
+   [
+    "Unthreaded under head a (max)",
+    "3 mm"
+   ],
+   [
+    "Material",
+    "Steel, class 8.8, zinc plated"
+   ],
+   [
+    "Origin",
+    "Underside of head (bearing face)"
+   ]
+  ],
+  "tris": 12666,
+  "glb": "models/iso4017-m6x20.glb",
+  "thumb": "thumbs/iso4017-m6x20.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "Westfield Fasteners — ISO 4017 hexagon head screw table (s, k, e, dw, c, a)",
+    "url": "https://westfieldfasteners.co.uk/Standards/ScrewBolt-HexHd4017-M-THRfull.pdf"
+   },
+   {
+    "label": "BOLTS open library — ISO 4017 dimensions",
+    "url": "https://boltsparts.github.io/en/parts/standards/ISO4017.html"
+   },
+   {
+    "label": "Engineers Edge — ISO hex head screw (ISO 4014/4017)",
+    "url": "https://engineersedge.com/iso_hex_head_screw.htm"
+   }
+  ],
+  "reference": "ISO 4017 Table 1 nominal s, k; grade A minimums for e and dw; mean of c min/max; thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "iso4017-m6x25",
+  "name": "M6 × 25 hex head screw (fully threaded)",
+  "family": "Hex head screws",
+  "standard": "ISO 4017 / DIN 933",
+  "category": "Hardware",
+  "key": "M6×1 · L 25 mm · 10 mm AF · head 4 mm",
+  "keywords": "m6 hex set screw hexagon head bolt fully threaded din 933 iso 4017 25mm zinc 8.8 tap bolt",
+  "summary": "Hexagon head screw threaded to the head, M6 coarse thread, 25 mm long. True ISO 68-1 helical thread with chamfered tip and a short runout under the head; hex head with 30° top chamfer and a washer face. Zinc-plated steel, property class 8.8.",
+  "specs": [
+   [
+    "Thread",
+    "M6 × 1 (coarse)"
+   ],
+   [
+    "Length (under head) l",
+    "25 mm"
+   ],
+   [
+    "Width across flats s",
+    "10 mm"
+   ],
+   [
+    "Width across corners e (min)",
+    "11.05 mm"
+   ],
+   [
+    "Head height k",
+    "4 mm"
+   ],
+   [
+    "Washer face dia. dw (min)",
+    "8.88 mm"
+   ],
+   [
+    "Washer face height c",
+    "0.325 mm"
+   ],
+   [
+    "Unthreaded under head a (max)",
+    "3 mm"
+   ],
+   [
+    "Material",
+    "Steel, class 8.8, zinc plated"
+   ],
+   [
+    "Origin",
+    "Underside of head (bearing face)"
+   ]
+  ],
+  "tris": 15546,
+  "glb": "models/iso4017-m6x25.glb",
+  "thumb": "thumbs/iso4017-m6x25.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "Westfield Fasteners — ISO 4017 hexagon head screw table (s, k, e, dw, c, a)",
+    "url": "https://westfieldfasteners.co.uk/Standards/ScrewBolt-HexHd4017-M-THRfull.pdf"
+   },
+   {
+    "label": "BOLTS open library — ISO 4017 dimensions",
+    "url": "https://boltsparts.github.io/en/parts/standards/ISO4017.html"
+   },
+   {
+    "label": "Engineers Edge — ISO hex head screw (ISO 4014/4017)",
+    "url": "https://engineersedge.com/iso_hex_head_screw.htm"
+   }
+  ],
+  "reference": "ISO 4017 Table 1 nominal s, k; grade A minimums for e and dw; mean of c min/max; thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "iso4017-m6x30",
+  "name": "M6 × 30 hex head screw (fully threaded)",
+  "family": "Hex head screws",
+  "standard": "ISO 4017 / DIN 933",
+  "category": "Hardware",
+  "key": "M6×1 · L 30 mm · 10 mm AF · head 4 mm",
+  "keywords": "m6 hex set screw hexagon head bolt fully threaded din 933 iso 4017 30mm zinc 8.8 tap bolt",
+  "summary": "Hexagon head screw threaded to the head, M6 coarse thread, 30 mm long. True ISO 68-1 helical thread with chamfered tip and a short runout under the head; hex head with 30° top chamfer and a washer face. Zinc-plated steel, property class 8.8.",
+  "specs": [
+   [
+    "Thread",
+    "M6 × 1 (coarse)"
+   ],
+   [
+    "Length (under head) l",
+    "30 mm"
+   ],
+   [
+    "Width across flats s",
+    "10 mm"
+   ],
+   [
+    "Width across corners e (min)",
+    "11.05 mm"
+   ],
+   [
+    "Head height k",
+    "4 mm"
+   ],
+   [
+    "Washer face dia. dw (min)",
+    "8.88 mm"
+   ],
+   [
+    "Washer face height c",
+    "0.325 mm"
+   ],
+   [
+    "Unthreaded under head a (max)",
+    "3 mm"
+   ],
+   [
+    "Material",
+    "Steel, class 8.8, zinc plated"
+   ],
+   [
+    "Origin",
+    "Underside of head (bearing face)"
+   ]
+  ],
+  "tris": 18426,
+  "glb": "models/iso4017-m6x30.glb",
+  "thumb": "thumbs/iso4017-m6x30.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "Westfield Fasteners — ISO 4017 hexagon head screw table (s, k, e, dw, c, a)",
+    "url": "https://westfieldfasteners.co.uk/Standards/ScrewBolt-HexHd4017-M-THRfull.pdf"
+   },
+   {
+    "label": "BOLTS open library — ISO 4017 dimensions",
+    "url": "https://boltsparts.github.io/en/parts/standards/ISO4017.html"
+   },
+   {
+    "label": "Engineers Edge — ISO hex head screw (ISO 4014/4017)",
+    "url": "https://engineersedge.com/iso_hex_head_screw.htm"
+   }
+  ],
+  "reference": "ISO 4017 Table 1 nominal s, k; grade A minimums for e and dw; mean of c min/max; thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "iso4017-m6x40",
+  "name": "M6 × 40 hex head screw (fully threaded)",
+  "family": "Hex head screws",
+  "standard": "ISO 4017 / DIN 933",
+  "category": "Hardware",
+  "key": "M6×1 · L 40 mm · 10 mm AF · head 4 mm",
+  "keywords": "m6 hex set screw hexagon head bolt fully threaded din 933 iso 4017 40mm zinc 8.8 tap bolt",
+  "summary": "Hexagon head screw threaded to the head, M6 coarse thread, 40 mm long. True ISO 68-1 helical thread with chamfered tip and a short runout under the head; hex head with 30° top chamfer and a washer face. Zinc-plated steel, property class 8.8.",
+  "specs": [
+   [
+    "Thread",
+    "M6 × 1 (coarse)"
+   ],
+   [
+    "Length (under head) l",
+    "40 mm"
+   ],
+   [
+    "Width across flats s",
+    "10 mm"
+   ],
+   [
+    "Width across corners e (min)",
+    "11.05 mm"
+   ],
+   [
+    "Head height k",
+    "4 mm"
+   ],
+   [
+    "Washer face dia. dw (min)",
+    "8.88 mm"
+   ],
+   [
+    "Washer face height c",
+    "0.325 mm"
+   ],
+   [
+    "Unthreaded under head a (max)",
+    "3 mm"
+   ],
+   [
+    "Material",
+    "Steel, class 8.8, zinc plated"
+   ],
+   [
+    "Origin",
+    "Underside of head (bearing face)"
+   ]
+  ],
+  "tris": 24186,
+  "glb": "models/iso4017-m6x40.glb",
+  "thumb": "thumbs/iso4017-m6x40.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "Westfield Fasteners — ISO 4017 hexagon head screw table (s, k, e, dw, c, a)",
+    "url": "https://westfieldfasteners.co.uk/Standards/ScrewBolt-HexHd4017-M-THRfull.pdf"
+   },
+   {
+    "label": "BOLTS open library — ISO 4017 dimensions",
+    "url": "https://boltsparts.github.io/en/parts/standards/ISO4017.html"
+   },
+   {
+    "label": "Engineers Edge — ISO hex head screw (ISO 4014/4017)",
+    "url": "https://engineersedge.com/iso_hex_head_screw.htm"
+   }
+  ],
+  "reference": "ISO 4017 Table 1 nominal s, k; grade A minimums for e and dw; mean of c min/max; thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "iso4017-m6x50",
+  "name": "M6 × 50 hex head screw (fully threaded)",
+  "family": "Hex head screws",
+  "standard": "ISO 4017 / DIN 933",
+  "category": "Hardware",
+  "key": "M6×1 · L 50 mm · 10 mm AF · head 4 mm",
+  "keywords": "m6 hex set screw hexagon head bolt fully threaded din 933 iso 4017 50mm zinc 8.8 tap bolt",
+  "summary": "Hexagon head screw threaded to the head, M6 coarse thread, 50 mm long. True ISO 68-1 helical thread with chamfered tip and a short runout under the head; hex head with 30° top chamfer and a washer face. Zinc-plated steel, property class 8.8.",
+  "specs": [
+   [
+    "Thread",
+    "M6 × 1 (coarse)"
+   ],
+   [
+    "Length (under head) l",
+    "50 mm"
+   ],
+   [
+    "Width across flats s",
+    "10 mm"
+   ],
+   [
+    "Width across corners e (min)",
+    "11.05 mm"
+   ],
+   [
+    "Head height k",
+    "4 mm"
+   ],
+   [
+    "Washer face dia. dw (min)",
+    "8.88 mm"
+   ],
+   [
+    "Washer face height c",
+    "0.325 mm"
+   ],
+   [
+    "Unthreaded under head a (max)",
+    "3 mm"
+   ],
+   [
+    "Material",
+    "Steel, class 8.8, zinc plated"
+   ],
+   [
+    "Origin",
+    "Underside of head (bearing face)"
+   ]
+  ],
+  "tris": 29946,
+  "glb": "models/iso4017-m6x50.glb",
+  "thumb": "thumbs/iso4017-m6x50.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "Westfield Fasteners — ISO 4017 hexagon head screw table (s, k, e, dw, c, a)",
+    "url": "https://westfieldfasteners.co.uk/Standards/ScrewBolt-HexHd4017-M-THRfull.pdf"
+   },
+   {
+    "label": "BOLTS open library — ISO 4017 dimensions",
+    "url": "https://boltsparts.github.io/en/parts/standards/ISO4017.html"
+   },
+   {
+    "label": "Engineers Edge — ISO hex head screw (ISO 4014/4017)",
+    "url": "https://engineersedge.com/iso_hex_head_screw.htm"
+   }
+  ],
+  "reference": "ISO 4017 Table 1 nominal s, k; grade A minimums for e and dw; mean of c min/max; thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "iso4017-m6x60",
+  "name": "M6 × 60 hex head screw (fully threaded)",
+  "family": "Hex head screws",
+  "standard": "ISO 4017 / DIN 933",
+  "category": "Hardware",
+  "key": "M6×1 · L 60 mm · 10 mm AF · head 4 mm",
+  "keywords": "m6 hex set screw hexagon head bolt fully threaded din 933 iso 4017 60mm zinc 8.8 tap bolt",
+  "summary": "Hexagon head screw threaded to the head, M6 coarse thread, 60 mm long. True ISO 68-1 helical thread with chamfered tip and a short runout under the head; hex head with 30° top chamfer and a washer face. Zinc-plated steel, property class 8.8.",
+  "specs": [
+   [
+    "Thread",
+    "M6 × 1 (coarse)"
+   ],
+   [
+    "Length (under head) l",
+    "60 mm"
+   ],
+   [
+    "Width across flats s",
+    "10 mm"
+   ],
+   [
+    "Width across corners e (min)",
+    "11.05 mm"
+   ],
+   [
+    "Head height k",
+    "4 mm"
+   ],
+   [
+    "Washer face dia. dw (min)",
+    "8.88 mm"
+   ],
+   [
+    "Washer face height c",
+    "0.325 mm"
+   ],
+   [
+    "Unthreaded under head a (max)",
+    "3 mm"
+   ],
+   [
+    "Material",
+    "Steel, class 8.8, zinc plated"
+   ],
+   [
+    "Origin",
+    "Underside of head (bearing face)"
+   ]
+  ],
+  "tris": 35706,
+  "glb": "models/iso4017-m6x60.glb",
+  "thumb": "thumbs/iso4017-m6x60.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "Westfield Fasteners — ISO 4017 hexagon head screw table (s, k, e, dw, c, a)",
+    "url": "https://westfieldfasteners.co.uk/Standards/ScrewBolt-HexHd4017-M-THRfull.pdf"
+   },
+   {
+    "label": "BOLTS open library — ISO 4017 dimensions",
+    "url": "https://boltsparts.github.io/en/parts/standards/ISO4017.html"
+   },
+   {
+    "label": "Engineers Edge — ISO hex head screw (ISO 4014/4017)",
+    "url": "https://engineersedge.com/iso_hex_head_screw.htm"
+   }
+  ],
+  "reference": "ISO 4017 Table 1 nominal s, k; grade A minimums for e and dw; mean of c min/max; thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "iso4017-m8x16",
+  "name": "M8 × 16 hex head screw (fully threaded)",
+  "family": "Hex head screws",
+  "standard": "ISO 4017 / DIN 933",
+  "category": "Hardware",
+  "key": "M8×1.25 · L 16 mm · 13 mm AF · head 5.3 mm",
+  "keywords": "m8 hex set screw hexagon head bolt fully threaded din 933 iso 4017 16mm zinc 8.8 tap bolt",
+  "summary": "Hexagon head screw threaded to the head, M8 coarse thread, 16 mm long. True ISO 68-1 helical thread with chamfered tip and a short runout under the head; hex head with 30° top chamfer and a washer face. Zinc-plated steel, property class 8.8.",
+  "specs": [
+   [
+    "Thread",
+    "M8 × 1.25 (coarse)"
+   ],
+   [
+    "Length (under head) l",
+    "16 mm"
+   ],
+   [
+    "Width across flats s",
+    "13 mm"
+   ],
+   [
+    "Width across corners e (min)",
+    "14.38 mm"
+   ],
+   [
+    "Head height k",
+    "5.3 mm"
+   ],
+   [
+    "Washer face dia. dw (min)",
+    "11.63 mm"
+   ],
+   [
+    "Washer face height c",
+    "0.375 mm"
+   ],
+   [
+    "Unthreaded under head a (max)",
+    "4 mm"
+   ],
+   [
+    "Material",
+    "Steel, class 8.8, zinc plated"
+   ],
+   [
+    "Origin",
+    "Underside of head (bearing face)"
+   ]
+  ],
+  "tris": 8522,
+  "glb": "models/iso4017-m8x16.glb",
+  "thumb": "thumbs/iso4017-m8x16.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "Westfield Fasteners — ISO 4017 hexagon head screw table (s, k, e, dw, c, a)",
+    "url": "https://westfieldfasteners.co.uk/Standards/ScrewBolt-HexHd4017-M-THRfull.pdf"
+   },
+   {
+    "label": "BOLTS open library — ISO 4017 dimensions",
+    "url": "https://boltsparts.github.io/en/parts/standards/ISO4017.html"
+   },
+   {
+    "label": "Engineers Edge — ISO hex head screw (ISO 4014/4017)",
+    "url": "https://engineersedge.com/iso_hex_head_screw.htm"
+   }
+  ],
+  "reference": "ISO 4017 Table 1 nominal s, k; grade A minimums for e and dw; mean of c min/max; thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "iso4017-m8x20",
+  "name": "M8 × 20 hex head screw (fully threaded)",
+  "family": "Hex head screws",
+  "standard": "ISO 4017 / DIN 933",
+  "category": "Hardware",
+  "key": "M8×1.25 · L 20 mm · 13 mm AF · head 5.3 mm",
+  "keywords": "m8 hex set screw hexagon head bolt fully threaded din 933 iso 4017 20mm zinc 8.8 tap bolt",
+  "summary": "Hexagon head screw threaded to the head, M8 coarse thread, 20 mm long. True ISO 68-1 helical thread with chamfered tip and a short runout under the head; hex head with 30° top chamfer and a washer face. Zinc-plated steel, property class 8.8.",
+  "specs": [
+   [
+    "Thread",
+    "M8 × 1.25 (coarse)"
+   ],
+   [
+    "Length (under head) l",
+    "20 mm"
+   ],
+   [
+    "Width across flats s",
+    "13 mm"
+   ],
+   [
+    "Width across corners e (min)",
+    "14.38 mm"
+   ],
+   [
+    "Head height k",
+    "5.3 mm"
+   ],
+   [
+    "Washer face dia. dw (min)",
+    "11.63 mm"
+   ],
+   [
+    "Washer face height c",
+    "0.375 mm"
+   ],
+   [
+    "Unthreaded under head a (max)",
+    "4 mm"
+   ],
+   [
+    "Material",
+    "Steel, class 8.8, zinc plated"
+   ],
+   [
+    "Origin",
+    "Underside of head (bearing face)"
+   ]
+  ],
+  "tris": 10362,
+  "glb": "models/iso4017-m8x20.glb",
+  "thumb": "thumbs/iso4017-m8x20.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "Westfield Fasteners — ISO 4017 hexagon head screw table (s, k, e, dw, c, a)",
+    "url": "https://westfieldfasteners.co.uk/Standards/ScrewBolt-HexHd4017-M-THRfull.pdf"
+   },
+   {
+    "label": "BOLTS open library — ISO 4017 dimensions",
+    "url": "https://boltsparts.github.io/en/parts/standards/ISO4017.html"
+   },
+   {
+    "label": "Engineers Edge — ISO hex head screw (ISO 4014/4017)",
+    "url": "https://engineersedge.com/iso_hex_head_screw.htm"
+   }
+  ],
+  "reference": "ISO 4017 Table 1 nominal s, k; grade A minimums for e and dw; mean of c min/max; thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "iso4017-m8x25",
+  "name": "M8 × 25 hex head screw (fully threaded)",
+  "family": "Hex head screws",
+  "standard": "ISO 4017 / DIN 933",
+  "category": "Hardware",
+  "key": "M8×1.25 · L 25 mm · 13 mm AF · head 5.3 mm",
+  "keywords": "m8 hex set screw hexagon head bolt fully threaded din 933 iso 4017 25mm zinc 8.8 tap bolt",
+  "summary": "Hexagon head screw threaded to the head, M8 coarse thread, 25 mm long. True ISO 68-1 helical thread with chamfered tip and a short runout under the head; hex head with 30° top chamfer and a washer face. Zinc-plated steel, property class 8.8.",
+  "specs": [
+   [
+    "Thread",
+    "M8 × 1.25 (coarse)"
+   ],
+   [
+    "Length (under head) l",
+    "25 mm"
+   ],
+   [
+    "Width across flats s",
+    "13 mm"
+   ],
+   [
+    "Width across corners e (min)",
+    "14.38 mm"
+   ],
+   [
+    "Head height k",
+    "5.3 mm"
+   ],
+   [
+    "Washer face dia. dw (min)",
+    "11.63 mm"
+   ],
+   [
+    "Washer face height c",
+    "0.375 mm"
+   ],
+   [
+    "Unthreaded under head a (max)",
+    "4 mm"
+   ],
+   [
+    "Material",
+    "Steel, class 8.8, zinc plated"
+   ],
+   [
+    "Origin",
+    "Underside of head (bearing face)"
+   ]
+  ],
+  "tris": 12666,
+  "glb": "models/iso4017-m8x25.glb",
+  "thumb": "thumbs/iso4017-m8x25.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "Westfield Fasteners — ISO 4017 hexagon head screw table (s, k, e, dw, c, a)",
+    "url": "https://westfieldfasteners.co.uk/Standards/ScrewBolt-HexHd4017-M-THRfull.pdf"
+   },
+   {
+    "label": "BOLTS open library — ISO 4017 dimensions",
+    "url": "https://boltsparts.github.io/en/parts/standards/ISO4017.html"
+   },
+   {
+    "label": "Engineers Edge — ISO hex head screw (ISO 4014/4017)",
+    "url": "https://engineersedge.com/iso_hex_head_screw.htm"
+   }
+  ],
+  "reference": "ISO 4017 Table 1 nominal s, k; grade A minimums for e and dw; mean of c min/max; thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "iso4017-m8x30",
+  "name": "M8 × 30 hex head screw (fully threaded)",
+  "family": "Hex head screws",
+  "standard": "ISO 4017 / DIN 933",
+  "category": "Hardware",
+  "key": "M8×1.25 · L 30 mm · 13 mm AF · head 5.3 mm",
+  "keywords": "m8 hex set screw hexagon head bolt fully threaded din 933 iso 4017 30mm zinc 8.8 tap bolt",
+  "summary": "Hexagon head screw threaded to the head, M8 coarse thread, 30 mm long. True ISO 68-1 helical thread with chamfered tip and a short runout under the head; hex head with 30° top chamfer and a washer face. Zinc-plated steel, property class 8.8.",
+  "specs": [
+   [
+    "Thread",
+    "M8 × 1.25 (coarse)"
+   ],
+   [
+    "Length (under head) l",
+    "30 mm"
+   ],
+   [
+    "Width across flats s",
+    "13 mm"
+   ],
+   [
+    "Width across corners e (min)",
+    "14.38 mm"
+   ],
+   [
+    "Head height k",
+    "5.3 mm"
+   ],
+   [
+    "Washer face dia. dw (min)",
+    "11.63 mm"
+   ],
+   [
+    "Washer face height c",
+    "0.375 mm"
+   ],
+   [
+    "Unthreaded under head a (max)",
+    "4 mm"
+   ],
+   [
+    "Material",
+    "Steel, class 8.8, zinc plated"
+   ],
+   [
+    "Origin",
+    "Underside of head (bearing face)"
+   ]
+  ],
+  "tris": 14970,
+  "glb": "models/iso4017-m8x30.glb",
+  "thumb": "thumbs/iso4017-m8x30.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "Westfield Fasteners — ISO 4017 hexagon head screw table (s, k, e, dw, c, a)",
+    "url": "https://westfieldfasteners.co.uk/Standards/ScrewBolt-HexHd4017-M-THRfull.pdf"
+   },
+   {
+    "label": "BOLTS open library — ISO 4017 dimensions",
+    "url": "https://boltsparts.github.io/en/parts/standards/ISO4017.html"
+   },
+   {
+    "label": "Engineers Edge — ISO hex head screw (ISO 4014/4017)",
+    "url": "https://engineersedge.com/iso_hex_head_screw.htm"
+   }
+  ],
+  "reference": "ISO 4017 Table 1 nominal s, k; grade A minimums for e and dw; mean of c min/max; thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "iso4017-m8x40",
+  "name": "M8 × 40 hex head screw (fully threaded)",
+  "family": "Hex head screws",
+  "standard": "ISO 4017 / DIN 933",
+  "category": "Hardware",
+  "key": "M8×1.25 · L 40 mm · 13 mm AF · head 5.3 mm",
+  "keywords": "m8 hex set screw hexagon head bolt fully threaded din 933 iso 4017 40mm zinc 8.8 tap bolt",
+  "summary": "Hexagon head screw threaded to the head, M8 coarse thread, 40 mm long. True ISO 68-1 helical thread with chamfered tip and a short runout under the head; hex head with 30° top chamfer and a washer face. Zinc-plated steel, property class 8.8.",
+  "specs": [
+   [
+    "Thread",
+    "M8 × 1.25 (coarse)"
+   ],
+   [
+    "Length (under head) l",
+    "40 mm"
+   ],
+   [
+    "Width across flats s",
+    "13 mm"
+   ],
+   [
+    "Width across corners e (min)",
+    "14.38 mm"
+   ],
+   [
+    "Head height k",
+    "5.3 mm"
+   ],
+   [
+    "Washer face dia. dw (min)",
+    "11.63 mm"
+   ],
+   [
+    "Washer face height c",
+    "0.375 mm"
+   ],
+   [
+    "Unthreaded under head a (max)",
+    "4 mm"
+   ],
+   [
+    "Material",
+    "Steel, class 8.8, zinc plated"
+   ],
+   [
+    "Origin",
+    "Underside of head (bearing face)"
+   ]
+  ],
+  "tris": 19578,
+  "glb": "models/iso4017-m8x40.glb",
+  "thumb": "thumbs/iso4017-m8x40.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "Westfield Fasteners — ISO 4017 hexagon head screw table (s, k, e, dw, c, a)",
+    "url": "https://westfieldfasteners.co.uk/Standards/ScrewBolt-HexHd4017-M-THRfull.pdf"
+   },
+   {
+    "label": "BOLTS open library — ISO 4017 dimensions",
+    "url": "https://boltsparts.github.io/en/parts/standards/ISO4017.html"
+   },
+   {
+    "label": "Engineers Edge — ISO hex head screw (ISO 4014/4017)",
+    "url": "https://engineersedge.com/iso_hex_head_screw.htm"
+   }
+  ],
+  "reference": "ISO 4017 Table 1 nominal s, k; grade A minimums for e and dw; mean of c min/max; thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "iso4017-m8x50",
+  "name": "M8 × 50 hex head screw (fully threaded)",
+  "family": "Hex head screws",
+  "standard": "ISO 4017 / DIN 933",
+  "category": "Hardware",
+  "key": "M8×1.25 · L 50 mm · 13 mm AF · head 5.3 mm",
+  "keywords": "m8 hex set screw hexagon head bolt fully threaded din 933 iso 4017 50mm zinc 8.8 tap bolt",
+  "summary": "Hexagon head screw threaded to the head, M8 coarse thread, 50 mm long. True ISO 68-1 helical thread with chamfered tip and a short runout under the head; hex head with 30° top chamfer and a washer face. Zinc-plated steel, property class 8.8.",
+  "specs": [
+   [
+    "Thread",
+    "M8 × 1.25 (coarse)"
+   ],
+   [
+    "Length (under head) l",
+    "50 mm"
+   ],
+   [
+    "Width across flats s",
+    "13 mm"
+   ],
+   [
+    "Width across corners e (min)",
+    "14.38 mm"
+   ],
+   [
+    "Head height k",
+    "5.3 mm"
+   ],
+   [
+    "Washer face dia. dw (min)",
+    "11.63 mm"
+   ],
+   [
+    "Washer face height c",
+    "0.375 mm"
+   ],
+   [
+    "Unthreaded under head a (max)",
+    "4 mm"
+   ],
+   [
+    "Material",
+    "Steel, class 8.8, zinc plated"
+   ],
+   [
+    "Origin",
+    "Underside of head (bearing face)"
+   ]
+  ],
+  "tris": 24186,
+  "glb": "models/iso4017-m8x50.glb",
+  "thumb": "thumbs/iso4017-m8x50.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "Westfield Fasteners — ISO 4017 hexagon head screw table (s, k, e, dw, c, a)",
+    "url": "https://westfieldfasteners.co.uk/Standards/ScrewBolt-HexHd4017-M-THRfull.pdf"
+   },
+   {
+    "label": "BOLTS open library — ISO 4017 dimensions",
+    "url": "https://boltsparts.github.io/en/parts/standards/ISO4017.html"
+   },
+   {
+    "label": "Engineers Edge — ISO hex head screw (ISO 4014/4017)",
+    "url": "https://engineersedge.com/iso_hex_head_screw.htm"
+   }
+  ],
+  "reference": "ISO 4017 Table 1 nominal s, k; grade A minimums for e and dw; mean of c min/max; thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "iso4017-m8x60",
+  "name": "M8 × 60 hex head screw (fully threaded)",
+  "family": "Hex head screws",
+  "standard": "ISO 4017 / DIN 933",
+  "category": "Hardware",
+  "key": "M8×1.25 · L 60 mm · 13 mm AF · head 5.3 mm",
+  "keywords": "m8 hex set screw hexagon head bolt fully threaded din 933 iso 4017 60mm zinc 8.8 tap bolt",
+  "summary": "Hexagon head screw threaded to the head, M8 coarse thread, 60 mm long. True ISO 68-1 helical thread with chamfered tip and a short runout under the head; hex head with 30° top chamfer and a washer face. Zinc-plated steel, property class 8.8.",
+  "specs": [
+   [
+    "Thread",
+    "M8 × 1.25 (coarse)"
+   ],
+   [
+    "Length (under head) l",
+    "60 mm"
+   ],
+   [
+    "Width across flats s",
+    "13 mm"
+   ],
+   [
+    "Width across corners e (min)",
+    "14.38 mm"
+   ],
+   [
+    "Head height k",
+    "5.3 mm"
+   ],
+   [
+    "Washer face dia. dw (min)",
+    "11.63 mm"
+   ],
+   [
+    "Washer face height c",
+    "0.375 mm"
+   ],
+   [
+    "Unthreaded under head a (max)",
+    "4 mm"
+   ],
+   [
+    "Material",
+    "Steel, class 8.8, zinc plated"
+   ],
+   [
+    "Origin",
+    "Underside of head (bearing face)"
+   ]
+  ],
+  "tris": 28794,
+  "glb": "models/iso4017-m8x60.glb",
+  "thumb": "thumbs/iso4017-m8x60.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "Westfield Fasteners — ISO 4017 hexagon head screw table (s, k, e, dw, c, a)",
+    "url": "https://westfieldfasteners.co.uk/Standards/ScrewBolt-HexHd4017-M-THRfull.pdf"
+   },
+   {
+    "label": "BOLTS open library — ISO 4017 dimensions",
+    "url": "https://boltsparts.github.io/en/parts/standards/ISO4017.html"
+   },
+   {
+    "label": "Engineers Edge — ISO hex head screw (ISO 4014/4017)",
+    "url": "https://engineersedge.com/iso_hex_head_screw.htm"
+   }
+  ],
+  "reference": "ISO 4017 Table 1 nominal s, k; grade A minimums for e and dw; mean of c min/max; thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "iso4017-m8x80",
+  "name": "M8 × 80 hex head screw (fully threaded)",
+  "family": "Hex head screws",
+  "standard": "ISO 4017 / DIN 933",
+  "category": "Hardware",
+  "key": "M8×1.25 · L 80 mm · 13 mm AF · head 5.3 mm",
+  "keywords": "m8 hex set screw hexagon head bolt fully threaded din 933 iso 4017 80mm zinc 8.8 tap bolt",
+  "summary": "Hexagon head screw threaded to the head, M8 coarse thread, 80 mm long. True ISO 68-1 helical thread with chamfered tip and a short runout under the head; hex head with 30° top chamfer and a washer face. Zinc-plated steel, property class 8.8.",
+  "specs": [
+   [
+    "Thread",
+    "M8 × 1.25 (coarse)"
+   ],
+   [
+    "Length (under head) l",
+    "80 mm"
+   ],
+   [
+    "Width across flats s",
+    "13 mm"
+   ],
+   [
+    "Width across corners e (min)",
+    "14.38 mm"
+   ],
+   [
+    "Head height k",
+    "5.3 mm"
+   ],
+   [
+    "Washer face dia. dw (min)",
+    "11.63 mm"
+   ],
+   [
+    "Washer face height c",
+    "0.375 mm"
+   ],
+   [
+    "Unthreaded under head a (max)",
+    "4 mm"
+   ],
+   [
+    "Material",
+    "Steel, class 8.8, zinc plated"
+   ],
+   [
+    "Origin",
+    "Underside of head (bearing face)"
+   ]
+  ],
+  "tris": 38010,
+  "glb": "models/iso4017-m8x80.glb",
+  "thumb": "thumbs/iso4017-m8x80.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "Westfield Fasteners — ISO 4017 hexagon head screw table (s, k, e, dw, c, a)",
+    "url": "https://westfieldfasteners.co.uk/Standards/ScrewBolt-HexHd4017-M-THRfull.pdf"
+   },
+   {
+    "label": "BOLTS open library — ISO 4017 dimensions",
+    "url": "https://boltsparts.github.io/en/parts/standards/ISO4017.html"
+   },
+   {
+    "label": "Engineers Edge — ISO hex head screw (ISO 4014/4017)",
+    "url": "https://engineersedge.com/iso_hex_head_screw.htm"
+   }
+  ],
+  "reference": "ISO 4017 Table 1 nominal s, k; grade A minimums for e and dw; mean of c min/max; thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "iso4017-m10x20",
+  "name": "M10 × 20 hex head screw (fully threaded)",
+  "family": "Hex head screws",
+  "standard": "ISO 4017 / DIN 933",
+  "category": "Hardware",
+  "key": "M10×1.5 · L 20 mm · 16 mm AF · head 6.4 mm",
+  "keywords": "m10 hex set screw hexagon head bolt fully threaded din 933 iso 4017 20mm zinc 8.8 tap bolt",
+  "summary": "Hexagon head screw threaded to the head, M10 coarse thread, 20 mm long. True ISO 68-1 helical thread with chamfered tip and a short runout under the head; hex head with 30° top chamfer and a washer face. Zinc-plated steel, property class 8.8.",
+  "specs": [
+   [
+    "Thread",
+    "M10 × 1.5 (coarse)"
+   ],
+   [
+    "Length (under head) l",
+    "20 mm"
+   ],
+   [
+    "Width across flats s",
+    "16 mm"
+   ],
+   [
+    "Width across corners e (min)",
+    "17.77 mm"
+   ],
+   [
+    "Head height k",
+    "6.4 mm"
+   ],
+   [
+    "Washer face dia. dw (min)",
+    "14.63 mm"
+   ],
+   [
+    "Washer face height c",
+    "0.375 mm"
+   ],
+   [
+    "Unthreaded under head a (max)",
+    "4.5 mm"
+   ],
+   [
+    "Material",
+    "Steel, class 8.8, zinc plated"
+   ],
+   [
+    "Origin",
+    "Underside of head (bearing face)"
+   ]
+  ],
+  "tris": 8826,
+  "glb": "models/iso4017-m10x20.glb",
+  "thumb": "thumbs/iso4017-m10x20.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "Westfield Fasteners — ISO 4017 hexagon head screw table (s, k, e, dw, c, a)",
+    "url": "https://westfieldfasteners.co.uk/Standards/ScrewBolt-HexHd4017-M-THRfull.pdf"
+   },
+   {
+    "label": "BOLTS open library — ISO 4017 dimensions",
+    "url": "https://boltsparts.github.io/en/parts/standards/ISO4017.html"
+   },
+   {
+    "label": "Engineers Edge — ISO hex head screw (ISO 4014/4017)",
+    "url": "https://engineersedge.com/iso_hex_head_screw.htm"
+   }
+  ],
+  "reference": "ISO 4017 Table 1 nominal s, k; grade A minimums for e and dw; mean of c min/max; thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "iso4017-m10x25",
+  "name": "M10 × 25 hex head screw (fully threaded)",
+  "family": "Hex head screws",
+  "standard": "ISO 4017 / DIN 933",
+  "category": "Hardware",
+  "key": "M10×1.5 · L 25 mm · 16 mm AF · head 6.4 mm",
+  "keywords": "m10 hex set screw hexagon head bolt fully threaded din 933 iso 4017 25mm zinc 8.8 tap bolt",
+  "summary": "Hexagon head screw threaded to the head, M10 coarse thread, 25 mm long. True ISO 68-1 helical thread with chamfered tip and a short runout under the head; hex head with 30° top chamfer and a washer face. Zinc-plated steel, property class 8.8.",
+  "specs": [
+   [
+    "Thread",
+    "M10 × 1.5 (coarse)"
+   ],
+   [
+    "Length (under head) l",
+    "25 mm"
+   ],
+   [
+    "Width across flats s",
+    "16 mm"
+   ],
+   [
+    "Width across corners e (min)",
+    "17.77 mm"
+   ],
+   [
+    "Head height k",
+    "6.4 mm"
+   ],
+   [
+    "Washer face dia. dw (min)",
+    "14.63 mm"
+   ],
+   [
+    "Washer face height c",
+    "0.375 mm"
+   ],
+   [
+    "Unthreaded under head a (max)",
+    "4.5 mm"
+   ],
+   [
+    "Material",
+    "Steel, class 8.8, zinc plated"
+   ],
+   [
+    "Origin",
+    "Underside of head (bearing face)"
+   ]
+  ],
+  "tris": 10746,
+  "glb": "models/iso4017-m10x25.glb",
+  "thumb": "thumbs/iso4017-m10x25.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "Westfield Fasteners — ISO 4017 hexagon head screw table (s, k, e, dw, c, a)",
+    "url": "https://westfieldfasteners.co.uk/Standards/ScrewBolt-HexHd4017-M-THRfull.pdf"
+   },
+   {
+    "label": "BOLTS open library — ISO 4017 dimensions",
+    "url": "https://boltsparts.github.io/en/parts/standards/ISO4017.html"
+   },
+   {
+    "label": "Engineers Edge — ISO hex head screw (ISO 4014/4017)",
+    "url": "https://engineersedge.com/iso_hex_head_screw.htm"
+   }
+  ],
+  "reference": "ISO 4017 Table 1 nominal s, k; grade A minimums for e and dw; mean of c min/max; thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "iso4017-m10x30",
+  "name": "M10 × 30 hex head screw (fully threaded)",
+  "family": "Hex head screws",
+  "standard": "ISO 4017 / DIN 933",
+  "category": "Hardware",
+  "key": "M10×1.5 · L 30 mm · 16 mm AF · head 6.4 mm",
+  "keywords": "m10 hex set screw hexagon head bolt fully threaded din 933 iso 4017 30mm zinc 8.8 tap bolt",
+  "summary": "Hexagon head screw threaded to the head, M10 coarse thread, 30 mm long. True ISO 68-1 helical thread with chamfered tip and a short runout under the head; hex head with 30° top chamfer and a washer face. Zinc-plated steel, property class 8.8.",
+  "specs": [
+   [
+    "Thread",
+    "M10 × 1.5 (coarse)"
+   ],
+   [
+    "Length (under head) l",
+    "30 mm"
+   ],
+   [
+    "Width across flats s",
+    "16 mm"
+   ],
+   [
+    "Width across corners e (min)",
+    "17.77 mm"
+   ],
+   [
+    "Head height k",
+    "6.4 mm"
+   ],
+   [
+    "Washer face dia. dw (min)",
+    "14.63 mm"
+   ],
+   [
+    "Washer face height c",
+    "0.375 mm"
+   ],
+   [
+    "Unthreaded under head a (max)",
+    "4.5 mm"
+   ],
+   [
+    "Material",
+    "Steel, class 8.8, zinc plated"
+   ],
+   [
+    "Origin",
+    "Underside of head (bearing face)"
+   ]
+  ],
+  "tris": 12666,
+  "glb": "models/iso4017-m10x30.glb",
+  "thumb": "thumbs/iso4017-m10x30.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "Westfield Fasteners — ISO 4017 hexagon head screw table (s, k, e, dw, c, a)",
+    "url": "https://westfieldfasteners.co.uk/Standards/ScrewBolt-HexHd4017-M-THRfull.pdf"
+   },
+   {
+    "label": "BOLTS open library — ISO 4017 dimensions",
+    "url": "https://boltsparts.github.io/en/parts/standards/ISO4017.html"
+   },
+   {
+    "label": "Engineers Edge — ISO hex head screw (ISO 4014/4017)",
+    "url": "https://engineersedge.com/iso_hex_head_screw.htm"
+   }
+  ],
+  "reference": "ISO 4017 Table 1 nominal s, k; grade A minimums for e and dw; mean of c min/max; thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "iso4017-m10x40",
+  "name": "M10 × 40 hex head screw (fully threaded)",
+  "family": "Hex head screws",
+  "standard": "ISO 4017 / DIN 933",
+  "category": "Hardware",
+  "key": "M10×1.5 · L 40 mm · 16 mm AF · head 6.4 mm",
+  "keywords": "m10 hex set screw hexagon head bolt fully threaded din 933 iso 4017 40mm zinc 8.8 tap bolt",
+  "summary": "Hexagon head screw threaded to the head, M10 coarse thread, 40 mm long. True ISO 68-1 helical thread with chamfered tip and a short runout under the head; hex head with 30° top chamfer and a washer face. Zinc-plated steel, property class 8.8.",
+  "specs": [
+   [
+    "Thread",
+    "M10 × 1.5 (coarse)"
+   ],
+   [
+    "Length (under head) l",
+    "40 mm"
+   ],
+   [
+    "Width across flats s",
+    "16 mm"
+   ],
+   [
+    "Width across corners e (min)",
+    "17.77 mm"
+   ],
+   [
+    "Head height k",
+    "6.4 mm"
+   ],
+   [
+    "Washer face dia. dw (min)",
+    "14.63 mm"
+   ],
+   [
+    "Washer face height c",
+    "0.375 mm"
+   ],
+   [
+    "Unthreaded under head a (max)",
+    "4.5 mm"
+   ],
+   [
+    "Material",
+    "Steel, class 8.8, zinc plated"
+   ],
+   [
+    "Origin",
+    "Underside of head (bearing face)"
+   ]
+  ],
+  "tris": 16506,
+  "glb": "models/iso4017-m10x40.glb",
+  "thumb": "thumbs/iso4017-m10x40.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "Westfield Fasteners — ISO 4017 hexagon head screw table (s, k, e, dw, c, a)",
+    "url": "https://westfieldfasteners.co.uk/Standards/ScrewBolt-HexHd4017-M-THRfull.pdf"
+   },
+   {
+    "label": "BOLTS open library — ISO 4017 dimensions",
+    "url": "https://boltsparts.github.io/en/parts/standards/ISO4017.html"
+   },
+   {
+    "label": "Engineers Edge — ISO hex head screw (ISO 4014/4017)",
+    "url": "https://engineersedge.com/iso_hex_head_screw.htm"
+   }
+  ],
+  "reference": "ISO 4017 Table 1 nominal s, k; grade A minimums for e and dw; mean of c min/max; thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "iso4017-m10x50",
+  "name": "M10 × 50 hex head screw (fully threaded)",
+  "family": "Hex head screws",
+  "standard": "ISO 4017 / DIN 933",
+  "category": "Hardware",
+  "key": "M10×1.5 · L 50 mm · 16 mm AF · head 6.4 mm",
+  "keywords": "m10 hex set screw hexagon head bolt fully threaded din 933 iso 4017 50mm zinc 8.8 tap bolt",
+  "summary": "Hexagon head screw threaded to the head, M10 coarse thread, 50 mm long. True ISO 68-1 helical thread with chamfered tip and a short runout under the head; hex head with 30° top chamfer and a washer face. Zinc-plated steel, property class 8.8.",
+  "specs": [
+   [
+    "Thread",
+    "M10 × 1.5 (coarse)"
+   ],
+   [
+    "Length (under head) l",
+    "50 mm"
+   ],
+   [
+    "Width across flats s",
+    "16 mm"
+   ],
+   [
+    "Width across corners e (min)",
+    "17.77 mm"
+   ],
+   [
+    "Head height k",
+    "6.4 mm"
+   ],
+   [
+    "Washer face dia. dw (min)",
+    "14.63 mm"
+   ],
+   [
+    "Washer face height c",
+    "0.375 mm"
+   ],
+   [
+    "Unthreaded under head a (max)",
+    "4.5 mm"
+   ],
+   [
+    "Material",
+    "Steel, class 8.8, zinc plated"
+   ],
+   [
+    "Origin",
+    "Underside of head (bearing face)"
+   ]
+  ],
+  "tris": 20346,
+  "glb": "models/iso4017-m10x50.glb",
+  "thumb": "thumbs/iso4017-m10x50.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "Westfield Fasteners — ISO 4017 hexagon head screw table (s, k, e, dw, c, a)",
+    "url": "https://westfieldfasteners.co.uk/Standards/ScrewBolt-HexHd4017-M-THRfull.pdf"
+   },
+   {
+    "label": "BOLTS open library — ISO 4017 dimensions",
+    "url": "https://boltsparts.github.io/en/parts/standards/ISO4017.html"
+   },
+   {
+    "label": "Engineers Edge — ISO hex head screw (ISO 4014/4017)",
+    "url": "https://engineersedge.com/iso_hex_head_screw.htm"
+   }
+  ],
+  "reference": "ISO 4017 Table 1 nominal s, k; grade A minimums for e and dw; mean of c min/max; thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "iso4017-m10x60",
+  "name": "M10 × 60 hex head screw (fully threaded)",
+  "family": "Hex head screws",
+  "standard": "ISO 4017 / DIN 933",
+  "category": "Hardware",
+  "key": "M10×1.5 · L 60 mm · 16 mm AF · head 6.4 mm",
+  "keywords": "m10 hex set screw hexagon head bolt fully threaded din 933 iso 4017 60mm zinc 8.8 tap bolt",
+  "summary": "Hexagon head screw threaded to the head, M10 coarse thread, 60 mm long. True ISO 68-1 helical thread with chamfered tip and a short runout under the head; hex head with 30° top chamfer and a washer face. Zinc-plated steel, property class 8.8.",
+  "specs": [
+   [
+    "Thread",
+    "M10 × 1.5 (coarse)"
+   ],
+   [
+    "Length (under head) l",
+    "60 mm"
+   ],
+   [
+    "Width across flats s",
+    "16 mm"
+   ],
+   [
+    "Width across corners e (min)",
+    "17.77 mm"
+   ],
+   [
+    "Head height k",
+    "6.4 mm"
+   ],
+   [
+    "Washer face dia. dw (min)",
+    "14.63 mm"
+   ],
+   [
+    "Washer face height c",
+    "0.375 mm"
+   ],
+   [
+    "Unthreaded under head a (max)",
+    "4.5 mm"
+   ],
+   [
+    "Material",
+    "Steel, class 8.8, zinc plated"
+   ],
+   [
+    "Origin",
+    "Underside of head (bearing face)"
+   ]
+  ],
+  "tris": 24186,
+  "glb": "models/iso4017-m10x60.glb",
+  "thumb": "thumbs/iso4017-m10x60.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "Westfield Fasteners — ISO 4017 hexagon head screw table (s, k, e, dw, c, a)",
+    "url": "https://westfieldfasteners.co.uk/Standards/ScrewBolt-HexHd4017-M-THRfull.pdf"
+   },
+   {
+    "label": "BOLTS open library — ISO 4017 dimensions",
+    "url": "https://boltsparts.github.io/en/parts/standards/ISO4017.html"
+   },
+   {
+    "label": "Engineers Edge — ISO hex head screw (ISO 4014/4017)",
+    "url": "https://engineersedge.com/iso_hex_head_screw.htm"
+   }
+  ],
+  "reference": "ISO 4017 Table 1 nominal s, k; grade A minimums for e and dw; mean of c min/max; thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "iso4017-m10x80",
+  "name": "M10 × 80 hex head screw (fully threaded)",
+  "family": "Hex head screws",
+  "standard": "ISO 4017 / DIN 933",
+  "category": "Hardware",
+  "key": "M10×1.5 · L 80 mm · 16 mm AF · head 6.4 mm",
+  "keywords": "m10 hex set screw hexagon head bolt fully threaded din 933 iso 4017 80mm zinc 8.8 tap bolt",
+  "summary": "Hexagon head screw threaded to the head, M10 coarse thread, 80 mm long. True ISO 68-1 helical thread with chamfered tip and a short runout under the head; hex head with 30° top chamfer and a washer face. Zinc-plated steel, property class 8.8.",
+  "specs": [
+   [
+    "Thread",
+    "M10 × 1.5 (coarse)"
+   ],
+   [
+    "Length (under head) l",
+    "80 mm"
+   ],
+   [
+    "Width across flats s",
+    "16 mm"
+   ],
+   [
+    "Width across corners e (min)",
+    "17.77 mm"
+   ],
+   [
+    "Head height k",
+    "6.4 mm"
+   ],
+   [
+    "Washer face dia. dw (min)",
+    "14.63 mm"
+   ],
+   [
+    "Washer face height c",
+    "0.375 mm"
+   ],
+   [
+    "Unthreaded under head a (max)",
+    "4.5 mm"
+   ],
+   [
+    "Material",
+    "Steel, class 8.8, zinc plated"
+   ],
+   [
+    "Origin",
+    "Underside of head (bearing face)"
+   ]
+  ],
+  "tris": 31866,
+  "glb": "models/iso4017-m10x80.glb",
+  "thumb": "thumbs/iso4017-m10x80.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "Westfield Fasteners — ISO 4017 hexagon head screw table (s, k, e, dw, c, a)",
+    "url": "https://westfieldfasteners.co.uk/Standards/ScrewBolt-HexHd4017-M-THRfull.pdf"
+   },
+   {
+    "label": "BOLTS open library — ISO 4017 dimensions",
+    "url": "https://boltsparts.github.io/en/parts/standards/ISO4017.html"
+   },
+   {
+    "label": "Engineers Edge — ISO hex head screw (ISO 4014/4017)",
+    "url": "https://engineersedge.com/iso_hex_head_screw.htm"
+   }
+  ],
+  "reference": "ISO 4017 Table 1 nominal s, k; grade A minimums for e and dw; mean of c min/max; thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "iso4017-m10x100",
+  "name": "M10 × 100 hex head screw (fully threaded)",
+  "family": "Hex head screws",
+  "standard": "ISO 4017 / DIN 933",
+  "category": "Hardware",
+  "key": "M10×1.5 · L 100 mm · 16 mm AF · head 6.4 mm",
+  "keywords": "m10 hex set screw hexagon head bolt fully threaded din 933 iso 4017 100mm zinc 8.8 tap bolt",
+  "summary": "Hexagon head screw threaded to the head, M10 coarse thread, 100 mm long. True ISO 68-1 helical thread with chamfered tip and a short runout under the head; hex head with 30° top chamfer and a washer face. Zinc-plated steel, property class 8.8.",
+  "specs": [
+   [
+    "Thread",
+    "M10 × 1.5 (coarse)"
+   ],
+   [
+    "Length (under head) l",
+    "100 mm"
+   ],
+   [
+    "Width across flats s",
+    "16 mm"
+   ],
+   [
+    "Width across corners e (min)",
+    "17.77 mm"
+   ],
+   [
+    "Head height k",
+    "6.4 mm"
+   ],
+   [
+    "Washer face dia. dw (min)",
+    "14.63 mm"
+   ],
+   [
+    "Washer face height c",
+    "0.375 mm"
+   ],
+   [
+    "Unthreaded under head a (max)",
+    "4.5 mm"
+   ],
+   [
+    "Material",
+    "Steel, class 8.8, zinc plated"
+   ],
+   [
+    "Origin",
+    "Underside of head (bearing face)"
+   ]
+  ],
+  "tris": 39546,
+  "glb": "models/iso4017-m10x100.glb",
+  "thumb": "thumbs/iso4017-m10x100.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "Westfield Fasteners — ISO 4017 hexagon head screw table (s, k, e, dw, c, a)",
+    "url": "https://westfieldfasteners.co.uk/Standards/ScrewBolt-HexHd4017-M-THRfull.pdf"
+   },
+   {
+    "label": "BOLTS open library — ISO 4017 dimensions",
+    "url": "https://boltsparts.github.io/en/parts/standards/ISO4017.html"
+   },
+   {
+    "label": "Engineers Edge — ISO hex head screw (ISO 4014/4017)",
+    "url": "https://engineersedge.com/iso_hex_head_screw.htm"
+   }
+  ],
+  "reference": "ISO 4017 Table 1 nominal s, k; grade A minimums for e and dw; mean of c min/max; thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "iso4017-m12x25",
+  "name": "M12 × 25 hex head screw (fully threaded)",
+  "family": "Hex head screws",
+  "standard": "ISO 4017 / DIN 933",
+  "category": "Hardware",
+  "key": "M12×1.75 · L 25 mm · 18 mm AF · head 7.5 mm",
+  "keywords": "m12 hex set screw hexagon head bolt fully threaded din 933 iso 4017 25mm zinc 8.8 tap bolt",
+  "summary": "Hexagon head screw threaded to the head, M12 coarse thread, 25 mm long. True ISO 68-1 helical thread with chamfered tip and a short runout under the head; hex head with 30° top chamfer and a washer face. Zinc-plated steel, property class 8.8.",
+  "specs": [
+   [
+    "Thread",
+    "M12 × 1.75 (coarse)"
+   ],
+   [
+    "Length (under head) l",
+    "25 mm"
+   ],
+   [
+    "Width across flats s",
+    "18 mm"
+   ],
+   [
+    "Width across corners e (min)",
+    "20.03 mm"
+   ],
+   [
+    "Head height k",
+    "7.5 mm"
+   ],
+   [
+    "Washer face dia. dw (min)",
+    "16.63 mm"
+   ],
+   [
+    "Washer face height c",
+    "0.375 mm"
+   ],
+   [
+    "Unthreaded under head a (max)",
+    "5.3 mm"
+   ],
+   [
+    "Material",
+    "Steel, class 8.8, zinc plated"
+   ],
+   [
+    "Origin",
+    "Underside of head (bearing face)"
+   ]
+  ],
+  "tris": 9378,
+  "glb": "models/iso4017-m12x25.glb",
+  "thumb": "thumbs/iso4017-m12x25.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "Westfield Fasteners — ISO 4017 hexagon head screw table (s, k, e, dw, c, a)",
+    "url": "https://westfieldfasteners.co.uk/Standards/ScrewBolt-HexHd4017-M-THRfull.pdf"
+   },
+   {
+    "label": "BOLTS open library — ISO 4017 dimensions",
+    "url": "https://boltsparts.github.io/en/parts/standards/ISO4017.html"
+   },
+   {
+    "label": "Engineers Edge — ISO hex head screw (ISO 4014/4017)",
+    "url": "https://engineersedge.com/iso_hex_head_screw.htm"
+   }
+  ],
+  "reference": "ISO 4017 Table 1 nominal s, k; grade A minimums for e and dw; mean of c min/max; thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "iso4017-m12x30",
+  "name": "M12 × 30 hex head screw (fully threaded)",
+  "family": "Hex head screws",
+  "standard": "ISO 4017 / DIN 933",
+  "category": "Hardware",
+  "key": "M12×1.75 · L 30 mm · 18 mm AF · head 7.5 mm",
+  "keywords": "m12 hex set screw hexagon head bolt fully threaded din 933 iso 4017 30mm zinc 8.8 tap bolt",
+  "summary": "Hexagon head screw threaded to the head, M12 coarse thread, 30 mm long. True ISO 68-1 helical thread with chamfered tip and a short runout under the head; hex head with 30° top chamfer and a washer face. Zinc-plated steel, property class 8.8.",
+  "specs": [
+   [
+    "Thread",
+    "M12 × 1.75 (coarse)"
+   ],
+   [
+    "Length (under head) l",
+    "30 mm"
+   ],
+   [
+    "Width across flats s",
+    "18 mm"
+   ],
+   [
+    "Width across corners e (min)",
+    "20.03 mm"
+   ],
+   [
+    "Head height k",
+    "7.5 mm"
+   ],
+   [
+    "Washer face dia. dw (min)",
+    "16.63 mm"
+   ],
+   [
+    "Washer face height c",
+    "0.375 mm"
+   ],
+   [
+    "Unthreaded under head a (max)",
+    "5.3 mm"
+   ],
+   [
+    "Material",
+    "Steel, class 8.8, zinc plated"
+   ],
+   [
+    "Origin",
+    "Underside of head (bearing face)"
+   ]
+  ],
+  "tris": 11022,
+  "glb": "models/iso4017-m12x30.glb",
+  "thumb": "thumbs/iso4017-m12x30.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "Westfield Fasteners — ISO 4017 hexagon head screw table (s, k, e, dw, c, a)",
+    "url": "https://westfieldfasteners.co.uk/Standards/ScrewBolt-HexHd4017-M-THRfull.pdf"
+   },
+   {
+    "label": "BOLTS open library — ISO 4017 dimensions",
+    "url": "https://boltsparts.github.io/en/parts/standards/ISO4017.html"
+   },
+   {
+    "label": "Engineers Edge — ISO hex head screw (ISO 4014/4017)",
+    "url": "https://engineersedge.com/iso_hex_head_screw.htm"
+   }
+  ],
+  "reference": "ISO 4017 Table 1 nominal s, k; grade A minimums for e and dw; mean of c min/max; thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "iso4017-m12x40",
+  "name": "M12 × 40 hex head screw (fully threaded)",
+  "family": "Hex head screws",
+  "standard": "ISO 4017 / DIN 933",
+  "category": "Hardware",
+  "key": "M12×1.75 · L 40 mm · 18 mm AF · head 7.5 mm",
+  "keywords": "m12 hex set screw hexagon head bolt fully threaded din 933 iso 4017 40mm zinc 8.8 tap bolt",
+  "summary": "Hexagon head screw threaded to the head, M12 coarse thread, 40 mm long. True ISO 68-1 helical thread with chamfered tip and a short runout under the head; hex head with 30° top chamfer and a washer face. Zinc-plated steel, property class 8.8.",
+  "specs": [
+   [
+    "Thread",
+    "M12 × 1.75 (coarse)"
+   ],
+   [
+    "Length (under head) l",
+    "40 mm"
+   ],
+   [
+    "Width across flats s",
+    "18 mm"
+   ],
+   [
+    "Width across corners e (min)",
+    "20.03 mm"
+   ],
+   [
+    "Head height k",
+    "7.5 mm"
+   ],
+   [
+    "Washer face dia. dw (min)",
+    "16.63 mm"
+   ],
+   [
+    "Washer face height c",
+    "0.375 mm"
+   ],
+   [
+    "Unthreaded under head a (max)",
+    "5.3 mm"
+   ],
+   [
+    "Material",
+    "Steel, class 8.8, zinc plated"
+   ],
+   [
+    "Origin",
+    "Underside of head (bearing face)"
+   ]
+  ],
+  "tris": 14314,
+  "glb": "models/iso4017-m12x40.glb",
+  "thumb": "thumbs/iso4017-m12x40.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "Westfield Fasteners — ISO 4017 hexagon head screw table (s, k, e, dw, c, a)",
+    "url": "https://westfieldfasteners.co.uk/Standards/ScrewBolt-HexHd4017-M-THRfull.pdf"
+   },
+   {
+    "label": "BOLTS open library — ISO 4017 dimensions",
+    "url": "https://boltsparts.github.io/en/parts/standards/ISO4017.html"
+   },
+   {
+    "label": "Engineers Edge — ISO hex head screw (ISO 4014/4017)",
+    "url": "https://engineersedge.com/iso_hex_head_screw.htm"
+   }
+  ],
+  "reference": "ISO 4017 Table 1 nominal s, k; grade A minimums for e and dw; mean of c min/max; thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "iso4017-m12x50",
+  "name": "M12 × 50 hex head screw (fully threaded)",
+  "family": "Hex head screws",
+  "standard": "ISO 4017 / DIN 933",
+  "category": "Hardware",
+  "key": "M12×1.75 · L 50 mm · 18 mm AF · head 7.5 mm",
+  "keywords": "m12 hex set screw hexagon head bolt fully threaded din 933 iso 4017 50mm zinc 8.8 tap bolt",
+  "summary": "Hexagon head screw threaded to the head, M12 coarse thread, 50 mm long. True ISO 68-1 helical thread with chamfered tip and a short runout under the head; hex head with 30° top chamfer and a washer face. Zinc-plated steel, property class 8.8.",
+  "specs": [
+   [
+    "Thread",
+    "M12 × 1.75 (coarse)"
+   ],
+   [
+    "Length (under head) l",
+    "50 mm"
+   ],
+   [
+    "Width across flats s",
+    "18 mm"
+   ],
+   [
+    "Width across corners e (min)",
+    "20.03 mm"
+   ],
+   [
+    "Head height k",
+    "7.5 mm"
+   ],
+   [
+    "Washer face dia. dw (min)",
+    "16.63 mm"
+   ],
+   [
+    "Washer face height c",
+    "0.375 mm"
+   ],
+   [
+    "Unthreaded under head a (max)",
+    "5.3 mm"
+   ],
+   [
+    "Material",
+    "Steel, class 8.8, zinc plated"
+   ],
+   [
+    "Origin",
+    "Underside of head (bearing face)"
+   ]
+  ],
+  "tris": 17606,
+  "glb": "models/iso4017-m12x50.glb",
+  "thumb": "thumbs/iso4017-m12x50.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "Westfield Fasteners — ISO 4017 hexagon head screw table (s, k, e, dw, c, a)",
+    "url": "https://westfieldfasteners.co.uk/Standards/ScrewBolt-HexHd4017-M-THRfull.pdf"
+   },
+   {
+    "label": "BOLTS open library — ISO 4017 dimensions",
+    "url": "https://boltsparts.github.io/en/parts/standards/ISO4017.html"
+   },
+   {
+    "label": "Engineers Edge — ISO hex head screw (ISO 4014/4017)",
+    "url": "https://engineersedge.com/iso_hex_head_screw.htm"
+   }
+  ],
+  "reference": "ISO 4017 Table 1 nominal s, k; grade A minimums for e and dw; mean of c min/max; thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "iso4017-m12x60",
+  "name": "M12 × 60 hex head screw (fully threaded)",
+  "family": "Hex head screws",
+  "standard": "ISO 4017 / DIN 933",
+  "category": "Hardware",
+  "key": "M12×1.75 · L 60 mm · 18 mm AF · head 7.5 mm",
+  "keywords": "m12 hex set screw hexagon head bolt fully threaded din 933 iso 4017 60mm zinc 8.8 tap bolt",
+  "summary": "Hexagon head screw threaded to the head, M12 coarse thread, 60 mm long. True ISO 68-1 helical thread with chamfered tip and a short runout under the head; hex head with 30° top chamfer and a washer face. Zinc-plated steel, property class 8.8.",
+  "specs": [
+   [
+    "Thread",
+    "M12 × 1.75 (coarse)"
+   ],
+   [
+    "Length (under head) l",
+    "60 mm"
+   ],
+   [
+    "Width across flats s",
+    "18 mm"
+   ],
+   [
+    "Width across corners e (min)",
+    "20.03 mm"
+   ],
+   [
+    "Head height k",
+    "7.5 mm"
+   ],
+   [
+    "Washer face dia. dw (min)",
+    "16.63 mm"
+   ],
+   [
+    "Washer face height c",
+    "0.375 mm"
+   ],
+   [
+    "Unthreaded under head a (max)",
+    "5.3 mm"
+   ],
+   [
+    "Material",
+    "Steel, class 8.8, zinc plated"
+   ],
+   [
+    "Origin",
+    "Underside of head (bearing face)"
+   ]
+  ],
+  "tris": 20898,
+  "glb": "models/iso4017-m12x60.glb",
+  "thumb": "thumbs/iso4017-m12x60.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "Westfield Fasteners — ISO 4017 hexagon head screw table (s, k, e, dw, c, a)",
+    "url": "https://westfieldfasteners.co.uk/Standards/ScrewBolt-HexHd4017-M-THRfull.pdf"
+   },
+   {
+    "label": "BOLTS open library — ISO 4017 dimensions",
+    "url": "https://boltsparts.github.io/en/parts/standards/ISO4017.html"
+   },
+   {
+    "label": "Engineers Edge — ISO hex head screw (ISO 4014/4017)",
+    "url": "https://engineersedge.com/iso_hex_head_screw.htm"
+   }
+  ],
+  "reference": "ISO 4017 Table 1 nominal s, k; grade A minimums for e and dw; mean of c min/max; thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "iso4017-m12x80",
+  "name": "M12 × 80 hex head screw (fully threaded)",
+  "family": "Hex head screws",
+  "standard": "ISO 4017 / DIN 933",
+  "category": "Hardware",
+  "key": "M12×1.75 · L 80 mm · 18 mm AF · head 7.5 mm",
+  "keywords": "m12 hex set screw hexagon head bolt fully threaded din 933 iso 4017 80mm zinc 8.8 tap bolt",
+  "summary": "Hexagon head screw threaded to the head, M12 coarse thread, 80 mm long. True ISO 68-1 helical thread with chamfered tip and a short runout under the head; hex head with 30° top chamfer and a washer face. Zinc-plated steel, property class 8.8.",
+  "specs": [
+   [
+    "Thread",
+    "M12 × 1.75 (coarse)"
+   ],
+   [
+    "Length (under head) l",
+    "80 mm"
+   ],
+   [
+    "Width across flats s",
+    "18 mm"
+   ],
+   [
+    "Width across corners e (min)",
+    "20.03 mm"
+   ],
+   [
+    "Head height k",
+    "7.5 mm"
+   ],
+   [
+    "Washer face dia. dw (min)",
+    "16.63 mm"
+   ],
+   [
+    "Washer face height c",
+    "0.375 mm"
+   ],
+   [
+    "Unthreaded under head a (max)",
+    "5.3 mm"
+   ],
+   [
+    "Material",
+    "Steel, class 8.8, zinc plated"
+   ],
+   [
+    "Origin",
+    "Underside of head (bearing face)"
+   ]
+  ],
+  "tris": 27478,
+  "glb": "models/iso4017-m12x80.glb",
+  "thumb": "thumbs/iso4017-m12x80.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "Westfield Fasteners — ISO 4017 hexagon head screw table (s, k, e, dw, c, a)",
+    "url": "https://westfieldfasteners.co.uk/Standards/ScrewBolt-HexHd4017-M-THRfull.pdf"
+   },
+   {
+    "label": "BOLTS open library — ISO 4017 dimensions",
+    "url": "https://boltsparts.github.io/en/parts/standards/ISO4017.html"
+   },
+   {
+    "label": "Engineers Edge — ISO hex head screw (ISO 4014/4017)",
+    "url": "https://engineersedge.com/iso_hex_head_screw.htm"
+   }
+  ],
+  "reference": "ISO 4017 Table 1 nominal s, k; grade A minimums for e and dw; mean of c min/max; thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "iso4017-m12x100",
+  "name": "M12 × 100 hex head screw (fully threaded)",
+  "family": "Hex head screws",
+  "standard": "ISO 4017 / DIN 933",
+  "category": "Hardware",
+  "key": "M12×1.75 · L 100 mm · 18 mm AF · head 7.5 mm",
+  "keywords": "m12 hex set screw hexagon head bolt fully threaded din 933 iso 4017 100mm zinc 8.8 tap bolt",
+  "summary": "Hexagon head screw threaded to the head, M12 coarse thread, 100 mm long. True ISO 68-1 helical thread with chamfered tip and a short runout under the head; hex head with 30° top chamfer and a washer face. Zinc-plated steel, property class 8.8.",
+  "specs": [
+   [
+    "Thread",
+    "M12 × 1.75 (coarse)"
+   ],
+   [
+    "Length (under head) l",
+    "100 mm"
+   ],
+   [
+    "Width across flats s",
+    "18 mm"
+   ],
+   [
+    "Width across corners e (min)",
+    "20.03 mm"
+   ],
+   [
+    "Head height k",
+    "7.5 mm"
+   ],
+   [
+    "Washer face dia. dw (min)",
+    "16.63 mm"
+   ],
+   [
+    "Washer face height c",
+    "0.375 mm"
+   ],
+   [
+    "Unthreaded under head a (max)",
+    "5.3 mm"
+   ],
+   [
+    "Material",
+    "Steel, class 8.8, zinc plated"
+   ],
+   [
+    "Origin",
+    "Underside of head (bearing face)"
+   ]
+  ],
+  "tris": 34062,
+  "glb": "models/iso4017-m12x100.glb",
+  "thumb": "thumbs/iso4017-m12x100.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "Westfield Fasteners — ISO 4017 hexagon head screw table (s, k, e, dw, c, a)",
+    "url": "https://westfieldfasteners.co.uk/Standards/ScrewBolt-HexHd4017-M-THRfull.pdf"
+   },
+   {
+    "label": "BOLTS open library — ISO 4017 dimensions",
+    "url": "https://boltsparts.github.io/en/parts/standards/ISO4017.html"
+   },
+   {
+    "label": "Engineers Edge — ISO hex head screw (ISO 4014/4017)",
+    "url": "https://engineersedge.com/iso_hex_head_screw.htm"
+   }
+  ],
+  "reference": "ISO 4017 Table 1 nominal s, k; grade A minimums for e and dw; mean of c min/max; thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "iso4017-m16x40",
+  "name": "M16 × 40 hex head screw (fully threaded)",
+  "family": "Hex head screws",
+  "standard": "ISO 4017 / DIN 933",
+  "category": "Hardware",
+  "key": "M16×2 · L 40 mm · 24 mm AF · head 10 mm",
+  "keywords": "m16 hex set screw hexagon head bolt fully threaded din 933 iso 4017 40mm zinc 8.8 tap bolt",
+  "summary": "Hexagon head screw threaded to the head, M16 coarse thread, 40 mm long. True ISO 68-1 helical thread with chamfered tip and a short runout under the head; hex head with 30° top chamfer and a washer face. Zinc-plated steel, property class 8.8.",
+  "specs": [
+   [
+    "Thread",
+    "M16 × 2 (coarse)"
+   ],
+   [
+    "Length (under head) l",
+    "40 mm"
+   ],
+   [
+    "Width across flats s",
+    "24 mm"
+   ],
+   [
+    "Width across corners e (min)",
+    "26.75 mm"
+   ],
+   [
+    "Head height k",
+    "10 mm"
+   ],
+   [
+    "Washer face dia. dw (min)",
+    "22.49 mm"
+   ],
+   [
+    "Washer face height c",
+    "0.5 mm"
+   ],
+   [
+    "Unthreaded under head a (max)",
+    "6 mm"
+   ],
+   [
+    "Material",
+    "Steel, class 8.8, zinc plated"
+   ],
+   [
+    "Origin",
+    "Underside of head (bearing face)"
+   ]
+  ],
+  "tris": 12666,
+  "glb": "models/iso4017-m16x40.glb",
+  "thumb": "thumbs/iso4017-m16x40.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "Westfield Fasteners — ISO 4017 hexagon head screw table (s, k, e, dw, c, a)",
+    "url": "https://westfieldfasteners.co.uk/Standards/ScrewBolt-HexHd4017-M-THRfull.pdf"
+   },
+   {
+    "label": "BOLTS open library — ISO 4017 dimensions",
+    "url": "https://boltsparts.github.io/en/parts/standards/ISO4017.html"
+   },
+   {
+    "label": "Engineers Edge — ISO hex head screw (ISO 4014/4017)",
+    "url": "https://engineersedge.com/iso_hex_head_screw.htm"
+   }
+  ],
+  "reference": "ISO 4017 Table 1 nominal s, k; grade A minimums for e and dw; mean of c min/max; thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "iso4017-m16x50",
+  "name": "M16 × 50 hex head screw (fully threaded)",
+  "family": "Hex head screws",
+  "standard": "ISO 4017 / DIN 933",
+  "category": "Hardware",
+  "key": "M16×2 · L 50 mm · 24 mm AF · head 10 mm",
+  "keywords": "m16 hex set screw hexagon head bolt fully threaded din 933 iso 4017 50mm zinc 8.8 tap bolt",
+  "summary": "Hexagon head screw threaded to the head, M16 coarse thread, 50 mm long. True ISO 68-1 helical thread with chamfered tip and a short runout under the head; hex head with 30° top chamfer and a washer face. Zinc-plated steel, property class 8.8.",
+  "specs": [
+   [
+    "Thread",
+    "M16 × 2 (coarse)"
+   ],
+   [
+    "Length (under head) l",
+    "50 mm"
+   ],
+   [
+    "Width across flats s",
+    "24 mm"
+   ],
+   [
+    "Width across corners e (min)",
+    "26.75 mm"
+   ],
+   [
+    "Head height k",
+    "10 mm"
+   ],
+   [
+    "Washer face dia. dw (min)",
+    "22.49 mm"
+   ],
+   [
+    "Washer face height c",
+    "0.5 mm"
+   ],
+   [
+    "Unthreaded under head a (max)",
+    "6 mm"
+   ],
+   [
+    "Material",
+    "Steel, class 8.8, zinc plated"
+   ],
+   [
+    "Origin",
+    "Underside of head (bearing face)"
+   ]
+  ],
+  "tris": 15546,
+  "glb": "models/iso4017-m16x50.glb",
+  "thumb": "thumbs/iso4017-m16x50.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "Westfield Fasteners — ISO 4017 hexagon head screw table (s, k, e, dw, c, a)",
+    "url": "https://westfieldfasteners.co.uk/Standards/ScrewBolt-HexHd4017-M-THRfull.pdf"
+   },
+   {
+    "label": "BOLTS open library — ISO 4017 dimensions",
+    "url": "https://boltsparts.github.io/en/parts/standards/ISO4017.html"
+   },
+   {
+    "label": "Engineers Edge — ISO hex head screw (ISO 4014/4017)",
+    "url": "https://engineersedge.com/iso_hex_head_screw.htm"
+   }
+  ],
+  "reference": "ISO 4017 Table 1 nominal s, k; grade A minimums for e and dw; mean of c min/max; thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "iso4017-m16x60",
+  "name": "M16 × 60 hex head screw (fully threaded)",
+  "family": "Hex head screws",
+  "standard": "ISO 4017 / DIN 933",
+  "category": "Hardware",
+  "key": "M16×2 · L 60 mm · 24 mm AF · head 10 mm",
+  "keywords": "m16 hex set screw hexagon head bolt fully threaded din 933 iso 4017 60mm zinc 8.8 tap bolt",
+  "summary": "Hexagon head screw threaded to the head, M16 coarse thread, 60 mm long. True ISO 68-1 helical thread with chamfered tip and a short runout under the head; hex head with 30° top chamfer and a washer face. Zinc-plated steel, property class 8.8.",
+  "specs": [
+   [
+    "Thread",
+    "M16 × 2 (coarse)"
+   ],
+   [
+    "Length (under head) l",
+    "60 mm"
+   ],
+   [
+    "Width across flats s",
+    "24 mm"
+   ],
+   [
+    "Width across corners e (min)",
+    "26.75 mm"
+   ],
+   [
+    "Head height k",
+    "10 mm"
+   ],
+   [
+    "Washer face dia. dw (min)",
+    "22.49 mm"
+   ],
+   [
+    "Washer face height c",
+    "0.5 mm"
+   ],
+   [
+    "Unthreaded under head a (max)",
+    "6 mm"
+   ],
+   [
+    "Material",
+    "Steel, class 8.8, zinc plated"
+   ],
+   [
+    "Origin",
+    "Underside of head (bearing face)"
+   ]
+  ],
+  "tris": 18426,
+  "glb": "models/iso4017-m16x60.glb",
+  "thumb": "thumbs/iso4017-m16x60.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "Westfield Fasteners — ISO 4017 hexagon head screw table (s, k, e, dw, c, a)",
+    "url": "https://westfieldfasteners.co.uk/Standards/ScrewBolt-HexHd4017-M-THRfull.pdf"
+   },
+   {
+    "label": "BOLTS open library — ISO 4017 dimensions",
+    "url": "https://boltsparts.github.io/en/parts/standards/ISO4017.html"
+   },
+   {
+    "label": "Engineers Edge — ISO hex head screw (ISO 4014/4017)",
+    "url": "https://engineersedge.com/iso_hex_head_screw.htm"
+   }
+  ],
+  "reference": "ISO 4017 Table 1 nominal s, k; grade A minimums for e and dw; mean of c min/max; thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "iso4017-m16x80",
+  "name": "M16 × 80 hex head screw (fully threaded)",
+  "family": "Hex head screws",
+  "standard": "ISO 4017 / DIN 933",
+  "category": "Hardware",
+  "key": "M16×2 · L 80 mm · 24 mm AF · head 10 mm",
+  "keywords": "m16 hex set screw hexagon head bolt fully threaded din 933 iso 4017 80mm zinc 8.8 tap bolt",
+  "summary": "Hexagon head screw threaded to the head, M16 coarse thread, 80 mm long. True ISO 68-1 helical thread with chamfered tip and a short runout under the head; hex head with 30° top chamfer and a washer face. Zinc-plated steel, property class 8.8.",
+  "specs": [
+   [
+    "Thread",
+    "M16 × 2 (coarse)"
+   ],
+   [
+    "Length (under head) l",
+    "80 mm"
+   ],
+   [
+    "Width across flats s",
+    "24 mm"
+   ],
+   [
+    "Width across corners e (min)",
+    "26.75 mm"
+   ],
+   [
+    "Head height k",
+    "10 mm"
+   ],
+   [
+    "Washer face dia. dw (min)",
+    "22.49 mm"
+   ],
+   [
+    "Washer face height c",
+    "0.5 mm"
+   ],
+   [
+    "Unthreaded under head a (max)",
+    "6 mm"
+   ],
+   [
+    "Material",
+    "Steel, class 8.8, zinc plated"
+   ],
+   [
+    "Origin",
+    "Underside of head (bearing face)"
+   ]
+  ],
+  "tris": 24186,
+  "glb": "models/iso4017-m16x80.glb",
+  "thumb": "thumbs/iso4017-m16x80.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "Westfield Fasteners — ISO 4017 hexagon head screw table (s, k, e, dw, c, a)",
+    "url": "https://westfieldfasteners.co.uk/Standards/ScrewBolt-HexHd4017-M-THRfull.pdf"
+   },
+   {
+    "label": "BOLTS open library — ISO 4017 dimensions",
+    "url": "https://boltsparts.github.io/en/parts/standards/ISO4017.html"
+   },
+   {
+    "label": "Engineers Edge — ISO hex head screw (ISO 4014/4017)",
+    "url": "https://engineersedge.com/iso_hex_head_screw.htm"
+   }
+  ],
+  "reference": "ISO 4017 Table 1 nominal s, k; grade A minimums for e and dw; mean of c min/max; thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "iso4017-m16x100",
+  "name": "M16 × 100 hex head screw (fully threaded)",
+  "family": "Hex head screws",
+  "standard": "ISO 4017 / DIN 933",
+  "category": "Hardware",
+  "key": "M16×2 · L 100 mm · 24 mm AF · head 10 mm",
+  "keywords": "m16 hex set screw hexagon head bolt fully threaded din 933 iso 4017 100mm zinc 8.8 tap bolt",
+  "summary": "Hexagon head screw threaded to the head, M16 coarse thread, 100 mm long. True ISO 68-1 helical thread with chamfered tip and a short runout under the head; hex head with 30° top chamfer and a washer face. Zinc-plated steel, property class 8.8.",
+  "specs": [
+   [
+    "Thread",
+    "M16 × 2 (coarse)"
+   ],
+   [
+    "Length (under head) l",
+    "100 mm"
+   ],
+   [
+    "Width across flats s",
+    "24 mm"
+   ],
+   [
+    "Width across corners e (min)",
+    "26.75 mm"
+   ],
+   [
+    "Head height k",
+    "10 mm"
+   ],
+   [
+    "Washer face dia. dw (min)",
+    "22.49 mm"
+   ],
+   [
+    "Washer face height c",
+    "0.5 mm"
+   ],
+   [
+    "Unthreaded under head a (max)",
+    "6 mm"
+   ],
+   [
+    "Material",
+    "Steel, class 8.8, zinc plated"
+   ],
+   [
+    "Origin",
+    "Underside of head (bearing face)"
+   ]
+  ],
+  "tris": 29946,
+  "glb": "models/iso4017-m16x100.glb",
+  "thumb": "thumbs/iso4017-m16x100.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "Westfield Fasteners — ISO 4017 hexagon head screw table (s, k, e, dw, c, a)",
+    "url": "https://westfieldfasteners.co.uk/Standards/ScrewBolt-HexHd4017-M-THRfull.pdf"
+   },
+   {
+    "label": "BOLTS open library — ISO 4017 dimensions",
+    "url": "https://boltsparts.github.io/en/parts/standards/ISO4017.html"
+   },
+   {
+    "label": "Engineers Edge — ISO hex head screw (ISO 4014/4017)",
+    "url": "https://engineersedge.com/iso_hex_head_screw.htm"
+   }
+  ],
+  "reference": "ISO 4017 Table 1 nominal s, k; grade A minimums for e and dw; mean of c min/max; thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "iso4017-m20x50",
+  "name": "M20 × 50 hex head screw (fully threaded)",
+  "family": "Hex head screws",
+  "standard": "ISO 4017 / DIN 933",
+  "category": "Hardware",
+  "key": "M20×2.5 · L 50 mm · 30 mm AF · head 12.5 mm",
+  "keywords": "m20 hex set screw hexagon head bolt fully threaded din 933 iso 4017 50mm zinc 8.8 tap bolt",
+  "summary": "Hexagon head screw threaded to the head, M20 coarse thread, 50 mm long. True ISO 68-1 helical thread with chamfered tip and a short runout under the head; hex head with 30° top chamfer and a washer face. Zinc-plated steel, property class 8.8.",
+  "specs": [
+   [
+    "Thread",
+    "M20 × 2.5 (coarse)"
+   ],
+   [
+    "Length (under head) l",
+    "50 mm"
+   ],
+   [
+    "Width across flats s",
+    "30 mm"
+   ],
+   [
+    "Width across corners e (min)",
+    "33.53 mm"
+   ],
+   [
+    "Head height k",
+    "12.5 mm"
+   ],
+   [
+    "Washer face dia. dw (min)",
+    "28.19 mm"
+   ],
+   [
+    "Washer face height c",
+    "0.5 mm"
+   ],
+   [
+    "Unthreaded under head a (max)",
+    "7.5 mm"
+   ],
+   [
+    "Material",
+    "Steel, class 8.8, zinc plated"
+   ],
+   [
+    "Origin",
+    "Underside of head (bearing face)"
+   ]
+  ],
+  "tris": 12666,
+  "glb": "models/iso4017-m20x50.glb",
+  "thumb": "thumbs/iso4017-m20x50.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "Westfield Fasteners — ISO 4017 hexagon head screw table (s, k, e, dw, c, a)",
+    "url": "https://westfieldfasteners.co.uk/Standards/ScrewBolt-HexHd4017-M-THRfull.pdf"
+   },
+   {
+    "label": "BOLTS open library — ISO 4017 dimensions",
+    "url": "https://boltsparts.github.io/en/parts/standards/ISO4017.html"
+   },
+   {
+    "label": "Engineers Edge — ISO hex head screw (ISO 4014/4017)",
+    "url": "https://engineersedge.com/iso_hex_head_screw.htm"
+   }
+  ],
+  "reference": "ISO 4017 Table 1 nominal s, k; grade A minimums for e and dw; mean of c min/max; thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "iso4017-m20x60",
+  "name": "M20 × 60 hex head screw (fully threaded)",
+  "family": "Hex head screws",
+  "standard": "ISO 4017 / DIN 933",
+  "category": "Hardware",
+  "key": "M20×2.5 · L 60 mm · 30 mm AF · head 12.5 mm",
+  "keywords": "m20 hex set screw hexagon head bolt fully threaded din 933 iso 4017 60mm zinc 8.8 tap bolt",
+  "summary": "Hexagon head screw threaded to the head, M20 coarse thread, 60 mm long. True ISO 68-1 helical thread with chamfered tip and a short runout under the head; hex head with 30° top chamfer and a washer face. Zinc-plated steel, property class 8.8.",
+  "specs": [
+   [
+    "Thread",
+    "M20 × 2.5 (coarse)"
+   ],
+   [
+    "Length (under head) l",
+    "60 mm"
+   ],
+   [
+    "Width across flats s",
+    "30 mm"
+   ],
+   [
+    "Width across corners e (min)",
+    "33.53 mm"
+   ],
+   [
+    "Head height k",
+    "12.5 mm"
+   ],
+   [
+    "Washer face dia. dw (min)",
+    "28.19 mm"
+   ],
+   [
+    "Washer face height c",
+    "0.5 mm"
+   ],
+   [
+    "Unthreaded under head a (max)",
+    "7.5 mm"
+   ],
+   [
+    "Material",
+    "Steel, class 8.8, zinc plated"
+   ],
+   [
+    "Origin",
+    "Underside of head (bearing face)"
+   ]
+  ],
+  "tris": 14970,
+  "glb": "models/iso4017-m20x60.glb",
+  "thumb": "thumbs/iso4017-m20x60.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "Westfield Fasteners — ISO 4017 hexagon head screw table (s, k, e, dw, c, a)",
+    "url": "https://westfieldfasteners.co.uk/Standards/ScrewBolt-HexHd4017-M-THRfull.pdf"
+   },
+   {
+    "label": "BOLTS open library — ISO 4017 dimensions",
+    "url": "https://boltsparts.github.io/en/parts/standards/ISO4017.html"
+   },
+   {
+    "label": "Engineers Edge — ISO hex head screw (ISO 4014/4017)",
+    "url": "https://engineersedge.com/iso_hex_head_screw.htm"
+   }
+  ],
+  "reference": "ISO 4017 Table 1 nominal s, k; grade A minimums for e and dw; mean of c min/max; thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "iso4017-m20x80",
+  "name": "M20 × 80 hex head screw (fully threaded)",
+  "family": "Hex head screws",
+  "standard": "ISO 4017 / DIN 933",
+  "category": "Hardware",
+  "key": "M20×2.5 · L 80 mm · 30 mm AF · head 12.5 mm",
+  "keywords": "m20 hex set screw hexagon head bolt fully threaded din 933 iso 4017 80mm zinc 8.8 tap bolt",
+  "summary": "Hexagon head screw threaded to the head, M20 coarse thread, 80 mm long. True ISO 68-1 helical thread with chamfered tip and a short runout under the head; hex head with 30° top chamfer and a washer face. Zinc-plated steel, property class 8.8.",
+  "specs": [
+   [
+    "Thread",
+    "M20 × 2.5 (coarse)"
+   ],
+   [
+    "Length (under head) l",
+    "80 mm"
+   ],
+   [
+    "Width across flats s",
+    "30 mm"
+   ],
+   [
+    "Width across corners e (min)",
+    "33.53 mm"
+   ],
+   [
+    "Head height k",
+    "12.5 mm"
+   ],
+   [
+    "Washer face dia. dw (min)",
+    "28.19 mm"
+   ],
+   [
+    "Washer face height c",
+    "0.5 mm"
+   ],
+   [
+    "Unthreaded under head a (max)",
+    "7.5 mm"
+   ],
+   [
+    "Material",
+    "Steel, class 8.8, zinc plated"
+   ],
+   [
+    "Origin",
+    "Underside of head (bearing face)"
+   ]
+  ],
+  "tris": 19578,
+  "glb": "models/iso4017-m20x80.glb",
+  "thumb": "thumbs/iso4017-m20x80.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "Westfield Fasteners — ISO 4017 hexagon head screw table (s, k, e, dw, c, a)",
+    "url": "https://westfieldfasteners.co.uk/Standards/ScrewBolt-HexHd4017-M-THRfull.pdf"
+   },
+   {
+    "label": "BOLTS open library — ISO 4017 dimensions",
+    "url": "https://boltsparts.github.io/en/parts/standards/ISO4017.html"
+   },
+   {
+    "label": "Engineers Edge — ISO hex head screw (ISO 4014/4017)",
+    "url": "https://engineersedge.com/iso_hex_head_screw.htm"
+   }
+  ],
+  "reference": "ISO 4017 Table 1 nominal s, k; grade A minimums for e and dw; mean of c min/max; thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "iso4017-m20x100",
+  "name": "M20 × 100 hex head screw (fully threaded)",
+  "family": "Hex head screws",
+  "standard": "ISO 4017 / DIN 933",
+  "category": "Hardware",
+  "key": "M20×2.5 · L 100 mm · 30 mm AF · head 12.5 mm",
+  "keywords": "m20 hex set screw hexagon head bolt fully threaded din 933 iso 4017 100mm zinc 8.8 tap bolt",
+  "summary": "Hexagon head screw threaded to the head, M20 coarse thread, 100 mm long. True ISO 68-1 helical thread with chamfered tip and a short runout under the head; hex head with 30° top chamfer and a washer face. Zinc-plated steel, property class 8.8.",
+  "specs": [
+   [
+    "Thread",
+    "M20 × 2.5 (coarse)"
+   ],
+   [
+    "Length (under head) l",
+    "100 mm"
+   ],
+   [
+    "Width across flats s",
+    "30 mm"
+   ],
+   [
+    "Width across corners e (min)",
+    "33.53 mm"
+   ],
+   [
+    "Head height k",
+    "12.5 mm"
+   ],
+   [
+    "Washer face dia. dw (min)",
+    "28.19 mm"
+   ],
+   [
+    "Washer face height c",
+    "0.5 mm"
+   ],
+   [
+    "Unthreaded under head a (max)",
+    "7.5 mm"
+   ],
+   [
+    "Material",
+    "Steel, class 8.8, zinc plated"
+   ],
+   [
+    "Origin",
+    "Underside of head (bearing face)"
+   ]
+  ],
+  "tris": 24186,
+  "glb": "models/iso4017-m20x100.glb",
+  "thumb": "thumbs/iso4017-m20x100.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "Westfield Fasteners — ISO 4017 hexagon head screw table (s, k, e, dw, c, a)",
+    "url": "https://westfieldfasteners.co.uk/Standards/ScrewBolt-HexHd4017-M-THRfull.pdf"
+   },
+   {
+    "label": "BOLTS open library — ISO 4017 dimensions",
+    "url": "https://boltsparts.github.io/en/parts/standards/ISO4017.html"
+   },
+   {
+    "label": "Engineers Edge — ISO hex head screw (ISO 4014/4017)",
+    "url": "https://engineersedge.com/iso_hex_head_screw.htm"
+   }
+  ],
+  "reference": "ISO 4017 Table 1 nominal s, k; grade A minimums for e and dw; mean of c min/max; thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "iso4017-m24x60",
+  "name": "M24 × 60 hex head screw (fully threaded)",
+  "family": "Hex head screws",
+  "standard": "ISO 4017 / DIN 933",
+  "category": "Hardware",
+  "key": "M24×3 · L 60 mm · 36 mm AF · head 15 mm",
+  "keywords": "m24 hex set screw hexagon head bolt fully threaded din 933 iso 4017 60mm zinc 8.8 tap bolt",
+  "summary": "Hexagon head screw threaded to the head, M24 coarse thread, 60 mm long. True ISO 68-1 helical thread with chamfered tip and a short runout under the head; hex head with 30° top chamfer and a washer face. Zinc-plated steel, property class 8.8.",
+  "specs": [
+   [
+    "Thread",
+    "M24 × 3 (coarse)"
+   ],
+   [
+    "Length (under head) l",
+    "60 mm"
+   ],
+   [
+    "Width across flats s",
+    "36 mm"
+   ],
+   [
+    "Width across corners e (min)",
+    "39.98 mm"
+   ],
+   [
+    "Head height k",
+    "15 mm"
+   ],
+   [
+    "Washer face dia. dw (min)",
+    "33.61 mm"
+   ],
+   [
+    "Washer face height c",
+    "0.5 mm"
+   ],
+   [
+    "Unthreaded under head a (max)",
+    "9 mm"
+   ],
+   [
+    "Material",
+    "Steel, class 8.8, zinc plated"
+   ],
+   [
+    "Origin",
+    "Underside of head (bearing face)"
+   ]
+  ],
+  "tris": 12666,
+  "glb": "models/iso4017-m24x60.glb",
+  "thumb": "thumbs/iso4017-m24x60.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "Westfield Fasteners — ISO 4017 hexagon head screw table (s, k, e, dw, c, a)",
+    "url": "https://westfieldfasteners.co.uk/Standards/ScrewBolt-HexHd4017-M-THRfull.pdf"
+   },
+   {
+    "label": "BOLTS open library — ISO 4017 dimensions",
+    "url": "https://boltsparts.github.io/en/parts/standards/ISO4017.html"
+   },
+   {
+    "label": "Engineers Edge — ISO hex head screw (ISO 4014/4017)",
+    "url": "https://engineersedge.com/iso_hex_head_screw.htm"
+   }
+  ],
+  "reference": "ISO 4017 Table 1 nominal s, k; grade A minimums for e and dw; mean of c min/max; thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "iso4017-m24x80",
+  "name": "M24 × 80 hex head screw (fully threaded)",
+  "family": "Hex head screws",
+  "standard": "ISO 4017 / DIN 933",
+  "category": "Hardware",
+  "key": "M24×3 · L 80 mm · 36 mm AF · head 15 mm",
+  "keywords": "m24 hex set screw hexagon head bolt fully threaded din 933 iso 4017 80mm zinc 8.8 tap bolt",
+  "summary": "Hexagon head screw threaded to the head, M24 coarse thread, 80 mm long. True ISO 68-1 helical thread with chamfered tip and a short runout under the head; hex head with 30° top chamfer and a washer face. Zinc-plated steel, property class 8.8.",
+  "specs": [
+   [
+    "Thread",
+    "M24 × 3 (coarse)"
+   ],
+   [
+    "Length (under head) l",
+    "80 mm"
+   ],
+   [
+    "Width across flats s",
+    "36 mm"
+   ],
+   [
+    "Width across corners e (min)",
+    "39.98 mm"
+   ],
+   [
+    "Head height k",
+    "15 mm"
+   ],
+   [
+    "Washer face dia. dw (min)",
+    "33.61 mm"
+   ],
+   [
+    "Washer face height c",
+    "0.5 mm"
+   ],
+   [
+    "Unthreaded under head a (max)",
+    "9 mm"
+   ],
+   [
+    "Material",
+    "Steel, class 8.8, zinc plated"
+   ],
+   [
+    "Origin",
+    "Underside of head (bearing face)"
+   ]
+  ],
+  "tris": 16506,
+  "glb": "models/iso4017-m24x80.glb",
+  "thumb": "thumbs/iso4017-m24x80.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "Westfield Fasteners — ISO 4017 hexagon head screw table (s, k, e, dw, c, a)",
+    "url": "https://westfieldfasteners.co.uk/Standards/ScrewBolt-HexHd4017-M-THRfull.pdf"
+   },
+   {
+    "label": "BOLTS open library — ISO 4017 dimensions",
+    "url": "https://boltsparts.github.io/en/parts/standards/ISO4017.html"
+   },
+   {
+    "label": "Engineers Edge — ISO hex head screw (ISO 4014/4017)",
+    "url": "https://engineersedge.com/iso_hex_head_screw.htm"
+   }
+  ],
+  "reference": "ISO 4017 Table 1 nominal s, k; grade A minimums for e and dw; mean of c min/max; thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "iso4017-m24x100",
+  "name": "M24 × 100 hex head screw (fully threaded)",
+  "family": "Hex head screws",
+  "standard": "ISO 4017 / DIN 933",
+  "category": "Hardware",
+  "key": "M24×3 · L 100 mm · 36 mm AF · head 15 mm",
+  "keywords": "m24 hex set screw hexagon head bolt fully threaded din 933 iso 4017 100mm zinc 8.8 tap bolt",
+  "summary": "Hexagon head screw threaded to the head, M24 coarse thread, 100 mm long. True ISO 68-1 helical thread with chamfered tip and a short runout under the head; hex head with 30° top chamfer and a washer face. Zinc-plated steel, property class 8.8.",
+  "specs": [
+   [
+    "Thread",
+    "M24 × 3 (coarse)"
+   ],
+   [
+    "Length (under head) l",
+    "100 mm"
+   ],
+   [
+    "Width across flats s",
+    "36 mm"
+   ],
+   [
+    "Width across corners e (min)",
+    "39.98 mm"
+   ],
+   [
+    "Head height k",
+    "15 mm"
+   ],
+   [
+    "Washer face dia. dw (min)",
+    "33.61 mm"
+   ],
+   [
+    "Washer face height c",
+    "0.5 mm"
+   ],
+   [
+    "Unthreaded under head a (max)",
+    "9 mm"
+   ],
+   [
+    "Material",
+    "Steel, class 8.8, zinc plated"
+   ],
+   [
+    "Origin",
+    "Underside of head (bearing face)"
+   ]
+  ],
+  "tris": 20346,
+  "glb": "models/iso4017-m24x100.glb",
+  "thumb": "thumbs/iso4017-m24x100.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "Westfield Fasteners — ISO 4017 hexagon head screw table (s, k, e, dw, c, a)",
+    "url": "https://westfieldfasteners.co.uk/Standards/ScrewBolt-HexHd4017-M-THRfull.pdf"
+   },
+   {
+    "label": "BOLTS open library — ISO 4017 dimensions",
+    "url": "https://boltsparts.github.io/en/parts/standards/ISO4017.html"
+   },
+   {
+    "label": "Engineers Edge — ISO hex head screw (ISO 4014/4017)",
+    "url": "https://engineersedge.com/iso_hex_head_screw.htm"
+   }
+  ],
+  "reference": "ISO 4017 Table 1 nominal s, k; grade A minimums for e and dw; mean of c min/max; thread to ISO 68-1 basic profile."
+ }
+]
