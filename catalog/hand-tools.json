@@ -1,0 +1,3048 @@
+[
+ {
+  "slug": "tool-hexkey-iso2936-1_5",
+  "name": "1.5 mm hex key (L-shaped Allen key)",
+  "family": "Hex keys (L-shaped)",
+  "standard": "ISO 2936 / DIN ISO 2936",
+  "category": "Tools",
+  "key": "s 1.5 mm · l1 46.5 × l2 15.5 mm",
+  "keywords": "allen key 1.5mm hex key l key iso 2936 din 911 hexagon socket screw key",
+  "summary": "L-shaped hexagon socket screw key, 1.5 mm across flats, standard-series arm lengths from ISO 2936. Slightly rounded hex corners (across-corners within the e tolerance), formed 90° bend and chamfered ends. Black-oxide alloy steel.",
+  "specs": [
+   [
+    "Across flats s",
+    "1.5 mm"
+   ],
+   [
+    "Across corners e",
+    "1.63–1.68 mm (modelled 1.65)"
+   ],
+   [
+    "Long arm l1",
+    "46.5 mm"
+   ],
+   [
+    "Short arm l2",
+    "15.5 mm"
+   ],
+   [
+    "Inner bend radius",
+    "1.5 mm (typical, not tabulated)"
+   ],
+   [
+    "Fits",
+    "ISO 4762 / ISO 10642 socket screws with s = 1.5 mm"
+   ]
+  ],
+  "tris": 828,
+  "glb": "models/tool-hexkey-iso2936-1_5.glb",
+  "thumb": "thumbs/tool-hexkey-iso2936-1_5.jpg",
+  "orbit": "20deg 40deg auto",
+  "sources": [
+   {
+    "label": "AMES — Hex socket screw key chart (ISO 2936:2001)",
+    "url": "https://amesweb.info/Tools/Hexagon-Socket-Screw-Key-Chart.aspx"
+   },
+   {
+    "label": "fasten.it — DIN ISO 2936 dimension table",
+    "url": "https://fasten.it/en/norms/norm/din_iso_2936"
+   }
+  ],
+  "reference": "ISO 2936:2001 table — s, e, l1 (standard series), l2. Bend radius and end chamfer are typical forming values (not tabulated)."
+ },
+ {
+  "slug": "tool-hexkey-iso2936-2",
+  "name": "2 mm hex key (L-shaped Allen key)",
+  "family": "Hex keys (L-shaped)",
+  "standard": "ISO 2936 / DIN ISO 2936",
+  "category": "Tools",
+  "key": "s 2 mm · l1 52 × l2 18 mm",
+  "keywords": "allen key 2mm hex key l key iso 2936 din 911 hexagon socket screw key",
+  "summary": "L-shaped hexagon socket screw key, 2 mm across flats, standard-series arm lengths from ISO 2936. Slightly rounded hex corners (across-corners within the e tolerance), formed 90° bend and chamfered ends. Black-oxide alloy steel.",
+  "specs": [
+   [
+    "Across flats s",
+    "2 mm"
+   ],
+   [
+    "Across corners e",
+    "2.18–2.25 mm (modelled 2.21)"
+   ],
+   [
+    "Long arm l1",
+    "52 mm"
+   ],
+   [
+    "Short arm l2",
+    "18 mm"
+   ],
+   [
+    "Inner bend radius",
+    "2 mm (typical, not tabulated)"
+   ],
+   [
+    "Fits",
+    "ISO 4762 / ISO 10642 socket screws with s = 2 mm"
+   ]
+  ],
+  "tris": 828,
+  "glb": "models/tool-hexkey-iso2936-2.glb",
+  "thumb": "thumbs/tool-hexkey-iso2936-2.jpg",
+  "orbit": "20deg 40deg auto",
+  "sources": [
+   {
+    "label": "AMES — Hex socket screw key chart (ISO 2936:2001)",
+    "url": "https://amesweb.info/Tools/Hexagon-Socket-Screw-Key-Chart.aspx"
+   },
+   {
+    "label": "fasten.it — DIN ISO 2936 dimension table",
+    "url": "https://fasten.it/en/norms/norm/din_iso_2936"
+   }
+  ],
+  "reference": "ISO 2936:2001 table — s, e, l1 (standard series), l2. Bend radius and end chamfer are typical forming values (not tabulated)."
+ },
+ {
+  "slug": "tool-hexkey-iso2936-2_5",
+  "name": "2.5 mm hex key (L-shaped Allen key)",
+  "family": "Hex keys (L-shaped)",
+  "standard": "ISO 2936 / DIN ISO 2936",
+  "category": "Tools",
+  "key": "s 2.5 mm · l1 58.5 × l2 20.5 mm",
+  "keywords": "allen key 2.5mm hex key l key iso 2936 din 911 hexagon socket screw key",
+  "summary": "L-shaped hexagon socket screw key, 2.5 mm across flats, standard-series arm lengths from ISO 2936. Slightly rounded hex corners (across-corners within the e tolerance), formed 90° bend and chamfered ends. Black-oxide alloy steel.",
+  "specs": [
+   [
+    "Across flats s",
+    "2.5 mm"
+   ],
+   [
+    "Across corners e",
+    "2.75–2.82 mm (modelled 2.79)"
+   ],
+   [
+    "Long arm l1",
+    "58.5 mm"
+   ],
+   [
+    "Short arm l2",
+    "20.5 mm"
+   ],
+   [
+    "Inner bend radius",
+    "2.5 mm (typical, not tabulated)"
+   ],
+   [
+    "Fits",
+    "ISO 4762 / ISO 10642 socket screws with s = 2.5 mm"
+   ]
+  ],
+  "tris": 828,
+  "glb": "models/tool-hexkey-iso2936-2_5.glb",
+  "thumb": "thumbs/tool-hexkey-iso2936-2_5.jpg",
+  "orbit": "20deg 40deg auto",
+  "sources": [
+   {
+    "label": "AMES — Hex socket screw key chart (ISO 2936:2001)",
+    "url": "https://amesweb.info/Tools/Hexagon-Socket-Screw-Key-Chart.aspx"
+   },
+   {
+    "label": "fasten.it — DIN ISO 2936 dimension table",
+    "url": "https://fasten.it/en/norms/norm/din_iso_2936"
+   }
+  ],
+  "reference": "ISO 2936:2001 table — s, e, l1 (standard series), l2. Bend radius and end chamfer are typical forming values (not tabulated)."
+ },
+ {
+  "slug": "tool-hexkey-iso2936-3",
+  "name": "3 mm hex key (L-shaped Allen key)",
+  "family": "Hex keys (L-shaped)",
+  "standard": "ISO 2936 / DIN ISO 2936",
+  "category": "Tools",
+  "key": "s 3 mm · l1 66 × l2 23 mm",
+  "keywords": "allen key 3mm hex key l key iso 2936 din 911 hexagon socket screw key",
+  "summary": "L-shaped hexagon socket screw key, 3 mm across flats, standard-series arm lengths from ISO 2936. Slightly rounded hex corners (across-corners within the e tolerance), formed 90° bend and chamfered ends. Black-oxide alloy steel.",
+  "specs": [
+   [
+    "Across flats s",
+    "3 mm"
+   ],
+   [
+    "Across corners e",
+    "3.31–3.39 mm (modelled 3.35)"
+   ],
+   [
+    "Long arm l1",
+    "66 mm"
+   ],
+   [
+    "Short arm l2",
+    "23 mm"
+   ],
+   [
+    "Inner bend radius",
+    "3 mm (typical, not tabulated)"
+   ],
+   [
+    "Fits",
+    "ISO 4762 / ISO 10642 socket screws with s = 3 mm"
+   ]
+  ],
+  "tris": 828,
+  "glb": "models/tool-hexkey-iso2936-3.glb",
+  "thumb": "thumbs/tool-hexkey-iso2936-3.jpg",
+  "orbit": "20deg 40deg auto",
+  "sources": [
+   {
+    "label": "AMES — Hex socket screw key chart (ISO 2936:2001)",
+    "url": "https://amesweb.info/Tools/Hexagon-Socket-Screw-Key-Chart.aspx"
+   },
+   {
+    "label": "fasten.it — DIN ISO 2936 dimension table",
+    "url": "https://fasten.it/en/norms/norm/din_iso_2936"
+   }
+  ],
+  "reference": "ISO 2936:2001 table — s, e, l1 (standard series), l2. Bend radius and end chamfer are typical forming values (not tabulated)."
+ },
+ {
+  "slug": "tool-hexkey-iso2936-4",
+  "name": "4 mm hex key (L-shaped Allen key)",
+  "family": "Hex keys (L-shaped)",
+  "standard": "ISO 2936 / DIN ISO 2936",
+  "category": "Tools",
+  "key": "s 4 mm · l1 74 × l2 29 mm",
+  "keywords": "allen key 4mm hex key l key iso 2936 din 911 hexagon socket screw key",
+  "summary": "L-shaped hexagon socket screw key, 4 mm across flats, standard-series arm lengths from ISO 2936. Slightly rounded hex corners (across-corners within the e tolerance), formed 90° bend and chamfered ends. Black-oxide alloy steel.",
+  "specs": [
+   [
+    "Across flats s",
+    "4 mm"
+   ],
+   [
+    "Across corners e",
+    "4.44–4.53 mm (modelled 4.49)"
+   ],
+   [
+    "Long arm l1",
+    "74 mm"
+   ],
+   [
+    "Short arm l2",
+    "29 mm"
+   ],
+   [
+    "Inner bend radius",
+    "4 mm (typical, not tabulated)"
+   ],
+   [
+    "Fits",
+    "ISO 4762 / ISO 10642 socket screws with s = 4 mm"
+   ]
+  ],
+  "tris": 828,
+  "glb": "models/tool-hexkey-iso2936-4.glb",
+  "thumb": "thumbs/tool-hexkey-iso2936-4.jpg",
+  "orbit": "20deg 40deg auto",
+  "sources": [
+   {
+    "label": "AMES — Hex socket screw key chart (ISO 2936:2001)",
+    "url": "https://amesweb.info/Tools/Hexagon-Socket-Screw-Key-Chart.aspx"
+   },
+   {
+    "label": "fasten.it — DIN ISO 2936 dimension table",
+    "url": "https://fasten.it/en/norms/norm/din_iso_2936"
+   }
+  ],
+  "reference": "ISO 2936:2001 table — s, e, l1 (standard series), l2. Bend radius and end chamfer are typical forming values (not tabulated)."
+ },
+ {
+  "slug": "tool-hexkey-iso2936-5",
+  "name": "5 mm hex key (L-shaped Allen key)",
+  "family": "Hex keys (L-shaped)",
+  "standard": "ISO 2936 / DIN ISO 2936",
+  "category": "Tools",
+  "key": "s 5 mm · l1 85 × l2 33 mm",
+  "keywords": "allen key 5mm hex key l key iso 2936 din 911 hexagon socket screw key",
+  "summary": "L-shaped hexagon socket screw key, 5 mm across flats, standard-series arm lengths from ISO 2936. Slightly rounded hex corners (across-corners within the e tolerance), formed 90° bend and chamfered ends. Black-oxide alloy steel.",
+  "specs": [
+   [
+    "Across flats s",
+    "5 mm"
+   ],
+   [
+    "Across corners e",
+    "5.58–5.67 mm (modelled 5.62)"
+   ],
+   [
+    "Long arm l1",
+    "85 mm"
+   ],
+   [
+    "Short arm l2",
+    "33 mm"
+   ],
+   [
+    "Inner bend radius",
+    "5 mm (typical, not tabulated)"
+   ],
+   [
+    "Fits",
+    "ISO 4762 / ISO 10642 socket screws with s = 5 mm"
+   ]
+  ],
+  "tris": 828,
+  "glb": "models/tool-hexkey-iso2936-5.glb",
+  "thumb": "thumbs/tool-hexkey-iso2936-5.jpg",
+  "orbit": "20deg 40deg auto",
+  "sources": [
+   {
+    "label": "AMES — Hex socket screw key chart (ISO 2936:2001)",
+    "url": "https://amesweb.info/Tools/Hexagon-Socket-Screw-Key-Chart.aspx"
+   },
+   {
+    "label": "fasten.it — DIN ISO 2936 dimension table",
+    "url": "https://fasten.it/en/norms/norm/din_iso_2936"
+   }
+  ],
+  "reference": "ISO 2936:2001 table — s, e, l1 (standard series), l2. Bend radius and end chamfer are typical forming values (not tabulated)."
+ },
+ {
+  "slug": "tool-hexkey-iso2936-6",
+  "name": "6 mm hex key (L-shaped Allen key)",
+  "family": "Hex keys (L-shaped)",
+  "standard": "ISO 2936 / DIN ISO 2936",
+  "category": "Tools",
+  "key": "s 6 mm · l1 96 × l2 38 mm",
+  "keywords": "allen key 6mm hex key l key iso 2936 din 911 hexagon socket screw key",
+  "summary": "L-shaped hexagon socket screw key, 6 mm across flats, standard-series arm lengths from ISO 2936. Slightly rounded hex corners (across-corners within the e tolerance), formed 90° bend and chamfered ends. Black-oxide alloy steel.",
+  "specs": [
+   [
+    "Across flats s",
+    "6 mm"
+   ],
+   [
+    "Across corners e",
+    "6.71–6.81 mm (modelled 6.76)"
+   ],
+   [
+    "Long arm l1",
+    "96 mm"
+   ],
+   [
+    "Short arm l2",
+    "38 mm"
+   ],
+   [
+    "Inner bend radius",
+    "6 mm (typical, not tabulated)"
+   ],
+   [
+    "Fits",
+    "ISO 4762 / ISO 10642 socket screws with s = 6 mm"
+   ]
+  ],
+  "tris": 828,
+  "glb": "models/tool-hexkey-iso2936-6.glb",
+  "thumb": "thumbs/tool-hexkey-iso2936-6.jpg",
+  "orbit": "20deg 40deg auto",
+  "sources": [
+   {
+    "label": "AMES — Hex socket screw key chart (ISO 2936:2001)",
+    "url": "https://amesweb.info/Tools/Hexagon-Socket-Screw-Key-Chart.aspx"
+   },
+   {
+    "label": "fasten.it — DIN ISO 2936 dimension table",
+    "url": "https://fasten.it/en/norms/norm/din_iso_2936"
+   }
+  ],
+  "reference": "ISO 2936:2001 table — s, e, l1 (standard series), l2. Bend radius and end chamfer are typical forming values (not tabulated)."
+ },
+ {
+  "slug": "tool-hexkey-iso2936-8",
+  "name": "8 mm hex key (L-shaped Allen key)",
+  "family": "Hex keys (L-shaped)",
+  "standard": "ISO 2936 / DIN ISO 2936",
+  "category": "Tools",
+  "key": "s 8 mm · l1 108 × l2 44 mm",
+  "keywords": "allen key 8mm hex key l key iso 2936 din 911 hexagon socket screw key",
+  "summary": "L-shaped hexagon socket screw key, 8 mm across flats, standard-series arm lengths from ISO 2936. Slightly rounded hex corners (across-corners within the e tolerance), formed 90° bend and chamfered ends. Black-oxide alloy steel.",
+  "specs": [
+   [
+    "Across flats s",
+    "8 mm"
+   ],
+   [
+    "Across corners e",
+    "8.97–9.09 mm (modelled 9.03)"
+   ],
+   [
+    "Long arm l1",
+    "108 mm"
+   ],
+   [
+    "Short arm l2",
+    "44 mm"
+   ],
+   [
+    "Inner bend radius",
+    "8 mm (typical, not tabulated)"
+   ],
+   [
+    "Fits",
+    "ISO 4762 / ISO 10642 socket screws with s = 8 mm"
+   ]
+  ],
+  "tris": 828,
+  "glb": "models/tool-hexkey-iso2936-8.glb",
+  "thumb": "thumbs/tool-hexkey-iso2936-8.jpg",
+  "orbit": "20deg 40deg auto",
+  "sources": [
+   {
+    "label": "AMES — Hex socket screw key chart (ISO 2936:2001)",
+    "url": "https://amesweb.info/Tools/Hexagon-Socket-Screw-Key-Chart.aspx"
+   },
+   {
+    "label": "fasten.it — DIN ISO 2936 dimension table",
+    "url": "https://fasten.it/en/norms/norm/din_iso_2936"
+   }
+  ],
+  "reference": "ISO 2936:2001 table — s, e, l1 (standard series), l2. Bend radius and end chamfer are typical forming values (not tabulated)."
+ },
+ {
+  "slug": "tool-hexkey-iso2936-10",
+  "name": "10 mm hex key (L-shaped Allen key)",
+  "family": "Hex keys (L-shaped)",
+  "standard": "ISO 2936 / DIN ISO 2936",
+  "category": "Tools",
+  "key": "s 10 mm · l1 122 × l2 50 mm",
+  "keywords": "allen key 10mm hex key l key iso 2936 din 911 hexagon socket screw key",
+  "summary": "L-shaped hexagon socket screw key, 10 mm across flats, standard-series arm lengths from ISO 2936. Slightly rounded hex corners (across-corners within the e tolerance), formed 90° bend and chamfered ends. Black-oxide alloy steel.",
+  "specs": [
+   [
+    "Across flats s",
+    "10 mm"
+   ],
+   [
+    "Across corners e",
+    "11.23–11.37 mm (modelled 11.30)"
+   ],
+   [
+    "Long arm l1",
+    "122 mm"
+   ],
+   [
+    "Short arm l2",
+    "50 mm"
+   ],
+   [
+    "Inner bend radius",
+    "10 mm (typical, not tabulated)"
+   ],
+   [
+    "Fits",
+    "ISO 4762 / ISO 10642 socket screws with s = 10 mm"
+   ]
+  ],
+  "tris": 828,
+  "glb": "models/tool-hexkey-iso2936-10.glb",
+  "thumb": "thumbs/tool-hexkey-iso2936-10.jpg",
+  "orbit": "20deg 40deg auto",
+  "sources": [
+   {
+    "label": "AMES — Hex socket screw key chart (ISO 2936:2001)",
+    "url": "https://amesweb.info/Tools/Hexagon-Socket-Screw-Key-Chart.aspx"
+   },
+   {
+    "label": "fasten.it — DIN ISO 2936 dimension table",
+    "url": "https://fasten.it/en/norms/norm/din_iso_2936"
+   }
+  ],
+  "reference": "ISO 2936:2001 table — s, e, l1 (standard series), l2. Bend radius and end chamfer are typical forming values (not tabulated)."
+ },
+ {
+  "slug": "tool-spanner-din3113-6",
+  "name": "6 mm combination spanner",
+  "family": "Combination spanners",
+  "standard": "DIN 3113 form A / ISO 3318 / ISO 7738",
+  "category": "Tools",
+  "key": "6 mm · L 100 mm · ring Ø10 × 5.1 · jaw 14.2 × 3.4 mm",
+  "keywords": "6mm combination spanner wrench ring open end din 3113 iso 3318 12 point chrome vanadium",
+  "summary": "Combination spanner for 6 mm hexagon heads: open jaw angled 15° to the shank, 12-point ring cranked 15° out of plane, I-beam shank with a recessed web on both faces. Satin-chrome chrome-vanadium steel, no markings.",
+  "specs": [
+   [
+    "Width across flats",
+    "6 mm"
+   ],
+   [
+    "Overall length",
+    "100 mm"
+   ],
+   [
+    "Open-end head width / thickness",
+    "14.2 / 3.4 mm"
+   ],
+   [
+    "Ring head width / thickness",
+    "10 / 5.1 mm"
+   ],
+   [
+    "Jaw angle",
+    "15° to shank"
+   ],
+   [
+    "Ring offset",
+    "15°, 12-point bore"
+   ],
+   [
+    "Material",
+    "Chrome-vanadium steel, satin chrome"
+   ]
+  ],
+  "tris": 7500,
+  "glb": "models/tool-spanner-din3113-6.glb",
+  "thumb": "thumbs/tool-spanner-din3113-6.jpg",
+  "orbit": "10deg 35deg auto",
+  "sources": [
+   {
+    "label": "RECA/Würth catalogue ch. 5 — Ring-Maulschlüssel DIN 3113, 15° (table)",
+    "url": "https://www.reca.co.at/de/wp-content/uploads/sites/6/2021/09/Kapitel-05-Handwerkzeuge.pdf"
+   },
+   {
+    "label": "RS datasheet — 18 mm combination spanner DIN 3113 form A / ISO 3318 (cross-check)",
+    "url": "https://docs.rs-online.com/8224/A700000015004733.pdf"
+   }
+  ],
+  "reference": "Head widths, thicknesses and length from the DIN 3113 (15°) distributor table; shank width/I-beam recess and throat relief are proportioned from those head sizes (not tabulated)."
+ },
+ {
+  "slug": "tool-spanner-din3113-7",
+  "name": "7 mm combination spanner",
+  "family": "Combination spanners",
+  "standard": "DIN 3113 form A / ISO 3318 / ISO 7738",
+  "category": "Tools",
+  "key": "7 mm · L 110 mm · ring Ø11.2 × 5.5 · jaw 16.2 × 3.6 mm",
+  "keywords": "7mm combination spanner wrench ring open end din 3113 iso 3318 12 point chrome vanadium",
+  "summary": "Combination spanner for 7 mm hexagon heads: open jaw angled 15° to the shank, 12-point ring cranked 15° out of plane, I-beam shank with a recessed web on both faces. Satin-chrome chrome-vanadium steel, no markings.",
+  "specs": [
+   [
+    "Width across flats",
+    "7 mm"
+   ],
+   [
+    "Overall length",
+    "110 mm"
+   ],
+   [
+    "Open-end head width / thickness",
+    "16.2 / 3.6 mm"
+   ],
+   [
+    "Ring head width / thickness",
+    "11.2 / 5.5 mm"
+   ],
+   [
+    "Jaw angle",
+    "15° to shank"
+   ],
+   [
+    "Ring offset",
+    "15°, 12-point bore"
+   ],
+   [
+    "Material",
+    "Chrome-vanadium steel, satin chrome"
+   ]
+  ],
+  "tris": 7308,
+  "glb": "models/tool-spanner-din3113-7.glb",
+  "thumb": "thumbs/tool-spanner-din3113-7.jpg",
+  "orbit": "10deg 35deg auto",
+  "sources": [
+   {
+    "label": "RECA/Würth catalogue ch. 5 — Ring-Maulschlüssel DIN 3113, 15° (table)",
+    "url": "https://www.reca.co.at/de/wp-content/uploads/sites/6/2021/09/Kapitel-05-Handwerkzeuge.pdf"
+   },
+   {
+    "label": "RS datasheet — 18 mm combination spanner DIN 3113 form A / ISO 3318 (cross-check)",
+    "url": "https://docs.rs-online.com/8224/A700000015004733.pdf"
+   }
+  ],
+  "reference": "Head widths, thicknesses and length from the DIN 3113 (15°) distributor table; shank width/I-beam recess and throat relief are proportioned from those head sizes (not tabulated)."
+ },
+ {
+  "slug": "tool-spanner-din3113-8",
+  "name": "8 mm combination spanner",
+  "family": "Combination spanners",
+  "standard": "DIN 3113 form A / ISO 3318 / ISO 7738",
+  "category": "Tools",
+  "key": "8 mm · L 120 mm · ring Ø12.8 × 5.9 · jaw 18.2 × 3.8 mm",
+  "keywords": "8mm combination spanner wrench ring open end din 3113 iso 3318 12 point chrome vanadium",
+  "summary": "Combination spanner for 8 mm hexagon heads: open jaw angled 15° to the shank, 12-point ring cranked 15° out of plane, I-beam shank with a recessed web on both faces. Satin-chrome chrome-vanadium steel, no markings.",
+  "specs": [
+   [
+    "Width across flats",
+    "8 mm"
+   ],
+   [
+    "Overall length",
+    "120 mm"
+   ],
+   [
+    "Open-end head width / thickness",
+    "18.2 / 3.8 mm"
+   ],
+   [
+    "Ring head width / thickness",
+    "12.8 / 5.9 mm"
+   ],
+   [
+    "Jaw angle",
+    "15° to shank"
+   ],
+   [
+    "Ring offset",
+    "15°, 12-point bore"
+   ],
+   [
+    "Material",
+    "Chrome-vanadium steel, satin chrome"
+   ]
+  ],
+  "tris": 7088,
+  "glb": "models/tool-spanner-din3113-8.glb",
+  "thumb": "thumbs/tool-spanner-din3113-8.jpg",
+  "orbit": "10deg 35deg auto",
+  "sources": [
+   {
+    "label": "RECA/Würth catalogue ch. 5 — Ring-Maulschlüssel DIN 3113, 15° (table)",
+    "url": "https://www.reca.co.at/de/wp-content/uploads/sites/6/2021/09/Kapitel-05-Handwerkzeuge.pdf"
+   },
+   {
+    "label": "RS datasheet — 18 mm combination spanner DIN 3113 form A / ISO 3318 (cross-check)",
+    "url": "https://docs.rs-online.com/8224/A700000015004733.pdf"
+   }
+  ],
+  "reference": "Head widths, thicknesses and length from the DIN 3113 (15°) distributor table; shank width/I-beam recess and throat relief are proportioned from those head sizes (not tabulated)."
+ },
+ {
+  "slug": "tool-spanner-din3113-9",
+  "name": "9 mm combination spanner",
+  "family": "Combination spanners",
+  "standard": "DIN 3113 form A / ISO 3318 / ISO 7738",
+  "category": "Tools",
+  "key": "9 mm · L 130 mm · ring Ø14.3 × 6.3 · jaw 20.2 × 4 mm",
+  "keywords": "9mm combination spanner wrench ring open end din 3113 iso 3318 12 point chrome vanadium",
+  "summary": "Combination spanner for 9 mm hexagon heads: open jaw angled 15° to the shank, 12-point ring cranked 15° out of plane, I-beam shank with a recessed web on both faces. Satin-chrome chrome-vanadium steel, no markings.",
+  "specs": [
+   [
+    "Width across flats",
+    "9 mm"
+   ],
+   [
+    "Overall length",
+    "130 mm"
+   ],
+   [
+    "Open-end head width / thickness",
+    "20.2 / 4 mm"
+   ],
+   [
+    "Ring head width / thickness",
+    "14.3 / 6.3 mm"
+   ],
+   [
+    "Jaw angle",
+    "15° to shank"
+   ],
+   [
+    "Ring offset",
+    "15°, 12-point bore"
+   ],
+   [
+    "Material",
+    "Chrome-vanadium steel, satin chrome"
+   ]
+  ],
+  "tris": 6976,
+  "glb": "models/tool-spanner-din3113-9.glb",
+  "thumb": "thumbs/tool-spanner-din3113-9.jpg",
+  "orbit": "10deg 35deg auto",
+  "sources": [
+   {
+    "label": "RECA/Würth catalogue ch. 5 — Ring-Maulschlüssel DIN 3113, 15° (table)",
+    "url": "https://www.reca.co.at/de/wp-content/uploads/sites/6/2021/09/Kapitel-05-Handwerkzeuge.pdf"
+   },
+   {
+    "label": "RS datasheet — 18 mm combination spanner DIN 3113 form A / ISO 3318 (cross-check)",
+    "url": "https://docs.rs-online.com/8224/A700000015004733.pdf"
+   }
+  ],
+  "reference": "Head widths, thicknesses and length from the DIN 3113 (15°) distributor table; shank width/I-beam recess and throat relief are proportioned from those head sizes (not tabulated)."
+ },
+ {
+  "slug": "tool-spanner-din3113-10",
+  "name": "10 mm combination spanner",
+  "family": "Combination spanners",
+  "standard": "DIN 3113 form A / ISO 3318 / ISO 7738",
+  "category": "Tools",
+  "key": "10 mm · L 140 mm · ring Ø15.4 × 6.9 · jaw 22.1 × 4.3 mm",
+  "keywords": "10mm combination spanner wrench ring open end din 3113 iso 3318 12 point chrome vanadium",
+  "summary": "Combination spanner for 10 mm hexagon heads: open jaw angled 15° to the shank, 12-point ring cranked 15° out of plane, I-beam shank with a recessed web on both faces. Satin-chrome chrome-vanadium steel, no markings.",
+  "specs": [
+   [
+    "Width across flats",
+    "10 mm"
+   ],
+   [
+    "Overall length",
+    "140 mm"
+   ],
+   [
+    "Open-end head width / thickness",
+    "22.1 / 4.3 mm"
+   ],
+   [
+    "Ring head width / thickness",
+    "15.4 / 6.9 mm"
+   ],
+   [
+    "Jaw angle",
+    "15° to shank"
+   ],
+   [
+    "Ring offset",
+    "15°, 12-point bore"
+   ],
+   [
+    "Material",
+    "Chrome-vanadium steel, satin chrome"
+   ]
+  ],
+  "tris": 6992,
+  "glb": "models/tool-spanner-din3113-10.glb",
+  "thumb": "thumbs/tool-spanner-din3113-10.jpg",
+  "orbit": "10deg 35deg auto",
+  "sources": [
+   {
+    "label": "RECA/Würth catalogue ch. 5 — Ring-Maulschlüssel DIN 3113, 15° (table)",
+    "url": "https://www.reca.co.at/de/wp-content/uploads/sites/6/2021/09/Kapitel-05-Handwerkzeuge.pdf"
+   },
+   {
+    "label": "RS datasheet — 18 mm combination spanner DIN 3113 form A / ISO 3318 (cross-check)",
+    "url": "https://docs.rs-online.com/8224/A700000015004733.pdf"
+   }
+  ],
+  "reference": "Head widths, thicknesses and length from the DIN 3113 (15°) distributor table; shank width/I-beam recess and throat relief are proportioned from those head sizes (not tabulated)."
+ },
+ {
+  "slug": "tool-spanner-din3113-11",
+  "name": "11 mm combination spanner",
+  "family": "Combination spanners",
+  "standard": "DIN 3113 form A / ISO 3318 / ISO 7738",
+  "category": "Tools",
+  "key": "11 mm · L 150 mm · ring Ø16.9 × 7.3 · jaw 24.1 × 4.5 mm",
+  "keywords": "11mm combination spanner wrench ring open end din 3113 iso 3318 12 point chrome vanadium",
+  "summary": "Combination spanner for 11 mm hexagon heads: open jaw angled 15° to the shank, 12-point ring cranked 15° out of plane, I-beam shank with a recessed web on both faces. Satin-chrome chrome-vanadium steel, no markings.",
+  "specs": [
+   [
+    "Width across flats",
+    "11 mm"
+   ],
+   [
+    "Overall length",
+    "150 mm"
+   ],
+   [
+    "Open-end head width / thickness",
+    "24.1 / 4.5 mm"
+   ],
+   [
+    "Ring head width / thickness",
+    "16.9 / 7.3 mm"
+   ],
+   [
+    "Jaw angle",
+    "15° to shank"
+   ],
+   [
+    "Ring offset",
+    "15°, 12-point bore"
+   ],
+   [
+    "Material",
+    "Chrome-vanadium steel, satin chrome"
+   ]
+  ],
+  "tris": 6900,
+  "glb": "models/tool-spanner-din3113-11.glb",
+  "thumb": "thumbs/tool-spanner-din3113-11.jpg",
+  "orbit": "10deg 35deg auto",
+  "sources": [
+   {
+    "label": "RECA/Würth catalogue ch. 5 — Ring-Maulschlüssel DIN 3113, 15° (table)",
+    "url": "https://www.reca.co.at/de/wp-content/uploads/sites/6/2021/09/Kapitel-05-Handwerkzeuge.pdf"
+   },
+   {
+    "label": "RS datasheet — 18 mm combination spanner DIN 3113 form A / ISO 3318 (cross-check)",
+    "url": "https://docs.rs-online.com/8224/A700000015004733.pdf"
+   }
+  ],
+  "reference": "Head widths, thicknesses and length from the DIN 3113 (15°) distributor table; shank width/I-beam recess and throat relief are proportioned from those head sizes (not tabulated)."
+ },
+ {
+  "slug": "tool-spanner-din3113-12",
+  "name": "12 mm combination spanner",
+  "family": "Combination spanners",
+  "standard": "DIN 3113 form A / ISO 3318 / ISO 7738",
+  "category": "Tools",
+  "key": "12 mm · L 160 mm · ring Ø18.3 × 7.7 · jaw 26.1 × 4.9 mm",
+  "keywords": "12mm combination spanner wrench ring open end din 3113 iso 3318 12 point chrome vanadium",
+  "summary": "Combination spanner for 12 mm hexagon heads: open jaw angled 15° to the shank, 12-point ring cranked 15° out of plane, I-beam shank with a recessed web on both faces. Satin-chrome chrome-vanadium steel, no markings.",
+  "specs": [
+   [
+    "Width across flats",
+    "12 mm"
+   ],
+   [
+    "Overall length",
+    "160 mm"
+   ],
+   [
+    "Open-end head width / thickness",
+    "26.1 / 4.9 mm"
+   ],
+   [
+    "Ring head width / thickness",
+    "18.3 / 7.7 mm"
+   ],
+   [
+    "Jaw angle",
+    "15° to shank"
+   ],
+   [
+    "Ring offset",
+    "15°, 12-point bore"
+   ],
+   [
+    "Material",
+    "Chrome-vanadium steel, satin chrome"
+   ]
+  ],
+  "tris": 6824,
+  "glb": "models/tool-spanner-din3113-12.glb",
+  "thumb": "thumbs/tool-spanner-din3113-12.jpg",
+  "orbit": "10deg 35deg auto",
+  "sources": [
+   {
+    "label": "RECA/Würth catalogue ch. 5 — Ring-Maulschlüssel DIN 3113, 15° (table)",
+    "url": "https://www.reca.co.at/de/wp-content/uploads/sites/6/2021/09/Kapitel-05-Handwerkzeuge.pdf"
+   },
+   {
+    "label": "RS datasheet — 18 mm combination spanner DIN 3113 form A / ISO 3318 (cross-check)",
+    "url": "https://docs.rs-online.com/8224/A700000015004733.pdf"
+   }
+  ],
+  "reference": "Head widths, thicknesses and length from the DIN 3113 (15°) distributor table; shank width/I-beam recess and throat relief are proportioned from those head sizes (not tabulated)."
+ },
+ {
+  "slug": "tool-spanner-din3113-13",
+  "name": "13 mm combination spanner",
+  "family": "Combination spanners",
+  "standard": "DIN 3113 form A / ISO 3318 / ISO 7738",
+  "category": "Tools",
+  "key": "13 mm · L 170 mm · ring Ø19.6 × 7.9 · jaw 28.1 × 5.2 mm",
+  "keywords": "13mm combination spanner wrench ring open end din 3113 iso 3318 12 point chrome vanadium",
+  "summary": "Combination spanner for 13 mm hexagon heads: open jaw angled 15° to the shank, 12-point ring cranked 15° out of plane, I-beam shank with a recessed web on both faces. Satin-chrome chrome-vanadium steel, no markings.",
+  "specs": [
+   [
+    "Width across flats",
+    "13 mm"
+   ],
+   [
+    "Overall length",
+    "170 mm"
+   ],
+   [
+    "Open-end head width / thickness",
+    "28.1 / 5.2 mm"
+   ],
+   [
+    "Ring head width / thickness",
+    "19.6 / 7.9 mm"
+   ],
+   [
+    "Jaw angle",
+    "15° to shank"
+   ],
+   [
+    "Ring offset",
+    "15°, 12-point bore"
+   ],
+   [
+    "Material",
+    "Chrome-vanadium steel, satin chrome"
+   ]
+  ],
+  "tris": 6816,
+  "glb": "models/tool-spanner-din3113-13.glb",
+  "thumb": "thumbs/tool-spanner-din3113-13.jpg",
+  "orbit": "10deg 35deg auto",
+  "sources": [
+   {
+    "label": "RECA/Würth catalogue ch. 5 — Ring-Maulschlüssel DIN 3113, 15° (table)",
+    "url": "https://www.reca.co.at/de/wp-content/uploads/sites/6/2021/09/Kapitel-05-Handwerkzeuge.pdf"
+   },
+   {
+    "label": "RS datasheet — 18 mm combination spanner DIN 3113 form A / ISO 3318 (cross-check)",
+    "url": "https://docs.rs-online.com/8224/A700000015004733.pdf"
+   }
+  ],
+  "reference": "Head widths, thicknesses and length from the DIN 3113 (15°) distributor table; shank width/I-beam recess and throat relief are proportioned from those head sizes (not tabulated)."
+ },
+ {
+  "slug": "tool-spanner-din3113-14",
+  "name": "14 mm combination spanner",
+  "family": "Combination spanners",
+  "standard": "DIN 3113 form A / ISO 3318 / ISO 7738",
+  "category": "Tools",
+  "key": "14 mm · L 180 mm · ring Ø21.4 × 8.7 · jaw 30.1 × 5.5 mm",
+  "keywords": "14mm combination spanner wrench ring open end din 3113 iso 3318 12 point chrome vanadium",
+  "summary": "Combination spanner for 14 mm hexagon heads: open jaw angled 15° to the shank, 12-point ring cranked 15° out of plane, I-beam shank with a recessed web on both faces. Satin-chrome chrome-vanadium steel, no markings.",
+  "specs": [
+   [
+    "Width across flats",
+    "14 mm"
+   ],
+   [
+    "Overall length",
+    "180 mm"
+   ],
+   [
+    "Open-end head width / thickness",
+    "30.1 / 5.5 mm"
+   ],
+   [
+    "Ring head width / thickness",
+    "21.4 / 8.7 mm"
+   ],
+   [
+    "Jaw angle",
+    "15° to shank"
+   ],
+   [
+    "Ring offset",
+    "15°, 12-point bore"
+   ],
+   [
+    "Material",
+    "Chrome-vanadium steel, satin chrome"
+   ]
+  ],
+  "tris": 6804,
+  "glb": "models/tool-spanner-din3113-14.glb",
+  "thumb": "thumbs/tool-spanner-din3113-14.jpg",
+  "orbit": "10deg 35deg auto",
+  "sources": [
+   {
+    "label": "RECA/Würth catalogue ch. 5 — Ring-Maulschlüssel DIN 3113, 15° (table)",
+    "url": "https://www.reca.co.at/de/wp-content/uploads/sites/6/2021/09/Kapitel-05-Handwerkzeuge.pdf"
+   },
+   {
+    "label": "RS datasheet — 18 mm combination spanner DIN 3113 form A / ISO 3318 (cross-check)",
+    "url": "https://docs.rs-online.com/8224/A700000015004733.pdf"
+   }
+  ],
+  "reference": "Head widths, thicknesses and length from the DIN 3113 (15°) distributor table; shank width/I-beam recess and throat relief are proportioned from those head sizes (not tabulated)."
+ },
+ {
+  "slug": "tool-spanner-din3113-15",
+  "name": "15 mm combination spanner",
+  "family": "Combination spanners",
+  "standard": "DIN 3113 form A / ISO 3318 / ISO 7738",
+  "category": "Tools",
+  "key": "15 mm · L 190 mm · ring Ø22.7 × 9.1 · jaw 32.1 × 5.8 mm",
+  "keywords": "15mm combination spanner wrench ring open end din 3113 iso 3318 12 point chrome vanadium",
+  "summary": "Combination spanner for 15 mm hexagon heads: open jaw angled 15° to the shank, 12-point ring cranked 15° out of plane, I-beam shank with a recessed web on both faces. Satin-chrome chrome-vanadium steel, no markings.",
+  "specs": [
+   [
+    "Width across flats",
+    "15 mm"
+   ],
+   [
+    "Overall length",
+    "190 mm"
+   ],
+   [
+    "Open-end head width / thickness",
+    "32.1 / 5.8 mm"
+   ],
+   [
+    "Ring head width / thickness",
+    "22.7 / 9.1 mm"
+   ],
+   [
+    "Jaw angle",
+    "15° to shank"
+   ],
+   [
+    "Ring offset",
+    "15°, 12-point bore"
+   ],
+   [
+    "Material",
+    "Chrome-vanadium steel, satin chrome"
+   ]
+  ],
+  "tris": 6792,
+  "glb": "models/tool-spanner-din3113-15.glb",
+  "thumb": "thumbs/tool-spanner-din3113-15.jpg",
+  "orbit": "10deg 35deg auto",
+  "sources": [
+   {
+    "label": "RECA/Würth catalogue ch. 5 — Ring-Maulschlüssel DIN 3113, 15° (table)",
+    "url": "https://www.reca.co.at/de/wp-content/uploads/sites/6/2021/09/Kapitel-05-Handwerkzeuge.pdf"
+   },
+   {
+    "label": "RS datasheet — 18 mm combination spanner DIN 3113 form A / ISO 3318 (cross-check)",
+    "url": "https://docs.rs-online.com/8224/A700000015004733.pdf"
+   }
+  ],
+  "reference": "Head widths, thicknesses and length from the DIN 3113 (15°) distributor table; shank width/I-beam recess and throat relief are proportioned from those head sizes (not tabulated)."
+ },
+ {
+  "slug": "tool-spanner-din3113-16",
+  "name": "16 mm combination spanner",
+  "family": "Combination spanners",
+  "standard": "DIN 3113 form A / ISO 3318 / ISO 7738",
+  "category": "Tools",
+  "key": "16 mm · L 200 mm · ring Ø24.1 × 9.6 · jaw 34.1 × 6.1 mm",
+  "keywords": "16mm combination spanner wrench ring open end din 3113 iso 3318 12 point chrome vanadium",
+  "summary": "Combination spanner for 16 mm hexagon heads: open jaw angled 15° to the shank, 12-point ring cranked 15° out of plane, I-beam shank with a recessed web on both faces. Satin-chrome chrome-vanadium steel, no markings.",
+  "specs": [
+   [
+    "Width across flats",
+    "16 mm"
+   ],
+   [
+    "Overall length",
+    "200 mm"
+   ],
+   [
+    "Open-end head width / thickness",
+    "34.1 / 6.1 mm"
+   ],
+   [
+    "Ring head width / thickness",
+    "24.1 / 9.6 mm"
+   ],
+   [
+    "Jaw angle",
+    "15° to shank"
+   ],
+   [
+    "Ring offset",
+    "15°, 12-point bore"
+   ],
+   [
+    "Material",
+    "Chrome-vanadium steel, satin chrome"
+   ]
+  ],
+  "tris": 6792,
+  "glb": "models/tool-spanner-din3113-16.glb",
+  "thumb": "thumbs/tool-spanner-din3113-16.jpg",
+  "orbit": "10deg 35deg auto",
+  "sources": [
+   {
+    "label": "RECA/Würth catalogue ch. 5 — Ring-Maulschlüssel DIN 3113, 15° (table)",
+    "url": "https://www.reca.co.at/de/wp-content/uploads/sites/6/2021/09/Kapitel-05-Handwerkzeuge.pdf"
+   },
+   {
+    "label": "RS datasheet — 18 mm combination spanner DIN 3113 form A / ISO 3318 (cross-check)",
+    "url": "https://docs.rs-online.com/8224/A700000015004733.pdf"
+   }
+  ],
+  "reference": "Head widths, thicknesses and length from the DIN 3113 (15°) distributor table; shank width/I-beam recess and throat relief are proportioned from those head sizes (not tabulated)."
+ },
+ {
+  "slug": "tool-spanner-din3113-17",
+  "name": "17 mm combination spanner",
+  "family": "Combination spanners",
+  "standard": "DIN 3113 form A / ISO 3318 / ISO 7738",
+  "category": "Tools",
+  "key": "17 mm · L 210 mm · ring Ø25.6 × 9.8 · jaw 36.1 × 6.4 mm",
+  "keywords": "17mm combination spanner wrench ring open end din 3113 iso 3318 12 point chrome vanadium",
+  "summary": "Combination spanner for 17 mm hexagon heads: open jaw angled 15° to the shank, 12-point ring cranked 15° out of plane, I-beam shank with a recessed web on both faces. Satin-chrome chrome-vanadium steel, no markings.",
+  "specs": [
+   [
+    "Width across flats",
+    "17 mm"
+   ],
+   [
+    "Overall length",
+    "210 mm"
+   ],
+   [
+    "Open-end head width / thickness",
+    "36.1 / 6.4 mm"
+   ],
+   [
+    "Ring head width / thickness",
+    "25.6 / 9.8 mm"
+   ],
+   [
+    "Jaw angle",
+    "15° to shank"
+   ],
+   [
+    "Ring offset",
+    "15°, 12-point bore"
+   ],
+   [
+    "Material",
+    "Chrome-vanadium steel, satin chrome"
+   ]
+  ],
+  "tris": 6840,
+  "glb": "models/tool-spanner-din3113-17.glb",
+  "thumb": "thumbs/tool-spanner-din3113-17.jpg",
+  "orbit": "10deg 35deg auto",
+  "sources": [
+   {
+    "label": "RECA/Würth catalogue ch. 5 — Ring-Maulschlüssel DIN 3113, 15° (table)",
+    "url": "https://www.reca.co.at/de/wp-content/uploads/sites/6/2021/09/Kapitel-05-Handwerkzeuge.pdf"
+   },
+   {
+    "label": "RS datasheet — 18 mm combination spanner DIN 3113 form A / ISO 3318 (cross-check)",
+    "url": "https://docs.rs-online.com/8224/A700000015004733.pdf"
+   }
+  ],
+  "reference": "Head widths, thicknesses and length from the DIN 3113 (15°) distributor table; shank width/I-beam recess and throat relief are proportioned from those head sizes (not tabulated)."
+ },
+ {
+  "slug": "tool-spanner-din3113-18",
+  "name": "18 mm combination spanner",
+  "family": "Combination spanners",
+  "standard": "DIN 3113 form A / ISO 3318 / ISO 7738",
+  "category": "Tools",
+  "key": "18 mm · L 220 mm · ring Ø27.2 × 10.4 · jaw 38 × 6.8 mm",
+  "keywords": "18mm combination spanner wrench ring open end din 3113 iso 3318 12 point chrome vanadium",
+  "summary": "Combination spanner for 18 mm hexagon heads: open jaw angled 15° to the shank, 12-point ring cranked 15° out of plane, I-beam shank with a recessed web on both faces. Satin-chrome chrome-vanadium steel, no markings.",
+  "specs": [
+   [
+    "Width across flats",
+    "18 mm"
+   ],
+   [
+    "Overall length",
+    "220 mm"
+   ],
+   [
+    "Open-end head width / thickness",
+    "38 / 6.8 mm"
+   ],
+   [
+    "Ring head width / thickness",
+    "27.2 / 10.4 mm"
+   ],
+   [
+    "Jaw angle",
+    "15° to shank"
+   ],
+   [
+    "Ring offset",
+    "15°, 12-point bore"
+   ],
+   [
+    "Material",
+    "Chrome-vanadium steel, satin chrome"
+   ]
+  ],
+  "tris": 6756,
+  "glb": "models/tool-spanner-din3113-18.glb",
+  "thumb": "thumbs/tool-spanner-din3113-18.jpg",
+  "orbit": "10deg 35deg auto",
+  "sources": [
+   {
+    "label": "RECA/Würth catalogue ch. 5 — Ring-Maulschlüssel DIN 3113, 15° (table)",
+    "url": "https://www.reca.co.at/de/wp-content/uploads/sites/6/2021/09/Kapitel-05-Handwerkzeuge.pdf"
+   },
+   {
+    "label": "RS datasheet — 18 mm combination spanner DIN 3113 form A / ISO 3318 (cross-check)",
+    "url": "https://docs.rs-online.com/8224/A700000015004733.pdf"
+   }
+  ],
+  "reference": "Head widths, thicknesses and length from the DIN 3113 (15°) distributor table; shank width/I-beam recess and throat relief are proportioned from those head sizes (not tabulated)."
+ },
+ {
+  "slug": "tool-spanner-din3113-19",
+  "name": "19 mm combination spanner",
+  "family": "Combination spanners",
+  "standard": "DIN 3113 form A / ISO 3318 / ISO 7738",
+  "category": "Tools",
+  "key": "19 mm · L 232 mm · ring Ø28.6 × 11 · jaw 40 × 7 mm",
+  "keywords": "19mm combination spanner wrench ring open end din 3113 iso 3318 12 point chrome vanadium",
+  "summary": "Combination spanner for 19 mm hexagon heads: open jaw angled 15° to the shank, 12-point ring cranked 15° out of plane, I-beam shank with a recessed web on both faces. Satin-chrome chrome-vanadium steel, no markings.",
+  "specs": [
+   [
+    "Width across flats",
+    "19 mm"
+   ],
+   [
+    "Overall length",
+    "232 mm"
+   ],
+   [
+    "Open-end head width / thickness",
+    "40 / 7 mm"
+   ],
+   [
+    "Ring head width / thickness",
+    "28.6 / 11 mm"
+   ],
+   [
+    "Jaw angle",
+    "15° to shank"
+   ],
+   [
+    "Ring offset",
+    "15°, 12-point bore"
+   ],
+   [
+    "Material",
+    "Chrome-vanadium steel, satin chrome"
+   ]
+  ],
+  "tris": 6792,
+  "glb": "models/tool-spanner-din3113-19.glb",
+  "thumb": "thumbs/tool-spanner-din3113-19.jpg",
+  "orbit": "10deg 35deg auto",
+  "sources": [
+   {
+    "label": "RECA/Würth catalogue ch. 5 — Ring-Maulschlüssel DIN 3113, 15° (table)",
+    "url": "https://www.reca.co.at/de/wp-content/uploads/sites/6/2021/09/Kapitel-05-Handwerkzeuge.pdf"
+   },
+   {
+    "label": "RS datasheet — 18 mm combination spanner DIN 3113 form A / ISO 3318 (cross-check)",
+    "url": "https://docs.rs-online.com/8224/A700000015004733.pdf"
+   }
+  ],
+  "reference": "Head widths, thicknesses and length from the DIN 3113 (15°) distributor table; shank width/I-beam recess and throat relief are proportioned from those head sizes (not tabulated)."
+ },
+ {
+  "slug": "tool-spanner-din3113-21",
+  "name": "21 mm combination spanner",
+  "family": "Combination spanners",
+  "standard": "DIN 3113 form A / ISO 3318 / ISO 7738",
+  "category": "Tools",
+  "key": "21 mm · L 250 mm · ring Ø31.5 × 12 · jaw 44 × 7.4 mm",
+  "keywords": "21mm combination spanner wrench ring open end din 3113 iso 3318 12 point chrome vanadium",
+  "summary": "Combination spanner for 21 mm hexagon heads: open jaw angled 15° to the shank, 12-point ring cranked 15° out of plane, I-beam shank with a recessed web on both faces. Satin-chrome chrome-vanadium steel, no markings.",
+  "specs": [
+   [
+    "Width across flats",
+    "21 mm"
+   ],
+   [
+    "Overall length",
+    "250 mm"
+   ],
+   [
+    "Open-end head width / thickness",
+    "44 / 7.4 mm"
+   ],
+   [
+    "Ring head width / thickness",
+    "31.5 / 12 mm"
+   ],
+   [
+    "Jaw angle",
+    "15° to shank"
+   ],
+   [
+    "Ring offset",
+    "15°, 12-point bore"
+   ],
+   [
+    "Material",
+    "Chrome-vanadium steel, satin chrome"
+   ]
+  ],
+  "tris": 6864,
+  "glb": "models/tool-spanner-din3113-21.glb",
+  "thumb": "thumbs/tool-spanner-din3113-21.jpg",
+  "orbit": "10deg 35deg auto",
+  "sources": [
+   {
+    "label": "RECA/Würth catalogue ch. 5 — Ring-Maulschlüssel DIN 3113, 15° (table)",
+    "url": "https://www.reca.co.at/de/wp-content/uploads/sites/6/2021/09/Kapitel-05-Handwerkzeuge.pdf"
+   },
+   {
+    "label": "RS datasheet — 18 mm combination spanner DIN 3113 form A / ISO 3318 (cross-check)",
+    "url": "https://docs.rs-online.com/8224/A700000015004733.pdf"
+   }
+  ],
+  "reference": "Head widths, thicknesses and length from the DIN 3113 (15°) distributor table; shank width/I-beam recess and throat relief are proportioned from those head sizes (not tabulated)."
+ },
+ {
+  "slug": "tool-spanner-din3113-22",
+  "name": "22 mm combination spanner",
+  "family": "Combination spanners",
+  "standard": "DIN 3113 form A / ISO 3318 / ISO 7738",
+  "category": "Tools",
+  "key": "22 mm · L 260 mm · ring Ø33 × 12.6 · jaw 46 × 8.2 mm",
+  "keywords": "22mm combination spanner wrench ring open end din 3113 iso 3318 12 point chrome vanadium",
+  "summary": "Combination spanner for 22 mm hexagon heads: open jaw angled 15° to the shank, 12-point ring cranked 15° out of plane, I-beam shank with a recessed web on both faces. Satin-chrome chrome-vanadium steel, no markings.",
+  "specs": [
+   [
+    "Width across flats",
+    "22 mm"
+   ],
+   [
+    "Overall length",
+    "260 mm"
+   ],
+   [
+    "Open-end head width / thickness",
+    "46 / 8.2 mm"
+   ],
+   [
+    "Ring head width / thickness",
+    "33 / 12.6 mm"
+   ],
+   [
+    "Jaw angle",
+    "15° to shank"
+   ],
+   [
+    "Ring offset",
+    "15°, 12-point bore"
+   ],
+   [
+    "Material",
+    "Chrome-vanadium steel, satin chrome"
+   ]
+  ],
+  "tris": 6744,
+  "glb": "models/tool-spanner-din3113-22.glb",
+  "thumb": "thumbs/tool-spanner-din3113-22.jpg",
+  "orbit": "10deg 35deg auto",
+  "sources": [
+   {
+    "label": "RECA/Würth catalogue ch. 5 — Ring-Maulschlüssel DIN 3113, 15° (table)",
+    "url": "https://www.reca.co.at/de/wp-content/uploads/sites/6/2021/09/Kapitel-05-Handwerkzeuge.pdf"
+   },
+   {
+    "label": "RS datasheet — 18 mm combination spanner DIN 3113 form A / ISO 3318 (cross-check)",
+    "url": "https://docs.rs-online.com/8224/A700000015004733.pdf"
+   }
+  ],
+  "reference": "Head widths, thicknesses and length from the DIN 3113 (15°) distributor table; shank width/I-beam recess and throat relief are proportioned from those head sizes (not tabulated)."
+ },
+ {
+  "slug": "tool-spanner-din3113-24",
+  "name": "24 mm combination spanner",
+  "family": "Combination spanners",
+  "standard": "DIN 3113 form A / ISO 3318 / ISO 7738",
+  "category": "Tools",
+  "key": "24 mm · L 280 mm · ring Ø36.5 × 13.6 · jaw 50 × 8.5 mm",
+  "keywords": "24mm combination spanner wrench ring open end din 3113 iso 3318 12 point chrome vanadium",
+  "summary": "Combination spanner for 24 mm hexagon heads: open jaw angled 15° to the shank, 12-point ring cranked 15° out of plane, I-beam shank with a recessed web on both faces. Satin-chrome chrome-vanadium steel, no markings.",
+  "specs": [
+   [
+    "Width across flats",
+    "24 mm"
+   ],
+   [
+    "Overall length",
+    "280 mm"
+   ],
+   [
+    "Open-end head width / thickness",
+    "50 / 8.5 mm"
+   ],
+   [
+    "Ring head width / thickness",
+    "36.5 / 13.6 mm"
+   ],
+   [
+    "Jaw angle",
+    "15° to shank"
+   ],
+   [
+    "Ring offset",
+    "15°, 12-point bore"
+   ],
+   [
+    "Material",
+    "Chrome-vanadium steel, satin chrome"
+   ]
+  ],
+  "tris": 6784,
+  "glb": "models/tool-spanner-din3113-24.glb",
+  "thumb": "thumbs/tool-spanner-din3113-24.jpg",
+  "orbit": "10deg 35deg auto",
+  "sources": [
+   {
+    "label": "RECA/Würth catalogue ch. 5 — Ring-Maulschlüssel DIN 3113, 15° (table)",
+    "url": "https://www.reca.co.at/de/wp-content/uploads/sites/6/2021/09/Kapitel-05-Handwerkzeuge.pdf"
+   },
+   {
+    "label": "RS datasheet — 18 mm combination spanner DIN 3113 form A / ISO 3318 (cross-check)",
+    "url": "https://docs.rs-online.com/8224/A700000015004733.pdf"
+   }
+  ],
+  "reference": "Head widths, thicknesses and length from the DIN 3113 (15°) distributor table; shank width/I-beam recess and throat relief are proportioned from those head sizes (not tabulated)."
+ },
+ {
+  "slug": "tool-socket-12_5-8",
+  "name": "8 mm socket, 1/2\" drive, 6-point",
+  "family": "1/2\" drive sockets",
+  "standard": "DIN 3124 / ISO 2725-1 (drive ISO 1174-1)",
+  "category": "Tools",
+  "key": "8 mm 6-pt · 1/2\" (12.5 mm) square · L 38 · Ø12.9 / Ø22 mm",
+  "keywords": "8mm socket 1/2\" drive 6 point hex socket din 3124 iso 2725 ratchet chrome vanadium",
+  "summary": "Standard-length 6-point socket for 8 mm hexagon heads on a 1/2\" square drive. Hex bore with 120° entry countersink, through hole, ISO 1174 female square with lead-in. Polished chrome, no markings.",
+  "specs": [
+   [
+    "Width across flats",
+    "8 mm (6-point)"
+   ],
+   [
+    "Drive",
+    "1/2\" = 12.5 mm female square"
+   ],
+   [
+    "Overall length L",
+    "38 mm"
+   ],
+   [
+    "Nut-end diameter D1",
+    "12.9 mm"
+   ],
+   [
+    "Drive-end diameter D2",
+    "22 mm"
+   ],
+   [
+    "Hex bore depth",
+    "8.5 mm"
+   ],
+   [
+    "Square depth",
+    "16 mm (ISO 1174-1 l2 min)"
+   ]
+  ],
+  "tris": 2016,
+  "glb": "models/tool-socket-12_5-8.glb",
+  "thumb": "thumbs/tool-socket-12_5-8.jpg",
+  "orbit": "20deg 50deg auto",
+  "sources": [
+   {
+    "label": "RS / Bahco datasheet — 1/2\" metric sockets DIN 3124 / ISO 2725 (L, D1, D2)",
+    "url": "https://nonprod.docs.rs-online.com/b08f/0900766b805a05b7.pdf"
+   },
+   {
+    "label": "Hoffmann 642220-24 — 1/2\" 6-point socket 24 mm, DIN 3124 (D 32, L 41)",
+    "url": "https://www.hoffmann-group.com/US/en/hus/p/642220-24"
+   },
+   {
+    "label": "ISO 1174-1:2011 sample — female square drive dimensions",
+    "url": "https://cdn.standards.iteh.ai/samples/53384/d588552bc440487cbe360ba1203df93f/ISO-1174-1-2011.pdf"
+   }
+  ],
+  "reference": "L, D1, D2 from the manufacturer's DIN 3124 table; female square s2/e2/l2 from ISO 1174-1; hex bore depth 0.5·SW + const (fits published L1 values) and step position are modelling choices."
+ },
+ {
+  "slug": "tool-socket-12_5-9",
+  "name": "9 mm socket, 1/2\" drive, 6-point",
+  "family": "1/2\" drive sockets",
+  "standard": "DIN 3124 / ISO 2725-1 (drive ISO 1174-1)",
+  "category": "Tools",
+  "key": "9 mm 6-pt · 1/2\" (12.5 mm) square · L 38 · Ø14.2 / Ø22 mm",
+  "keywords": "9mm socket 1/2\" drive 6 point hex socket din 3124 iso 2725 ratchet chrome vanadium",
+  "summary": "Standard-length 6-point socket for 9 mm hexagon heads on a 1/2\" square drive. Hex bore with 120° entry countersink, through hole, ISO 1174 female square with lead-in. Polished chrome, no markings.",
+  "specs": [
+   [
+    "Width across flats",
+    "9 mm (6-point)"
+   ],
+   [
+    "Drive",
+    "1/2\" = 12.5 mm female square"
+   ],
+   [
+    "Overall length L",
+    "38 mm"
+   ],
+   [
+    "Nut-end diameter D1",
+    "14.2 mm"
+   ],
+   [
+    "Drive-end diameter D2",
+    "22 mm"
+   ],
+   [
+    "Hex bore depth",
+    "9 mm"
+   ],
+   [
+    "Square depth",
+    "16 mm (ISO 1174-1 l2 min)"
+   ]
+  ],
+  "tris": 2016,
+  "glb": "models/tool-socket-12_5-9.glb",
+  "thumb": "thumbs/tool-socket-12_5-9.jpg",
+  "orbit": "20deg 50deg auto",
+  "sources": [
+   {
+    "label": "RS / Bahco datasheet — 1/2\" metric sockets DIN 3124 / ISO 2725 (L, D1, D2)",
+    "url": "https://nonprod.docs.rs-online.com/b08f/0900766b805a05b7.pdf"
+   },
+   {
+    "label": "Hoffmann 642220-24 — 1/2\" 6-point socket 24 mm, DIN 3124 (D 32, L 41)",
+    "url": "https://www.hoffmann-group.com/US/en/hus/p/642220-24"
+   },
+   {
+    "label": "ISO 1174-1:2011 sample — female square drive dimensions",
+    "url": "https://cdn.standards.iteh.ai/samples/53384/d588552bc440487cbe360ba1203df93f/ISO-1174-1-2011.pdf"
+   }
+  ],
+  "reference": "L, D1, D2 from the manufacturer's DIN 3124 table; female square s2/e2/l2 from ISO 1174-1; hex bore depth 0.5·SW + const (fits published L1 values) and step position are modelling choices."
+ },
+ {
+  "slug": "tool-socket-12_5-10",
+  "name": "10 mm socket, 1/2\" drive, 6-point",
+  "family": "1/2\" drive sockets",
+  "standard": "DIN 3124 / ISO 2725-1 (drive ISO 1174-1)",
+  "category": "Tools",
+  "key": "10 mm 6-pt · 1/2\" (12.5 mm) square · L 38 · Ø15.4 / Ø22 mm",
+  "keywords": "10mm socket 1/2\" drive 6 point hex socket din 3124 iso 2725 ratchet chrome vanadium",
+  "summary": "Standard-length 6-point socket for 10 mm hexagon heads on a 1/2\" square drive. Hex bore with 120° entry countersink, through hole, ISO 1174 female square with lead-in. Polished chrome, no markings.",
+  "specs": [
+   [
+    "Width across flats",
+    "10 mm (6-point)"
+   ],
+   [
+    "Drive",
+    "1/2\" = 12.5 mm female square"
+   ],
+   [
+    "Overall length L",
+    "38 mm"
+   ],
+   [
+    "Nut-end diameter D1",
+    "15.4 mm"
+   ],
+   [
+    "Drive-end diameter D2",
+    "22 mm"
+   ],
+   [
+    "Hex bore depth",
+    "9.5 mm"
+   ],
+   [
+    "Square depth",
+    "16 mm (ISO 1174-1 l2 min)"
+   ]
+  ],
+  "tris": 2016,
+  "glb": "models/tool-socket-12_5-10.glb",
+  "thumb": "thumbs/tool-socket-12_5-10.jpg",
+  "orbit": "20deg 50deg auto",
+  "sources": [
+   {
+    "label": "RS / Bahco datasheet — 1/2\" metric sockets DIN 3124 / ISO 2725 (L, D1, D2)",
+    "url": "https://nonprod.docs.rs-online.com/b08f/0900766b805a05b7.pdf"
+   },
+   {
+    "label": "Hoffmann 642220-24 — 1/2\" 6-point socket 24 mm, DIN 3124 (D 32, L 41)",
+    "url": "https://www.hoffmann-group.com/US/en/hus/p/642220-24"
+   },
+   {
+    "label": "ISO 1174-1:2011 sample — female square drive dimensions",
+    "url": "https://cdn.standards.iteh.ai/samples/53384/d588552bc440487cbe360ba1203df93f/ISO-1174-1-2011.pdf"
+   }
+  ],
+  "reference": "L, D1, D2 from the manufacturer's DIN 3124 table; female square s2/e2/l2 from ISO 1174-1; hex bore depth 0.5·SW + const (fits published L1 values) and step position are modelling choices."
+ },
+ {
+  "slug": "tool-socket-12_5-11",
+  "name": "11 mm socket, 1/2\" drive, 6-point",
+  "family": "1/2\" drive sockets",
+  "standard": "DIN 3124 / ISO 2725-1 (drive ISO 1174-1)",
+  "category": "Tools",
+  "key": "11 mm 6-pt · 1/2\" (12.5 mm) square · L 38 · Ø16.6 / Ø22 mm",
+  "keywords": "11mm socket 1/2\" drive 6 point hex socket din 3124 iso 2725 ratchet chrome vanadium",
+  "summary": "Standard-length 6-point socket for 11 mm hexagon heads on a 1/2\" square drive. Hex bore with 120° entry countersink, through hole, ISO 1174 female square with lead-in. Polished chrome, no markings.",
+  "specs": [
+   [
+    "Width across flats",
+    "11 mm (6-point)"
+   ],
+   [
+    "Drive",
+    "1/2\" = 12.5 mm female square"
+   ],
+   [
+    "Overall length L",
+    "38 mm"
+   ],
+   [
+    "Nut-end diameter D1",
+    "16.6 mm"
+   ],
+   [
+    "Drive-end diameter D2",
+    "22 mm"
+   ],
+   [
+    "Hex bore depth",
+    "10 mm"
+   ],
+   [
+    "Square depth",
+    "16 mm (ISO 1174-1 l2 min)"
+   ]
+  ],
+  "tris": 2016,
+  "glb": "models/tool-socket-12_5-11.glb",
+  "thumb": "thumbs/tool-socket-12_5-11.jpg",
+  "orbit": "20deg 50deg auto",
+  "sources": [
+   {
+    "label": "RS / Bahco datasheet — 1/2\" metric sockets DIN 3124 / ISO 2725 (L, D1, D2)",
+    "url": "https://nonprod.docs.rs-online.com/b08f/0900766b805a05b7.pdf"
+   },
+   {
+    "label": "Hoffmann 642220-24 — 1/2\" 6-point socket 24 mm, DIN 3124 (D 32, L 41)",
+    "url": "https://www.hoffmann-group.com/US/en/hus/p/642220-24"
+   },
+   {
+    "label": "ISO 1174-1:2011 sample — female square drive dimensions",
+    "url": "https://cdn.standards.iteh.ai/samples/53384/d588552bc440487cbe360ba1203df93f/ISO-1174-1-2011.pdf"
+   }
+  ],
+  "reference": "L, D1, D2 from the manufacturer's DIN 3124 table; female square s2/e2/l2 from ISO 1174-1; hex bore depth 0.5·SW + const (fits published L1 values) and step position are modelling choices."
+ },
+ {
+  "slug": "tool-socket-12_5-12",
+  "name": "12 mm socket, 1/2\" drive, 6-point",
+  "family": "1/2\" drive sockets",
+  "standard": "DIN 3124 / ISO 2725-1 (drive ISO 1174-1)",
+  "category": "Tools",
+  "key": "12 mm 6-pt · 1/2\" (12.5 mm) square · L 38 · Ø17.9 / Ø22 mm",
+  "keywords": "12mm socket 1/2\" drive 6 point hex socket din 3124 iso 2725 ratchet chrome vanadium",
+  "summary": "Standard-length 6-point socket for 12 mm hexagon heads on a 1/2\" square drive. Hex bore with 120° entry countersink, through hole, ISO 1174 female square with lead-in. Polished chrome, no markings.",
+  "specs": [
+   [
+    "Width across flats",
+    "12 mm (6-point)"
+   ],
+   [
+    "Drive",
+    "1/2\" = 12.5 mm female square"
+   ],
+   [
+    "Overall length L",
+    "38 mm"
+   ],
+   [
+    "Nut-end diameter D1",
+    "17.9 mm"
+   ],
+   [
+    "Drive-end diameter D2",
+    "22 mm"
+   ],
+   [
+    "Hex bore depth",
+    "10.5 mm"
+   ],
+   [
+    "Square depth",
+    "16 mm (ISO 1174-1 l2 min)"
+   ]
+  ],
+  "tris": 2016,
+  "glb": "models/tool-socket-12_5-12.glb",
+  "thumb": "thumbs/tool-socket-12_5-12.jpg",
+  "orbit": "20deg 50deg auto",
+  "sources": [
+   {
+    "label": "RS / Bahco datasheet — 1/2\" metric sockets DIN 3124 / ISO 2725 (L, D1, D2)",
+    "url": "https://nonprod.docs.rs-online.com/b08f/0900766b805a05b7.pdf"
+   },
+   {
+    "label": "Hoffmann 642220-24 — 1/2\" 6-point socket 24 mm, DIN 3124 (D 32, L 41)",
+    "url": "https://www.hoffmann-group.com/US/en/hus/p/642220-24"
+   },
+   {
+    "label": "ISO 1174-1:2011 sample — female square drive dimensions",
+    "url": "https://cdn.standards.iteh.ai/samples/53384/d588552bc440487cbe360ba1203df93f/ISO-1174-1-2011.pdf"
+   }
+  ],
+  "reference": "L, D1, D2 from the manufacturer's DIN 3124 table; female square s2/e2/l2 from ISO 1174-1; hex bore depth 0.5·SW + const (fits published L1 values) and step position are modelling choices."
+ },
+ {
+  "slug": "tool-socket-12_5-13",
+  "name": "13 mm socket, 1/2\" drive, 6-point",
+  "family": "1/2\" drive sockets",
+  "standard": "DIN 3124 / ISO 2725-1 (drive ISO 1174-1)",
+  "category": "Tools",
+  "key": "13 mm 6-pt · 1/2\" (12.5 mm) square · L 38 · Ø19.1 / Ø22 mm",
+  "keywords": "13mm socket 1/2\" drive 6 point hex socket din 3124 iso 2725 ratchet chrome vanadium",
+  "summary": "Standard-length 6-point socket for 13 mm hexagon heads on a 1/2\" square drive. Hex bore with 120° entry countersink, through hole, ISO 1174 female square with lead-in. Polished chrome, no markings.",
+  "specs": [
+   [
+    "Width across flats",
+    "13 mm (6-point)"
+   ],
+   [
+    "Drive",
+    "1/2\" = 12.5 mm female square"
+   ],
+   [
+    "Overall length L",
+    "38 mm"
+   ],
+   [
+    "Nut-end diameter D1",
+    "19.1 mm"
+   ],
+   [
+    "Drive-end diameter D2",
+    "22 mm"
+   ],
+   [
+    "Hex bore depth",
+    "11 mm"
+   ],
+   [
+    "Square depth",
+    "16 mm (ISO 1174-1 l2 min)"
+   ]
+  ],
+  "tris": 2016,
+  "glb": "models/tool-socket-12_5-13.glb",
+  "thumb": "thumbs/tool-socket-12_5-13.jpg",
+  "orbit": "20deg 50deg auto",
+  "sources": [
+   {
+    "label": "RS / Bahco datasheet — 1/2\" metric sockets DIN 3124 / ISO 2725 (L, D1, D2)",
+    "url": "https://nonprod.docs.rs-online.com/b08f/0900766b805a05b7.pdf"
+   },
+   {
+    "label": "Hoffmann 642220-24 — 1/2\" 6-point socket 24 mm, DIN 3124 (D 32, L 41)",
+    "url": "https://www.hoffmann-group.com/US/en/hus/p/642220-24"
+   },
+   {
+    "label": "ISO 1174-1:2011 sample — female square drive dimensions",
+    "url": "https://cdn.standards.iteh.ai/samples/53384/d588552bc440487cbe360ba1203df93f/ISO-1174-1-2011.pdf"
+   }
+  ],
+  "reference": "L, D1, D2 from the manufacturer's DIN 3124 table; female square s2/e2/l2 from ISO 1174-1; hex bore depth 0.5·SW + const (fits published L1 values) and step position are modelling choices."
+ },
+ {
+  "slug": "tool-socket-12_5-14",
+  "name": "14 mm socket, 1/2\" drive, 6-point",
+  "family": "1/2\" drive sockets",
+  "standard": "DIN 3124 / ISO 2725-1 (drive ISO 1174-1)",
+  "category": "Tools",
+  "key": "14 mm 6-pt · 1/2\" (12.5 mm) square · L 38 · Ø20.4 / Ø22 mm",
+  "keywords": "14mm socket 1/2\" drive 6 point hex socket din 3124 iso 2725 ratchet chrome vanadium",
+  "summary": "Standard-length 6-point socket for 14 mm hexagon heads on a 1/2\" square drive. Hex bore with 120° entry countersink, through hole, ISO 1174 female square with lead-in. Polished chrome, no markings.",
+  "specs": [
+   [
+    "Width across flats",
+    "14 mm (6-point)"
+   ],
+   [
+    "Drive",
+    "1/2\" = 12.5 mm female square"
+   ],
+   [
+    "Overall length L",
+    "38 mm"
+   ],
+   [
+    "Nut-end diameter D1",
+    "20.4 mm"
+   ],
+   [
+    "Drive-end diameter D2",
+    "22 mm"
+   ],
+   [
+    "Hex bore depth",
+    "11.5 mm"
+   ],
+   [
+    "Square depth",
+    "16 mm (ISO 1174-1 l2 min)"
+   ]
+  ],
+  "tris": 2016,
+  "glb": "models/tool-socket-12_5-14.glb",
+  "thumb": "thumbs/tool-socket-12_5-14.jpg",
+  "orbit": "20deg 50deg auto",
+  "sources": [
+   {
+    "label": "RS / Bahco datasheet — 1/2\" metric sockets DIN 3124 / ISO 2725 (L, D1, D2)",
+    "url": "https://nonprod.docs.rs-online.com/b08f/0900766b805a05b7.pdf"
+   },
+   {
+    "label": "Hoffmann 642220-24 — 1/2\" 6-point socket 24 mm, DIN 3124 (D 32, L 41)",
+    "url": "https://www.hoffmann-group.com/US/en/hus/p/642220-24"
+   },
+   {
+    "label": "ISO 1174-1:2011 sample — female square drive dimensions",
+    "url": "https://cdn.standards.iteh.ai/samples/53384/d588552bc440487cbe360ba1203df93f/ISO-1174-1-2011.pdf"
+   }
+  ],
+  "reference": "L, D1, D2 from the manufacturer's DIN 3124 table; female square s2/e2/l2 from ISO 1174-1; hex bore depth 0.5·SW + const (fits published L1 values) and step position are modelling choices."
+ },
+ {
+  "slug": "tool-socket-12_5-15",
+  "name": "15 mm socket, 1/2\" drive, 6-point",
+  "family": "1/2\" drive sockets",
+  "standard": "DIN 3124 / ISO 2725-1 (drive ISO 1174-1)",
+  "category": "Tools",
+  "key": "15 mm 6-pt · 1/2\" (12.5 mm) square · L 38 · Ø21.6 / Ø22 mm",
+  "keywords": "15mm socket 1/2\" drive 6 point hex socket din 3124 iso 2725 ratchet chrome vanadium",
+  "summary": "Standard-length 6-point socket for 15 mm hexagon heads on a 1/2\" square drive. Hex bore with 120° entry countersink, through hole, ISO 1174 female square with lead-in. Polished chrome, no markings.",
+  "specs": [
+   [
+    "Width across flats",
+    "15 mm (6-point)"
+   ],
+   [
+    "Drive",
+    "1/2\" = 12.5 mm female square"
+   ],
+   [
+    "Overall length L",
+    "38 mm"
+   ],
+   [
+    "Nut-end diameter D1",
+    "21.6 mm"
+   ],
+   [
+    "Drive-end diameter D2",
+    "22 mm"
+   ],
+   [
+    "Hex bore depth",
+    "12 mm"
+   ],
+   [
+    "Square depth",
+    "16 mm (ISO 1174-1 l2 min)"
+   ]
+  ],
+  "tris": 2016,
+  "glb": "models/tool-socket-12_5-15.glb",
+  "thumb": "thumbs/tool-socket-12_5-15.jpg",
+  "orbit": "20deg 50deg auto",
+  "sources": [
+   {
+    "label": "RS / Bahco datasheet — 1/2\" metric sockets DIN 3124 / ISO 2725 (L, D1, D2)",
+    "url": "https://nonprod.docs.rs-online.com/b08f/0900766b805a05b7.pdf"
+   },
+   {
+    "label": "Hoffmann 642220-24 — 1/2\" 6-point socket 24 mm, DIN 3124 (D 32, L 41)",
+    "url": "https://www.hoffmann-group.com/US/en/hus/p/642220-24"
+   },
+   {
+    "label": "ISO 1174-1:2011 sample — female square drive dimensions",
+    "url": "https://cdn.standards.iteh.ai/samples/53384/d588552bc440487cbe360ba1203df93f/ISO-1174-1-2011.pdf"
+   }
+  ],
+  "reference": "L, D1, D2 from the manufacturer's DIN 3124 table; female square s2/e2/l2 from ISO 1174-1; hex bore depth 0.5·SW + const (fits published L1 values) and step position are modelling choices."
+ },
+ {
+  "slug": "tool-socket-12_5-16",
+  "name": "16 mm socket, 1/2\" drive, 6-point",
+  "family": "1/2\" drive sockets",
+  "standard": "DIN 3124 / ISO 2725-1 (drive ISO 1174-1)",
+  "category": "Tools",
+  "key": "16 mm 6-pt · 1/2\" (12.5 mm) square · L 38 · Ø22.9 / Ø22 mm",
+  "keywords": "16mm socket 1/2\" drive 6 point hex socket din 3124 iso 2725 ratchet chrome vanadium",
+  "summary": "Standard-length 6-point socket for 16 mm hexagon heads on a 1/2\" square drive. Hex bore with 120° entry countersink, through hole, ISO 1174 female square with lead-in. Polished chrome, no markings.",
+  "specs": [
+   [
+    "Width across flats",
+    "16 mm (6-point)"
+   ],
+   [
+    "Drive",
+    "1/2\" = 12.5 mm female square"
+   ],
+   [
+    "Overall length L",
+    "38 mm"
+   ],
+   [
+    "Nut-end diameter D1",
+    "22.9 mm"
+   ],
+   [
+    "Drive-end diameter D2",
+    "22 mm"
+   ],
+   [
+    "Hex bore depth",
+    "12.5 mm"
+   ],
+   [
+    "Square depth",
+    "16 mm (ISO 1174-1 l2 min)"
+   ]
+  ],
+  "tris": 2016,
+  "glb": "models/tool-socket-12_5-16.glb",
+  "thumb": "thumbs/tool-socket-12_5-16.jpg",
+  "orbit": "20deg 50deg auto",
+  "sources": [
+   {
+    "label": "RS / Bahco datasheet — 1/2\" metric sockets DIN 3124 / ISO 2725 (L, D1, D2)",
+    "url": "https://nonprod.docs.rs-online.com/b08f/0900766b805a05b7.pdf"
+   },
+   {
+    "label": "Hoffmann 642220-24 — 1/2\" 6-point socket 24 mm, DIN 3124 (D 32, L 41)",
+    "url": "https://www.hoffmann-group.com/US/en/hus/p/642220-24"
+   },
+   {
+    "label": "ISO 1174-1:2011 sample — female square drive dimensions",
+    "url": "https://cdn.standards.iteh.ai/samples/53384/d588552bc440487cbe360ba1203df93f/ISO-1174-1-2011.pdf"
+   }
+  ],
+  "reference": "L, D1, D2 from the manufacturer's DIN 3124 table; female square s2/e2/l2 from ISO 1174-1; hex bore depth 0.5·SW + const (fits published L1 values) and step position are modelling choices."
+ },
+ {
+  "slug": "tool-socket-12_5-17",
+  "name": "17 mm socket, 1/2\" drive, 6-point",
+  "family": "1/2\" drive sockets",
+  "standard": "DIN 3124 / ISO 2725-1 (drive ISO 1174-1)",
+  "category": "Tools",
+  "key": "17 mm 6-pt · 1/2\" (12.5 mm) square · L 38 · Ø24.1 / Ø23 mm",
+  "keywords": "17mm socket 1/2\" drive 6 point hex socket din 3124 iso 2725 ratchet chrome vanadium",
+  "summary": "Standard-length 6-point socket for 17 mm hexagon heads on a 1/2\" square drive. Hex bore with 120° entry countersink, through hole, ISO 1174 female square with lead-in. Polished chrome, no markings.",
+  "specs": [
+   [
+    "Width across flats",
+    "17 mm (6-point)"
+   ],
+   [
+    "Drive",
+    "1/2\" = 12.5 mm female square"
+   ],
+   [
+    "Overall length L",
+    "38 mm"
+   ],
+   [
+    "Nut-end diameter D1",
+    "24.1 mm"
+   ],
+   [
+    "Drive-end diameter D2",
+    "23 mm"
+   ],
+   [
+    "Hex bore depth",
+    "13 mm"
+   ],
+   [
+    "Square depth",
+    "16 mm (ISO 1174-1 l2 min)"
+   ]
+  ],
+  "tris": 2016,
+  "glb": "models/tool-socket-12_5-17.glb",
+  "thumb": "thumbs/tool-socket-12_5-17.jpg",
+  "orbit": "20deg 50deg auto",
+  "sources": [
+   {
+    "label": "RS / Bahco datasheet — 1/2\" metric sockets DIN 3124 / ISO 2725 (L, D1, D2)",
+    "url": "https://nonprod.docs.rs-online.com/b08f/0900766b805a05b7.pdf"
+   },
+   {
+    "label": "Hoffmann 642220-24 — 1/2\" 6-point socket 24 mm, DIN 3124 (D 32, L 41)",
+    "url": "https://www.hoffmann-group.com/US/en/hus/p/642220-24"
+   },
+   {
+    "label": "ISO 1174-1:2011 sample — female square drive dimensions",
+    "url": "https://cdn.standards.iteh.ai/samples/53384/d588552bc440487cbe360ba1203df93f/ISO-1174-1-2011.pdf"
+   }
+  ],
+  "reference": "L, D1, D2 from the manufacturer's DIN 3124 table; female square s2/e2/l2 from ISO 1174-1; hex bore depth 0.5·SW + const (fits published L1 values) and step position are modelling choices."
+ },
+ {
+  "slug": "tool-socket-12_5-18",
+  "name": "18 mm socket, 1/2\" drive, 6-point",
+  "family": "1/2\" drive sockets",
+  "standard": "DIN 3124 / ISO 2725-1 (drive ISO 1174-1)",
+  "category": "Tools",
+  "key": "18 mm 6-pt · 1/2\" (12.5 mm) square · L 38 · Ø25.4 / Ø23.5 mm",
+  "keywords": "18mm socket 1/2\" drive 6 point hex socket din 3124 iso 2725 ratchet chrome vanadium",
+  "summary": "Standard-length 6-point socket for 18 mm hexagon heads on a 1/2\" square drive. Hex bore with 120° entry countersink, through hole, ISO 1174 female square with lead-in. Polished chrome, no markings.",
+  "specs": [
+   [
+    "Width across flats",
+    "18 mm (6-point)"
+   ],
+   [
+    "Drive",
+    "1/2\" = 12.5 mm female square"
+   ],
+   [
+    "Overall length L",
+    "38 mm"
+   ],
+   [
+    "Nut-end diameter D1",
+    "25.4 mm"
+   ],
+   [
+    "Drive-end diameter D2",
+    "23.5 mm"
+   ],
+   [
+    "Hex bore depth",
+    "13.5 mm"
+   ],
+   [
+    "Square depth",
+    "16 mm (ISO 1174-1 l2 min)"
+   ]
+  ],
+  "tris": 2016,
+  "glb": "models/tool-socket-12_5-18.glb",
+  "thumb": "thumbs/tool-socket-12_5-18.jpg",
+  "orbit": "20deg 50deg auto",
+  "sources": [
+   {
+    "label": "RS / Bahco datasheet — 1/2\" metric sockets DIN 3124 / ISO 2725 (L, D1, D2)",
+    "url": "https://nonprod.docs.rs-online.com/b08f/0900766b805a05b7.pdf"
+   },
+   {
+    "label": "Hoffmann 642220-24 — 1/2\" 6-point socket 24 mm, DIN 3124 (D 32, L 41)",
+    "url": "https://www.hoffmann-group.com/US/en/hus/p/642220-24"
+   },
+   {
+    "label": "ISO 1174-1:2011 sample — female square drive dimensions",
+    "url": "https://cdn.standards.iteh.ai/samples/53384/d588552bc440487cbe360ba1203df93f/ISO-1174-1-2011.pdf"
+   }
+  ],
+  "reference": "L, D1, D2 from the manufacturer's DIN 3124 table; female square s2/e2/l2 from ISO 1174-1; hex bore depth 0.5·SW + const (fits published L1 values) and step position are modelling choices."
+ },
+ {
+  "slug": "tool-socket-12_5-19",
+  "name": "19 mm socket, 1/2\" drive, 6-point",
+  "family": "1/2\" drive sockets",
+  "standard": "DIN 3124 / ISO 2725-1 (drive ISO 1174-1)",
+  "category": "Tools",
+  "key": "19 mm 6-pt · 1/2\" (12.5 mm) square · L 38 · Ø26.6 / Ø24 mm",
+  "keywords": "19mm socket 1/2\" drive 6 point hex socket din 3124 iso 2725 ratchet chrome vanadium",
+  "summary": "Standard-length 6-point socket for 19 mm hexagon heads on a 1/2\" square drive. Hex bore with 120° entry countersink, through hole, ISO 1174 female square with lead-in. Polished chrome, no markings.",
+  "specs": [
+   [
+    "Width across flats",
+    "19 mm (6-point)"
+   ],
+   [
+    "Drive",
+    "1/2\" = 12.5 mm female square"
+   ],
+   [
+    "Overall length L",
+    "38 mm"
+   ],
+   [
+    "Nut-end diameter D1",
+    "26.6 mm"
+   ],
+   [
+    "Drive-end diameter D2",
+    "24 mm"
+   ],
+   [
+    "Hex bore depth",
+    "14 mm"
+   ],
+   [
+    "Square depth",
+    "16 mm (ISO 1174-1 l2 min)"
+   ]
+  ],
+  "tris": 2016,
+  "glb": "models/tool-socket-12_5-19.glb",
+  "thumb": "thumbs/tool-socket-12_5-19.jpg",
+  "orbit": "20deg 50deg auto",
+  "sources": [
+   {
+    "label": "RS / Bahco datasheet — 1/2\" metric sockets DIN 3124 / ISO 2725 (L, D1, D2)",
+    "url": "https://nonprod.docs.rs-online.com/b08f/0900766b805a05b7.pdf"
+   },
+   {
+    "label": "Hoffmann 642220-24 — 1/2\" 6-point socket 24 mm, DIN 3124 (D 32, L 41)",
+    "url": "https://www.hoffmann-group.com/US/en/hus/p/642220-24"
+   },
+   {
+    "label": "ISO 1174-1:2011 sample — female square drive dimensions",
+    "url": "https://cdn.standards.iteh.ai/samples/53384/d588552bc440487cbe360ba1203df93f/ISO-1174-1-2011.pdf"
+   }
+  ],
+  "reference": "L, D1, D2 from the manufacturer's DIN 3124 table; female square s2/e2/l2 from ISO 1174-1; hex bore depth 0.5·SW + const (fits published L1 values) and step position are modelling choices."
+ },
+ {
+  "slug": "tool-socket-12_5-21",
+  "name": "21 mm socket, 1/2\" drive, 6-point",
+  "family": "1/2\" drive sockets",
+  "standard": "DIN 3124 / ISO 2725-1 (drive ISO 1174-1)",
+  "category": "Tools",
+  "key": "21 mm 6-pt · 1/2\" (12.5 mm) square · L 39 · Ø29.1 / Ø25 mm",
+  "keywords": "21mm socket 1/2\" drive 6 point hex socket din 3124 iso 2725 ratchet chrome vanadium",
+  "summary": "Standard-length 6-point socket for 21 mm hexagon heads on a 1/2\" square drive. Hex bore with 120° entry countersink, through hole, ISO 1174 female square with lead-in. Polished chrome, no markings.",
+  "specs": [
+   [
+    "Width across flats",
+    "21 mm (6-point)"
+   ],
+   [
+    "Drive",
+    "1/2\" = 12.5 mm female square"
+   ],
+   [
+    "Overall length L",
+    "39 mm"
+   ],
+   [
+    "Nut-end diameter D1",
+    "29.1 mm"
+   ],
+   [
+    "Drive-end diameter D2",
+    "25 mm"
+   ],
+   [
+    "Hex bore depth",
+    "15 mm"
+   ],
+   [
+    "Square depth",
+    "16 mm (ISO 1174-1 l2 min)"
+   ]
+  ],
+  "tris": 2016,
+  "glb": "models/tool-socket-12_5-21.glb",
+  "thumb": "thumbs/tool-socket-12_5-21.jpg",
+  "orbit": "20deg 50deg auto",
+  "sources": [
+   {
+    "label": "RS / Bahco datasheet — 1/2\" metric sockets DIN 3124 / ISO 2725 (L, D1, D2)",
+    "url": "https://nonprod.docs.rs-online.com/b08f/0900766b805a05b7.pdf"
+   },
+   {
+    "label": "Hoffmann 642220-24 — 1/2\" 6-point socket 24 mm, DIN 3124 (D 32, L 41)",
+    "url": "https://www.hoffmann-group.com/US/en/hus/p/642220-24"
+   },
+   {
+    "label": "ISO 1174-1:2011 sample — female square drive dimensions",
+    "url": "https://cdn.standards.iteh.ai/samples/53384/d588552bc440487cbe360ba1203df93f/ISO-1174-1-2011.pdf"
+   }
+  ],
+  "reference": "L, D1, D2 from the manufacturer's DIN 3124 table; female square s2/e2/l2 from ISO 1174-1; hex bore depth 0.5·SW + const (fits published L1 values) and step position are modelling choices."
+ },
+ {
+  "slug": "tool-socket-12_5-22",
+  "name": "22 mm socket, 1/2\" drive, 6-point",
+  "family": "1/2\" drive sockets",
+  "standard": "DIN 3124 / ISO 2725-1 (drive ISO 1174-1)",
+  "category": "Tools",
+  "key": "22 mm 6-pt · 1/2\" (12.5 mm) square · L 39 · Ø30.4 / Ø25.5 mm",
+  "keywords": "22mm socket 1/2\" drive 6 point hex socket din 3124 iso 2725 ratchet chrome vanadium",
+  "summary": "Standard-length 6-point socket for 22 mm hexagon heads on a 1/2\" square drive. Hex bore with 120° entry countersink, through hole, ISO 1174 female square with lead-in. Polished chrome, no markings.",
+  "specs": [
+   [
+    "Width across flats",
+    "22 mm (6-point)"
+   ],
+   [
+    "Drive",
+    "1/2\" = 12.5 mm female square"
+   ],
+   [
+    "Overall length L",
+    "39 mm"
+   ],
+   [
+    "Nut-end diameter D1",
+    "30.4 mm"
+   ],
+   [
+    "Drive-end diameter D2",
+    "25.5 mm"
+   ],
+   [
+    "Hex bore depth",
+    "15.5 mm"
+   ],
+   [
+    "Square depth",
+    "16 mm (ISO 1174-1 l2 min)"
+   ]
+  ],
+  "tris": 2016,
+  "glb": "models/tool-socket-12_5-22.glb",
+  "thumb": "thumbs/tool-socket-12_5-22.jpg",
+  "orbit": "20deg 50deg auto",
+  "sources": [
+   {
+    "label": "RS / Bahco datasheet — 1/2\" metric sockets DIN 3124 / ISO 2725 (L, D1, D2)",
+    "url": "https://nonprod.docs.rs-online.com/b08f/0900766b805a05b7.pdf"
+   },
+   {
+    "label": "Hoffmann 642220-24 — 1/2\" 6-point socket 24 mm, DIN 3124 (D 32, L 41)",
+    "url": "https://www.hoffmann-group.com/US/en/hus/p/642220-24"
+   },
+   {
+    "label": "ISO 1174-1:2011 sample — female square drive dimensions",
+    "url": "https://cdn.standards.iteh.ai/samples/53384/d588552bc440487cbe360ba1203df93f/ISO-1174-1-2011.pdf"
+   }
+  ],
+  "reference": "L, D1, D2 from the manufacturer's DIN 3124 table; female square s2/e2/l2 from ISO 1174-1; hex bore depth 0.5·SW + const (fits published L1 values) and step position are modelling choices."
+ },
+ {
+  "slug": "tool-socket-12_5-24",
+  "name": "24 mm socket, 1/2\" drive, 6-point",
+  "family": "1/2\" drive sockets",
+  "standard": "DIN 3124 / ISO 2725-1 (drive ISO 1174-1)",
+  "category": "Tools",
+  "key": "24 mm 6-pt · 1/2\" (12.5 mm) square · L 41 · Ø32.9 / Ø26.5 mm",
+  "keywords": "24mm socket 1/2\" drive 6 point hex socket din 3124 iso 2725 ratchet chrome vanadium",
+  "summary": "Standard-length 6-point socket for 24 mm hexagon heads on a 1/2\" square drive. Hex bore with 120° entry countersink, through hole, ISO 1174 female square with lead-in. Polished chrome, no markings.",
+  "specs": [
+   [
+    "Width across flats",
+    "24 mm (6-point)"
+   ],
+   [
+    "Drive",
+    "1/2\" = 12.5 mm female square"
+   ],
+   [
+    "Overall length L",
+    "41 mm"
+   ],
+   [
+    "Nut-end diameter D1",
+    "32.9 mm"
+   ],
+   [
+    "Drive-end diameter D2",
+    "26.5 mm"
+   ],
+   [
+    "Hex bore depth",
+    "16.5 mm"
+   ],
+   [
+    "Square depth",
+    "16 mm (ISO 1174-1 l2 min)"
+   ]
+  ],
+  "tris": 2016,
+  "glb": "models/tool-socket-12_5-24.glb",
+  "thumb": "thumbs/tool-socket-12_5-24.jpg",
+  "orbit": "20deg 50deg auto",
+  "sources": [
+   {
+    "label": "RS / Bahco datasheet — 1/2\" metric sockets DIN 3124 / ISO 2725 (L, D1, D2)",
+    "url": "https://nonprod.docs.rs-online.com/b08f/0900766b805a05b7.pdf"
+   },
+   {
+    "label": "Hoffmann 642220-24 — 1/2\" 6-point socket 24 mm, DIN 3124 (D 32, L 41)",
+    "url": "https://www.hoffmann-group.com/US/en/hus/p/642220-24"
+   },
+   {
+    "label": "ISO 1174-1:2011 sample — female square drive dimensions",
+    "url": "https://cdn.standards.iteh.ai/samples/53384/d588552bc440487cbe360ba1203df93f/ISO-1174-1-2011.pdf"
+   }
+  ],
+  "reference": "L, D1, D2 from the manufacturer's DIN 3124 table; female square s2/e2/l2 from ISO 1174-1; hex bore depth 0.5·SW + const (fits published L1 values) and step position are modelling choices."
+ },
+ {
+  "slug": "tool-socket-6_3-4",
+  "name": "4 mm socket, 1/4\" drive, 6-point",
+  "family": "1/4\" drive sockets",
+  "standard": "DIN 3124 / ISO 2725-1 (drive ISO 1174-1)",
+  "category": "Tools",
+  "key": "4 mm 6-pt · 1/4\" (6.3 mm) square · L 24.7 · Ø6.8 / Ø11.9 mm",
+  "keywords": "4mm socket 1/4\" drive 6 point hex socket din 3124 iso 2725 ratchet chrome vanadium",
+  "summary": "Standard-length 6-point socket for 4 mm hexagon heads on a 1/4\" square drive. Hex bore with 120° entry countersink, through hole, ISO 1174 female square with lead-in. Polished chrome, no markings.",
+  "specs": [
+   [
+    "Width across flats",
+    "4 mm (6-point)"
+   ],
+   [
+    "Drive",
+    "1/4\" = 6.3 mm female square"
+   ],
+   [
+    "Overall length L",
+    "24.7 mm"
+   ],
+   [
+    "Nut-end diameter D1",
+    "6.8 mm"
+   ],
+   [
+    "Drive-end diameter D2",
+    "11.9 mm"
+   ],
+   [
+    "Hex bore depth",
+    "5 mm"
+   ],
+   [
+    "Square depth",
+    "8 mm (ISO 1174-1 l2 min)"
+   ]
+  ],
+  "tris": 2016,
+  "glb": "models/tool-socket-6_3-4.glb",
+  "thumb": "thumbs/tool-socket-6_3-4.jpg",
+  "orbit": "20deg 50deg auto",
+  "sources": [
+   {
+    "label": "Bahco 6700SM datasheet — 1/4\" metric hexagon sockets (L, D1, D2)",
+    "url": "https://static.chipdip.ru/lib/319/DOC031319307.pdf"
+   },
+   {
+    "label": "RS listing — 1/4\" 6 mm 6-point socket, 24.7 mm long",
+    "url": "https://uk.rs-online.com/web/p/sockets/5094173"
+   },
+   {
+    "label": "ISO 1174-1:2011 sample — female square drive dimensions",
+    "url": "https://cdn.standards.iteh.ai/samples/53384/d588552bc440487cbe360ba1203df93f/ISO-1174-1-2011.pdf"
+   }
+  ],
+  "reference": "L, D1, D2 from the manufacturer's DIN 3124 table; female square s2/e2/l2 from ISO 1174-1; hex bore depth 0.5·SW + const (fits published L1 values) and step position are modelling choices."
+ },
+ {
+  "slug": "tool-socket-6_3-4_5",
+  "name": "4.5 mm socket, 1/4\" drive, 6-point",
+  "family": "1/4\" drive sockets",
+  "standard": "DIN 3124 / ISO 2725-1 (drive ISO 1174-1)",
+  "category": "Tools",
+  "key": "4.5 mm 6-pt · 1/4\" (6.3 mm) square · L 24.7 · Ø7.4 / Ø11.9 mm",
+  "keywords": "4.5mm socket 1/4\" drive 6 point hex socket din 3124 iso 2725 ratchet chrome vanadium",
+  "summary": "Standard-length 6-point socket for 4.5 mm hexagon heads on a 1/4\" square drive. Hex bore with 120° entry countersink, through hole, ISO 1174 female square with lead-in. Polished chrome, no markings.",
+  "specs": [
+   [
+    "Width across flats",
+    "4.5 mm (6-point)"
+   ],
+   [
+    "Drive",
+    "1/4\" = 6.3 mm female square"
+   ],
+   [
+    "Overall length L",
+    "24.7 mm"
+   ],
+   [
+    "Nut-end diameter D1",
+    "7.4 mm"
+   ],
+   [
+    "Drive-end diameter D2",
+    "11.9 mm"
+   ],
+   [
+    "Hex bore depth",
+    "5.25 mm"
+   ],
+   [
+    "Square depth",
+    "8 mm (ISO 1174-1 l2 min)"
+   ]
+  ],
+  "tris": 2016,
+  "glb": "models/tool-socket-6_3-4_5.glb",
+  "thumb": "thumbs/tool-socket-6_3-4_5.jpg",
+  "orbit": "20deg 50deg auto",
+  "sources": [
+   {
+    "label": "Bahco 6700SM datasheet — 1/4\" metric hexagon sockets (L, D1, D2)",
+    "url": "https://static.chipdip.ru/lib/319/DOC031319307.pdf"
+   },
+   {
+    "label": "RS listing — 1/4\" 6 mm 6-point socket, 24.7 mm long",
+    "url": "https://uk.rs-online.com/web/p/sockets/5094173"
+   },
+   {
+    "label": "ISO 1174-1:2011 sample — female square drive dimensions",
+    "url": "https://cdn.standards.iteh.ai/samples/53384/d588552bc440487cbe360ba1203df93f/ISO-1174-1-2011.pdf"
+   }
+  ],
+  "reference": "L, D1, D2 from the manufacturer's DIN 3124 table; female square s2/e2/l2 from ISO 1174-1; hex bore depth 0.5·SW + const (fits published L1 values) and step position are modelling choices."
+ },
+ {
+  "slug": "tool-socket-6_3-5",
+  "name": "5 mm socket, 1/4\" drive, 6-point",
+  "family": "1/4\" drive sockets",
+  "standard": "DIN 3124 / ISO 2725-1 (drive ISO 1174-1)",
+  "category": "Tools",
+  "key": "5 mm 6-pt · 1/4\" (6.3 mm) square · L 24.7 · Ø8.1 / Ø11.9 mm",
+  "keywords": "5mm socket 1/4\" drive 6 point hex socket din 3124 iso 2725 ratchet chrome vanadium",
+  "summary": "Standard-length 6-point socket for 5 mm hexagon heads on a 1/4\" square drive. Hex bore with 120° entry countersink, through hole, ISO 1174 female square with lead-in. Polished chrome, no markings.",
+  "specs": [
+   [
+    "Width across flats",
+    "5 mm (6-point)"
+   ],
+   [
+    "Drive",
+    "1/4\" = 6.3 mm female square"
+   ],
+   [
+    "Overall length L",
+    "24.7 mm"
+   ],
+   [
+    "Nut-end diameter D1",
+    "8.1 mm"
+   ],
+   [
+    "Drive-end diameter D2",
+    "11.9 mm"
+   ],
+   [
+    "Hex bore depth",
+    "5.5 mm"
+   ],
+   [
+    "Square depth",
+    "8 mm (ISO 1174-1 l2 min)"
+   ]
+  ],
+  "tris": 2016,
+  "glb": "models/tool-socket-6_3-5.glb",
+  "thumb": "thumbs/tool-socket-6_3-5.jpg",
+  "orbit": "20deg 50deg auto",
+  "sources": [
+   {
+    "label": "Bahco 6700SM datasheet — 1/4\" metric hexagon sockets (L, D1, D2)",
+    "url": "https://static.chipdip.ru/lib/319/DOC031319307.pdf"
+   },
+   {
+    "label": "RS listing — 1/4\" 6 mm 6-point socket, 24.7 mm long",
+    "url": "https://uk.rs-online.com/web/p/sockets/5094173"
+   },
+   {
+    "label": "ISO 1174-1:2011 sample — female square drive dimensions",
+    "url": "https://cdn.standards.iteh.ai/samples/53384/d588552bc440487cbe360ba1203df93f/ISO-1174-1-2011.pdf"
+   }
+  ],
+  "reference": "L, D1, D2 from the manufacturer's DIN 3124 table; female square s2/e2/l2 from ISO 1174-1; hex bore depth 0.5·SW + const (fits published L1 values) and step position are modelling choices."
+ },
+ {
+  "slug": "tool-socket-6_3-5_5",
+  "name": "5.5 mm socket, 1/4\" drive, 6-point",
+  "family": "1/4\" drive sockets",
+  "standard": "DIN 3124 / ISO 2725-1 (drive ISO 1174-1)",
+  "category": "Tools",
+  "key": "5.5 mm 6-pt · 1/4\" (6.3 mm) square · L 24.7 · Ø8.7 / Ø11.9 mm",
+  "keywords": "5.5mm socket 1/4\" drive 6 point hex socket din 3124 iso 2725 ratchet chrome vanadium",
+  "summary": "Standard-length 6-point socket for 5.5 mm hexagon heads on a 1/4\" square drive. Hex bore with 120° entry countersink, through hole, ISO 1174 female square with lead-in. Polished chrome, no markings.",
+  "specs": [
+   [
+    "Width across flats",
+    "5.5 mm (6-point)"
+   ],
+   [
+    "Drive",
+    "1/4\" = 6.3 mm female square"
+   ],
+   [
+    "Overall length L",
+    "24.7 mm"
+   ],
+   [
+    "Nut-end diameter D1",
+    "8.7 mm"
+   ],
+   [
+    "Drive-end diameter D2",
+    "11.9 mm"
+   ],
+   [
+    "Hex bore depth",
+    "5.75 mm"
+   ],
+   [
+    "Square depth",
+    "8 mm (ISO 1174-1 l2 min)"
+   ]
+  ],
+  "tris": 2016,
+  "glb": "models/tool-socket-6_3-5_5.glb",
+  "thumb": "thumbs/tool-socket-6_3-5_5.jpg",
+  "orbit": "20deg 50deg auto",
+  "sources": [
+   {
+    "label": "Bahco 6700SM datasheet — 1/4\" metric hexagon sockets (L, D1, D2)",
+    "url": "https://static.chipdip.ru/lib/319/DOC031319307.pdf"
+   },
+   {
+    "label": "RS listing — 1/4\" 6 mm 6-point socket, 24.7 mm long",
+    "url": "https://uk.rs-online.com/web/p/sockets/5094173"
+   },
+   {
+    "label": "ISO 1174-1:2011 sample — female square drive dimensions",
+    "url": "https://cdn.standards.iteh.ai/samples/53384/d588552bc440487cbe360ba1203df93f/ISO-1174-1-2011.pdf"
+   }
+  ],
+  "reference": "L, D1, D2 from the manufacturer's DIN 3124 table; female square s2/e2/l2 from ISO 1174-1; hex bore depth 0.5·SW + const (fits published L1 values) and step position are modelling choices."
+ },
+ {
+  "slug": "tool-socket-6_3-6",
+  "name": "6 mm socket, 1/4\" drive, 6-point",
+  "family": "1/4\" drive sockets",
+  "standard": "DIN 3124 / ISO 2725-1 (drive ISO 1174-1)",
+  "category": "Tools",
+  "key": "6 mm 6-pt · 1/4\" (6.3 mm) square · L 24.7 · Ø9.3 / Ø11.9 mm",
+  "keywords": "6mm socket 1/4\" drive 6 point hex socket din 3124 iso 2725 ratchet chrome vanadium",
+  "summary": "Standard-length 6-point socket for 6 mm hexagon heads on a 1/4\" square drive. Hex bore with 120° entry countersink, through hole, ISO 1174 female square with lead-in. Polished chrome, no markings.",
+  "specs": [
+   [
+    "Width across flats",
+    "6 mm (6-point)"
+   ],
+   [
+    "Drive",
+    "1/4\" = 6.3 mm female square"
+   ],
+   [
+    "Overall length L",
+    "24.7 mm"
+   ],
+   [
+    "Nut-end diameter D1",
+    "9.3 mm"
+   ],
+   [
+    "Drive-end diameter D2",
+    "11.9 mm"
+   ],
+   [
+    "Hex bore depth",
+    "6 mm"
+   ],
+   [
+    "Square depth",
+    "8 mm (ISO 1174-1 l2 min)"
+   ]
+  ],
+  "tris": 2016,
+  "glb": "models/tool-socket-6_3-6.glb",
+  "thumb": "thumbs/tool-socket-6_3-6.jpg",
+  "orbit": "20deg 50deg auto",
+  "sources": [
+   {
+    "label": "Bahco 6700SM datasheet — 1/4\" metric hexagon sockets (L, D1, D2)",
+    "url": "https://static.chipdip.ru/lib/319/DOC031319307.pdf"
+   },
+   {
+    "label": "RS listing — 1/4\" 6 mm 6-point socket, 24.7 mm long",
+    "url": "https://uk.rs-online.com/web/p/sockets/5094173"
+   },
+   {
+    "label": "ISO 1174-1:2011 sample — female square drive dimensions",
+    "url": "https://cdn.standards.iteh.ai/samples/53384/d588552bc440487cbe360ba1203df93f/ISO-1174-1-2011.pdf"
+   }
+  ],
+  "reference": "L, D1, D2 from the manufacturer's DIN 3124 table; female square s2/e2/l2 from ISO 1174-1; hex bore depth 0.5·SW + const (fits published L1 values) and step position are modelling choices."
+ },
+ {
+  "slug": "tool-socket-6_3-7",
+  "name": "7 mm socket, 1/4\" drive, 6-point",
+  "family": "1/4\" drive sockets",
+  "standard": "DIN 3124 / ISO 2725-1 (drive ISO 1174-1)",
+  "category": "Tools",
+  "key": "7 mm 6-pt · 1/4\" (6.3 mm) square · L 24.7 · Ø10.8 / Ø11.9 mm",
+  "keywords": "7mm socket 1/4\" drive 6 point hex socket din 3124 iso 2725 ratchet chrome vanadium",
+  "summary": "Standard-length 6-point socket for 7 mm hexagon heads on a 1/4\" square drive. Hex bore with 120° entry countersink, through hole, ISO 1174 female square with lead-in. Polished chrome, no markings.",
+  "specs": [
+   [
+    "Width across flats",
+    "7 mm (6-point)"
+   ],
+   [
+    "Drive",
+    "1/4\" = 6.3 mm female square"
+   ],
+   [
+    "Overall length L",
+    "24.7 mm"
+   ],
+   [
+    "Nut-end diameter D1",
+    "10.8 mm"
+   ],
+   [
+    "Drive-end diameter D2",
+    "11.9 mm"
+   ],
+   [
+    "Hex bore depth",
+    "6.5 mm"
+   ],
+   [
+    "Square depth",
+    "8 mm (ISO 1174-1 l2 min)"
+   ]
+  ],
+  "tris": 2016,
+  "glb": "models/tool-socket-6_3-7.glb",
+  "thumb": "thumbs/tool-socket-6_3-7.jpg",
+  "orbit": "20deg 50deg auto",
+  "sources": [
+   {
+    "label": "Bahco 6700SM datasheet — 1/4\" metric hexagon sockets (L, D1, D2)",
+    "url": "https://static.chipdip.ru/lib/319/DOC031319307.pdf"
+   },
+   {
+    "label": "RS listing — 1/4\" 6 mm 6-point socket, 24.7 mm long",
+    "url": "https://uk.rs-online.com/web/p/sockets/5094173"
+   },
+   {
+    "label": "ISO 1174-1:2011 sample — female square drive dimensions",
+    "url": "https://cdn.standards.iteh.ai/samples/53384/d588552bc440487cbe360ba1203df93f/ISO-1174-1-2011.pdf"
+   }
+  ],
+  "reference": "L, D1, D2 from the manufacturer's DIN 3124 table; female square s2/e2/l2 from ISO 1174-1; hex bore depth 0.5·SW + const (fits published L1 values) and step position are modelling choices."
+ },
+ {
+  "slug": "tool-socket-6_3-8",
+  "name": "8 mm socket, 1/4\" drive, 6-point",
+  "family": "1/4\" drive sockets",
+  "standard": "DIN 3124 / ISO 2725-1 (drive ISO 1174-1)",
+  "category": "Tools",
+  "key": "8 mm 6-pt · 1/4\" (6.3 mm) square · L 24.7 · Ø11.9 / Ø11.9 mm",
+  "keywords": "8mm socket 1/4\" drive 6 point hex socket din 3124 iso 2725 ratchet chrome vanadium",
+  "summary": "Standard-length 6-point socket for 8 mm hexagon heads on a 1/4\" square drive. Hex bore with 120° entry countersink, through hole, ISO 1174 female square with lead-in. Polished chrome, no markings.",
+  "specs": [
+   [
+    "Width across flats",
+    "8 mm (6-point)"
+   ],
+   [
+    "Drive",
+    "1/4\" = 6.3 mm female square"
+   ],
+   [
+    "Overall length L",
+    "24.7 mm"
+   ],
+   [
+    "Nut-end diameter D1",
+    "11.9 mm"
+   ],
+   [
+    "Drive-end diameter D2",
+    "11.9 mm"
+   ],
+   [
+    "Hex bore depth",
+    "7 mm"
+   ],
+   [
+    "Square depth",
+    "8 mm (ISO 1174-1 l2 min)"
+   ]
+  ],
+  "tris": 2016,
+  "glb": "models/tool-socket-6_3-8.glb",
+  "thumb": "thumbs/tool-socket-6_3-8.jpg",
+  "orbit": "20deg 50deg auto",
+  "sources": [
+   {
+    "label": "Bahco 6700SM datasheet — 1/4\" metric hexagon sockets (L, D1, D2)",
+    "url": "https://static.chipdip.ru/lib/319/DOC031319307.pdf"
+   },
+   {
+    "label": "RS listing — 1/4\" 6 mm 6-point socket, 24.7 mm long",
+    "url": "https://uk.rs-online.com/web/p/sockets/5094173"
+   },
+   {
+    "label": "ISO 1174-1:2011 sample — female square drive dimensions",
+    "url": "https://cdn.standards.iteh.ai/samples/53384/d588552bc440487cbe360ba1203df93f/ISO-1174-1-2011.pdf"
+   }
+  ],
+  "reference": "L, D1, D2 from the manufacturer's DIN 3124 table; female square s2/e2/l2 from ISO 1174-1; hex bore depth 0.5·SW + const (fits published L1 values) and step position are modelling choices."
+ },
+ {
+  "slug": "tool-socket-6_3-9",
+  "name": "9 mm socket, 1/4\" drive, 6-point",
+  "family": "1/4\" drive sockets",
+  "standard": "DIN 3124 / ISO 2725-1 (drive ISO 1174-1)",
+  "category": "Tools",
+  "key": "9 mm 6-pt · 1/4\" (6.3 mm) square · L 24.7 · Ø13.4 / Ø12.4 mm",
+  "keywords": "9mm socket 1/4\" drive 6 point hex socket din 3124 iso 2725 ratchet chrome vanadium",
+  "summary": "Standard-length 6-point socket for 9 mm hexagon heads on a 1/4\" square drive. Hex bore with 120° entry countersink, through hole, ISO 1174 female square with lead-in. Polished chrome, no markings.",
+  "specs": [
+   [
+    "Width across flats",
+    "9 mm (6-point)"
+   ],
+   [
+    "Drive",
+    "1/4\" = 6.3 mm female square"
+   ],
+   [
+    "Overall length L",
+    "24.7 mm"
+   ],
+   [
+    "Nut-end diameter D1",
+    "13.4 mm"
+   ],
+   [
+    "Drive-end diameter D2",
+    "12.4 mm"
+   ],
+   [
+    "Hex bore depth",
+    "7.5 mm"
+   ],
+   [
+    "Square depth",
+    "8 mm (ISO 1174-1 l2 min)"
+   ]
+  ],
+  "tris": 2016,
+  "glb": "models/tool-socket-6_3-9.glb",
+  "thumb": "thumbs/tool-socket-6_3-9.jpg",
+  "orbit": "20deg 50deg auto",
+  "sources": [
+   {
+    "label": "Bahco 6700SM datasheet — 1/4\" metric hexagon sockets (L, D1, D2)",
+    "url": "https://static.chipdip.ru/lib/319/DOC031319307.pdf"
+   },
+   {
+    "label": "RS listing — 1/4\" 6 mm 6-point socket, 24.7 mm long",
+    "url": "https://uk.rs-online.com/web/p/sockets/5094173"
+   },
+   {
+    "label": "ISO 1174-1:2011 sample — female square drive dimensions",
+    "url": "https://cdn.standards.iteh.ai/samples/53384/d588552bc440487cbe360ba1203df93f/ISO-1174-1-2011.pdf"
+   }
+  ],
+  "reference": "L, D1, D2 from the manufacturer's DIN 3124 table; female square s2/e2/l2 from ISO 1174-1; hex bore depth 0.5·SW + const (fits published L1 values) and step position are modelling choices."
+ },
+ {
+  "slug": "tool-socket-6_3-10",
+  "name": "10 mm socket, 1/4\" drive, 6-point",
+  "family": "1/4\" drive sockets",
+  "standard": "DIN 3124 / ISO 2725-1 (drive ISO 1174-1)",
+  "category": "Tools",
+  "key": "10 mm 6-pt · 1/4\" (6.3 mm) square · L 24.7 · Ø14.5 / Ø13 mm",
+  "keywords": "10mm socket 1/4\" drive 6 point hex socket din 3124 iso 2725 ratchet chrome vanadium",
+  "summary": "Standard-length 6-point socket for 10 mm hexagon heads on a 1/4\" square drive. Hex bore with 120° entry countersink, through hole, ISO 1174 female square with lead-in. Polished chrome, no markings.",
+  "specs": [
+   [
+    "Width across flats",
+    "10 mm (6-point)"
+   ],
+   [
+    "Drive",
+    "1/4\" = 6.3 mm female square"
+   ],
+   [
+    "Overall length L",
+    "24.7 mm"
+   ],
+   [
+    "Nut-end diameter D1",
+    "14.5 mm"
+   ],
+   [
+    "Drive-end diameter D2",
+    "13 mm"
+   ],
+   [
+    "Hex bore depth",
+    "8 mm"
+   ],
+   [
+    "Square depth",
+    "8 mm (ISO 1174-1 l2 min)"
+   ]
+  ],
+  "tris": 2016,
+  "glb": "models/tool-socket-6_3-10.glb",
+  "thumb": "thumbs/tool-socket-6_3-10.jpg",
+  "orbit": "20deg 50deg auto",
+  "sources": [
+   {
+    "label": "Bahco 6700SM datasheet — 1/4\" metric hexagon sockets (L, D1, D2)",
+    "url": "https://static.chipdip.ru/lib/319/DOC031319307.pdf"
+   },
+   {
+    "label": "RS listing — 1/4\" 6 mm 6-point socket, 24.7 mm long",
+    "url": "https://uk.rs-online.com/web/p/sockets/5094173"
+   },
+   {
+    "label": "ISO 1174-1:2011 sample — female square drive dimensions",
+    "url": "https://cdn.standards.iteh.ai/samples/53384/d588552bc440487cbe360ba1203df93f/ISO-1174-1-2011.pdf"
+   }
+  ],
+  "reference": "L, D1, D2 from the manufacturer's DIN 3124 table; female square s2/e2/l2 from ISO 1174-1; hex bore depth 0.5·SW + const (fits published L1 values) and step position are modelling choices."
+ },
+ {
+  "slug": "tool-socket-6_3-11",
+  "name": "11 mm socket, 1/4\" drive, 6-point",
+  "family": "1/4\" drive sockets",
+  "standard": "DIN 3124 / ISO 2725-1 (drive ISO 1174-1)",
+  "category": "Tools",
+  "key": "11 mm 6-pt · 1/4\" (6.3 mm) square · L 24.7 · Ø15.9 / Ø14.1 mm",
+  "keywords": "11mm socket 1/4\" drive 6 point hex socket din 3124 iso 2725 ratchet chrome vanadium",
+  "summary": "Standard-length 6-point socket for 11 mm hexagon heads on a 1/4\" square drive. Hex bore with 120° entry countersink, through hole, ISO 1174 female square with lead-in. Polished chrome, no markings.",
+  "specs": [
+   [
+    "Width across flats",
+    "11 mm (6-point)"
+   ],
+   [
+    "Drive",
+    "1/4\" = 6.3 mm female square"
+   ],
+   [
+    "Overall length L",
+    "24.7 mm"
+   ],
+   [
+    "Nut-end diameter D1",
+    "15.9 mm"
+   ],
+   [
+    "Drive-end diameter D2",
+    "14.1 mm"
+   ],
+   [
+    "Hex bore depth",
+    "8.5 mm"
+   ],
+   [
+    "Square depth",
+    "8 mm (ISO 1174-1 l2 min)"
+   ]
+  ],
+  "tris": 2016,
+  "glb": "models/tool-socket-6_3-11.glb",
+  "thumb": "thumbs/tool-socket-6_3-11.jpg",
+  "orbit": "20deg 50deg auto",
+  "sources": [
+   {
+    "label": "Bahco 6700SM datasheet — 1/4\" metric hexagon sockets (L, D1, D2)",
+    "url": "https://static.chipdip.ru/lib/319/DOC031319307.pdf"
+   },
+   {
+    "label": "RS listing — 1/4\" 6 mm 6-point socket, 24.7 mm long",
+    "url": "https://uk.rs-online.com/web/p/sockets/5094173"
+   },
+   {
+    "label": "ISO 1174-1:2011 sample — female square drive dimensions",
+    "url": "https://cdn.standards.iteh.ai/samples/53384/d588552bc440487cbe360ba1203df93f/ISO-1174-1-2011.pdf"
+   }
+  ],
+  "reference": "L, D1, D2 from the manufacturer's DIN 3124 table; female square s2/e2/l2 from ISO 1174-1; hex bore depth 0.5·SW + const (fits published L1 values) and step position are modelling choices."
+ },
+ {
+  "slug": "tool-socket-6_3-12",
+  "name": "12 mm socket, 1/4\" drive, 6-point",
+  "family": "1/4\" drive sockets",
+  "standard": "DIN 3124 / ISO 2725-1 (drive ISO 1174-1)",
+  "category": "Tools",
+  "key": "12 mm 6-pt · 1/4\" (6.3 mm) square · L 24.7 · Ø16.9 / Ø15 mm",
+  "keywords": "12mm socket 1/4\" drive 6 point hex socket din 3124 iso 2725 ratchet chrome vanadium",
+  "summary": "Standard-length 6-point socket for 12 mm hexagon heads on a 1/4\" square drive. Hex bore with 120° entry countersink, through hole, ISO 1174 female square with lead-in. Polished chrome, no markings.",
+  "specs": [
+   [
+    "Width across flats",
+    "12 mm (6-point)"
+   ],
+   [
+    "Drive",
+    "1/4\" = 6.3 mm female square"
+   ],
+   [
+    "Overall length L",
+    "24.7 mm"
+   ],
+   [
+    "Nut-end diameter D1",
+    "16.9 mm"
+   ],
+   [
+    "Drive-end diameter D2",
+    "15 mm"
+   ],
+   [
+    "Hex bore depth",
+    "9 mm"
+   ],
+   [
+    "Square depth",
+    "8 mm (ISO 1174-1 l2 min)"
+   ]
+  ],
+  "tris": 2016,
+  "glb": "models/tool-socket-6_3-12.glb",
+  "thumb": "thumbs/tool-socket-6_3-12.jpg",
+  "orbit": "20deg 50deg auto",
+  "sources": [
+   {
+    "label": "Bahco 6700SM datasheet — 1/4\" metric hexagon sockets (L, D1, D2)",
+    "url": "https://static.chipdip.ru/lib/319/DOC031319307.pdf"
+   },
+   {
+    "label": "RS listing — 1/4\" 6 mm 6-point socket, 24.7 mm long",
+    "url": "https://uk.rs-online.com/web/p/sockets/5094173"
+   },
+   {
+    "label": "ISO 1174-1:2011 sample — female square drive dimensions",
+    "url": "https://cdn.standards.iteh.ai/samples/53384/d588552bc440487cbe360ba1203df93f/ISO-1174-1-2011.pdf"
+   }
+  ],
+  "reference": "L, D1, D2 from the manufacturer's DIN 3124 table; female square s2/e2/l2 from ISO 1174-1; hex bore depth 0.5·SW + const (fits published L1 values) and step position are modelling choices."
+ },
+ {
+  "slug": "tool-socket-6_3-13",
+  "name": "13 mm socket, 1/4\" drive, 6-point",
+  "family": "1/4\" drive sockets",
+  "standard": "DIN 3124 / ISO 2725-1 (drive ISO 1174-1)",
+  "category": "Tools",
+  "key": "13 mm 6-pt · 1/4\" (6.3 mm) square · L 24.7 · Ø18 / Ø15.6 mm",
+  "keywords": "13mm socket 1/4\" drive 6 point hex socket din 3124 iso 2725 ratchet chrome vanadium",
+  "summary": "Standard-length 6-point socket for 13 mm hexagon heads on a 1/4\" square drive. Hex bore with 120° entry countersink, through hole, ISO 1174 female square with lead-in. Polished chrome, no markings.",
+  "specs": [
+   [
+    "Width across flats",
+    "13 mm (6-point)"
+   ],
+   [
+    "Drive",
+    "1/4\" = 6.3 mm female square"
+   ],
+   [
+    "Overall length L",
+    "24.7 mm"
+   ],
+   [
+    "Nut-end diameter D1",
+    "18 mm"
+   ],
+   [
+    "Drive-end diameter D2",
+    "15.6 mm"
+   ],
+   [
+    "Hex bore depth",
+    "9.5 mm"
+   ],
+   [
+    "Square depth",
+    "8 mm (ISO 1174-1 l2 min)"
+   ]
+  ],
+  "tris": 2016,
+  "glb": "models/tool-socket-6_3-13.glb",
+  "thumb": "thumbs/tool-socket-6_3-13.jpg",
+  "orbit": "20deg 50deg auto",
+  "sources": [
+   {
+    "label": "Bahco 6700SM datasheet — 1/4\" metric hexagon sockets (L, D1, D2)",
+    "url": "https://static.chipdip.ru/lib/319/DOC031319307.pdf"
+   },
+   {
+    "label": "RS listing — 1/4\" 6 mm 6-point socket, 24.7 mm long",
+    "url": "https://uk.rs-online.com/web/p/sockets/5094173"
+   },
+   {
+    "label": "ISO 1174-1:2011 sample — female square drive dimensions",
+    "url": "https://cdn.standards.iteh.ai/samples/53384/d588552bc440487cbe360ba1203df93f/ISO-1174-1-2011.pdf"
+   }
+  ],
+  "reference": "L, D1, D2 from the manufacturer's DIN 3124 table; female square s2/e2/l2 from ISO 1174-1; hex bore depth 0.5·SW + const (fits published L1 values) and step position are modelling choices."
+ },
+ {
+  "slug": "tool-socket-6_3-14",
+  "name": "14 mm socket, 1/4\" drive, 6-point",
+  "family": "1/4\" drive sockets",
+  "standard": "DIN 3124 / ISO 2725-1 (drive ISO 1174-1)",
+  "category": "Tools",
+  "key": "14 mm 6-pt · 1/4\" (6.3 mm) square · L 24.7 · Ø19.6 / Ø16 mm",
+  "keywords": "14mm socket 1/4\" drive 6 point hex socket din 3124 iso 2725 ratchet chrome vanadium",
+  "summary": "Standard-length 6-point socket for 14 mm hexagon heads on a 1/4\" square drive. Hex bore with 120° entry countersink, through hole, ISO 1174 female square with lead-in. Polished chrome, no markings.",
+  "specs": [
+   [
+    "Width across flats",
+    "14 mm (6-point)"
+   ],
+   [
+    "Drive",
+    "1/4\" = 6.3 mm female square"
+   ],
+   [
+    "Overall length L",
+    "24.7 mm"
+   ],
+   [
+    "Nut-end diameter D1",
+    "19.6 mm"
+   ],
+   [
+    "Drive-end diameter D2",
+    "16 mm"
+   ],
+   [
+    "Hex bore depth",
+    "10 mm"
+   ],
+   [
+    "Square depth",
+    "8 mm (ISO 1174-1 l2 min)"
+   ]
+  ],
+  "tris": 2016,
+  "glb": "models/tool-socket-6_3-14.glb",
+  "thumb": "thumbs/tool-socket-6_3-14.jpg",
+  "orbit": "20deg 50deg auto",
+  "sources": [
+   {
+    "label": "Bahco 6700SM datasheet — 1/4\" metric hexagon sockets (L, D1, D2)",
+    "url": "https://static.chipdip.ru/lib/319/DOC031319307.pdf"
+   },
+   {
+    "label": "RS listing — 1/4\" 6 mm 6-point socket, 24.7 mm long",
+    "url": "https://uk.rs-online.com/web/p/sockets/5094173"
+   },
+   {
+    "label": "ISO 1174-1:2011 sample — female square drive dimensions",
+    "url": "https://cdn.standards.iteh.ai/samples/53384/d588552bc440487cbe360ba1203df93f/ISO-1174-1-2011.pdf"
+   }
+  ],
+  "reference": "L, D1, D2 from the manufacturer's DIN 3124 table; female square s2/e2/l2 from ISO 1174-1; hex bore depth 0.5·SW + const (fits published L1 values) and step position are modelling choices."
+ }
+]
