@@ -1,0 +1,3160 @@
+[
+ {
+  "slug": "smd-res-0201",
+  "name": "0201 (0603 metric) thick-film chip resistor",
+  "family": "SMD chip resistors",
+  "standard": "EIA 0201 / IEC 0603 chip size (Yageo RC series dimensions)",
+  "category": "Electronics",
+  "key": "0.6 × 0.3 × 0.23 mm · top band 0.1 / bottom band 0.15 mm",
+  "keywords": "chip resistor 0201 0603 metric smd smt thick film rc0201 surface mount resistor",
+  "summary": "Generic 0201 thick-film chip resistor at datasheet nominal size: white alumina substrate (visible on the sides and underside), black protective overcoat on top, and wrap-around matte-tin terminations covering the top band, end face and bottom pad. No value marking.",
+  "specs": [
+   [
+    "Size code",
+    "0201 (inch) / 0603 (metric)"
+   ],
+   [
+    "Length L",
+    "0.6 mm"
+   ],
+   [
+    "Width W",
+    "0.3 mm"
+   ],
+   [
+    "Height H",
+    "0.23 mm"
+   ],
+   [
+    "Top termination I1",
+    "0.1 mm"
+   ],
+   [
+    "Bottom termination I2",
+    "0.15 mm"
+   ],
+   [
+    "Typical rating",
+    "1/20 W (70 °C)"
+   ],
+   [
+    "Construction",
+    "Alumina substrate, glass-protected resistive layer, epoxy overcoat, Ni barrier + matte Sn terminations"
+   ],
+   [
+    "Origin",
+    "Centre of package outline on the seating plane (PCB surface)"
+   ]
+  ],
+  "tris": 208,
+  "glb": "models/smd-res-0201.glb",
+  "thumb": "thumbs/smd-res-0201.jpg",
+  "orbit": "20deg 60deg auto",
+  "sources": [
+   {
+    "label": "Yageo RC_L general-purpose chip resistors datasheet - Table 1 dimensions (L, W, H, I1, I2) and construction",
+    "url": "https://www.mouser.com/datasheet/2/447/PYu_RC_Group_51_RoHS_L_11-1984063.pdf"
+   }
+  ],
+  "reference": "Yageo RC_L Table 1 nominal values for RC0201; power rating is the series' standard value."
+ },
+ {
+  "slug": "smd-res-0402",
+  "name": "0402 (1005 metric) thick-film chip resistor",
+  "family": "SMD chip resistors",
+  "standard": "EIA 0402 / IEC 1005 chip size (Yageo RC series dimensions)",
+  "category": "Electronics",
+  "key": "1 × 0.5 × 0.35 mm · top band 0.2 / bottom band 0.25 mm",
+  "keywords": "chip resistor 0402 1005 metric smd smt thick film rc0402 surface mount resistor",
+  "summary": "Generic 0402 thick-film chip resistor at datasheet nominal size: white alumina substrate (visible on the sides and underside), black protective overcoat on top, and wrap-around matte-tin terminations covering the top band, end face and bottom pad. No value marking.",
+  "specs": [
+   [
+    "Size code",
+    "0402 (inch) / 1005 (metric)"
+   ],
+   [
+    "Length L",
+    "1 mm"
+   ],
+   [
+    "Width W",
+    "0.5 mm"
+   ],
+   [
+    "Height H",
+    "0.35 mm"
+   ],
+   [
+    "Top termination I1",
+    "0.2 mm"
+   ],
+   [
+    "Bottom termination I2",
+    "0.25 mm"
+   ],
+   [
+    "Typical rating",
+    "1/16 W (70 °C)"
+   ],
+   [
+    "Construction",
+    "Alumina substrate, glass-protected resistive layer, epoxy overcoat, Ni barrier + matte Sn terminations"
+   ],
+   [
+    "Origin",
+    "Centre of package outline on the seating plane (PCB surface)"
+   ]
+  ],
+  "tris": 208,
+  "glb": "models/smd-res-0402.glb",
+  "thumb": "thumbs/smd-res-0402.jpg",
+  "orbit": "20deg 60deg auto",
+  "sources": [
+   {
+    "label": "Yageo RC_L general-purpose chip resistors datasheet - Table 1 dimensions (L, W, H, I1, I2) and construction",
+    "url": "https://www.mouser.com/datasheet/2/447/PYu_RC_Group_51_RoHS_L_11-1984063.pdf"
+   }
+  ],
+  "reference": "Yageo RC_L Table 1 nominal values for RC0402; power rating is the series' standard value."
+ },
+ {
+  "slug": "smd-res-0603",
+  "name": "0603 (1608 metric) thick-film chip resistor",
+  "family": "SMD chip resistors",
+  "standard": "EIA 0603 / IEC 1608 chip size (Yageo RC series dimensions)",
+  "category": "Electronics",
+  "key": "1.6 × 0.8 × 0.45 mm · top band 0.25 / bottom band 0.25 mm",
+  "keywords": "chip resistor 0603 1608 metric smd smt thick film rc0603 surface mount resistor",
+  "summary": "Generic 0603 thick-film chip resistor at datasheet nominal size: white alumina substrate (visible on the sides and underside), black protective overcoat on top, and wrap-around matte-tin terminations covering the top band, end face and bottom pad. No value marking.",
+  "specs": [
+   [
+    "Size code",
+    "0603 (inch) / 1608 (metric)"
+   ],
+   [
+    "Length L",
+    "1.6 mm"
+   ],
+   [
+    "Width W",
+    "0.8 mm"
+   ],
+   [
+    "Height H",
+    "0.45 mm"
+   ],
+   [
+    "Top termination I1",
+    "0.25 mm"
+   ],
+   [
+    "Bottom termination I2",
+    "0.25 mm"
+   ],
+   [
+    "Typical rating",
+    "1/10 W (70 °C)"
+   ],
+   [
+    "Construction",
+    "Alumina substrate, glass-protected resistive layer, epoxy overcoat, Ni barrier + matte Sn terminations"
+   ],
+   [
+    "Origin",
+    "Centre of package outline on the seating plane (PCB surface)"
+   ]
+  ],
+  "tris": 208,
+  "glb": "models/smd-res-0603.glb",
+  "thumb": "thumbs/smd-res-0603.jpg",
+  "orbit": "20deg 60deg auto",
+  "sources": [
+   {
+    "label": "Yageo RC_L general-purpose chip resistors datasheet - Table 1 dimensions (L, W, H, I1, I2) and construction",
+    "url": "https://www.mouser.com/datasheet/2/447/PYu_RC_Group_51_RoHS_L_11-1984063.pdf"
+   }
+  ],
+  "reference": "Yageo RC_L Table 1 nominal values for RC0603; power rating is the series' standard value."
+ },
+ {
+  "slug": "smd-res-0805",
+  "name": "0805 (2012 metric) thick-film chip resistor",
+  "family": "SMD chip resistors",
+  "standard": "EIA 0805 / IEC 2012 chip size (Yageo RC series dimensions)",
+  "category": "Electronics",
+  "key": "2 × 1.25 × 0.5 mm · top band 0.35 / bottom band 0.35 mm",
+  "keywords": "chip resistor 0805 2012 metric smd smt thick film rc0805 surface mount resistor",
+  "summary": "Generic 0805 thick-film chip resistor at datasheet nominal size: white alumina substrate (visible on the sides and underside), black protective overcoat on top, and wrap-around matte-tin terminations covering the top band, end face and bottom pad. No value marking.",
+  "specs": [
+   [
+    "Size code",
+    "0805 (inch) / 2012 (metric)"
+   ],
+   [
+    "Length L",
+    "2 mm"
+   ],
+   [
+    "Width W",
+    "1.25 mm"
+   ],
+   [
+    "Height H",
+    "0.5 mm"
+   ],
+   [
+    "Top termination I1",
+    "0.35 mm"
+   ],
+   [
+    "Bottom termination I2",
+    "0.35 mm"
+   ],
+   [
+    "Typical rating",
+    "1/8 W (70 °C)"
+   ],
+   [
+    "Construction",
+    "Alumina substrate, glass-protected resistive layer, epoxy overcoat, Ni barrier + matte Sn terminations"
+   ],
+   [
+    "Origin",
+    "Centre of package outline on the seating plane (PCB surface)"
+   ]
+  ],
+  "tris": 208,
+  "glb": "models/smd-res-0805.glb",
+  "thumb": "thumbs/smd-res-0805.jpg",
+  "orbit": "20deg 60deg auto",
+  "sources": [
+   {
+    "label": "Yageo RC_L general-purpose chip resistors datasheet - Table 1 dimensions (L, W, H, I1, I2) and construction",
+    "url": "https://www.mouser.com/datasheet/2/447/PYu_RC_Group_51_RoHS_L_11-1984063.pdf"
+   }
+  ],
+  "reference": "Yageo RC_L Table 1 nominal values for RC0805; power rating is the series' standard value."
+ },
+ {
+  "slug": "smd-res-1206",
+  "name": "1206 (3216 metric) thick-film chip resistor",
+  "family": "SMD chip resistors",
+  "standard": "EIA 1206 / IEC 3216 chip size (Yageo RC series dimensions)",
+  "category": "Electronics",
+  "key": "3.1 × 1.6 × 0.55 mm · top band 0.45 / bottom band 0.4 mm",
+  "keywords": "chip resistor 1206 3216 metric smd smt thick film rc1206 surface mount resistor",
+  "summary": "Generic 1206 thick-film chip resistor at datasheet nominal size: white alumina substrate (visible on the sides and underside), black protective overcoat on top, and wrap-around matte-tin terminations covering the top band, end face and bottom pad. No value marking.",
+  "specs": [
+   [
+    "Size code",
+    "1206 (inch) / 3216 (metric)"
+   ],
+   [
+    "Length L",
+    "3.1 mm"
+   ],
+   [
+    "Width W",
+    "1.6 mm"
+   ],
+   [
+    "Height H",
+    "0.55 mm"
+   ],
+   [
+    "Top termination I1",
+    "0.45 mm"
+   ],
+   [
+    "Bottom termination I2",
+    "0.4 mm"
+   ],
+   [
+    "Typical rating",
+    "1/4 W (70 °C)"
+   ],
+   [
+    "Construction",
+    "Alumina substrate, glass-protected resistive layer, epoxy overcoat, Ni barrier + matte Sn terminations"
+   ],
+   [
+    "Origin",
+    "Centre of package outline on the seating plane (PCB surface)"
+   ]
+  ],
+  "tris": 208,
+  "glb": "models/smd-res-1206.glb",
+  "thumb": "thumbs/smd-res-1206.jpg",
+  "orbit": "20deg 60deg auto",
+  "sources": [
+   {
+    "label": "Yageo RC_L general-purpose chip resistors datasheet - Table 1 dimensions (L, W, H, I1, I2) and construction",
+    "url": "https://www.mouser.com/datasheet/2/447/PYu_RC_Group_51_RoHS_L_11-1984063.pdf"
+   }
+  ],
+  "reference": "Yageo RC_L Table 1 nominal values for RC1206; power rating is the series' standard value."
+ },
+ {
+  "slug": "smd-res-1210",
+  "name": "1210 (3225 metric) thick-film chip resistor",
+  "family": "SMD chip resistors",
+  "standard": "EIA 1210 / IEC 3225 chip size (Yageo RC series dimensions)",
+  "category": "Electronics",
+  "key": "3.1 × 2.6 × 0.55 mm · top band 0.45 / bottom band 0.5 mm",
+  "keywords": "chip resistor 1210 3225 metric smd smt thick film rc1210 surface mount resistor",
+  "summary": "Generic 1210 thick-film chip resistor at datasheet nominal size: white alumina substrate (visible on the sides and underside), black protective overcoat on top, and wrap-around matte-tin terminations covering the top band, end face and bottom pad. No value marking.",
+  "specs": [
+   [
+    "Size code",
+    "1210 (inch) / 3225 (metric)"
+   ],
+   [
+    "Length L",
+    "3.1 mm"
+   ],
+   [
+    "Width W",
+    "2.6 mm"
+   ],
+   [
+    "Height H",
+    "0.55 mm"
+   ],
+   [
+    "Top termination I1",
+    "0.45 mm"
+   ],
+   [
+    "Bottom termination I2",
+    "0.5 mm"
+   ],
+   [
+    "Typical rating",
+    "1/2 W (70 °C)"
+   ],
+   [
+    "Construction",
+    "Alumina substrate, glass-protected resistive layer, epoxy overcoat, Ni barrier + matte Sn terminations"
+   ],
+   [
+    "Origin",
+    "Centre of package outline on the seating plane (PCB surface)"
+   ]
+  ],
+  "tris": 208,
+  "glb": "models/smd-res-1210.glb",
+  "thumb": "thumbs/smd-res-1210.jpg",
+  "orbit": "20deg 60deg auto",
+  "sources": [
+   {
+    "label": "Yageo RC_L general-purpose chip resistors datasheet - Table 1 dimensions (L, W, H, I1, I2) and construction",
+    "url": "https://www.mouser.com/datasheet/2/447/PYu_RC_Group_51_RoHS_L_11-1984063.pdf"
+   }
+  ],
+  "reference": "Yageo RC_L Table 1 nominal values for RC1210; power rating is the series' standard value."
+ },
+ {
+  "slug": "smd-res-2010",
+  "name": "2010 (5025 metric) thick-film chip resistor",
+  "family": "SMD chip resistors",
+  "standard": "EIA 2010 / IEC 5025 chip size (Yageo RC series dimensions)",
+  "category": "Electronics",
+  "key": "5 × 2.5 × 0.55 mm · top band 0.6 / bottom band 0.5 mm",
+  "keywords": "chip resistor 2010 5025 metric smd smt thick film rc2010 surface mount resistor",
+  "summary": "Generic 2010 thick-film chip resistor at datasheet nominal size: white alumina substrate (visible on the sides and underside), black protective overcoat on top, and wrap-around matte-tin terminations covering the top band, end face and bottom pad. No value marking.",
+  "specs": [
+   [
+    "Size code",
+    "2010 (inch) / 5025 (metric)"
+   ],
+   [
+    "Length L",
+    "5 mm"
+   ],
+   [
+    "Width W",
+    "2.5 mm"
+   ],
+   [
+    "Height H",
+    "0.55 mm"
+   ],
+   [
+    "Top termination I1",
+    "0.6 mm"
+   ],
+   [
+    "Bottom termination I2",
+    "0.5 mm"
+   ],
+   [
+    "Typical rating",
+    "3/4 W (70 °C)"
+   ],
+   [
+    "Construction",
+    "Alumina substrate, glass-protected resistive layer, epoxy overcoat, Ni barrier + matte Sn terminations"
+   ],
+   [
+    "Origin",
+    "Centre of package outline on the seating plane (PCB surface)"
+   ]
+  ],
+  "tris": 208,
+  "glb": "models/smd-res-2010.glb",
+  "thumb": "thumbs/smd-res-2010.jpg",
+  "orbit": "20deg 60deg auto",
+  "sources": [
+   {
+    "label": "Yageo RC_L general-purpose chip resistors datasheet - Table 1 dimensions (L, W, H, I1, I2) and construction",
+    "url": "https://www.mouser.com/datasheet/2/447/PYu_RC_Group_51_RoHS_L_11-1984063.pdf"
+   }
+  ],
+  "reference": "Yageo RC_L Table 1 nominal values for RC2010; power rating is the series' standard value."
+ },
+ {
+  "slug": "smd-res-2512",
+  "name": "2512 (6332 metric) thick-film chip resistor",
+  "family": "SMD chip resistors",
+  "standard": "EIA 2512 / IEC 6332 chip size (Yageo RC series dimensions)",
+  "category": "Electronics",
+  "key": "6.35 × 3.1 × 0.55 mm · top band 0.6 / bottom band 0.5 mm",
+  "keywords": "chip resistor 2512 6332 metric smd smt thick film rc2512 surface mount resistor",
+  "summary": "Generic 2512 thick-film chip resistor at datasheet nominal size: white alumina substrate (visible on the sides and underside), black protective overcoat on top, and wrap-around matte-tin terminations covering the top band, end face and bottom pad. No value marking.",
+  "specs": [
+   [
+    "Size code",
+    "2512 (inch) / 6332 (metric)"
+   ],
+   [
+    "Length L",
+    "6.35 mm"
+   ],
+   [
+    "Width W",
+    "3.1 mm"
+   ],
+   [
+    "Height H",
+    "0.55 mm"
+   ],
+   [
+    "Top termination I1",
+    "0.6 mm"
+   ],
+   [
+    "Bottom termination I2",
+    "0.5 mm"
+   ],
+   [
+    "Typical rating",
+    "1 W (70 °C)"
+   ],
+   [
+    "Construction",
+    "Alumina substrate, glass-protected resistive layer, epoxy overcoat, Ni barrier + matte Sn terminations"
+   ],
+   [
+    "Origin",
+    "Centre of package outline on the seating plane (PCB surface)"
+   ]
+  ],
+  "tris": 208,
+  "glb": "models/smd-res-2512.glb",
+  "thumb": "thumbs/smd-res-2512.jpg",
+  "orbit": "20deg 60deg auto",
+  "sources": [
+   {
+    "label": "Yageo RC_L general-purpose chip resistors datasheet - Table 1 dimensions (L, W, H, I1, I2) and construction",
+    "url": "https://www.mouser.com/datasheet/2/447/PYu_RC_Group_51_RoHS_L_11-1984063.pdf"
+   }
+  ],
+  "reference": "Yageo RC_L Table 1 nominal values for RC2512; power rating is the series' standard value."
+ },
+ {
+  "slug": "smd-mlcc-0201",
+  "name": "0201 (0603 metric) multilayer ceramic chip capacitor",
+  "family": "SMD ceramic capacitors (MLCC)",
+  "standard": "EIA 0201 / IEC 0603 MLCC chip size",
+  "category": "Electronics",
+  "key": "0.6 × 0.3 × 0.3 mm · end bands 0.15 mm",
+  "keywords": "mlcc ceramic capacitor 0201 0603 metric smd chip cap x7r c0g x5r decoupling",
+  "summary": "Generic 0201 multilayer ceramic chip capacitor: tan sintered ceramic body with five-sided matte-tin end terminations (end face plus bands on top, bottom and both sides). Thickness shown is a representative 0.3 mm; real parts vary with capacitance and voltage. No markings (MLCCs are unmarked).",
+  "specs": [
+   [
+    "Size code",
+    "0201 (inch) / 0603 (metric)"
+   ],
+   [
+    "Length L",
+    "0.6 mm"
+   ],
+   [
+    "Width W",
+    "0.3 mm"
+   ],
+   [
+    "Thickness T",
+    "0.3 mm (representative; varies by value)"
+   ],
+   [
+    "Termination band",
+    "0.15 mm (e 0.1-0.2 mm)"
+   ],
+   [
+    "Terminations",
+    "Cu/Ni barrier, matte Sn, five-sided"
+   ],
+   [
+    "Origin",
+    "Centre of package outline on the seating plane (PCB surface)"
+   ]
+  ],
+  "tris": 372,
+  "glb": "models/smd-mlcc-0201.glb",
+  "thumb": "thumbs/smd-mlcc-0201.jpg",
+  "orbit": "20deg 60deg auto",
+  "sources": [
+   {
+    "label": "Murata GRM033 (0201 / 0603M) MLCC datasheet - L 0.6, W 0.3, T 0.3, e 0.1-0.2 mm",
+    "url": "https://www.mouser.com/datasheet/2/281/1/GRM033R60J333KE01_01A-1981823.pdf"
+   }
+  ],
+  "reference": "Murata GRM033 drawing: L 0.6±0.03, W 0.3±0.03, T 0.3±0.03, e 0.1-0.2."
+ },
+ {
+  "slug": "smd-mlcc-0402",
+  "name": "0402 (1005 metric) multilayer ceramic chip capacitor",
+  "family": "SMD ceramic capacitors (MLCC)",
+  "standard": "EIA 0402 / IEC 1005 MLCC chip size",
+  "category": "Electronics",
+  "key": "1 × 0.5 × 0.5 mm · end bands 0.3 mm",
+  "keywords": "mlcc ceramic capacitor 0402 1005 metric smd chip cap x7r c0g x5r decoupling",
+  "summary": "Generic 0402 multilayer ceramic chip capacitor: tan sintered ceramic body with five-sided matte-tin end terminations (end face plus bands on top, bottom and both sides). Thickness shown is a representative 0.5 mm; real parts vary with capacitance and voltage. No markings (MLCCs are unmarked).",
+  "specs": [
+   [
+    "Size code",
+    "0402 (inch) / 1005 (metric)"
+   ],
+   [
+    "Length L",
+    "1 mm"
+   ],
+   [
+    "Width W",
+    "0.5 mm"
+   ],
+   [
+    "Thickness T",
+    "0.5 mm (representative; varies by value)"
+   ],
+   [
+    "Termination band",
+    "0.3 mm (B 0.30 ±0.10)"
+   ],
+   [
+    "Terminations",
+    "Cu/Ni barrier, matte Sn, five-sided"
+   ],
+   [
+    "Origin",
+    "Centre of package outline on the seating plane (PCB surface)"
+   ]
+  ],
+  "tris": 372,
+  "glb": "models/smd-mlcc-0402.glb",
+  "thumb": "thumbs/smd-mlcc-0402.jpg",
+  "orbit": "20deg 60deg auto",
+  "sources": [
+   {
+    "label": "KEMET X7R commercial MLCC datasheet - dimensions table (L, W, bandwidth B) and thickness codes",
+    "url": "https://docs.rs-online.com/9d72/0900766b8144b59e.pdf"
+   }
+  ],
+  "reference": "KEMET dimension table for EIA 0402; T chosen inside the datasheet's thickness-code range for this size."
+ },
+ {
+  "slug": "smd-mlcc-0603",
+  "name": "0603 (1608 metric) multilayer ceramic chip capacitor",
+  "family": "SMD ceramic capacitors (MLCC)",
+  "standard": "EIA 0603 / IEC 1608 MLCC chip size",
+  "category": "Electronics",
+  "key": "1.6 × 0.8 × 0.8 mm · end bands 0.35 mm",
+  "keywords": "mlcc ceramic capacitor 0603 1608 metric smd chip cap x7r c0g x5r decoupling",
+  "summary": "Generic 0603 multilayer ceramic chip capacitor: tan sintered ceramic body with five-sided matte-tin end terminations (end face plus bands on top, bottom and both sides). Thickness shown is a representative 0.8 mm; real parts vary with capacitance and voltage. No markings (MLCCs are unmarked).",
+  "specs": [
+   [
+    "Size code",
+    "0603 (inch) / 1608 (metric)"
+   ],
+   [
+    "Length L",
+    "1.6 mm"
+   ],
+   [
+    "Width W",
+    "0.8 mm"
+   ],
+   [
+    "Thickness T",
+    "0.8 mm (representative; varies by value)"
+   ],
+   [
+    "Termination band",
+    "0.35 mm (B 0.35 ±0.15)"
+   ],
+   [
+    "Terminations",
+    "Cu/Ni barrier, matte Sn, five-sided"
+   ],
+   [
+    "Origin",
+    "Centre of package outline on the seating plane (PCB surface)"
+   ]
+  ],
+  "tris": 372,
+  "glb": "models/smd-mlcc-0603.glb",
+  "thumb": "thumbs/smd-mlcc-0603.jpg",
+  "orbit": "20deg 60deg auto",
+  "sources": [
+   {
+    "label": "KEMET X7R commercial MLCC datasheet - dimensions table (L, W, bandwidth B) and thickness codes",
+    "url": "https://docs.rs-online.com/9d72/0900766b8144b59e.pdf"
+   }
+  ],
+  "reference": "KEMET dimension table for EIA 0603; T chosen inside the datasheet's thickness-code range for this size."
+ },
+ {
+  "slug": "smd-mlcc-0805",
+  "name": "0805 (2012 metric) multilayer ceramic chip capacitor",
+  "family": "SMD ceramic capacitors (MLCC)",
+  "standard": "EIA 0805 / IEC 2012 MLCC chip size",
+  "category": "Electronics",
+  "key": "2 × 1.25 × 1.25 mm · end bands 0.5 mm",
+  "keywords": "mlcc ceramic capacitor 0805 2012 metric smd chip cap x7r c0g x5r decoupling",
+  "summary": "Generic 0805 multilayer ceramic chip capacitor: tan sintered ceramic body with five-sided matte-tin end terminations (end face plus bands on top, bottom and both sides). Thickness shown is a representative 1.25 mm; real parts vary with capacitance and voltage. No markings (MLCCs are unmarked).",
+  "specs": [
+   [
+    "Size code",
+    "0805 (inch) / 2012 (metric)"
+   ],
+   [
+    "Length L",
+    "2 mm"
+   ],
+   [
+    "Width W",
+    "1.25 mm"
+   ],
+   [
+    "Thickness T",
+    "1.25 mm (representative; varies by value)"
+   ],
+   [
+    "Termination band",
+    "0.5 mm (B 0.50 ±0.25)"
+   ],
+   [
+    "Terminations",
+    "Cu/Ni barrier, matte Sn, five-sided"
+   ],
+   [
+    "Origin",
+    "Centre of package outline on the seating plane (PCB surface)"
+   ]
+  ],
+  "tris": 372,
+  "glb": "models/smd-mlcc-0805.glb",
+  "thumb": "thumbs/smd-mlcc-0805.jpg",
+  "orbit": "20deg 60deg auto",
+  "sources": [
+   {
+    "label": "KEMET X7R commercial MLCC datasheet - dimensions table (L, W, bandwidth B) and thickness codes",
+    "url": "https://docs.rs-online.com/9d72/0900766b8144b59e.pdf"
+   }
+  ],
+  "reference": "KEMET dimension table for EIA 0805; T chosen inside the datasheet's thickness-code range for this size."
+ },
+ {
+  "slug": "smd-mlcc-1206",
+  "name": "1206 (3216 metric) multilayer ceramic chip capacitor",
+  "family": "SMD ceramic capacitors (MLCC)",
+  "standard": "EIA 1206 / IEC 3216 MLCC chip size",
+  "category": "Electronics",
+  "key": "3.2 × 1.6 × 1.6 mm · end bands 0.5 mm",
+  "keywords": "mlcc ceramic capacitor 1206 3216 metric smd chip cap x7r c0g x5r decoupling",
+  "summary": "Generic 1206 multilayer ceramic chip capacitor: tan sintered ceramic body with five-sided matte-tin end terminations (end face plus bands on top, bottom and both sides). Thickness shown is a representative 1.6 mm; real parts vary with capacitance and voltage. No markings (MLCCs are unmarked).",
+  "specs": [
+   [
+    "Size code",
+    "1206 (inch) / 3216 (metric)"
+   ],
+   [
+    "Length L",
+    "3.2 mm"
+   ],
+   [
+    "Width W",
+    "1.6 mm"
+   ],
+   [
+    "Thickness T",
+    "1.6 mm (representative; varies by value)"
+   ],
+   [
+    "Termination band",
+    "0.5 mm (B 0.50 ±0.25)"
+   ],
+   [
+    "Terminations",
+    "Cu/Ni barrier, matte Sn, five-sided"
+   ],
+   [
+    "Origin",
+    "Centre of package outline on the seating plane (PCB surface)"
+   ]
+  ],
+  "tris": 372,
+  "glb": "models/smd-mlcc-1206.glb",
+  "thumb": "thumbs/smd-mlcc-1206.jpg",
+  "orbit": "20deg 60deg auto",
+  "sources": [
+   {
+    "label": "KEMET X7R commercial MLCC datasheet - dimensions table (L, W, bandwidth B) and thickness codes",
+    "url": "https://docs.rs-online.com/9d72/0900766b8144b59e.pdf"
+   }
+  ],
+  "reference": "KEMET dimension table for EIA 1206; T chosen inside the datasheet's thickness-code range for this size."
+ },
+ {
+  "slug": "smd-mlcc-1210",
+  "name": "1210 (3225 metric) multilayer ceramic chip capacitor",
+  "family": "SMD ceramic capacitors (MLCC)",
+  "standard": "EIA 1210 / IEC 3225 MLCC chip size",
+  "category": "Electronics",
+  "key": "3.2 × 2.5 × 2.5 mm · end bands 0.5 mm",
+  "keywords": "mlcc ceramic capacitor 1210 3225 metric smd chip cap x7r c0g x5r decoupling",
+  "summary": "Generic 1210 multilayer ceramic chip capacitor: tan sintered ceramic body with five-sided matte-tin end terminations (end face plus bands on top, bottom and both sides). Thickness shown is a representative 2.5 mm; real parts vary with capacitance and voltage. No markings (MLCCs are unmarked).",
+  "specs": [
+   [
+    "Size code",
+    "1210 (inch) / 3225 (metric)"
+   ],
+   [
+    "Length L",
+    "3.2 mm"
+   ],
+   [
+    "Width W",
+    "2.5 mm"
+   ],
+   [
+    "Thickness T",
+    "2.5 mm (representative; varies by value)"
+   ],
+   [
+    "Termination band",
+    "0.5 mm (B 0.50 ±0.25)"
+   ],
+   [
+    "Terminations",
+    "Cu/Ni barrier, matte Sn, five-sided"
+   ],
+   [
+    "Origin",
+    "Centre of package outline on the seating plane (PCB surface)"
+   ]
+  ],
+  "tris": 372,
+  "glb": "models/smd-mlcc-1210.glb",
+  "thumb": "thumbs/smd-mlcc-1210.jpg",
+  "orbit": "20deg 60deg auto",
+  "sources": [
+   {
+    "label": "KEMET X7R commercial MLCC datasheet - dimensions table (L, W, bandwidth B) and thickness codes",
+    "url": "https://docs.rs-online.com/9d72/0900766b8144b59e.pdf"
+   }
+  ],
+  "reference": "KEMET dimension table for EIA 1210; T chosen inside the datasheet's thickness-code range for this size."
+ },
+ {
+  "slug": "smd-mlcc-1812",
+  "name": "1812 (4532 metric) multilayer ceramic chip capacitor",
+  "family": "SMD ceramic capacitors (MLCC)",
+  "standard": "EIA 1812 / IEC 4532 MLCC chip size",
+  "category": "Electronics",
+  "key": "4.5 × 3.2 × 2.5 mm · end bands 0.6 mm",
+  "keywords": "mlcc ceramic capacitor 1812 4532 metric smd chip cap x7r c0g x5r decoupling",
+  "summary": "Generic 1812 multilayer ceramic chip capacitor: tan sintered ceramic body with five-sided matte-tin end terminations (end face plus bands on top, bottom and both sides). Thickness shown is a representative 2.5 mm; real parts vary with capacitance and voltage. No markings (MLCCs are unmarked).",
+  "specs": [
+   [
+    "Size code",
+    "1812 (inch) / 4532 (metric)"
+   ],
+   [
+    "Length L",
+    "4.5 mm"
+   ],
+   [
+    "Width W",
+    "3.2 mm"
+   ],
+   [
+    "Thickness T",
+    "2.5 mm (representative; varies by value)"
+   ],
+   [
+    "Termination band",
+    "0.6 mm (B 0.60 ±0.35)"
+   ],
+   [
+    "Terminations",
+    "Cu/Ni barrier, matte Sn, five-sided"
+   ],
+   [
+    "Origin",
+    "Centre of package outline on the seating plane (PCB surface)"
+   ]
+  ],
+  "tris": 372,
+  "glb": "models/smd-mlcc-1812.glb",
+  "thumb": "thumbs/smd-mlcc-1812.jpg",
+  "orbit": "20deg 60deg auto",
+  "sources": [
+   {
+    "label": "KEMET X7R commercial MLCC datasheet - dimensions table (L, W, bandwidth B) and thickness codes",
+    "url": "https://docs.rs-online.com/9d72/0900766b8144b59e.pdf"
+   }
+  ],
+  "reference": "KEMET dimension table for EIA 1812; T chosen inside the datasheet's thickness-code range for this size."
+ },
+ {
+  "slug": "smd-mlcc-2220",
+  "name": "2220 (5750 metric) multilayer ceramic chip capacitor",
+  "family": "SMD ceramic capacitors (MLCC)",
+  "standard": "EIA 2220 / IEC 5750 MLCC chip size",
+  "category": "Electronics",
+  "key": "5.7 × 5 × 2.3 mm · end bands 0.6 mm",
+  "keywords": "mlcc ceramic capacitor 2220 5750 metric smd chip cap x7r c0g x5r decoupling",
+  "summary": "Generic 2220 multilayer ceramic chip capacitor: tan sintered ceramic body with five-sided matte-tin end terminations (end face plus bands on top, bottom and both sides). Thickness shown is a representative 2.3 mm; real parts vary with capacitance and voltage. No markings (MLCCs are unmarked).",
+  "specs": [
+   [
+    "Size code",
+    "2220 (inch) / 5750 (metric)"
+   ],
+   [
+    "Length L",
+    "5.7 mm"
+   ],
+   [
+    "Width W",
+    "5 mm"
+   ],
+   [
+    "Thickness T",
+    "2.3 mm (representative; varies by value)"
+   ],
+   [
+    "Termination band",
+    "0.6 mm (B 0.60 ±0.35)"
+   ],
+   [
+    "Terminations",
+    "Cu/Ni barrier, matte Sn, five-sided"
+   ],
+   [
+    "Origin",
+    "Centre of package outline on the seating plane (PCB surface)"
+   ]
+  ],
+  "tris": 372,
+  "glb": "models/smd-mlcc-2220.glb",
+  "thumb": "thumbs/smd-mlcc-2220.jpg",
+  "orbit": "20deg 60deg auto",
+  "sources": [
+   {
+    "label": "KEMET X7R commercial MLCC datasheet - dimensions table (L, W, bandwidth B) and thickness codes",
+    "url": "https://docs.rs-online.com/9d72/0900766b8144b59e.pdf"
+   }
+  ],
+  "reference": "KEMET dimension table for EIA 2220; T chosen inside the datasheet's thickness-code range for this size."
+ },
+ {
+  "slug": "smd-sod-123",
+  "name": "SOD-123 small-signal diode package",
+  "family": "SMD diode packages",
+  "standard": "SOD-123 (JEDEC-style 2-lead small outline diode)",
+  "category": "Electronics",
+  "key": "2.7 × 1.6 × 1.17 mm body · 3.7 mm over leads",
+  "keywords": "sod123 sod-123 diode smd schottky zener switching package cathode band",
+  "summary": "Generic SOD-123 two-terminal diode package (switching, Schottky and Zener diodes): black epoxy body with grey cathode band, tin-plated leads formed down to the seating plane. No type marking.",
+  "specs": [
+   [
+    "Body length D1",
+    "2.70 mm (2.55-2.85)"
+   ],
+   [
+    "Overall length D",
+    "3.70 mm (3.55-3.85)"
+   ],
+   [
+    "Body width E",
+    "1.60 mm (1.50-1.75)"
+   ],
+   [
+    "Height A",
+    "1.17 mm (1.00-1.35)"
+   ],
+   [
+    "Lead width b",
+    "0.55 mm (0.45-0.65)"
+   ],
+   [
+    "Lead thickness c",
+    "0.15 mm (0.08-0.25)"
+   ],
+   [
+    "Foot length",
+    "0.281 mm (L1 0.15-0.45)"
+   ],
+   [
+    "Polarity",
+    "Band = cathode"
+   ],
+   [
+    "Origin",
+    "Centre of package outline on the seating plane (PCB surface)"
+   ]
+  ],
+  "tris": 368,
+  "glb": "models/smd-sod-123.glb",
+  "thumb": "thumbs/smd-sod-123.jpg",
+  "orbit": "15deg 60deg auto",
+  "sources": [
+   {
+    "label": "MCC SOD-123 package outline (A 1.00-1.35, D 3.55-3.85, D1 2.55-2.85, E 1.50-1.75)",
+    "url": "https://www.mccsemi.com/pdf/productpackaging/M-SOD-123-A-Rev5.pdf"
+   }
+  ],
+  "reference": "MCC SOD-123 outline: A 1.00-1.35, A1 0-0.15, b 0.45-0.65, c 0.08-0.25, D 3.55-3.85, D1 2.55-2.85, E 1.50-1.75, L1 0.15-0.45 mm."
+ },
+ {
+  "slug": "smd-sod-323",
+  "name": "SOD-323 (SC-76) small-signal diode package",
+  "family": "SMD diode packages",
+  "standard": "SOD-323 / SC-76",
+  "category": "Electronics",
+  "key": "1.7 × 1.25 × 0.95 mm body · 2.5 mm over leads",
+  "keywords": "sod323 sod-323 (sc-76) diode smd schottky zener switching package cathode band",
+  "summary": "Generic SOD-323 (SC-76) two-terminal diode package (switching, Schottky and Zener diodes): black epoxy body with grey cathode band, tin-plated leads formed down to the seating plane. No type marking.",
+  "specs": [
+   [
+    "Body length D",
+    "1.70 mm (1.6-1.8)"
+   ],
+   [
+    "Overall length HD",
+    "2.50 mm (2.3-2.7)"
+   ],
+   [
+    "Body width E",
+    "1.25 mm (1.15-1.35)"
+   ],
+   [
+    "Height A",
+    "0.95 mm (0.8-1.1)"
+   ],
+   [
+    "Lead width bp",
+    "0.32 mm (0.25-0.40)"
+   ],
+   [
+    "Lead thickness c",
+    "0.15 mm (0.10-0.25)"
+   ],
+   [
+    "Foot length Lp",
+    "0.189 mm (0.15-0.25)"
+   ],
+   [
+    "Polarity",
+    "Band = cathode"
+   ],
+   [
+    "Origin",
+    "Centre of package outline on the seating plane (PCB surface)"
+   ]
+  ],
+  "tris": 368,
+  "glb": "models/smd-sod-323.glb",
+  "thumb": "thumbs/smd-sod-323.jpg",
+  "orbit": "15deg 60deg auto",
+  "sources": [
+   {
+    "label": "NXP SOD323 (SC-76) package outline",
+    "url": "https://style.nxp.com/docs/en/package-information/SOD323.pdf"
+   }
+  ],
+  "reference": "NXP SOD323 outline: A 0.8-1.1, A1 ≤0.05, bp 0.25-0.40, c 0.10-0.25, D 1.6-1.8, E 1.15-1.35, HD 2.3-2.7, Lp 0.15-0.25 mm."
+ },
+ {
+  "slug": "smd-sod-523",
+  "name": "SOD-523 (SC-79) small-signal diode package",
+  "family": "SMD diode packages",
+  "standard": "SOD-523 / SC-79",
+  "category": "Electronics",
+  "key": "1.2 × 0.8 × 0.58 mm body · 1.6 mm over flat leads",
+  "keywords": "sod523 sod-523 (sc-79) diode smd schottky zener switching package cathode band",
+  "summary": "Generic SOD-523 (SC-79) two-terminal diode package (switching, Schottky and Zener diodes): black epoxy body with grey cathode band, tin-plated flat terminals under the body ends. No type marking.",
+  "specs": [
+   [
+    "Body length D1",
+    "1.20 mm (1.10-1.30)"
+   ],
+   [
+    "Overall length D",
+    "1.60 mm (1.50-1.70)"
+   ],
+   [
+    "Body width E",
+    "0.80 mm (0.75-0.85)"
+   ],
+   [
+    "Height A",
+    "0.58 mm (0.50-0.65)"
+   ],
+   [
+    "Terminal width b",
+    "0.30 mm (0.25-0.35)"
+   ],
+   [
+    "Terminal thickness c",
+    "0.13 mm (0.08-0.20)"
+   ],
+   [
+    "Polarity",
+    "Band = cathode"
+   ],
+   [
+    "Origin",
+    "Centre of package outline on the seating plane (PCB surface)"
+   ]
+  ],
+  "tris": 288,
+  "glb": "models/smd-sod-523.glb",
+  "thumb": "thumbs/smd-sod-523.jpg",
+  "orbit": "15deg 60deg auto",
+  "sources": [
+   {
+    "label": "MCC SOD-523 package outline",
+    "url": "https://cdn.mccsemi.com/pdf/productpackaging/M-SOD-523-A-Rev5.pdf"
+   }
+  ],
+  "reference": "MCC SOD-523 outline: A 0.50-0.65, b 0.25-0.35, c 0.08-0.20, D 1.50-1.70, D1 1.10-1.30, E 0.75-0.85 mm."
+ },
+ {
+  "slug": "smd-sma-do-214ac",
+  "name": "SMA (DO-214AC) power diode package",
+  "family": "SMD diode packages",
+  "standard": "JEDEC DO-214AC (SMA)",
+  "category": "Electronics",
+  "key": "5.1 × 2.67 × 2.13 mm · 1.45 mm C-bend terminals",
+  "keywords": "sma do-214ac do214 diode rectifier tvs schottky smd power package cathode band",
+  "summary": "Generic SMA / DO-214AC moulded diode package used for rectifiers, Schottky and TVS diodes: black epoxy body with draft, grey cathode band, and two tin-plated terminals that leave the ends of the body, run down the end faces and fold under the body (C-bend). No type marking.",
+  "specs": [
+   [
+    "Overall length",
+    "5.1 mm (4.93-5.28)"
+   ],
+   [
+    "Body length",
+    "4.25 mm (3.99-4.50)"
+   ],
+   [
+    "Body width",
+    "2.67 mm (2.54-2.79)"
+   ],
+   [
+    "Height",
+    "2.13 mm (1.98-2.29)"
+   ],
+   [
+    "Terminal width",
+    "1.45 mm (1.25-1.65)"
+   ],
+   [
+    "Terminal thickness",
+    "0.23 mm (0.152-0.305)"
+   ],
+   [
+    "Foot under body",
+    "1.14 mm (0.76-1.52)"
+   ],
+   [
+    "Standoff",
+    "0.10 mm (0-0.20)"
+   ],
+   [
+    "Polarity",
+    "Band = cathode"
+   ],
+   [
+    "Origin",
+    "Centre of package outline on the seating plane (PCB surface)"
+   ]
+  ],
+  "tris": 368,
+  "glb": "models/smd-sma-do-214ac.glb",
+  "thumb": "thumbs/smd-sma-do-214ac.jpg",
+  "orbit": "15deg 60deg auto",
+  "sources": [
+   {
+    "label": "Vishay SMA (DO-214AC) case outline",
+    "url": "https://www.vishay.com/docs/95400/sma.pdf"
+   }
+  ],
+  "reference": "Vishay SMA case outline min/max values; nominal mid-range values used."
+ },
+ {
+  "slug": "smd-smb-do-214aa",
+  "name": "SMB (DO-214AA) power diode package",
+  "family": "SMD diode packages",
+  "standard": "JEDEC DO-214AA (SMB)",
+  "category": "Electronics",
+  "key": "5.4 × 3.62 × 2.29 mm · 2.08 mm C-bend terminals",
+  "keywords": "smb do-214aa do214 diode rectifier tvs schottky smd power package cathode band",
+  "summary": "Generic SMB / DO-214AA moulded diode package used for rectifiers, Schottky and TVS diodes: black epoxy body with draft, grey cathode band, and two tin-plated terminals that leave the ends of the body, run down the end faces and fold under the body (C-bend). No type marking.",
+  "specs": [
+   [
+    "Overall length",
+    "5.4 mm (5.21-5.59)"
+   ],
+   [
+    "Body length",
+    "4.32 mm (4.06-4.57)"
+   ],
+   [
+    "Body width",
+    "3.62 mm (3.30-3.94)"
+   ],
+   [
+    "Height",
+    "2.29 mm (2.13-2.44)"
+   ],
+   [
+    "Terminal width",
+    "2.08 mm (1.95-2.20)"
+   ],
+   [
+    "Terminal thickness",
+    "0.23 mm (0.152-0.305)"
+   ],
+   [
+    "Foot under body",
+    "1.14 mm (0.76-1.52)"
+   ],
+   [
+    "Standoff",
+    "0.10 mm (0-0.20)"
+   ],
+   [
+    "Polarity",
+    "Band = cathode"
+   ],
+   [
+    "Origin",
+    "Centre of package outline on the seating plane (PCB surface)"
+   ]
+  ],
+  "tris": 368,
+  "glb": "models/smd-smb-do-214aa.glb",
+  "thumb": "thumbs/smd-smb-do-214aa.jpg",
+  "orbit": "15deg 60deg auto",
+  "sources": [
+   {
+    "label": "Vishay SMB (DO-214AA) case outline",
+    "url": "https://www.vishay.com/docs/95401/smb.pdf"
+   }
+  ],
+  "reference": "Vishay SMB case outline min/max values; nominal mid-range values used."
+ },
+ {
+  "slug": "smd-smc-do-214ab",
+  "name": "SMC (DO-214AB) power diode package",
+  "family": "SMD diode packages",
+  "standard": "JEDEC DO-214AB (SMC)",
+  "category": "Electronics",
+  "key": "7.94 × 5.9 × 2.34 mm · 3.05 mm C-bend terminals",
+  "keywords": "smc do-214ab do214 diode rectifier tvs schottky smd power package cathode band",
+  "summary": "Generic SMC / DO-214AB moulded diode package used for rectifiers, Schottky and TVS diodes: black epoxy body with draft, grey cathode band, and two tin-plated terminals that leave the ends of the body, run down the end faces and fold under the body (C-bend). No type marking.",
+  "specs": [
+   [
+    "Overall length",
+    "7.94 mm (7.75-8.13)"
+   ],
+   [
+    "Body length",
+    "6.86 mm (6.60-7.11)"
+   ],
+   [
+    "Body width",
+    "5.9 mm (5.59-6.22)"
+   ],
+   [
+    "Height",
+    "2.34 mm (2.06-2.62)"
+   ],
+   [
+    "Terminal width",
+    "3.05 mm (2.90-3.20)"
+   ],
+   [
+    "Terminal thickness",
+    "0.23 mm (0.152-0.305)"
+   ],
+   [
+    "Foot under body",
+    "1.14 mm (0.76-1.52)"
+   ],
+   [
+    "Standoff",
+    "0.10 mm (0-0.20)"
+   ],
+   [
+    "Polarity",
+    "Band = cathode"
+   ],
+   [
+    "Origin",
+    "Centre of package outline on the seating plane (PCB surface)"
+   ]
+  ],
+  "tris": 368,
+  "glb": "models/smd-smc-do-214ab.glb",
+  "thumb": "thumbs/smd-smc-do-214ab.jpg",
+  "orbit": "15deg 60deg auto",
+  "sources": [
+   {
+    "label": "Vishay SMC (DO-214AB) case outline",
+    "url": "https://www.vishay.com/docs/95402/smc.pdf"
+   }
+  ],
+  "reference": "Vishay SMC case outline min/max values; nominal mid-range values used."
+ },
+ {
+  "slug": "smd-sot-23-3",
+  "name": "SOT-23-3 (TO-236AB) small-outline transistor package",
+  "family": "SMD transistor & power packages",
+  "standard": "JEDEC TO-236AB (SOT-23)",
+  "category": "Electronics",
+  "key": "2.92 × 1.3 mm body · 2.37 mm over leads · 0.95 mm pitch",
+  "keywords": "sot-23 sot23 sot-23-3 to-236 transistor mosfet bjt smd package gull wing",
+  "summary": "Generic SOT-23-3 (TO-236AB) plastic package with 3 gull-wing leads: black moulded body with draft and a parting line, tin-plated leads formed down to the seating plane. No marking.",
+  "specs": [
+   [
+    "Leads",
+    "3 (2 + 1)"
+   ],
+   [
+    "Body length D",
+    "2.92 mm (2.80-3.04)"
+   ],
+   [
+    "Body width E",
+    "1.30 mm (1.20-1.40)"
+   ],
+   [
+    "Overall width HE",
+    "2.37 mm (2.10-2.64)"
+   ],
+   [
+    "Height A",
+    "1.00 mm (0.90-1.15)"
+   ],
+   [
+    "Standoff A1",
+    "0.05 mm (0.01-0.10)"
+   ],
+   [
+    "Lead width b",
+    "0.40 mm (0.30-0.50)"
+   ],
+   [
+    "Lead thickness c",
+    "0.13 mm (0.08-0.18)"
+   ],
+   [
+    "Pitch e / e1",
+    "0.95 / 1.90 mm"
+   ],
+   [
+    "Foot length L",
+    "0.343 mm (0.30-0.50)"
+   ],
+   [
+    "Origin",
+    "Centre of package outline on the seating plane (PCB surface)"
+   ]
+  ],
+  "tris": 456,
+  "glb": "models/smd-sot-23-3.glb",
+  "thumb": "thumbs/smd-sot-23-3.jpg",
+  "orbit": "15deg 60deg auto",
+  "sources": [
+   {
+    "label": "MCC SOT-23 package outline (TO-236AB)",
+    "url": "https://cdn.mccsemi.com/pdf/productpackaging/M-SOT-23-A-Rev5.pdf"
+   },
+   {
+    "label": "NXP SOT23 (TO-236AB) package information",
+    "url": "https://www.nxp.com/docs/en/package-information/SOT23.pdf"
+   }
+  ],
+  "reference": "MCC SOT-23 outline min/max (A 0.90-1.15, D 2.80-3.04, E 1.20-1.40, E1 2.10-2.64, b 0.30-0.50, c 0.08-0.18, L 0.30-0.50); NXP SOT23 nominal D 2.9, E 1.3, A 1.0."
+ },
+ {
+  "slug": "smd-sot-23-5",
+  "name": "SOT-23-5 small-outline transistor package",
+  "family": "SMD transistor & power packages",
+  "standard": "JEDEC MO-178 (SOT-23-5)",
+  "category": "Electronics",
+  "key": "2.9 × 1.6 mm body · 2.8 mm over leads · 0.95 mm pitch",
+  "keywords": "sot-23 sot23 sot-23-5 sc-74a ldo regulator op-amp logic smd package gull wing",
+  "summary": "Generic SOT-23-5 plastic package with 5 gull-wing leads: black moulded body with draft and a parting line, tin-plated leads formed down to the seating plane. No marking.",
+  "specs": [
+   [
+    "Leads",
+    "5 (3 + 2)"
+   ],
+   [
+    "Body length D",
+    "2.90 mm"
+   ],
+   [
+    "Body width E1",
+    "1.60 mm"
+   ],
+   [
+    "Overall width E",
+    "2.80 mm"
+   ],
+   [
+    "Height A",
+    "0.95 mm (A1 0.05 + A2 0.90)"
+   ],
+   [
+    "Lead width b",
+    "0.40 mm (0.30-0.50)"
+   ],
+   [
+    "Lead thickness c",
+    "0.13 mm (0.08-0.20)"
+   ],
+   [
+    "Pitch e / e1",
+    "0.95 / 1.90 mm"
+   ],
+   [
+    "Foot length L",
+    "0.4 mm (0.30-0.60)"
+   ],
+   [
+    "Origin",
+    "Centre of package outline on the seating plane (PCB surface)"
+   ]
+  ],
+  "tris": 656,
+  "glb": "models/smd-sot-23-5.glb",
+  "thumb": "thumbs/smd-sot-23-5.jpg",
+  "orbit": "15deg 60deg auto",
+  "sources": [
+   {
+    "label": "Alpha & Omega SOT23-5 package outline (D 2.9, E 2.8, E1 1.6 BSC, e 0.95)",
+    "url": "https://aosmd.com/sites/default/files/res/packaging_information/SOT23_5.pdf"
+   }
+  ],
+  "reference": "Alpha & Omega SOT23-5 outline nominal values (D 2.90, E 2.80, E1 1.60, A2 0.90, b 0.40, c 0.127, L 0.30-0.60)."
+ },
+ {
+  "slug": "smd-sot-23-6",
+  "name": "SOT-23-6 small-outline transistor package",
+  "family": "SMD transistor & power packages",
+  "standard": "JEDEC MO-178 (SOT-23-6)",
+  "category": "Electronics",
+  "key": "2.9 × 1.6 mm body · 2.8 mm over leads · 0.95 mm pitch",
+  "keywords": "sot-23 sot23 sot-23-6 sc-74a ldo regulator op-amp logic smd package gull wing",
+  "summary": "Generic SOT-23-6 plastic package with 6 gull-wing leads: black moulded body with draft and a parting line, tin-plated leads formed down to the seating plane. No marking.",
+  "specs": [
+   [
+    "Leads",
+    "6 (3 + 3)"
+   ],
+   [
+    "Body length D",
+    "2.90 mm"
+   ],
+   [
+    "Body width E1",
+    "1.60 mm"
+   ],
+   [
+    "Overall width E",
+    "2.80 mm"
+   ],
+   [
+    "Height A",
+    "1.15 mm (A1 0.05 + A2 1.10)"
+   ],
+   [
+    "Lead width b",
+    "0.40 mm (0.30-0.50)"
+   ],
+   [
+    "Lead thickness c",
+    "0.13 mm (0.08-0.20)"
+   ],
+   [
+    "Pitch e / e1",
+    "0.95 / 1.90 mm"
+   ],
+   [
+    "Foot length L",
+    "0.4 mm (0.30-0.60)"
+   ],
+   [
+    "Origin",
+    "Centre of package outline on the seating plane (PCB surface)"
+   ]
+  ],
+  "tris": 756,
+  "glb": "models/smd-sot-23-6.glb",
+  "thumb": "thumbs/smd-sot-23-6.jpg",
+  "orbit": "15deg 60deg auto",
+  "sources": [
+   {
+    "label": "Alpha & Omega SOT23-6 package outline",
+    "url": "https://aosmd.com/sites/default/files/res/packaging_information/SOT23_6.pdf"
+   }
+  ],
+  "reference": "Alpha & Omega SOT23-6 outline nominal values (D 2.90, E 2.80, E1 1.60, A2 1.10, b 0.40, c 0.127, L 0.30-0.60)."
+ },
+ {
+  "slug": "smd-sot-223",
+  "name": "SOT-223 (TO-261AA) power transistor / regulator package",
+  "family": "SMD transistor & power packages",
+  "standard": "JEDEC TO-261AA (SOT-223)",
+  "category": "Electronics",
+  "key": "6.5 × 3.5 × 1.65 mm body · 7.0 mm over leads · 3.05 mm tab lead",
+  "keywords": "sot-223 sot223 to-261 ldo regulator 1117 power transistor smd tab package",
+  "summary": "Generic SOT-223 package (LDO regulators, medium-power transistors): black moulded body, three 0.75 mm gull-wing leads at 2.30 mm pitch on one side and the wide heat-spreading tab lead (3.05 mm) on the other. No marking.",
+  "specs": [
+   [
+    "Body length D",
+    "6.50 mm (6.30-6.70)"
+   ],
+   [
+    "Body width E",
+    "3.50 mm (3.30-3.70)"
+   ],
+   [
+    "Overall width H",
+    "7.00 mm (6.71-7.29)"
+   ],
+   [
+    "Height A",
+    "1.65 mm (1.55-1.80)"
+   ],
+   [
+    "Lead width B",
+    "0.75 mm (0.65-0.85)"
+   ],
+   [
+    "Tab lead width B1",
+    "3.05 mm (2.95-3.15)"
+   ],
+   [
+    "Lead thickness C",
+    "0.30 mm (0.25-0.35)"
+   ],
+   [
+    "Pitch e / e1",
+    "2.30 / 4.60 mm"
+   ],
+   [
+    "Foot length L",
+    "1 mm (≥ 0.91)"
+   ],
+   [
+    "Origin",
+    "Centre of package outline on the seating plane (PCB surface)"
+   ]
+  ],
+  "tris": 556,
+  "glb": "models/smd-sot-223.glb",
+  "thumb": "thumbs/smd-sot-223.jpg",
+  "orbit": "15deg 60deg auto",
+  "sources": [
+   {
+    "label": "Vishay SOT-223 case outline",
+    "url": "https://www.vishay.com/docs/91363/sot223.pdf"
+   }
+  ],
+  "reference": "Vishay SOT-223 case outline min/max; nominal mid-range values."
+ },
+ {
+  "slug": "smd-sot-89",
+  "name": "SOT-89 (TO-243AA) power transistor package",
+  "family": "SMD transistor & power packages",
+  "standard": "JEDEC TO-243AA (SOT-89 / SC-62)",
+  "category": "Electronics",
+  "key": "4.5 × 2.5 × 1.5 mm body · 4.35 mm overall · 1.5 mm pitch",
+  "keywords": "sot-89 sot89 to-243 sc-62 transistor regulator 78l05 smd power package flat lead",
+  "summary": "Generic SOT-89 package: black moulded body sitting on the seating plane, three flat tin-plated leads at 1.5 mm pitch along one edge, with the wider centre lead joined to a heat-spreader tab under the body that protrudes from the opposite edge. No marking.",
+  "specs": [
+   [
+    "Body length D",
+    "4.50 mm (4.40-4.60)"
+   ],
+   [
+    "Body width E",
+    "2.50 mm (2.40-2.60)"
+   ],
+   [
+    "Overall incl. leads/tab H",
+    "4.35 mm (4.25-4.45)"
+   ],
+   [
+    "Height A",
+    "1.50 mm (1.40-1.60)"
+   ],
+   [
+    "Outer lead width b",
+    "0.42 mm (0.32-0.52)"
+   ],
+   [
+    "Centre lead width b1",
+    "0.47 mm (0.37-0.57)"
+   ],
+   [
+    "Tab width D2",
+    "1.60 mm (1.40-1.80)"
+   ],
+   [
+    "Lead thickness c",
+    "0.40 mm (0.30-0.50)"
+   ],
+   [
+    "Lead length L",
+    "1.40 mm (1.10-1.50)"
+   ],
+   [
+    "Tab protrusion",
+    "0.45 mm (L5 0.20-0.60)"
+   ],
+   [
+    "Pitch e",
+    "1.50 mm"
+   ],
+   [
+    "Origin",
+    "Centre of package outline on the seating plane (PCB surface)"
+   ]
+  ],
+  "tris": 396,
+  "glb": "models/smd-sot-89.glb",
+  "thumb": "thumbs/smd-sot-89.jpg",
+  "orbit": "15deg 60deg auto",
+  "sources": [
+   {
+    "label": "onsemi SOT-89 (case 528AB) package drawing",
+    "url": "https://www.onsemi.com/download/package-drawing/pdf/528ab.pdf"
+   }
+  ],
+  "reference": "onsemi case 528AB min/max values; nominal mid-range values used."
+ },
+ {
+  "slug": "smd-dpak-to-252",
+  "name": "DPAK (TO-252AA) power package",
+  "family": "SMD transistor & power packages",
+  "standard": "JEDEC TO-252AA (DPAK)",
+  "category": "Electronics",
+  "key": "6.5 × 6.1 × 2.28 mm body · 9.9 mm overall · 5.2 mm tab",
+  "keywords": "dpak to-252 to252 mosfet regulator power transistor smd tab heatsink package",
+  "summary": "Generic DPAK surface-mount power package: black moulded body, solderable tin-plated copper tab exposed underneath and protruding at the back, two gull-wing leads at 2.28 mm from centre and the trimmed centre-lead stub. No marking.",
+  "specs": [
+   [
+    "Body width E",
+    "6.50 mm (6.35-6.73)"
+   ],
+   [
+    "Body length D",
+    "6.10 mm (5.97-6.22)"
+   ],
+   [
+    "Height A",
+    "2.28 mm (2.18-2.38)"
+   ],
+   [
+    "Overall length H",
+    "9.90 mm (9.40-10.41)"
+   ],
+   [
+    "Tab width b3",
+    "5.20 mm (4.95-5.46)"
+   ],
+   [
+    "Tab thickness c2",
+    "0.55 mm (0.46-0.89)"
+   ],
+   [
+    "Tab protrusion L3",
+    "1.00 mm (0.89-1.27)"
+   ],
+   [
+    "Lead width b / b2",
+    "0.76 / 0.95 mm"
+   ],
+   [
+    "Lead thickness c",
+    "0.53 mm (0.46-0.61)"
+   ],
+   [
+    "Foot length L",
+    "1.59 mm (1.40-1.78)"
+   ],
+   [
+    "Pitch e / e1",
+    "2.28 / 4.56 mm"
+   ],
+   [
+    "Origin",
+    "Centre of package outline on the seating plane (PCB surface)"
+   ]
+  ],
+  "tris": 388,
+  "glb": "models/smd-dpak-to-252.glb",
+  "thumb": "thumbs/smd-dpak-to-252.jpg",
+  "orbit": "-30deg 55deg auto",
+  "sources": [
+   {
+    "label": "Vishay TO-252AA (DPAK) case outline",
+    "url": "https://www.vishay.com/docs/64424/to252aa.pdf"
+   }
+  ],
+  "reference": "Vishay TO-252AA case outline min/max; nominal mid-range values used."
+ },
+ {
+  "slug": "smd-d2pak-to-263",
+  "name": "D2PAK (TO-263AB) power package",
+  "family": "SMD transistor & power packages",
+  "standard": "JEDEC TO-263AB (D2PAK)",
+  "category": "Electronics",
+  "key": "10.16 × 9.0 × 4.45 mm body · 15.24 mm overall · 2.54 mm pitch",
+  "keywords": "d2pak to-263 to263 ddpak mosfet regulator power transistor smd tab heatsink package",
+  "summary": "Generic D2PAK surface-mount power package (the SMD version of TO-220): black moulded body, thick tin-plated copper tab exposed underneath and protruding at the back, two gull-wing leads at 2.54 mm pitch with wide shoulders and the trimmed centre-lead stub. No marking.",
+  "specs": [
+   [
+    "Body width E",
+    "10.16 mm (9.66-10.66)"
+   ],
+   [
+    "Body length D",
+    "9.00 mm (8.39-9.65)"
+   ],
+   [
+    "Height A",
+    "4.45 mm (4.07-4.82)"
+   ],
+   [
+    "Overall length H",
+    "15.24 mm (14.61-15.87)"
+   ],
+   [
+    "Tab thickness c2",
+    "1.30 mm (1.143-1.65)"
+   ],
+   [
+    "Exposed tab E1 × D1",
+    "7.50 × 6.75 mm"
+   ],
+   [
+    "Lead width b / shoulder b2",
+    "0.81 / 1.27 mm"
+   ],
+   [
+    "Lead thickness c",
+    "0.50 mm (0.356-0.73)"
+   ],
+   [
+    "Foot length L",
+    "2.29 mm (1.78-2.79)"
+   ],
+   [
+    "Pitch e",
+    "2.54 mm"
+   ],
+   [
+    "Origin",
+    "Centre of package outline on the seating plane (PCB surface)"
+   ]
+  ],
+  "tris": 388,
+  "glb": "models/smd-d2pak-to-263.glb",
+  "thumb": "thumbs/smd-d2pak-to-263.jpg",
+  "orbit": "-30deg 55deg auto",
+  "sources": [
+   {
+    "label": "Diodes Inc. TO263AB (D2PAK) package outline",
+    "url": "https://www.diodes.com/assets/Package-Files/TO263AB%20(D2PAK).pdf"
+   }
+  ],
+  "reference": "Diodes Inc. TO263AB outline min/max; nominal mid-range values used (tab protrusion 1.4 mm inside L1/L2 limits)."
+ },
+ {
+  "slug": "smd-soic-8",
+  "name": "SOIC-8 (150 mil) small-outline IC package",
+  "family": "SMD integrated-circuit packages",
+  "standard": "JEDEC MS-012-AA",
+  "category": "Electronics",
+  "key": "8 leads · 1.27 mm pitch · 4.9 × 3.9 mm body · 6 mm over leads",
+  "keywords": "soic-8 soic8 soic-8 ic chip smd gull wing small outline jedec ms-012-aa surface mount package",
+  "summary": "Generic 8-lead SOIC integrated-circuit package at JEDEC nominal size: black moulded body with draft above and below the parting line, pin-1 dimple and pin-1 side bevel, and tin-plated gull-wing leads formed down to the seating plane. No markings.",
+  "specs": [
+   [
+    "Leads",
+    "8 (2 rows of 4)"
+   ],
+   [
+    "Pitch e",
+    "1.27 mm"
+   ],
+   [
+    "Body length D",
+    "4.9 mm"
+   ],
+   [
+    "Body width E1",
+    "3.9 mm"
+   ],
+   [
+    "Overall width E",
+    "6 mm"
+   ],
+   [
+    "Height A",
+    "1.55 mm"
+   ],
+   [
+    "Standoff A1",
+    "0.175 mm"
+   ],
+   [
+    "Lead width b",
+    "0.41 mm"
+   ],
+   [
+    "Lead thickness c",
+    "0.22 mm"
+   ],
+   [
+    "Foot length L",
+    "0.7 mm"
+   ],
+   [
+    "Pin 1",
+    "Flat-bottomed moulded dimple, 0.35 mm × 45° body bevel on pin-1 side"
+   ],
+   [
+    "Origin",
+    "Centre of package outline on the seating plane (PCB surface)"
+   ]
+  ],
+  "tris": 1132,
+  "glb": "models/smd-soic-8.glb",
+  "thumb": "thumbs/smd-soic-8.jpg",
+  "orbit": "20deg 55deg auto",
+  "sources": [
+   {
+    "label": "Renesas M8.15 - 8-lead SOIC, JEDEC MS-012-AA",
+    "url": "https://www.renesas.com/package-image/pdf/outdrawing/m8.15.pdf"
+   }
+  ],
+  "reference": "Renesas M8.15 (MS-012-AA): A 1.35-1.75, A1 0.10-0.25, b 0.33-0.51, c 0.19-0.25, D 4.80-5.00, E 3.80-4.00, H 5.80-6.20, L 0.40-1.27, e 1.27."
+ },
+ {
+  "slug": "smd-soic-14",
+  "name": "SOIC-14 (150 mil) small-outline IC package",
+  "family": "SMD integrated-circuit packages",
+  "standard": "JEDEC MS-012-AB",
+  "category": "Electronics",
+  "key": "14 leads · 1.27 mm pitch · 8.65 × 3.9 mm body · 6 mm over leads",
+  "keywords": "soic-14 soic14 soic-14 ic chip smd gull wing small outline jedec ms-012-ab surface mount package",
+  "summary": "Generic 14-lead SOIC integrated-circuit package at JEDEC nominal size: black moulded body with draft above and below the parting line, pin-1 dimple and pin-1 side bevel, and tin-plated gull-wing leads formed down to the seating plane. No markings.",
+  "specs": [
+   [
+    "Leads",
+    "14 (2 rows of 7)"
+   ],
+   [
+    "Pitch e",
+    "1.27 mm"
+   ],
+   [
+    "Body length D",
+    "8.65 mm"
+   ],
+   [
+    "Body width E1",
+    "3.9 mm"
+   ],
+   [
+    "Overall width E",
+    "6 mm"
+   ],
+   [
+    "Height A",
+    "1.55 mm"
+   ],
+   [
+    "Standoff A1",
+    "0.175 mm"
+   ],
+   [
+    "Lead width b",
+    "0.41 mm"
+   ],
+   [
+    "Lead thickness c",
+    "0.22 mm"
+   ],
+   [
+    "Foot length L",
+    "0.7 mm"
+   ],
+   [
+    "Pin 1",
+    "Flat-bottomed moulded dimple, 0.35 mm × 45° body bevel on pin-1 side"
+   ],
+   [
+    "Origin",
+    "Centre of package outline on the seating plane (PCB surface)"
+   ]
+  ],
+  "tris": 1732,
+  "glb": "models/smd-soic-14.glb",
+  "thumb": "thumbs/smd-soic-14.jpg",
+  "orbit": "20deg 55deg auto",
+  "sources": [
+   {
+    "label": "Renesas M14.15 - 14-lead SOIC (MS-012 family)",
+    "url": "https://www.renesas.com/package-image/pdf/outdrawing/m14.15.pdf"
+   },
+   {
+    "label": "Renesas M8.15 - MS-012 common dimensions",
+    "url": "https://www.renesas.com/package-image/pdf/outdrawing/m8.15.pdf"
+   }
+  ],
+  "reference": "Renesas M14.15: D 8.65 ±0.10, E 3.90 ±0.10, H 6.00, A ≤1.75, A1 0.10-0.25, b 0.41 ±0.10, c 0.19-0.25, h 0.35×45°, L 0.40-1.27."
+ },
+ {
+  "slug": "smd-soic-16",
+  "name": "SOIC-16 (150 mil) small-outline IC package",
+  "family": "SMD integrated-circuit packages",
+  "standard": "JEDEC MS-012-AC",
+  "category": "Electronics",
+  "key": "16 leads · 1.27 mm pitch · 9.9 × 3.9 mm body · 6 mm over leads",
+  "keywords": "soic-16 soic16 soic-16 ic chip smd gull wing small outline jedec ms-012-ac surface mount package",
+  "summary": "Generic 16-lead SOIC integrated-circuit package at JEDEC nominal size: black moulded body with draft above and below the parting line, pin-1 dimple and pin-1 side bevel, and tin-plated gull-wing leads formed down to the seating plane. No markings.",
+  "specs": [
+   [
+    "Leads",
+    "16 (2 rows of 8)"
+   ],
+   [
+    "Pitch e",
+    "1.27 mm"
+   ],
+   [
+    "Body length D",
+    "9.9 mm"
+   ],
+   [
+    "Body width E1",
+    "3.9 mm"
+   ],
+   [
+    "Overall width E",
+    "6 mm"
+   ],
+   [
+    "Height A",
+    "1.55 mm"
+   ],
+   [
+    "Standoff A1",
+    "0.175 mm"
+   ],
+   [
+    "Lead width b",
+    "0.41 mm"
+   ],
+   [
+    "Lead thickness c",
+    "0.22 mm"
+   ],
+   [
+    "Foot length L",
+    "0.7 mm"
+   ],
+   [
+    "Pin 1",
+    "Flat-bottomed moulded dimple, 0.35 mm × 45° body bevel on pin-1 side"
+   ],
+   [
+    "Origin",
+    "Centre of package outline on the seating plane (PCB surface)"
+   ]
+  ],
+  "tris": 1932,
+  "glb": "models/smd-soic-16.glb",
+  "thumb": "thumbs/smd-soic-16.jpg",
+  "orbit": "20deg 55deg auto",
+  "sources": [
+   {
+    "label": "onsemi SOIC-16 case 751B (9.90 x 3.90 x 1.37 mm body, 1.27 mm pitch)",
+    "url": "https://www.onsemi.com/download/package-drawing/pdf/751b-05.pdf"
+   },
+   {
+    "label": "Renesas M16.15 - 16-lead SOIC, JEDEC MS-012-AC",
+    "url": "https://www.renesas.com/package-image/pdf/outdrawing/m16.15.pdf"
+   },
+   {
+    "label": "Renesas M8.15 - MS-012 common dimensions",
+    "url": "https://www.renesas.com/package-image/pdf/outdrawing/m8.15.pdf"
+   }
+  ],
+  "reference": "onsemi case 751B body 9.90 × 3.90 × 1.37 mm, 1.27 pitch (MS-012-AC per Renesas M16.15); other dims as MS-012 (Renesas M8.15)."
+ },
+ {
+  "slug": "smd-tssop-8",
+  "name": "TSSOP-8 (4.4 mm) small-outline IC package",
+  "family": "SMD integrated-circuit packages",
+  "standard": "JEDEC MO-153-AC",
+  "category": "Electronics",
+  "key": "8 leads · 0.65 mm pitch · 3 × 4.4 mm body · 6.4 mm over leads",
+  "keywords": "tssop-8 tssop8 tssop-8 ic chip smd gull wing small outline jedec mo-153-ac surface mount package",
+  "summary": "Generic 8-lead TSSOP integrated-circuit package at JEDEC nominal size: black moulded body with draft above and below the parting line, pin-1 dimple, and tin-plated gull-wing leads formed down to the seating plane. No markings.",
+  "specs": [
+   [
+    "Leads",
+    "8 (2 rows of 4)"
+   ],
+   [
+    "Pitch e",
+    "0.65 mm"
+   ],
+   [
+    "Body length D",
+    "3 mm"
+   ],
+   [
+    "Body width E1",
+    "4.4 mm"
+   ],
+   [
+    "Overall width E",
+    "6.4 mm"
+   ],
+   [
+    "Height A",
+    "1 mm"
+   ],
+   [
+    "Standoff A1",
+    "0.1 mm"
+   ],
+   [
+    "Lead width b",
+    "0.25 mm"
+   ],
+   [
+    "Lead thickness c",
+    "0.15 mm"
+   ],
+   [
+    "Foot length L",
+    "0.6 mm"
+   ],
+   [
+    "Pin 1",
+    "Flat-bottomed moulded dimple"
+   ],
+   [
+    "Origin",
+    "Centre of package outline on the seating plane (PCB surface)"
+   ]
+  ],
+  "tris": 1116,
+  "glb": "models/smd-tssop-8.glb",
+  "thumb": "thumbs/smd-tssop-8.jpg",
+  "orbit": "20deg 55deg auto",
+  "sources": [
+   {
+    "label": "Renesas M8.173 - 8-lead TSSOP, JEDEC MO-153-AC",
+    "url": "https://www.renesas.com/package-image/pdf/outdrawing/m8.173.pdf"
+   }
+  ],
+  "reference": "Renesas M8.173 (MO-153-AC): D 3.0, E1 4.40 ±0.10, E 6.40, A ≤1.20, b 0.25 +0.05/-0.06, c 0.09-0.20, L 0.60 ±0.15."
+ },
+ {
+  "slug": "smd-tssop-14",
+  "name": "TSSOP-14 (4.4 mm) small-outline IC package",
+  "family": "SMD integrated-circuit packages",
+  "standard": "JEDEC MO-153-AB-1",
+  "category": "Electronics",
+  "key": "14 leads · 0.65 mm pitch · 5 × 4.4 mm body · 6.4 mm over leads",
+  "keywords": "tssop-14 tssop14 tssop-14 ic chip smd gull wing small outline jedec mo-153-ab-1 surface mount package",
+  "summary": "Generic 14-lead TSSOP integrated-circuit package at JEDEC nominal size: black moulded body with draft above and below the parting line, pin-1 dimple, and tin-plated gull-wing leads formed down to the seating plane. No markings.",
+  "specs": [
+   [
+    "Leads",
+    "14 (2 rows of 7)"
+   ],
+   [
+    "Pitch e",
+    "0.65 mm"
+   ],
+   [
+    "Body length D",
+    "5 mm"
+   ],
+   [
+    "Body width E1",
+    "4.4 mm"
+   ],
+   [
+    "Overall width E",
+    "6.4 mm"
+   ],
+   [
+    "Height A",
+    "1 mm"
+   ],
+   [
+    "Standoff A1",
+    "0.1 mm"
+   ],
+   [
+    "Lead width b",
+    "0.25 mm"
+   ],
+   [
+    "Lead thickness c",
+    "0.15 mm"
+   ],
+   [
+    "Foot length L",
+    "0.6 mm"
+   ],
+   [
+    "Pin 1",
+    "Flat-bottomed moulded dimple"
+   ],
+   [
+    "Origin",
+    "Centre of package outline on the seating plane (PCB surface)"
+   ]
+  ],
+  "tris": 1716,
+  "glb": "models/smd-tssop-14.glb",
+  "thumb": "thumbs/smd-tssop-14.jpg",
+  "orbit": "20deg 55deg auto",
+  "sources": [
+   {
+    "label": "Renesas M14.173 - 14-lead TSSOP, JEDEC MO-153-AB-1",
+    "url": "https://www.renesas.com/package-image/pdf/outdrawing/m14.173.pdf"
+   }
+  ],
+  "reference": "Renesas M14.173 (MO-153-AB-1): D 5.00 ±0.10, E1 4.40 ±0.10, E 6.40 ±0.10, A ≤1.20, L 0.60 ±0.15."
+ },
+ {
+  "slug": "smd-tssop-16",
+  "name": "TSSOP-16 (4.4 mm) small-outline IC package",
+  "family": "SMD integrated-circuit packages",
+  "standard": "JEDEC MO-153",
+  "category": "Electronics",
+  "key": "16 leads · 0.65 mm pitch · 5 × 4.4 mm body · 6.4 mm over leads",
+  "keywords": "tssop-16 tssop16 tssop-16 ic chip smd gull wing small outline jedec mo-153 surface mount package",
+  "summary": "Generic 16-lead TSSOP integrated-circuit package at JEDEC nominal size: black moulded body with draft above and below the parting line, pin-1 dimple, and tin-plated gull-wing leads formed down to the seating plane. No markings.",
+  "specs": [
+   [
+    "Leads",
+    "16 (2 rows of 8)"
+   ],
+   [
+    "Pitch e",
+    "0.65 mm"
+   ],
+   [
+    "Body length D",
+    "5 mm"
+   ],
+   [
+    "Body width E1",
+    "4.4 mm"
+   ],
+   [
+    "Overall width E",
+    "6.4 mm"
+   ],
+   [
+    "Height A",
+    "1 mm"
+   ],
+   [
+    "Standoff A1",
+    "0.1 mm"
+   ],
+   [
+    "Lead width b",
+    "0.25 mm"
+   ],
+   [
+    "Lead thickness c",
+    "0.15 mm"
+   ],
+   [
+    "Foot length L",
+    "0.6 mm"
+   ],
+   [
+    "Pin 1",
+    "Flat-bottomed moulded dimple"
+   ],
+   [
+    "Origin",
+    "Centre of package outline on the seating plane (PCB surface)"
+   ]
+  ],
+  "tris": 1916,
+  "glb": "models/smd-tssop-16.glb",
+  "thumb": "thumbs/smd-tssop-16.jpg",
+  "orbit": "20deg 55deg auto",
+  "sources": [
+   {
+    "label": "Renesas M16.173 - 16-lead TSSOP, JEDEC MO-153",
+    "url": "https://www.renesas.com/package-image/pdf/outdrawing/m16.173.pdf"
+   }
+  ],
+  "reference": "Renesas M16.173 (MO-153): A ≤1.20, A1 0.05-0.15, A2 0.80-1.05, b 0.19-0.30, c 0.09-0.20, D 5.00 ±0.10, E1 4.40 ±0.10, E 6.40, L 0.60 ±0.15."
+ },
+ {
+  "slug": "smd-tssop-20",
+  "name": "TSSOP-20 (4.4 mm) small-outline IC package",
+  "family": "SMD integrated-circuit packages",
+  "standard": "JEDEC MO-153",
+  "category": "Electronics",
+  "key": "20 leads · 0.65 mm pitch · 6.5 × 4.4 mm body · 6.4 mm over leads",
+  "keywords": "tssop-20 tssop20 tssop-20 ic chip smd gull wing small outline jedec mo-153 surface mount package",
+  "summary": "Generic 20-lead TSSOP integrated-circuit package at JEDEC nominal size: black moulded body with draft above and below the parting line, pin-1 dimple, and tin-plated gull-wing leads formed down to the seating plane. No markings.",
+  "specs": [
+   [
+    "Leads",
+    "20 (2 rows of 10)"
+   ],
+   [
+    "Pitch e",
+    "0.65 mm"
+   ],
+   [
+    "Body length D",
+    "6.5 mm"
+   ],
+   [
+    "Body width E1",
+    "4.4 mm"
+   ],
+   [
+    "Overall width E",
+    "6.4 mm"
+   ],
+   [
+    "Height A",
+    "1 mm"
+   ],
+   [
+    "Standoff A1",
+    "0.1 mm"
+   ],
+   [
+    "Lead width b",
+    "0.25 mm"
+   ],
+   [
+    "Lead thickness c",
+    "0.15 mm"
+   ],
+   [
+    "Foot length L",
+    "0.6 mm"
+   ],
+   [
+    "Pin 1",
+    "Flat-bottomed moulded dimple"
+   ],
+   [
+    "Origin",
+    "Centre of package outline on the seating plane (PCB surface)"
+   ]
+  ],
+  "tris": 2316,
+  "glb": "models/smd-tssop-20.glb",
+  "thumb": "thumbs/smd-tssop-20.jpg",
+  "orbit": "20deg 55deg auto",
+  "sources": [
+   {
+    "label": "Renesas M20.173 - 20-lead TSSOP, JEDEC MO-153",
+    "url": "https://www.renesas.com/package-image/pdf/outdrawing/m20.173.pdf"
+   }
+  ],
+  "reference": "Renesas M20.173 (MO-153): D 6.50 ±0.10, E1 4.40 ±0.10, E 6.40, A ≤1.20, b 0.25, L 0.60 ±0.15."
+ },
+ {
+  "slug": "smd-tssop-28",
+  "name": "TSSOP-28 (4.4 mm) small-outline IC package",
+  "family": "SMD integrated-circuit packages",
+  "standard": "JEDEC MO-153",
+  "category": "Electronics",
+  "key": "28 leads · 0.65 mm pitch · 9.7 × 4.4 mm body · 6.4 mm over leads",
+  "keywords": "tssop-28 tssop28 tssop-28 ic chip smd gull wing small outline jedec mo-153 surface mount package",
+  "summary": "Generic 28-lead TSSOP integrated-circuit package at JEDEC nominal size: black moulded body with draft above and below the parting line, pin-1 dimple, and tin-plated gull-wing leads formed down to the seating plane. No markings.",
+  "specs": [
+   [
+    "Leads",
+    "28 (2 rows of 14)"
+   ],
+   [
+    "Pitch e",
+    "0.65 mm"
+   ],
+   [
+    "Body length D",
+    "9.7 mm"
+   ],
+   [
+    "Body width E1",
+    "4.4 mm"
+   ],
+   [
+    "Overall width E",
+    "6.4 mm"
+   ],
+   [
+    "Height A",
+    "1 mm"
+   ],
+   [
+    "Standoff A1",
+    "0.1 mm"
+   ],
+   [
+    "Lead width b",
+    "0.25 mm"
+   ],
+   [
+    "Lead thickness c",
+    "0.15 mm"
+   ],
+   [
+    "Foot length L",
+    "0.6 mm"
+   ],
+   [
+    "Pin 1",
+    "Flat-bottomed moulded dimple"
+   ],
+   [
+    "Origin",
+    "Centre of package outline on the seating plane (PCB surface)"
+   ]
+  ],
+  "tris": 3116,
+  "glb": "models/smd-tssop-28.glb",
+  "thumb": "thumbs/smd-tssop-28.jpg",
+  "orbit": "20deg 55deg auto",
+  "sources": [
+   {
+    "label": "Renesas M28.173 - 28-lead TSSOP, JEDEC MO-153",
+    "url": "https://www.renesas.com/package-image/pdf/outdrawing/m28.173.pdf"
+   }
+  ],
+  "reference": "Renesas M28.173 (MO-153): D 9.70 ±0.10, E1 4.40 ±0.10, E 6.40, A ≤1.20, L 0.60 ±0.15."
+ },
+ {
+  "slug": "smd-ssop-28",
+  "name": "SSOP-28 (5.3 mm) small-outline IC package",
+  "family": "SMD integrated-circuit packages",
+  "standard": "JEDEC MO-150-AH",
+  "category": "Electronics",
+  "key": "28 leads · 0.65 mm pitch · 10.2 × 5.3 mm body · 7.8 mm over leads",
+  "keywords": "ssop-28 ssop28 ssop-28 ic chip smd gull wing small outline jedec mo-150-ah surface mount package",
+  "summary": "Generic 28-lead SSOP integrated-circuit package at JEDEC nominal size: black moulded body with draft above and below the parting line, pin-1 dimple, and tin-plated gull-wing leads formed down to the seating plane. No markings.",
+  "specs": [
+   [
+    "Leads",
+    "28 (2 rows of 14)"
+   ],
+   [
+    "Pitch e",
+    "0.65 mm"
+   ],
+   [
+    "Body length D",
+    "10.2 mm"
+   ],
+   [
+    "Body width E1",
+    "5.3 mm"
+   ],
+   [
+    "Overall width E",
+    "7.8 mm"
+   ],
+   [
+    "Height A",
+    "1.85 mm"
+   ],
+   [
+    "Standoff A1",
+    "0.1 mm"
+   ],
+   [
+    "Lead width b",
+    "0.3 mm"
+   ],
+   [
+    "Lead thickness c",
+    "0.17 mm"
+   ],
+   [
+    "Foot length L",
+    "0.75 mm"
+   ],
+   [
+    "Pin 1",
+    "Flat-bottomed moulded dimple"
+   ],
+   [
+    "Origin",
+    "Centre of package outline on the seating plane (PCB surface)"
+   ]
+  ],
+  "tris": 3116,
+  "glb": "models/smd-ssop-28.glb",
+  "thumb": "thumbs/smd-ssop-28.jpg",
+  "orbit": "20deg 55deg auto",
+  "sources": [
+   {
+    "label": "Renesas M28.209 - 28-lead SSOP, JEDEC MO-150-AH",
+    "url": "https://www.renesas.com/package-image/pdf/outdrawing/m28.209.pdf"
+   }
+  ],
+  "reference": "Renesas M28.209 (MO-150-AH): A ≤2.00, A1 ≥0.05, A2 1.65-1.85, b 0.22-0.38, c 0.09-0.25, D 9.90-10.50, E 5.00-5.60, H 7.40-8.20, L 0.55-0.95."
+ },
+ {
+  "slug": "smd-qsop-16",
+  "name": "QSOP-16 (150 mil) small-outline IC package",
+  "family": "SMD integrated-circuit packages",
+  "standard": "0.150\" QSOP (JEDEC MO-137 style)",
+  "category": "Electronics",
+  "key": "16 leads · 0.635 mm pitch · 4.89 × 3.9 mm body · 6.02 mm over leads",
+  "keywords": "qsop-16 qsop16 qsop-16 ic chip smd gull wing small outline 0.150\" qsop (jedec mo-137 style) surface mount package",
+  "summary": "Generic 16-lead QSOP integrated-circuit package at JEDEC nominal size: black moulded body with draft above and below the parting line, pin-1 dimple, and tin-plated gull-wing leads formed down to the seating plane. No markings.",
+  "specs": [
+   [
+    "Leads",
+    "16 (2 rows of 8)"
+   ],
+   [
+    "Pitch e",
+    "0.635 mm"
+   ],
+   [
+    "Body length D",
+    "4.89 mm"
+   ],
+   [
+    "Body width E1",
+    "3.9 mm"
+   ],
+   [
+    "Overall width E",
+    "6.02 mm"
+   ],
+   [
+    "Height A",
+    "1.6 mm"
+   ],
+   [
+    "Standoff A1",
+    "0.175 mm"
+   ],
+   [
+    "Lead width b",
+    "0.25 mm"
+   ],
+   [
+    "Lead thickness c",
+    "0.18 mm"
+   ],
+   [
+    "Foot length L",
+    "0.65 mm"
+   ],
+   [
+    "Pin 1",
+    "Flat-bottomed moulded dimple"
+   ],
+   [
+    "Origin",
+    "Centre of package outline on the seating plane (PCB surface)"
+   ]
+  ],
+  "tris": 1918,
+  "glb": "models/smd-qsop-16.glb",
+  "thumb": "thumbs/smd-qsop-16.jpg",
+  "orbit": "20deg 55deg auto",
+  "sources": [
+   {
+    "label": "Renesas M16.15A - 16-lead 0.150\" shrink small outline (QSOP)",
+    "url": "https://www.renesas.com/package-image/pdf/outdrawing/m16.15a.pdf"
+   }
+  ],
+  "reference": "Renesas M16.15A: D 4.80-4.98, E 3.81-3.99, H 5.84-6.20, A ≤1.73, A1 0.10-0.25, b 0.20-0.31, c 0.102-0.249, e 0.635, L 0.41-0.89."
+ },
+ {
+  "slug": "smd-msop-8",
+  "name": "MSOP-8 small-outline IC package",
+  "family": "SMD integrated-circuit packages",
+  "standard": "JEDEC MO-187-AA",
+  "category": "Electronics",
+  "key": "8 leads · 0.65 mm pitch · 3 × 3 mm body · 4.9 mm over leads",
+  "keywords": "msop-8 msop8 msop-8 ic chip smd gull wing small outline jedec mo-187-aa surface mount package",
+  "summary": "Generic 8-lead MSOP integrated-circuit package at JEDEC nominal size: black moulded body with draft above and below the parting line, pin-1 dimple, and tin-plated gull-wing leads formed down to the seating plane. No markings.",
+  "specs": [
+   [
+    "Leads",
+    "8 (2 rows of 4)"
+   ],
+   [
+    "Pitch e",
+    "0.65 mm"
+   ],
+   [
+    "Body length D",
+    "3 mm"
+   ],
+   [
+    "Body width E1",
+    "3 mm"
+   ],
+   [
+    "Overall width E",
+    "4.9 mm"
+   ],
+   [
+    "Height A",
+    "0.95 mm"
+   ],
+   [
+    "Standoff A1",
+    "0.1 mm"
+   ],
+   [
+    "Lead width b",
+    "0.3 mm"
+   ],
+   [
+    "Lead thickness c",
+    "0.15 mm"
+   ],
+   [
+    "Foot length L",
+    "0.55 mm"
+   ],
+   [
+    "Pin 1",
+    "Flat-bottomed moulded dimple"
+   ],
+   [
+    "Origin",
+    "Centre of package outline on the seating plane (PCB surface)"
+   ]
+  ],
+  "tris": 1116,
+  "glb": "models/smd-msop-8.glb",
+  "thumb": "thumbs/smd-msop-8.jpg",
+  "orbit": "20deg 55deg auto",
+  "sources": [
+   {
+    "label": "Renesas M8.118 - 8-lead MSOP, JEDEC MO-187-AA",
+    "url": "https://www.renesas.com/package-image/pdf/outdrawing/m8.118.pdf"
+   }
+  ],
+  "reference": "Renesas M8.118 (MO-187-AA): A ≤1.10, A1 0.10 ±0.05, A2 0.85 ±0.10, b 0.25-0.36, c 0.09-0.20, D 3.0, E1 3.0, E 4.9, L 0.55 ±0.15."
+ },
+ {
+  "slug": "smd-msop-10",
+  "name": "MSOP-10 small-outline IC package",
+  "family": "SMD integrated-circuit packages",
+  "standard": "JEDEC MO-187-BA",
+  "category": "Electronics",
+  "key": "10 leads · 0.5 mm pitch · 3 × 3 mm body · 4.9 mm over leads",
+  "keywords": "msop-10 msop10 msop-10 ic chip smd gull wing small outline jedec mo-187-ba surface mount package",
+  "summary": "Generic 10-lead MSOP integrated-circuit package at JEDEC nominal size: black moulded body with draft above and below the parting line, pin-1 dimple, and tin-plated gull-wing leads formed down to the seating plane. No markings.",
+  "specs": [
+   [
+    "Leads",
+    "10 (2 rows of 5)"
+   ],
+   [
+    "Pitch e",
+    "0.5 mm"
+   ],
+   [
+    "Body length D",
+    "3 mm"
+   ],
+   [
+    "Body width E1",
+    "3 mm"
+   ],
+   [
+    "Overall width E",
+    "4.9 mm"
+   ],
+   [
+    "Height A",
+    "0.95 mm"
+   ],
+   [
+    "Standoff A1",
+    "0.1 mm"
+   ],
+   [
+    "Lead width b",
+    "0.22 mm"
+   ],
+   [
+    "Lead thickness c",
+    "0.15 mm"
+   ],
+   [
+    "Foot length L",
+    "0.55 mm"
+   ],
+   [
+    "Pin 1",
+    "Flat-bottomed moulded dimple"
+   ],
+   [
+    "Origin",
+    "Centre of package outline on the seating plane (PCB surface)"
+   ]
+  ],
+  "tris": 1316,
+  "glb": "models/smd-msop-10.glb",
+  "thumb": "thumbs/smd-msop-10.jpg",
+  "orbit": "20deg 55deg auto",
+  "sources": [
+   {
+    "label": "Renesas M10.118 - 10-lead MSOP, JEDEC MO-187-BA",
+    "url": "https://www.renesas.com/package-image/pdf/outdrawing/m10.118.pdf"
+   }
+  ],
+  "reference": "Renesas M10.118 (MO-187-BA): A ≤1.10, A1 0.10, A2 0.85, b 0.18-0.27, c 0.09-0.20, D 3.0, E1 3.0, E 4.9, e 0.50, L 0.55 ±0.15."
+ },
+ {
+  "slug": "smd-qfn-16-3x3",
+  "name": "QFN-16 3 × 3 mm quad flat no-lead package",
+  "family": "SMD integrated-circuit packages",
+  "standard": "JEDEC MO-220 style QFN (sawn, exposed pad)",
+  "category": "Electronics",
+  "key": "16 pads · 0.5 mm pitch · 3 × 3 × 0.9 mm · 1.5 mm exposed pad",
+  "keywords": "qfn16 qfn-16 mlf vqfn 3x3 quad flat no lead exposed pad thermal pad ic smd mo-220",
+  "summary": "Generic 16-terminal QFN, 3 × 3 mm: square sawn black body with vertical sides, 4 tin-plated terminals per side flush with the underside and the sawn edges, a 1.5 mm exposed thermal pad with pin-1 chamfer, and a laser-etched pin-1 dot. No other markings.",
+  "specs": [
+   [
+    "Terminals",
+    "16 (4 per side) + exposed pad"
+   ],
+   [
+    "Pitch e",
+    "0.50 mm"
+   ],
+   [
+    "Body D × E",
+    "3 × 3 mm"
+   ],
+   [
+    "Height A",
+    "0.9 mm (0.80-1.00)"
+   ],
+   [
+    "Standoff A1",
+    "0.02 mm (0-0.05)"
+   ],
+   [
+    "Lead-frame thickness A3",
+    "0.20 mm REF"
+   ],
+   [
+    "Terminal width b",
+    "0.23 mm"
+   ],
+   [
+    "Terminal length L",
+    "0.4 mm"
+   ],
+   [
+    "Exposed pad D2 × E2",
+    "1.5 × 1.5 mm (±0.15)"
+   ],
+   [
+    "Origin",
+    "Centre of package outline on the seating plane (PCB surface)"
+   ]
+  ],
+  "tris": 344,
+  "glb": "models/smd-qfn-16-3x3.glb",
+  "thumb": "thumbs/smd-qfn-16-3x3.jpg",
+  "orbit": "20deg 55deg auto",
+  "sources": [
+   {
+    "label": "Renesas L16.3x3 - 16-lead 3 x 3 mm QFN",
+    "url": "https://www.renesas.com/package-image/pdf/outdrawing/l16.3x3.pdf"
+   }
+  ],
+  "reference": "Renesas L16.3x3: A 0.90 ±0.10, A1 0-0.05, A3 0.20 REF, b 0.23 (0.18-0.30), e 0.50, L 0.40 ±0.10, exposed pad 1.50 ±0.15."
+ },
+ {
+  "slug": "smd-qfn-20-4x4",
+  "name": "QFN-20 4 × 4 mm quad flat no-lead package",
+  "family": "SMD integrated-circuit packages",
+  "standard": "JEDEC MO-220 style QFN (sawn, exposed pad)",
+  "category": "Electronics",
+  "key": "20 pads · 0.5 mm pitch · 4 × 4 × 0.9 mm · 2.1 mm exposed pad",
+  "keywords": "qfn20 qfn-20 mlf vqfn 4x4 quad flat no lead exposed pad thermal pad ic smd mo-220",
+  "summary": "Generic 20-terminal QFN, 4 × 4 mm: square sawn black body with vertical sides, 5 tin-plated terminals per side flush with the underside and the sawn edges, a 2.1 mm exposed thermal pad with pin-1 chamfer, and a laser-etched pin-1 dot. No other markings.",
+  "specs": [
+   [
+    "Terminals",
+    "20 (5 per side) + exposed pad"
+   ],
+   [
+    "Pitch e",
+    "0.50 mm"
+   ],
+   [
+    "Body D × E",
+    "4 × 4 mm"
+   ],
+   [
+    "Height A",
+    "0.9 mm (0.80-1.00)"
+   ],
+   [
+    "Standoff A1",
+    "0.02 mm (0-0.05)"
+   ],
+   [
+    "Lead-frame thickness A3",
+    "0.20 mm REF"
+   ],
+   [
+    "Terminal width b",
+    "0.25 mm"
+   ],
+   [
+    "Terminal length L",
+    "0.6 mm"
+   ],
+   [
+    "Exposed pad D2 × E2",
+    "2.1 × 2.1 mm (±0.15)"
+   ],
+   [
+    "Origin",
+    "Centre of package outline on the seating plane (PCB surface)"
+   ]
+  ],
+  "tris": 392,
+  "glb": "models/smd-qfn-20-4x4.glb",
+  "thumb": "thumbs/smd-qfn-20-4x4.jpg",
+  "orbit": "20deg 55deg auto",
+  "sources": [
+   {
+    "label": "Renesas L20.4x4 - 20-lead 4 x 4 mm QFN",
+    "url": "https://www.renesas.com/package-image/pdf/outdrawing/l20.4x4.pdf"
+   }
+  ],
+  "reference": "Renesas L20.4x4: A 0.90 ±0.10, A1 0-0.05, A3 0.2 REF, b 0.25 +0.05/-0.07, D/E 4.00 ±0.05, D2/E2 2.10 ±0.15, e 0.50, L 0.6 +0.15/-0.25."
+ },
+ {
+  "slug": "smd-qfn-24-4x4",
+  "name": "QFN-24 4 × 4 mm quad flat no-lead package",
+  "family": "SMD integrated-circuit packages",
+  "standard": "JEDEC MO-220 style QFN (sawn, exposed pad)",
+  "category": "Electronics",
+  "key": "24 pads · 0.5 mm pitch · 4 × 4 × 0.9 mm · 2.1 mm exposed pad",
+  "keywords": "qfn24 qfn-24 mlf vqfn 4x4 quad flat no lead exposed pad thermal pad ic smd mo-220",
+  "summary": "Generic 24-terminal QFN, 4 × 4 mm: square sawn black body with vertical sides, 6 tin-plated terminals per side flush with the underside and the sawn edges, a 2.1 mm exposed thermal pad with pin-1 chamfer, and a laser-etched pin-1 dot. No other markings.",
+  "specs": [
+   [
+    "Terminals",
+    "24 (6 per side) + exposed pad"
+   ],
+   [
+    "Pitch e",
+    "0.50 mm"
+   ],
+   [
+    "Body D × E",
+    "4 × 4 mm"
+   ],
+   [
+    "Height A",
+    "0.9 mm (0.80-1.00)"
+   ],
+   [
+    "Standoff A1",
+    "0.02 mm (0-0.05)"
+   ],
+   [
+    "Lead-frame thickness A3",
+    "0.20 mm REF"
+   ],
+   [
+    "Terminal width b",
+    "0.23 mm"
+   ],
+   [
+    "Terminal length L",
+    "0.4 mm"
+   ],
+   [
+    "Exposed pad D2 × E2",
+    "2.1 × 2.1 mm (±0.15)"
+   ],
+   [
+    "Origin",
+    "Centre of package outline on the seating plane (PCB surface)"
+   ]
+  ],
+  "tris": 440,
+  "glb": "models/smd-qfn-24-4x4.glb",
+  "thumb": "thumbs/smd-qfn-24-4x4.jpg",
+  "orbit": "20deg 55deg auto",
+  "sources": [
+   {
+    "label": "Renesas L24.4x4 - 24-lead 4 x 4 mm QFN",
+    "url": "https://www.renesas.com/package-image/pdf/outdrawing/l24.4x4.pdf"
+   }
+  ],
+  "reference": "Renesas L24.4x4: A 0.90 ±0.10, A1 0-0.05, A3 0.20 REF, b 0.23 +0.07/-0.05, D2/E2 2.10 ±0.15, e 0.50, L 0.40 ±0.10."
+ },
+ {
+  "slug": "smd-qfn-32-5x5",
+  "name": "QFN-32 5 × 5 mm quad flat no-lead package",
+  "family": "SMD integrated-circuit packages",
+  "standard": "JEDEC MO-220 style QFN (sawn, exposed pad)",
+  "category": "Electronics",
+  "key": "32 pads · 0.5 mm pitch · 5 × 5 × 0.9 mm · 3.1 mm exposed pad",
+  "keywords": "qfn32 qfn-32 mlf vqfn 5x5 quad flat no lead exposed pad thermal pad ic smd mo-220",
+  "summary": "Generic 32-terminal QFN, 5 × 5 mm: square sawn black body with vertical sides, 8 tin-plated terminals per side flush with the underside and the sawn edges, a 3.1 mm exposed thermal pad with pin-1 chamfer, and a laser-etched pin-1 dot. No other markings.",
+  "specs": [
+   [
+    "Terminals",
+    "32 (8 per side) + exposed pad"
+   ],
+   [
+    "Pitch e",
+    "0.50 mm"
+   ],
+   [
+    "Body D × E",
+    "5 × 5 mm"
+   ],
+   [
+    "Height A",
+    "0.9 mm (0.80-1.00)"
+   ],
+   [
+    "Standoff A1",
+    "0.02 mm (0-0.05)"
+   ],
+   [
+    "Lead-frame thickness A3",
+    "0.20 mm REF"
+   ],
+   [
+    "Terminal width b",
+    "0.23 mm"
+   ],
+   [
+    "Terminal length L",
+    "0.4 mm"
+   ],
+   [
+    "Exposed pad D2 × E2",
+    "3.1 × 3.1 mm (±0.15)"
+   ],
+   [
+    "Origin",
+    "Centre of package outline on the seating plane (PCB surface)"
+   ]
+  ],
+  "tris": 536,
+  "glb": "models/smd-qfn-32-5x5.glb",
+  "thumb": "thumbs/smd-qfn-32-5x5.jpg",
+  "orbit": "20deg 55deg auto",
+  "sources": [
+   {
+    "label": "Renesas L32.5x5 - 32-lead 5 x 5 mm QFN",
+    "url": "https://www.renesas.com/package-image/pdf/outdrawing/l32.5x5.pdf"
+   }
+  ],
+  "reference": "Renesas L32.5x5: A 0.90 ±0.1, A1 0-0.05, A3 0.20 REF, b 0.23, D/E 5.00 ±0.05, D2/E2 3.10 ±0.15, e 0.50, L 0.40 ±0.10."
+ },
+ {
+  "slug": "smd-qfn-48-7x7",
+  "name": "QFN-48 7 × 7 mm quad flat no-lead package",
+  "family": "SMD integrated-circuit packages",
+  "standard": "JEDEC MO-220 style QFN (sawn, exposed pad)",
+  "category": "Electronics",
+  "key": "48 pads · 0.5 mm pitch · 7 × 7 × 0.9 mm · 4.3 mm exposed pad",
+  "keywords": "qfn48 qfn-48 mlf vqfn 7x7 quad flat no lead exposed pad thermal pad ic smd mo-220",
+  "summary": "Generic 48-terminal QFN, 7 × 7 mm: square sawn black body with vertical sides, 12 tin-plated terminals per side flush with the underside and the sawn edges, a 4.3 mm exposed thermal pad with pin-1 chamfer, and a laser-etched pin-1 dot. No other markings.",
+  "specs": [
+   [
+    "Terminals",
+    "48 (12 per side) + exposed pad"
+   ],
+   [
+    "Pitch e",
+    "0.50 mm"
+   ],
+   [
+    "Body D × E",
+    "7 × 7 mm"
+   ],
+   [
+    "Height A",
+    "0.9 mm (0.80-1.00)"
+   ],
+   [
+    "Standoff A1",
+    "0.02 mm (0-0.05)"
+   ],
+   [
+    "Lead-frame thickness A3",
+    "0.20 mm REF"
+   ],
+   [
+    "Terminal width b",
+    "0.23 mm"
+   ],
+   [
+    "Terminal length L",
+    "0.4 mm"
+   ],
+   [
+    "Exposed pad D2 × E2",
+    "4.3 × 4.3 mm (±0.15)"
+   ],
+   [
+    "Origin",
+    "Centre of package outline on the seating plane (PCB surface)"
+   ]
+  ],
+  "tris": 728,
+  "glb": "models/smd-qfn-48-7x7.glb",
+  "thumb": "thumbs/smd-qfn-48-7x7.jpg",
+  "orbit": "20deg 55deg auto",
+  "sources": [
+   {
+    "label": "Renesas L48.7x7 - 48-lead 7 x 7 mm QFN",
+    "url": "https://www.renesas.com/package-image/pdf/outdrawing/l48.7x7.pdf"
+   }
+  ],
+  "reference": "Renesas L48.7x7: A 0.90 ±0.1, A1 0-0.05, A3 0.2, b 0.23 +0.07/-0.05, D/E 7.00, exposed pad 4.30 ±0.15, e 0.50, L 0.40 ±0.1."
+ },
+ {
+  "slug": "smd-tqfp-32",
+  "name": "TQFP-32 7 × 7 mm quad flat package",
+  "family": "SMD integrated-circuit packages",
+  "standard": "JEDEC MS-026ABA",
+  "category": "Electronics",
+  "key": "32 leads · 0.8 mm pitch · 7 mm body · 9 mm over leads · 1.1 mm tall",
+  "keywords": "tqfp-32 tqfp32 tqfp 32 quad flat pack qfp gull wing microcontroller ic smd ms-026 7x7",
+  "summary": "Generic 32-lead TQFP (1.0 mm body thickness) at JEDEC nominal size: square black moulded body with 12° draft and eased corners, pin-1 dimple, and 8 tin-plated gull-wing leads per side formed down to the seating plane. No markings.",
+  "specs": [
+   [
+    "Leads",
+    "32 (8 per side)"
+   ],
+   [
+    "Pitch e",
+    "0.8 mm"
+   ],
+   [
+    "Body D1 × E1",
+    "7 × 7 mm"
+   ],
+   [
+    "Overall D × E",
+    "9 × 9 mm"
+   ],
+   [
+    "Height A",
+    "1.1 mm (A1 0.1 + A2 1)"
+   ],
+   [
+    "Lead width b",
+    "0.37 mm"
+   ],
+   [
+    "Lead thickness c",
+    "0.15 mm"
+   ],
+   [
+    "Foot length L",
+    "0.6 mm"
+   ],
+   [
+    "Lead length L1",
+    "1 mm"
+   ],
+   [
+    "Pin 1",
+    "Flat-bottomed moulded dimple, top-left corner"
+   ],
+   [
+    "Origin",
+    "Centre of package outline on the seating plane (PCB surface)"
+   ]
+  ],
+  "tris": 3516,
+  "glb": "models/smd-tqfp-32.glb",
+  "thumb": "thumbs/smd-tqfp-32.jpg",
+  "orbit": "25deg 55deg auto",
+  "sources": [
+   {
+    "label": "Renesas Q32.7x7 - 32-lead TQFP, JEDEC MS-026ABA",
+    "url": "https://www.renesas.com/package-image/pdf/outdrawing/q32.7x7.pdf"
+   }
+  ],
+  "reference": "Renesas Q32.7x7 (MS-026ABA): A ≤1.20, A1 0.05-0.15, A2 0.95-1.05, b 0.30-0.45, D/E 8.90-9.10, D1/E1 6.90-7.10, e 0.80, L 0.45-0.75; c per MS-026 0.09-0.20."
+ },
+ {
+  "slug": "smd-tqfp-44",
+  "name": "TQFP-44 10 × 10 mm quad flat package",
+  "family": "SMD integrated-circuit packages",
+  "standard": "JEDEC MS-026ACB",
+  "category": "Electronics",
+  "key": "44 leads · 0.8 mm pitch · 10 mm body · 12 mm over leads · 1.1 mm tall",
+  "keywords": "tqfp-44 tqfp44 tqfp 44 quad flat pack qfp gull wing microcontroller ic smd ms-026 10x10",
+  "summary": "Generic 44-lead TQFP (1.0 mm body thickness) at JEDEC nominal size: square black moulded body with 12° draft and eased corners, pin-1 dimple, and 11 tin-plated gull-wing leads per side formed down to the seating plane. No markings.",
+  "specs": [
+   [
+    "Leads",
+    "44 (11 per side)"
+   ],
+   [
+    "Pitch e",
+    "0.8 mm"
+   ],
+   [
+    "Body D1 × E1",
+    "10 × 10 mm"
+   ],
+   [
+    "Overall D × E",
+    "12 × 12 mm"
+   ],
+   [
+    "Height A",
+    "1.1 mm (A1 0.1 + A2 1)"
+   ],
+   [
+    "Lead width b",
+    "0.37 mm"
+   ],
+   [
+    "Lead thickness c",
+    "0.15 mm"
+   ],
+   [
+    "Foot length L",
+    "0.6 mm"
+   ],
+   [
+    "Lead length L1",
+    "1 mm"
+   ],
+   [
+    "Pin 1",
+    "Flat-bottomed moulded dimple, top-left corner"
+   ],
+   [
+    "Origin",
+    "Centre of package outline on the seating plane (PCB surface)"
+   ]
+  ],
+  "tris": 4716,
+  "glb": "models/smd-tqfp-44.glb",
+  "thumb": "thumbs/smd-tqfp-44.jpg",
+  "orbit": "25deg 55deg auto",
+  "sources": [
+   {
+    "label": "Renesas Q44.10x10A - 44-lead 10 x 10 mm TQFP, JEDEC MS-026ACB",
+    "url": "https://www.renesas.com/package-image/pdf/outdrawing/q44.10x10a.pdf"
+   }
+  ],
+  "reference": "Renesas Q44.10x10A (MS-026ACB): A ≤1.20, A1 0.05-0.15, A2 1.00 ±0.05, b 0.37 +0.08/-0.07, D/E 12.00, D1/E1 10.00, e 0.80, L 0.60 ±0.15 (modelled without the optional exposed pad)."
+ },
+ {
+  "slug": "smd-tqfp-64",
+  "name": "TQFP-64 10 × 10 mm quad flat package",
+  "family": "SMD integrated-circuit packages",
+  "standard": "JEDEC MS-026ACD",
+  "category": "Electronics",
+  "key": "64 leads · 0.5 mm pitch · 10 mm body · 12 mm over leads · 1.1 mm tall",
+  "keywords": "tqfp-64 tqfp64 tqfp 64 quad flat pack qfp gull wing microcontroller ic smd ms-026 10x10",
+  "summary": "Generic 64-lead TQFP (1.0 mm body thickness) at JEDEC nominal size: square black moulded body with 12° draft and eased corners, pin-1 dimple, and 16 tin-plated gull-wing leads per side formed down to the seating plane. No markings.",
+  "specs": [
+   [
+    "Leads",
+    "64 (16 per side)"
+   ],
+   [
+    "Pitch e",
+    "0.5 mm"
+   ],
+   [
+    "Body D1 × E1",
+    "10 × 10 mm"
+   ],
+   [
+    "Overall D × E",
+    "12 × 12 mm"
+   ],
+   [
+    "Height A",
+    "1.1 mm (A1 0.1 + A2 1)"
+   ],
+   [
+    "Lead width b",
+    "0.22 mm"
+   ],
+   [
+    "Lead thickness c",
+    "0.15 mm"
+   ],
+   [
+    "Foot length L",
+    "0.6 mm"
+   ],
+   [
+    "Lead length L1",
+    "1 mm"
+   ],
+   [
+    "Pin 1",
+    "Flat-bottomed moulded dimple, top-left corner"
+   ],
+   [
+    "Origin",
+    "Centre of package outline on the seating plane (PCB surface)"
+   ]
+  ],
+  "tris": 6716,
+  "glb": "models/smd-tqfp-64.glb",
+  "thumb": "thumbs/smd-tqfp-64.jpg",
+  "orbit": "25deg 55deg auto",
+  "sources": [
+   {
+    "label": "Renesas Q64.10x10 - 64-lead TQFP, JEDEC MS-026ACD",
+    "url": "https://www.renesas.com/package-image/pdf/outdrawing/q64.10x10.pdf"
+   }
+  ],
+  "reference": "Renesas Q64.10x10 (MS-026ACD): A ≤1.20, A1 0.05-0.15, A2 0.95-1.05, b 0.17-0.27, D/E 11.90-12.10, D1/E1 9.90-10.10, e 0.50, L 0.45-0.75."
+ },
+ {
+  "slug": "smd-lqfp-48",
+  "name": "LQFP-48 7 × 7 mm quad flat package",
+  "family": "SMD integrated-circuit packages",
+  "standard": "JEDEC MS-026BBC",
+  "category": "Electronics",
+  "key": "48 leads · 0.5 mm pitch · 7 mm body · 9 mm over leads · 1.5 mm tall",
+  "keywords": "lqfp-48 lqfp48 lqfp 48 quad flat pack qfp gull wing microcontroller ic smd ms-026 7x7",
+  "summary": "Generic 48-lead LQFP (1.4 mm body thickness) at JEDEC nominal size: square black moulded body with 12° draft and eased corners, pin-1 dimple, and 12 tin-plated gull-wing leads per side formed down to the seating plane. No markings.",
+  "specs": [
+   [
+    "Leads",
+    "48 (12 per side)"
+   ],
+   [
+    "Pitch e",
+    "0.5 mm"
+   ],
+   [
+    "Body D1 × E1",
+    "7 × 7 mm"
+   ],
+   [
+    "Overall D × E",
+    "9 × 9 mm"
+   ],
+   [
+    "Height A",
+    "1.5 mm (A1 0.1 + A2 1.4)"
+   ],
+   [
+    "Lead width b",
+    "0.22 mm"
+   ],
+   [
+    "Lead thickness c",
+    "0.15 mm"
+   ],
+   [
+    "Foot length L",
+    "0.6 mm"
+   ],
+   [
+    "Lead length L1",
+    "1 mm"
+   ],
+   [
+    "Pin 1",
+    "Flat-bottomed moulded dimple, top-left corner"
+   ],
+   [
+    "Origin",
+    "Centre of package outline on the seating plane (PCB surface)"
+   ]
+  ],
+  "tris": 5116,
+  "glb": "models/smd-lqfp-48.glb",
+  "thumb": "thumbs/smd-lqfp-48.jpg",
+  "orbit": "25deg 55deg auto",
+  "sources": [
+   {
+    "label": "Renesas Q48.7x7A - 48-lead LQFP, JEDEC MS-026BBC (lead thickness 0.09-0.20)",
+    "url": "https://www.renesas.com/package-image/pdf/outdrawing/q48.7x7a.pdf"
+   }
+  ],
+  "reference": "Renesas Q48.7x7A (MS-026BBC): A ≤1.60, A1 0.10 ±0.05, A2 1.40 ±0.05, b 0.22 ±0.05, c 0.09-0.20, D/E 9.00, D1/E1 7.00, e 0.50, L 0.60 ±0.15."
+ }
+]
