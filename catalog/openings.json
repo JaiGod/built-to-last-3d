@@ -1,0 +1,1543 @@
+[
+ {
+  "slug": "openings-int-door-flush-24x80",
+  "name": "24 × 80 in pre-hung interior door — flush",
+  "family": "Interior pre-hung doors",
+  "standard": "US stock sizes (2068–3068), 1-3/8 in slab",
+  "category": "Building",
+  "key": "24×80×1-3/8 in slab · unit 25-1/2×81-5/8 · RO 26×82-1/4 in",
+  "keywords": "prehung interior door 24 inch 24x80 flush slab hollow core split jamb casing hinges lever 2068",
+  "summary": "A 24 in × 80 in flush hollow-core interior door pre-hung in a 4-9/16 in split jamb with colonial stop and 2-1/4 in casing on both faces. Three 3-1/2 in butt hinges and a generic passage lever at 36 in with 2-3/8 in backset; primed white finish, no brand.",
+  "specs": [
+   [
+    "Slab",
+    "24 × 80 × 1-3/8 in (flush hollow-core)"
+   ],
+   [
+    "Unit (outside of jambs)",
+    "25-1/2 × 81-5/8 in"
+   ],
+   [
+    "Rough opening",
+    "26 × 82-1/4 in"
+   ],
+   [
+    "Jamb",
+    "4-9/16 in split jamb (2x4 wall + 1/2 in drywall), 5/8 in stock"
+   ],
+   [
+    "Stop",
+    "7/16 × 1-1/4 in colonial, mitred"
+   ],
+   [
+    "Casing",
+    "2-1/4 × 11/16 in colonial, both faces, 3/16 in reveal"
+   ],
+   [
+    "Hinges",
+    "3 × 3-1/2 in butts — top 7 in from top, bottom 11 in from bottom, middle centred"
+   ],
+   [
+    "Lever",
+    "Passage lever at 36 in AFF, 2-3/8 in backset, 2-1/8 in bore (covered by rose)"
+   ],
+   [
+    "Clearances",
+    "1/8 in sides and top, 7/8 in under slab"
+   ],
+   [
+    "Handing",
+    "Left-hand (hinges left, viewed from push side)"
+   ],
+   [
+    "Origin",
+    "Floor, centre of opening, wall centreline; door swings to +Y"
+   ]
+  ],
+  "tris": 6208,
+  "glb": "models/openings-int-door-flush-24x80.glb",
+  "thumb": "thumbs/openings-int-door-flush-24x80.jpg",
+  "orbit": "200deg 80deg auto",
+  "sources": [
+   {
+    "label": "Trimlite 36x80 prehung interior door — 1-3/8 in slab, 37-1/2 x 81-5/8 in unit, 3 x 3-1/2 in hinges, 2-3/8 in backset, 4-9/16 in jamb",
+    "url": "https://build.com/trimlite-3068mhcrocrh1d4916/s1851840"
+   },
+   {
+    "label": "Prehung door install guide — rough opening = door + 2 in wide and + 2-1/4 in high; 4-9/16 in jamb for 2x4 walls",
+    "url": "https://images.thdstatic.com/catalog/pdfImages/59/59f4f955-9b9e-516b-bdc8-6d264f99dce6.pdf"
+   },
+   {
+    "label": "EngineerFix — hinge placement (top 5–7 in, bottom 10–11 in) and 3-1/2 in hinges for 1-3/8 in doors",
+    "url": "https://engineerfix.com/where-to-put-door-hinges-proper-placement-and-spacing/"
+   }
+  ],
+  "reference": "Unit size, hinge size and backset from the Trimlite 36x80 listing (unit = slab + 1-1/2 in wide); rough opening (door + 2 in / + 2-1/4 in) and 4-9/16 in jamb from the prehung install guide; hinge placement per EngineerFix."
+ },
+ {
+  "slug": "openings-int-door-flush-28x80",
+  "name": "28 × 80 in pre-hung interior door — flush",
+  "family": "Interior pre-hung doors",
+  "standard": "US stock sizes (2068–3068), 1-3/8 in slab",
+  "category": "Building",
+  "key": "28×80×1-3/8 in slab · unit 29-1/2×81-5/8 · RO 30×82-1/4 in",
+  "keywords": "prehung interior door 28 inch 28x80 flush slab hollow core split jamb casing hinges lever 2468",
+  "summary": "A 28 in × 80 in flush hollow-core interior door pre-hung in a 4-9/16 in split jamb with colonial stop and 2-1/4 in casing on both faces. Three 3-1/2 in butt hinges and a generic passage lever at 36 in with 2-3/8 in backset; primed white finish, no brand.",
+  "specs": [
+   [
+    "Slab",
+    "28 × 80 × 1-3/8 in (flush hollow-core)"
+   ],
+   [
+    "Unit (outside of jambs)",
+    "29-1/2 × 81-5/8 in"
+   ],
+   [
+    "Rough opening",
+    "30 × 82-1/4 in"
+   ],
+   [
+    "Jamb",
+    "4-9/16 in split jamb (2x4 wall + 1/2 in drywall), 5/8 in stock"
+   ],
+   [
+    "Stop",
+    "7/16 × 1-1/4 in colonial, mitred"
+   ],
+   [
+    "Casing",
+    "2-1/4 × 11/16 in colonial, both faces, 3/16 in reveal"
+   ],
+   [
+    "Hinges",
+    "3 × 3-1/2 in butts — top 7 in from top, bottom 11 in from bottom, middle centred"
+   ],
+   [
+    "Lever",
+    "Passage lever at 36 in AFF, 2-3/8 in backset, 2-1/8 in bore (covered by rose)"
+   ],
+   [
+    "Clearances",
+    "1/8 in sides and top, 7/8 in under slab"
+   ],
+   [
+    "Handing",
+    "Left-hand (hinges left, viewed from push side)"
+   ],
+   [
+    "Origin",
+    "Floor, centre of opening, wall centreline; door swings to +Y"
+   ]
+  ],
+  "tris": 6208,
+  "glb": "models/openings-int-door-flush-28x80.glb",
+  "thumb": "thumbs/openings-int-door-flush-28x80.jpg",
+  "orbit": "200deg 80deg auto",
+  "sources": [
+   {
+    "label": "Trimlite 36x80 prehung interior door — 1-3/8 in slab, 37-1/2 x 81-5/8 in unit, 3 x 3-1/2 in hinges, 2-3/8 in backset, 4-9/16 in jamb",
+    "url": "https://build.com/trimlite-3068mhcrocrh1d4916/s1851840"
+   },
+   {
+    "label": "Prehung door install guide — rough opening = door + 2 in wide and + 2-1/4 in high; 4-9/16 in jamb for 2x4 walls",
+    "url": "https://images.thdstatic.com/catalog/pdfImages/59/59f4f955-9b9e-516b-bdc8-6d264f99dce6.pdf"
+   },
+   {
+    "label": "EngineerFix — hinge placement (top 5–7 in, bottom 10–11 in) and 3-1/2 in hinges for 1-3/8 in doors",
+    "url": "https://engineerfix.com/where-to-put-door-hinges-proper-placement-and-spacing/"
+   }
+  ],
+  "reference": "Unit size, hinge size and backset from the Trimlite 36x80 listing (unit = slab + 1-1/2 in wide); rough opening (door + 2 in / + 2-1/4 in) and 4-9/16 in jamb from the prehung install guide; hinge placement per EngineerFix."
+ },
+ {
+  "slug": "openings-int-door-flush-30x80",
+  "name": "30 × 80 in pre-hung interior door — flush",
+  "family": "Interior pre-hung doors",
+  "standard": "US stock sizes (2068–3068), 1-3/8 in slab",
+  "category": "Building",
+  "key": "30×80×1-3/8 in slab · unit 31-1/2×81-5/8 · RO 32×82-1/4 in",
+  "keywords": "prehung interior door 30 inch 30x80 flush slab hollow core split jamb casing hinges lever 2668",
+  "summary": "A 30 in × 80 in flush hollow-core interior door pre-hung in a 4-9/16 in split jamb with colonial stop and 2-1/4 in casing on both faces. Three 3-1/2 in butt hinges and a generic passage lever at 36 in with 2-3/8 in backset; primed white finish, no brand.",
+  "specs": [
+   [
+    "Slab",
+    "30 × 80 × 1-3/8 in (flush hollow-core)"
+   ],
+   [
+    "Unit (outside of jambs)",
+    "31-1/2 × 81-5/8 in"
+   ],
+   [
+    "Rough opening",
+    "32 × 82-1/4 in"
+   ],
+   [
+    "Jamb",
+    "4-9/16 in split jamb (2x4 wall + 1/2 in drywall), 5/8 in stock"
+   ],
+   [
+    "Stop",
+    "7/16 × 1-1/4 in colonial, mitred"
+   ],
+   [
+    "Casing",
+    "2-1/4 × 11/16 in colonial, both faces, 3/16 in reveal"
+   ],
+   [
+    "Hinges",
+    "3 × 3-1/2 in butts — top 7 in from top, bottom 11 in from bottom, middle centred"
+   ],
+   [
+    "Lever",
+    "Passage lever at 36 in AFF, 2-3/8 in backset, 2-1/8 in bore (covered by rose)"
+   ],
+   [
+    "Clearances",
+    "1/8 in sides and top, 7/8 in under slab"
+   ],
+   [
+    "Handing",
+    "Left-hand (hinges left, viewed from push side)"
+   ],
+   [
+    "Origin",
+    "Floor, centre of opening, wall centreline; door swings to +Y"
+   ]
+  ],
+  "tris": 6208,
+  "glb": "models/openings-int-door-flush-30x80.glb",
+  "thumb": "thumbs/openings-int-door-flush-30x80.jpg",
+  "orbit": "200deg 80deg auto",
+  "sources": [
+   {
+    "label": "Trimlite 36x80 prehung interior door — 1-3/8 in slab, 37-1/2 x 81-5/8 in unit, 3 x 3-1/2 in hinges, 2-3/8 in backset, 4-9/16 in jamb",
+    "url": "https://build.com/trimlite-3068mhcrocrh1d4916/s1851840"
+   },
+   {
+    "label": "Prehung door install guide — rough opening = door + 2 in wide and + 2-1/4 in high; 4-9/16 in jamb for 2x4 walls",
+    "url": "https://images.thdstatic.com/catalog/pdfImages/59/59f4f955-9b9e-516b-bdc8-6d264f99dce6.pdf"
+   },
+   {
+    "label": "EngineerFix — hinge placement (top 5–7 in, bottom 10–11 in) and 3-1/2 in hinges for 1-3/8 in doors",
+    "url": "https://engineerfix.com/where-to-put-door-hinges-proper-placement-and-spacing/"
+   }
+  ],
+  "reference": "Unit size, hinge size and backset from the Trimlite 36x80 listing (unit = slab + 1-1/2 in wide); rough opening (door + 2 in / + 2-1/4 in) and 4-9/16 in jamb from the prehung install guide; hinge placement per EngineerFix."
+ },
+ {
+  "slug": "openings-int-door-flush-32x80",
+  "name": "32 × 80 in pre-hung interior door — flush",
+  "family": "Interior pre-hung doors",
+  "standard": "US stock sizes (2068–3068), 1-3/8 in slab",
+  "category": "Building",
+  "key": "32×80×1-3/8 in slab · unit 33-1/2×81-5/8 · RO 34×82-1/4 in",
+  "keywords": "prehung interior door 32 inch 32x80 flush slab hollow core split jamb casing hinges lever 2868",
+  "summary": "A 32 in × 80 in flush hollow-core interior door pre-hung in a 4-9/16 in split jamb with colonial stop and 2-1/4 in casing on both faces. Three 3-1/2 in butt hinges and a generic passage lever at 36 in with 2-3/8 in backset; primed white finish, no brand.",
+  "specs": [
+   [
+    "Slab",
+    "32 × 80 × 1-3/8 in (flush hollow-core)"
+   ],
+   [
+    "Unit (outside of jambs)",
+    "33-1/2 × 81-5/8 in"
+   ],
+   [
+    "Rough opening",
+    "34 × 82-1/4 in"
+   ],
+   [
+    "Jamb",
+    "4-9/16 in split jamb (2x4 wall + 1/2 in drywall), 5/8 in stock"
+   ],
+   [
+    "Stop",
+    "7/16 × 1-1/4 in colonial, mitred"
+   ],
+   [
+    "Casing",
+    "2-1/4 × 11/16 in colonial, both faces, 3/16 in reveal"
+   ],
+   [
+    "Hinges",
+    "3 × 3-1/2 in butts — top 7 in from top, bottom 11 in from bottom, middle centred"
+   ],
+   [
+    "Lever",
+    "Passage lever at 36 in AFF, 2-3/8 in backset, 2-1/8 in bore (covered by rose)"
+   ],
+   [
+    "Clearances",
+    "1/8 in sides and top, 7/8 in under slab"
+   ],
+   [
+    "Handing",
+    "Left-hand (hinges left, viewed from push side)"
+   ],
+   [
+    "Origin",
+    "Floor, centre of opening, wall centreline; door swings to +Y"
+   ]
+  ],
+  "tris": 6208,
+  "glb": "models/openings-int-door-flush-32x80.glb",
+  "thumb": "thumbs/openings-int-door-flush-32x80.jpg",
+  "orbit": "200deg 80deg auto",
+  "sources": [
+   {
+    "label": "Trimlite 36x80 prehung interior door — 1-3/8 in slab, 37-1/2 x 81-5/8 in unit, 3 x 3-1/2 in hinges, 2-3/8 in backset, 4-9/16 in jamb",
+    "url": "https://build.com/trimlite-3068mhcrocrh1d4916/s1851840"
+   },
+   {
+    "label": "Prehung door install guide — rough opening = door + 2 in wide and + 2-1/4 in high; 4-9/16 in jamb for 2x4 walls",
+    "url": "https://images.thdstatic.com/catalog/pdfImages/59/59f4f955-9b9e-516b-bdc8-6d264f99dce6.pdf"
+   },
+   {
+    "label": "EngineerFix — hinge placement (top 5–7 in, bottom 10–11 in) and 3-1/2 in hinges for 1-3/8 in doors",
+    "url": "https://engineerfix.com/where-to-put-door-hinges-proper-placement-and-spacing/"
+   }
+  ],
+  "reference": "Unit size, hinge size and backset from the Trimlite 36x80 listing (unit = slab + 1-1/2 in wide); rough opening (door + 2 in / + 2-1/4 in) and 4-9/16 in jamb from the prehung install guide; hinge placement per EngineerFix."
+ },
+ {
+  "slug": "openings-int-door-flush-36x80",
+  "name": "36 × 80 in pre-hung interior door — flush",
+  "family": "Interior pre-hung doors",
+  "standard": "US stock sizes (2068–3068), 1-3/8 in slab",
+  "category": "Building",
+  "key": "36×80×1-3/8 in slab · unit 37-1/2×81-5/8 · RO 38×82-1/4 in",
+  "keywords": "prehung interior door 36 inch 36x80 flush slab hollow core split jamb casing hinges lever 3068",
+  "summary": "A 36 in × 80 in flush hollow-core interior door pre-hung in a 4-9/16 in split jamb with colonial stop and 2-1/4 in casing on both faces. Three 3-1/2 in butt hinges and a generic passage lever at 36 in with 2-3/8 in backset; primed white finish, no brand.",
+  "specs": [
+   [
+    "Slab",
+    "36 × 80 × 1-3/8 in (flush hollow-core)"
+   ],
+   [
+    "Unit (outside of jambs)",
+    "37-1/2 × 81-5/8 in"
+   ],
+   [
+    "Rough opening",
+    "38 × 82-1/4 in"
+   ],
+   [
+    "Jamb",
+    "4-9/16 in split jamb (2x4 wall + 1/2 in drywall), 5/8 in stock"
+   ],
+   [
+    "Stop",
+    "7/16 × 1-1/4 in colonial, mitred"
+   ],
+   [
+    "Casing",
+    "2-1/4 × 11/16 in colonial, both faces, 3/16 in reveal"
+   ],
+   [
+    "Hinges",
+    "3 × 3-1/2 in butts — top 7 in from top, bottom 11 in from bottom, middle centred"
+   ],
+   [
+    "Lever",
+    "Passage lever at 36 in AFF, 2-3/8 in backset, 2-1/8 in bore (covered by rose)"
+   ],
+   [
+    "Clearances",
+    "1/8 in sides and top, 7/8 in under slab"
+   ],
+   [
+    "Handing",
+    "Left-hand (hinges left, viewed from push side)"
+   ],
+   [
+    "Origin",
+    "Floor, centre of opening, wall centreline; door swings to +Y"
+   ]
+  ],
+  "tris": 6208,
+  "glb": "models/openings-int-door-flush-36x80.glb",
+  "thumb": "thumbs/openings-int-door-flush-36x80.jpg",
+  "orbit": "200deg 80deg auto",
+  "sources": [
+   {
+    "label": "Trimlite 36x80 prehung interior door — 1-3/8 in slab, 37-1/2 x 81-5/8 in unit, 3 x 3-1/2 in hinges, 2-3/8 in backset, 4-9/16 in jamb",
+    "url": "https://build.com/trimlite-3068mhcrocrh1d4916/s1851840"
+   },
+   {
+    "label": "Prehung door install guide — rough opening = door + 2 in wide and + 2-1/4 in high; 4-9/16 in jamb for 2x4 walls",
+    "url": "https://images.thdstatic.com/catalog/pdfImages/59/59f4f955-9b9e-516b-bdc8-6d264f99dce6.pdf"
+   },
+   {
+    "label": "EngineerFix — hinge placement (top 5–7 in, bottom 10–11 in) and 3-1/2 in hinges for 1-3/8 in doors",
+    "url": "https://engineerfix.com/where-to-put-door-hinges-proper-placement-and-spacing/"
+   }
+  ],
+  "reference": "Unit size, hinge size and backset from the Trimlite 36x80 listing (unit = slab + 1-1/2 in wide); rough opening (door + 2 in / + 2-1/4 in) and 4-9/16 in jamb from the prehung install guide; hinge placement per EngineerFix."
+ },
+ {
+  "slug": "openings-int-door-6panel-24x80",
+  "name": "24 × 80 in pre-hung interior door — six-panel",
+  "family": "Interior pre-hung doors",
+  "standard": "US stock sizes (2068–3068), 1-3/8 in slab",
+  "category": "Building",
+  "key": "24×80×1-3/8 in slab · unit 25-1/2×81-5/8 · RO 26×82-1/4 in",
+  "keywords": "prehung interior door 24 inch 24x80 six panel 6-panel colonist moulded split jamb casing hinges lever 2068",
+  "summary": "A 24 in × 80 in six-panel moulded hollow-core interior door pre-hung in a 4-9/16 in split jamb with colonial stop and 2-1/4 in casing on both faces. Three 3-1/2 in butt hinges and a generic passage lever at 36 in with 2-3/8 in backset; primed white finish, no brand.",
+  "specs": [
+   [
+    "Slab",
+    "24 × 80 × 1-3/8 in (six-panel moulded hollow-core)"
+   ],
+   [
+    "Panels",
+    "2 × 5-15/16 in wide columns, 3-3/4 in centre stile, 4-3/16 in outer stiles"
+   ],
+   [
+    "Unit (outside of jambs)",
+    "25-1/2 × 81-5/8 in"
+   ],
+   [
+    "Rough opening",
+    "26 × 82-1/4 in"
+   ],
+   [
+    "Jamb",
+    "4-9/16 in split jamb (2x4 wall + 1/2 in drywall), 5/8 in stock"
+   ],
+   [
+    "Stop",
+    "7/16 × 1-1/4 in colonial, mitred"
+   ],
+   [
+    "Casing",
+    "2-1/4 × 11/16 in colonial, both faces, 3/16 in reveal"
+   ],
+   [
+    "Hinges",
+    "3 × 3-1/2 in butts — top 7 in from top, bottom 11 in from bottom, middle centred"
+   ],
+   [
+    "Lever",
+    "Passage lever at 36 in AFF, 2-3/8 in backset, 2-1/8 in bore (covered by rose)"
+   ],
+   [
+    "Clearances",
+    "1/8 in sides and top, 7/8 in under slab"
+   ],
+   [
+    "Handing",
+    "Left-hand (hinges left, viewed from push side)"
+   ],
+   [
+    "Origin",
+    "Floor, centre of opening, wall centreline; door swings to +Y"
+   ]
+  ],
+  "tris": 11472,
+  "glb": "models/openings-int-door-6panel-24x80.glb",
+  "thumb": "thumbs/openings-int-door-6panel-24x80.jpg",
+  "orbit": "200deg 80deg auto",
+  "sources": [
+   {
+    "label": "Trimlite 36x80 prehung interior door — 1-3/8 in slab, 37-1/2 x 81-5/8 in unit, 3 x 3-1/2 in hinges, 2-3/8 in backset, 4-9/16 in jamb",
+    "url": "https://build.com/trimlite-3068mhcrocrh1d4916/s1851840"
+   },
+   {
+    "label": "Prehung door install guide — rough opening = door + 2 in wide and + 2-1/4 in high; 4-9/16 in jamb for 2x4 walls",
+    "url": "https://images.thdstatic.com/catalog/pdfImages/59/59f4f955-9b9e-516b-bdc8-6d264f99dce6.pdf"
+   },
+   {
+    "label": "BC Millwork — 6-panel 6'8\" moulded door: panel widths, 3-3/4 in centre stile, 4-3/8 in outer stile",
+    "url": "https://www.millwork.bc.com/wp-content/uploads/2024/02/M-6P-SM-BC-68_1-2-24.pdf"
+   }
+  ],
+  "reference": "Unit size, hinge size and backset from the Trimlite 36x80 listing; rough opening and jamb width from the prehung install guide; panel widths and stiles from the BC Millwork 6'8\" six-panel table; rail heights proportioned to published rail sizes (bottom rail 9-1/2 in, lock rail 6-3/4 in); hinge spacing per EngineerFix/Allegion."
+ },
+ {
+  "slug": "openings-int-door-6panel-28x80",
+  "name": "28 × 80 in pre-hung interior door — six-panel",
+  "family": "Interior pre-hung doors",
+  "standard": "US stock sizes (2068–3068), 1-3/8 in slab",
+  "category": "Building",
+  "key": "28×80×1-3/8 in slab · unit 29-1/2×81-5/8 · RO 30×82-1/4 in",
+  "keywords": "prehung interior door 28 inch 28x80 six panel 6-panel colonist moulded split jamb casing hinges lever 2468",
+  "summary": "A 28 in × 80 in six-panel moulded hollow-core interior door pre-hung in a 4-9/16 in split jamb with colonial stop and 2-1/4 in casing on both faces. Three 3-1/2 in butt hinges and a generic passage lever at 36 in with 2-3/8 in backset; primed white finish, no brand.",
+  "specs": [
+   [
+    "Slab",
+    "28 × 80 × 1-3/8 in (six-panel moulded hollow-core)"
+   ],
+   [
+    "Panels",
+    "2 × 7-15/16 in wide columns, 3-3/4 in centre stile, 4-3/16 in outer stiles"
+   ],
+   [
+    "Unit (outside of jambs)",
+    "29-1/2 × 81-5/8 in"
+   ],
+   [
+    "Rough opening",
+    "30 × 82-1/4 in"
+   ],
+   [
+    "Jamb",
+    "4-9/16 in split jamb (2x4 wall + 1/2 in drywall), 5/8 in stock"
+   ],
+   [
+    "Stop",
+    "7/16 × 1-1/4 in colonial, mitred"
+   ],
+   [
+    "Casing",
+    "2-1/4 × 11/16 in colonial, both faces, 3/16 in reveal"
+   ],
+   [
+    "Hinges",
+    "3 × 3-1/2 in butts — top 7 in from top, bottom 11 in from bottom, middle centred"
+   ],
+   [
+    "Lever",
+    "Passage lever at 36 in AFF, 2-3/8 in backset, 2-1/8 in bore (covered by rose)"
+   ],
+   [
+    "Clearances",
+    "1/8 in sides and top, 7/8 in under slab"
+   ],
+   [
+    "Handing",
+    "Left-hand (hinges left, viewed from push side)"
+   ],
+   [
+    "Origin",
+    "Floor, centre of opening, wall centreline; door swings to +Y"
+   ]
+  ],
+  "tris": 11472,
+  "glb": "models/openings-int-door-6panel-28x80.glb",
+  "thumb": "thumbs/openings-int-door-6panel-28x80.jpg",
+  "orbit": "200deg 80deg auto",
+  "sources": [
+   {
+    "label": "Trimlite 36x80 prehung interior door — 1-3/8 in slab, 37-1/2 x 81-5/8 in unit, 3 x 3-1/2 in hinges, 2-3/8 in backset, 4-9/16 in jamb",
+    "url": "https://build.com/trimlite-3068mhcrocrh1d4916/s1851840"
+   },
+   {
+    "label": "Prehung door install guide — rough opening = door + 2 in wide and + 2-1/4 in high; 4-9/16 in jamb for 2x4 walls",
+    "url": "https://images.thdstatic.com/catalog/pdfImages/59/59f4f955-9b9e-516b-bdc8-6d264f99dce6.pdf"
+   },
+   {
+    "label": "BC Millwork — 6-panel 6'8\" moulded door: panel widths, 3-3/4 in centre stile, 4-3/8 in outer stile",
+    "url": "https://www.millwork.bc.com/wp-content/uploads/2024/02/M-6P-SM-BC-68_1-2-24.pdf"
+   }
+  ],
+  "reference": "Unit size, hinge size and backset from the Trimlite 36x80 listing; rough opening and jamb width from the prehung install guide; panel widths and stiles from the BC Millwork 6'8\" six-panel table; rail heights proportioned to published rail sizes (bottom rail 9-1/2 in, lock rail 6-3/4 in); hinge spacing per EngineerFix/Allegion."
+ },
+ {
+  "slug": "openings-int-door-6panel-30x80",
+  "name": "30 × 80 in pre-hung interior door — six-panel",
+  "family": "Interior pre-hung doors",
+  "standard": "US stock sizes (2068–3068), 1-3/8 in slab",
+  "category": "Building",
+  "key": "30×80×1-3/8 in slab · unit 31-1/2×81-5/8 · RO 32×82-1/4 in",
+  "keywords": "prehung interior door 30 inch 30x80 six panel 6-panel colonist moulded split jamb casing hinges lever 2668",
+  "summary": "A 30 in × 80 in six-panel moulded hollow-core interior door pre-hung in a 4-9/16 in split jamb with colonial stop and 2-1/4 in casing on both faces. Three 3-1/2 in butt hinges and a generic passage lever at 36 in with 2-3/8 in backset; primed white finish, no brand.",
+  "specs": [
+   [
+    "Slab",
+    "30 × 80 × 1-3/8 in (six-panel moulded hollow-core)"
+   ],
+   [
+    "Panels",
+    "2 × 8-15/16 in wide columns, 3-3/4 in centre stile, 4-3/16 in outer stiles"
+   ],
+   [
+    "Unit (outside of jambs)",
+    "31-1/2 × 81-5/8 in"
+   ],
+   [
+    "Rough opening",
+    "32 × 82-1/4 in"
+   ],
+   [
+    "Jamb",
+    "4-9/16 in split jamb (2x4 wall + 1/2 in drywall), 5/8 in stock"
+   ],
+   [
+    "Stop",
+    "7/16 × 1-1/4 in colonial, mitred"
+   ],
+   [
+    "Casing",
+    "2-1/4 × 11/16 in colonial, both faces, 3/16 in reveal"
+   ],
+   [
+    "Hinges",
+    "3 × 3-1/2 in butts — top 7 in from top, bottom 11 in from bottom, middle centred"
+   ],
+   [
+    "Lever",
+    "Passage lever at 36 in AFF, 2-3/8 in backset, 2-1/8 in bore (covered by rose)"
+   ],
+   [
+    "Clearances",
+    "1/8 in sides and top, 7/8 in under slab"
+   ],
+   [
+    "Handing",
+    "Left-hand (hinges left, viewed from push side)"
+   ],
+   [
+    "Origin",
+    "Floor, centre of opening, wall centreline; door swings to +Y"
+   ]
+  ],
+  "tris": 11472,
+  "glb": "models/openings-int-door-6panel-30x80.glb",
+  "thumb": "thumbs/openings-int-door-6panel-30x80.jpg",
+  "orbit": "200deg 80deg auto",
+  "sources": [
+   {
+    "label": "Trimlite 36x80 prehung interior door — 1-3/8 in slab, 37-1/2 x 81-5/8 in unit, 3 x 3-1/2 in hinges, 2-3/8 in backset, 4-9/16 in jamb",
+    "url": "https://build.com/trimlite-3068mhcrocrh1d4916/s1851840"
+   },
+   {
+    "label": "Prehung door install guide — rough opening = door + 2 in wide and + 2-1/4 in high; 4-9/16 in jamb for 2x4 walls",
+    "url": "https://images.thdstatic.com/catalog/pdfImages/59/59f4f955-9b9e-516b-bdc8-6d264f99dce6.pdf"
+   },
+   {
+    "label": "BC Millwork — 6-panel 6'8\" moulded door: panel widths, 3-3/4 in centre stile, 4-3/8 in outer stile",
+    "url": "https://www.millwork.bc.com/wp-content/uploads/2024/02/M-6P-SM-BC-68_1-2-24.pdf"
+   }
+  ],
+  "reference": "Unit size, hinge size and backset from the Trimlite 36x80 listing; rough opening and jamb width from the prehung install guide; panel widths and stiles from the BC Millwork 6'8\" six-panel table; rail heights proportioned to published rail sizes (bottom rail 9-1/2 in, lock rail 6-3/4 in); hinge spacing per EngineerFix/Allegion."
+ },
+ {
+  "slug": "openings-int-door-6panel-32x80",
+  "name": "32 × 80 in pre-hung interior door — six-panel",
+  "family": "Interior pre-hung doors",
+  "standard": "US stock sizes (2068–3068), 1-3/8 in slab",
+  "category": "Building",
+  "key": "32×80×1-3/8 in slab · unit 33-1/2×81-5/8 · RO 34×82-1/4 in",
+  "keywords": "prehung interior door 32 inch 32x80 six panel 6-panel colonist moulded split jamb casing hinges lever 2868",
+  "summary": "A 32 in × 80 in six-panel moulded hollow-core interior door pre-hung in a 4-9/16 in split jamb with colonial stop and 2-1/4 in casing on both faces. Three 3-1/2 in butt hinges and a generic passage lever at 36 in with 2-3/8 in backset; primed white finish, no brand.",
+  "specs": [
+   [
+    "Slab",
+    "32 × 80 × 1-3/8 in (six-panel moulded hollow-core)"
+   ],
+   [
+    "Panels",
+    "2 × 9-15/16 in wide columns, 3-3/4 in centre stile, 4-3/16 in outer stiles"
+   ],
+   [
+    "Unit (outside of jambs)",
+    "33-1/2 × 81-5/8 in"
+   ],
+   [
+    "Rough opening",
+    "34 × 82-1/4 in"
+   ],
+   [
+    "Jamb",
+    "4-9/16 in split jamb (2x4 wall + 1/2 in drywall), 5/8 in stock"
+   ],
+   [
+    "Stop",
+    "7/16 × 1-1/4 in colonial, mitred"
+   ],
+   [
+    "Casing",
+    "2-1/4 × 11/16 in colonial, both faces, 3/16 in reveal"
+   ],
+   [
+    "Hinges",
+    "3 × 3-1/2 in butts — top 7 in from top, bottom 11 in from bottom, middle centred"
+   ],
+   [
+    "Lever",
+    "Passage lever at 36 in AFF, 2-3/8 in backset, 2-1/8 in bore (covered by rose)"
+   ],
+   [
+    "Clearances",
+    "1/8 in sides and top, 7/8 in under slab"
+   ],
+   [
+    "Handing",
+    "Left-hand (hinges left, viewed from push side)"
+   ],
+   [
+    "Origin",
+    "Floor, centre of opening, wall centreline; door swings to +Y"
+   ]
+  ],
+  "tris": 11472,
+  "glb": "models/openings-int-door-6panel-32x80.glb",
+  "thumb": "thumbs/openings-int-door-6panel-32x80.jpg",
+  "orbit": "200deg 80deg auto",
+  "sources": [
+   {
+    "label": "Trimlite 36x80 prehung interior door — 1-3/8 in slab, 37-1/2 x 81-5/8 in unit, 3 x 3-1/2 in hinges, 2-3/8 in backset, 4-9/16 in jamb",
+    "url": "https://build.com/trimlite-3068mhcrocrh1d4916/s1851840"
+   },
+   {
+    "label": "Prehung door install guide — rough opening = door + 2 in wide and + 2-1/4 in high; 4-9/16 in jamb for 2x4 walls",
+    "url": "https://images.thdstatic.com/catalog/pdfImages/59/59f4f955-9b9e-516b-bdc8-6d264f99dce6.pdf"
+   },
+   {
+    "label": "BC Millwork — 6-panel 6'8\" moulded door: panel widths, 3-3/4 in centre stile, 4-3/8 in outer stile",
+    "url": "https://www.millwork.bc.com/wp-content/uploads/2024/02/M-6P-SM-BC-68_1-2-24.pdf"
+   }
+  ],
+  "reference": "Unit size, hinge size and backset from the Trimlite 36x80 listing; rough opening and jamb width from the prehung install guide; panel widths and stiles from the BC Millwork 6'8\" six-panel table; rail heights proportioned to published rail sizes (bottom rail 9-1/2 in, lock rail 6-3/4 in); hinge spacing per EngineerFix/Allegion."
+ },
+ {
+  "slug": "openings-int-door-6panel-36x80",
+  "name": "36 × 80 in pre-hung interior door — six-panel",
+  "family": "Interior pre-hung doors",
+  "standard": "US stock sizes (2068–3068), 1-3/8 in slab",
+  "category": "Building",
+  "key": "36×80×1-3/8 in slab · unit 37-1/2×81-5/8 · RO 38×82-1/4 in",
+  "keywords": "prehung interior door 36 inch 36x80 six panel 6-panel colonist moulded split jamb casing hinges lever 3068",
+  "summary": "A 36 in × 80 in six-panel moulded hollow-core interior door pre-hung in a 4-9/16 in split jamb with colonial stop and 2-1/4 in casing on both faces. Three 3-1/2 in butt hinges and a generic passage lever at 36 in with 2-3/8 in backset; primed white finish, no brand.",
+  "specs": [
+   [
+    "Slab",
+    "36 × 80 × 1-3/8 in (six-panel moulded hollow-core)"
+   ],
+   [
+    "Panels",
+    "2 × 11-15/16 in wide columns, 3-3/4 in centre stile, 4-3/16 in outer stiles"
+   ],
+   [
+    "Unit (outside of jambs)",
+    "37-1/2 × 81-5/8 in"
+   ],
+   [
+    "Rough opening",
+    "38 × 82-1/4 in"
+   ],
+   [
+    "Jamb",
+    "4-9/16 in split jamb (2x4 wall + 1/2 in drywall), 5/8 in stock"
+   ],
+   [
+    "Stop",
+    "7/16 × 1-1/4 in colonial, mitred"
+   ],
+   [
+    "Casing",
+    "2-1/4 × 11/16 in colonial, both faces, 3/16 in reveal"
+   ],
+   [
+    "Hinges",
+    "3 × 3-1/2 in butts — top 7 in from top, bottom 11 in from bottom, middle centred"
+   ],
+   [
+    "Lever",
+    "Passage lever at 36 in AFF, 2-3/8 in backset, 2-1/8 in bore (covered by rose)"
+   ],
+   [
+    "Clearances",
+    "1/8 in sides and top, 7/8 in under slab"
+   ],
+   [
+    "Handing",
+    "Left-hand (hinges left, viewed from push side)"
+   ],
+   [
+    "Origin",
+    "Floor, centre of opening, wall centreline; door swings to +Y"
+   ]
+  ],
+  "tris": 11472,
+  "glb": "models/openings-int-door-6panel-36x80.glb",
+  "thumb": "thumbs/openings-int-door-6panel-36x80.jpg",
+  "orbit": "200deg 80deg auto",
+  "sources": [
+   {
+    "label": "Trimlite 36x80 prehung interior door — 1-3/8 in slab, 37-1/2 x 81-5/8 in unit, 3 x 3-1/2 in hinges, 2-3/8 in backset, 4-9/16 in jamb",
+    "url": "https://build.com/trimlite-3068mhcrocrh1d4916/s1851840"
+   },
+   {
+    "label": "Prehung door install guide — rough opening = door + 2 in wide and + 2-1/4 in high; 4-9/16 in jamb for 2x4 walls",
+    "url": "https://images.thdstatic.com/catalog/pdfImages/59/59f4f955-9b9e-516b-bdc8-6d264f99dce6.pdf"
+   },
+   {
+    "label": "BC Millwork — 6-panel 6'8\" moulded door: panel widths, 3-3/4 in centre stile, 4-3/8 in outer stile",
+    "url": "https://www.millwork.bc.com/wp-content/uploads/2024/02/M-6P-SM-BC-68_1-2-24.pdf"
+   }
+  ],
+  "reference": "Unit size, hinge size and backset from the Trimlite 36x80 listing; rough opening and jamb width from the prehung install guide; panel widths and stiles from the BC Millwork 6'8\" six-panel table; rail heights proportioned to published rail sizes (bottom rail 9-1/2 in, lock rail 6-3/4 in); hinge spacing per EngineerFix/Allegion."
+ },
+ {
+  "slug": "openings-ext-door-6panel-36x80",
+  "name": "36 × 80 in pre-hung exterior door — six-panel steel",
+  "family": "Exterior pre-hung doors",
+  "standard": "US 3068 entry door, 1-3/4 in slab",
+  "category": "Building",
+  "key": "36×80×1-3/4 in steel slab · unit 37-1/2×81-5/8 · RO 38-1/4×82 in",
+  "keywords": "exterior entry door steel six panel 6-panel prehung 36x80 3068 inswing brickmould sill deadbolt",
+  "summary": "Inswing six-panel embossed steel entry door, 1-3/4 in thick, pre-hung in a 4-9/16 in rabbeted wood frame with compression weatherstrip, sloped aluminium sill with adjustable threshold cap, and brickmould on the exterior. Three 4 in hinges, generic lever at 36 in plus deadbolt 5-1/2 in above, 2-3/4 in backset.",
+  "specs": [
+   [
+    "Slab",
+    "36 × 80 × 1-3/4 in steel skins, six embossed panels"
+   ],
+   [
+    "Unit (outside of frame)",
+    "37-1/2 × 81-5/8 in"
+   ],
+   [
+    "Rough opening",
+    "38-1/4 × 82 in"
+   ],
+   [
+    "Frame",
+    "4-9/16 in jamb, rabbeted stop with weatherstrip"
+   ],
+   [
+    "Sill",
+    "Sloped aluminium with drip nose, adjustable oak threshold cap, door sweep"
+   ],
+   [
+    "Exterior trim",
+    "Brickmould 2 × 1-1/4 in"
+   ],
+   [
+    "Hinges",
+    "3 × 4 in butts (inswing)"
+   ],
+   [
+    "Lockset",
+    "Lever at 36 in + deadbolt at 41-1/2 in AFF, 2-3/4 in backset"
+   ],
+   [
+    "Origin",
+    "Rough sill, centre of opening, wall centreline; swings in (+Y)"
+   ]
+  ],
+  "tris": 10856,
+  "glb": "models/openings-ext-door-6panel-36x80.glb",
+  "thumb": "thumbs/openings-ext-door-6panel-36x80.jpg",
+  "orbit": "20deg 80deg auto",
+  "sources": [
+   {
+    "label": "Primed steel 6-panel exterior door data — 1-3/4 in slab, RO 38-1/4 x 82 in, 4-9/16 in frame, 2-3/4 in backset",
+    "url": "https://detroitmi.gov/sites/detroitmi.localhost/files/hdc-submitted-materials/2020-08/9%20Mastercraft%C2%AE%20Primed%20Steel%206-Panel%20Exterior%20Door.pdf"
+   },
+   {
+    "label": "Lowe's — inswing primed steel prehung entry door, common 36 x 80 in, actual 37-1/2 x 81-5/8 in",
+    "url": "https://www.lowes.com/pd/Masonite-Right-Hand-Inswing-Primed-Steel-Prehung-Entry-Door-with-Insulating-Core-Common-36-in-x-80-in-Actual-37-5-in-x-81-625-in/1000054301"
+   },
+   {
+    "label": "Allegion — standard hinge and lock spacing (intermediate hinge equally spaced)",
+    "url": "https://kc.allegion.com/kb/article/what-are-the-standard-hinge-and-lock-spacing-for-doors-and-frames"
+   }
+  ],
+  "reference": "Slab thickness, rough opening, frame width and backset from the steel six-panel door data sheet; actual unit size 37-1/2 × 81-5/8 in from the 36x80 inswing steel listing; hinge spacing per Allegion (centre hinge equally spaced)."
+ },
+ {
+  "slug": "openings-patio-slider-60x80",
+  "name": "60 × 80 in vinyl sliding patio door (XO)",
+  "family": "Sliding patio doors",
+  "standard": "US 5-0/6-8 vinyl sliding door",
+  "category": "Building",
+  "key": "Frame 59-1/2×79-1/2×4-1/2 in · 2 panels · 3/4 in IG",
+  "keywords": "sliding patio door 60x80 5068 vinyl glass slider xo tempered insulated glass",
+  "summary": "Two-panel vinyl sliding patio door: interior sliding panel (X) and exterior fixed panel (O) in a 4-1/2 in welded frame with nail fin and aluminium roller tracks, tempered insulating glass, and a generic D-pull handle set. Screen not modelled.",
+  "specs": [
+   [
+    "Frame",
+    "59-1/2 × 79-1/2 in, 4-1/2 in deep"
+   ],
+   [
+    "Configuration",
+    "XO viewed from exterior (sliding panel interior track)"
+   ],
+   [
+    "Actual glass (per panel)",
+    "27-3/16 × 73-5/8 in"
+   ],
+   [
+    "Visible glass (per panel)",
+    "26-3/16 × 72-5/8 in"
+   ],
+   [
+    "Glazing",
+    "3/4 in insulating glass, 4 mm tempered lites"
+   ],
+   [
+    "Handle",
+    "Generic, centred at 36 in"
+   ],
+   [
+    "Origin",
+    "Bottom centre of opening, nail-fin (sheathing) plane"
+   ]
+  ],
+  "tris": 564,
+  "glb": "models/openings-patio-slider-60x80.glb",
+  "thumb": "thumbs/openings-patio-slider-60x80.jpg",
+  "orbit": "200deg 75deg auto",
+  "sources": [
+   {
+    "label": "Pella 150 Series sliding patio door ADM — 4-1/2 in frame, 5-0/6-8 frame 59-1/2 x 79-1/2 in, glass formulas",
+    "url": "https://media.pella.com/professional/adm/Vinyl150/Pella-150Series_SlidingDoor.pdf"
+   },
+   {
+    "label": "Lowe's — vinyl sliding patio door, common 60 x 80 in, actual 59-1/2 x 79-1/2 in",
+    "url": "https://www.lowes.com/pd/JELD-WEN-Clear-Glass-White-Vinyl-Left-Hand-Sliding-Double-Door-Sliding-Patio-Door-Common-60-in-x-80-in-Actual-59-5-in-x-79-5-in/1001228858"
+   }
+  ],
+  "reference": "Frame size, frame depth and glass formulas (AGW = FW/2 − 2-9/16, AGH = FH − 5-7/8) from the vinyl sliding door ADM; 59-1/2 × 79-1/2 in actual size confirmed by the 60x80 retail listing."
+ },
+ {
+  "slug": "openings-window-dh-24x36",
+  "name": "24 × 36 in vinyl double-hung window",
+  "family": "Vinyl double-hung windows",
+  "standard": "US new-construction vinyl window, nail fin",
+  "category": "Building",
+  "key": "RO 24×36 · frame 23-1/2×35-1/2×3-1/4 in",
+  "keywords": "double hung window vinyl 24x36 2436 nail fin sash lock insulated glass",
+  "summary": "White vinyl double-hung window for a 24 × 36 in rough opening: 3-1/4 in welded frame with nail fin, two sliding sashes with 3/4 in insulating glass, 1 cam sash lock, tilt latches and a lift rail.",
+  "specs": [
+   [
+    "Rough opening",
+    "24 × 36 in"
+   ],
+   [
+    "Frame",
+    "23-1/2 × 35-1/2 in, 3-1/4 in deep"
+   ],
+   [
+    "Nail fin",
+    "1-1/4 in, 1-3/8 in back from the exterior face"
+   ],
+   [
+    "Actual glass (per sash)",
+    "18-1/4 × 14-3/4 in"
+   ],
+   [
+    "Visible glass (per sash)",
+    "17-1/4 × 13-3/4 in"
+   ],
+   [
+    "Glazing",
+    "3/4 in IG, 2.5 mm annealed lites"
+   ],
+   [
+    "Locks",
+    "1 cam lock(s) on meeting rail"
+   ],
+   [
+    "Origin",
+    "Bottom centre of rough opening, sheathing plane (fin); interior +Y"
+   ]
+  ],
+  "tris": 504,
+  "glb": "models/openings-window-dh-24x36.glb",
+  "thumb": "thumbs/openings-window-dh-24x36.jpg",
+  "orbit": "200deg 75deg auto",
+  "sources": [
+   {
+    "label": "Pella 150 Series double-hung ADM — 3-1/4 in frame, 2-0/3-0 frame 23-1/2 x 35-1/2 in, glass formulas, 3/4 in IG",
+    "url": "https://media.pella.com/professional/adm/Vinyl150/Pella-150Series_DoubleHung.pdf"
+   },
+   {
+    "label": "Lowe's — vinyl hung window, rough opening 24 x 36 in, actual 23-1/2 x 35-1/2 in",
+    "url": "https://www.lowes.com/pd/JELD-WEN-V2500-Vinyl-Double-Pane-Double-Strength-Single-Hung-Window-Rough-Opening-24-in-x-36-in-Actual-23-5-in-x-35-5-in/5000000211"
+   }
+  ],
+  "reference": "Frame = RO − 1/2 in (actual 23-1/2 × 35-1/2 for a 24 × 36 RO); 3-1/4 in frame, fin position and glass formulas (AGW = FW − 5-1/4, AGH = FH/2 − 3, VGW = FW − 6-1/4, VGH = FH/2 − 4) from the vinyl double-hung ADM."
+ },
+ {
+  "slug": "openings-window-dh-24x48",
+  "name": "24 × 48 in vinyl double-hung window",
+  "family": "Vinyl double-hung windows",
+  "standard": "US new-construction vinyl window, nail fin",
+  "category": "Building",
+  "key": "RO 24×48 · frame 23-1/2×47-1/2×3-1/4 in",
+  "keywords": "double hung window vinyl 24x48 2448 nail fin sash lock insulated glass",
+  "summary": "White vinyl double-hung window for a 24 × 48 in rough opening: 3-1/4 in welded frame with nail fin, two sliding sashes with 3/4 in insulating glass, 1 cam sash lock, tilt latches and a lift rail.",
+  "specs": [
+   [
+    "Rough opening",
+    "24 × 48 in"
+   ],
+   [
+    "Frame",
+    "23-1/2 × 47-1/2 in, 3-1/4 in deep"
+   ],
+   [
+    "Nail fin",
+    "1-1/4 in, 1-3/8 in back from the exterior face"
+   ],
+   [
+    "Actual glass (per sash)",
+    "18-1/4 × 20-3/4 in"
+   ],
+   [
+    "Visible glass (per sash)",
+    "17-1/4 × 19-3/4 in"
+   ],
+   [
+    "Glazing",
+    "3/4 in IG, 2.5 mm annealed lites"
+   ],
+   [
+    "Locks",
+    "1 cam lock(s) on meeting rail"
+   ],
+   [
+    "Origin",
+    "Bottom centre of rough opening, sheathing plane (fin); interior +Y"
+   ]
+  ],
+  "tris": 504,
+  "glb": "models/openings-window-dh-24x48.glb",
+  "thumb": "thumbs/openings-window-dh-24x48.jpg",
+  "orbit": "200deg 75deg auto",
+  "sources": [
+   {
+    "label": "Pella 150 Series double-hung ADM — 3-1/4 in frame, 2-0/3-0 frame 23-1/2 x 35-1/2 in, glass formulas, 3/4 in IG",
+    "url": "https://media.pella.com/professional/adm/Vinyl150/Pella-150Series_DoubleHung.pdf"
+   },
+   {
+    "label": "Lowe's — vinyl hung window, rough opening 24 x 36 in, actual 23-1/2 x 35-1/2 in",
+    "url": "https://www.lowes.com/pd/JELD-WEN-V2500-Vinyl-Double-Pane-Double-Strength-Single-Hung-Window-Rough-Opening-24-in-x-36-in-Actual-23-5-in-x-35-5-in/5000000211"
+   }
+  ],
+  "reference": "Frame = RO − 1/2 in (actual 23-1/2 × 35-1/2 for a 24 × 36 RO); 3-1/4 in frame, fin position and glass formulas (AGW = FW − 5-1/4, AGH = FH/2 − 3, VGW = FW − 6-1/4, VGH = FH/2 − 4) from the vinyl double-hung ADM."
+ },
+ {
+  "slug": "openings-window-dh-30x48",
+  "name": "30 × 48 in vinyl double-hung window",
+  "family": "Vinyl double-hung windows",
+  "standard": "US new-construction vinyl window, nail fin",
+  "category": "Building",
+  "key": "RO 30×48 · frame 29-1/2×47-1/2×3-1/4 in",
+  "keywords": "double hung window vinyl 30x48 3048 nail fin sash lock insulated glass",
+  "summary": "White vinyl double-hung window for a 30 × 48 in rough opening: 3-1/4 in welded frame with nail fin, two sliding sashes with 3/4 in insulating glass, 1 cam sash lock, tilt latches and a lift rail.",
+  "specs": [
+   [
+    "Rough opening",
+    "30 × 48 in"
+   ],
+   [
+    "Frame",
+    "29-1/2 × 47-1/2 in, 3-1/4 in deep"
+   ],
+   [
+    "Nail fin",
+    "1-1/4 in, 1-3/8 in back from the exterior face"
+   ],
+   [
+    "Actual glass (per sash)",
+    "24-1/4 × 20-3/4 in"
+   ],
+   [
+    "Visible glass (per sash)",
+    "23-1/4 × 19-3/4 in"
+   ],
+   [
+    "Glazing",
+    "3/4 in IG, 2.5 mm annealed lites"
+   ],
+   [
+    "Locks",
+    "1 cam lock(s) on meeting rail"
+   ],
+   [
+    "Origin",
+    "Bottom centre of rough opening, sheathing plane (fin); interior +Y"
+   ]
+  ],
+  "tris": 504,
+  "glb": "models/openings-window-dh-30x48.glb",
+  "thumb": "thumbs/openings-window-dh-30x48.jpg",
+  "orbit": "200deg 75deg auto",
+  "sources": [
+   {
+    "label": "Pella 150 Series double-hung ADM — 3-1/4 in frame, 2-0/3-0 frame 23-1/2 x 35-1/2 in, glass formulas, 3/4 in IG",
+    "url": "https://media.pella.com/professional/adm/Vinyl150/Pella-150Series_DoubleHung.pdf"
+   },
+   {
+    "label": "Lowe's — vinyl hung window, rough opening 24 x 36 in, actual 23-1/2 x 35-1/2 in",
+    "url": "https://www.lowes.com/pd/JELD-WEN-V2500-Vinyl-Double-Pane-Double-Strength-Single-Hung-Window-Rough-Opening-24-in-x-36-in-Actual-23-5-in-x-35-5-in/5000000211"
+   }
+  ],
+  "reference": "Frame = RO − 1/2 in (actual 23-1/2 × 35-1/2 for a 24 × 36 RO); 3-1/4 in frame, fin position and glass formulas (AGW = FW − 5-1/4, AGH = FH/2 − 3, VGW = FW − 6-1/4, VGH = FH/2 − 4) from the vinyl double-hung ADM."
+ },
+ {
+  "slug": "openings-window-dh-36x48",
+  "name": "36 × 48 in vinyl double-hung window",
+  "family": "Vinyl double-hung windows",
+  "standard": "US new-construction vinyl window, nail fin",
+  "category": "Building",
+  "key": "RO 36×48 · frame 35-1/2×47-1/2×3-1/4 in",
+  "keywords": "double hung window vinyl 36x48 3648 nail fin sash lock insulated glass",
+  "summary": "White vinyl double-hung window for a 36 × 48 in rough opening: 3-1/4 in welded frame with nail fin, two sliding sashes with 3/4 in insulating glass, 2 cam sash locks, tilt latches and a lift rail.",
+  "specs": [
+   [
+    "Rough opening",
+    "36 × 48 in"
+   ],
+   [
+    "Frame",
+    "35-1/2 × 47-1/2 in, 3-1/4 in deep"
+   ],
+   [
+    "Nail fin",
+    "1-1/4 in, 1-3/8 in back from the exterior face"
+   ],
+   [
+    "Actual glass (per sash)",
+    "30-1/4 × 20-3/4 in"
+   ],
+   [
+    "Visible glass (per sash)",
+    "29-1/4 × 19-3/4 in"
+   ],
+   [
+    "Glazing",
+    "3/4 in IG, 2.5 mm annealed lites"
+   ],
+   [
+    "Locks",
+    "2 cam lock(s) on meeting rail"
+   ],
+   [
+    "Origin",
+    "Bottom centre of rough opening, sheathing plane (fin); interior +Y"
+   ]
+  ],
+  "tris": 636,
+  "glb": "models/openings-window-dh-36x48.glb",
+  "thumb": "thumbs/openings-window-dh-36x48.jpg",
+  "orbit": "200deg 75deg auto",
+  "sources": [
+   {
+    "label": "Pella 150 Series double-hung ADM — 3-1/4 in frame, 2-0/3-0 frame 23-1/2 x 35-1/2 in, glass formulas, 3/4 in IG",
+    "url": "https://media.pella.com/professional/adm/Vinyl150/Pella-150Series_DoubleHung.pdf"
+   },
+   {
+    "label": "Lowe's — vinyl hung window, rough opening 24 x 36 in, actual 23-1/2 x 35-1/2 in",
+    "url": "https://www.lowes.com/pd/JELD-WEN-V2500-Vinyl-Double-Pane-Double-Strength-Single-Hung-Window-Rough-Opening-24-in-x-36-in-Actual-23-5-in-x-35-5-in/5000000211"
+   }
+  ],
+  "reference": "Frame = RO − 1/2 in (actual 23-1/2 × 35-1/2 for a 24 × 36 RO); 3-1/4 in frame, fin position and glass formulas (AGW = FW − 5-1/4, AGH = FH/2 − 3, VGW = FW − 6-1/4, VGH = FH/2 − 4) from the vinyl double-hung ADM."
+ },
+ {
+  "slug": "openings-window-dh-36x60",
+  "name": "36 × 60 in vinyl double-hung window",
+  "family": "Vinyl double-hung windows",
+  "standard": "US new-construction vinyl window, nail fin",
+  "category": "Building",
+  "key": "RO 36×60 · frame 35-1/2×59-1/2×3-1/4 in",
+  "keywords": "double hung window vinyl 36x60 3660 nail fin sash lock insulated glass",
+  "summary": "White vinyl double-hung window for a 36 × 60 in rough opening: 3-1/4 in welded frame with nail fin, two sliding sashes with 3/4 in insulating glass, 2 cam sash locks, tilt latches and a lift rail.",
+  "specs": [
+   [
+    "Rough opening",
+    "36 × 60 in"
+   ],
+   [
+    "Frame",
+    "35-1/2 × 59-1/2 in, 3-1/4 in deep"
+   ],
+   [
+    "Nail fin",
+    "1-1/4 in, 1-3/8 in back from the exterior face"
+   ],
+   [
+    "Actual glass (per sash)",
+    "30-1/4 × 26-3/4 in"
+   ],
+   [
+    "Visible glass (per sash)",
+    "29-1/4 × 25-3/4 in"
+   ],
+   [
+    "Glazing",
+    "3/4 in IG, 2.5 mm annealed lites"
+   ],
+   [
+    "Locks",
+    "2 cam lock(s) on meeting rail"
+   ],
+   [
+    "Origin",
+    "Bottom centre of rough opening, sheathing plane (fin); interior +Y"
+   ]
+  ],
+  "tris": 636,
+  "glb": "models/openings-window-dh-36x60.glb",
+  "thumb": "thumbs/openings-window-dh-36x60.jpg",
+  "orbit": "200deg 75deg auto",
+  "sources": [
+   {
+    "label": "Pella 150 Series double-hung ADM — 3-1/4 in frame, 2-0/3-0 frame 23-1/2 x 35-1/2 in, glass formulas, 3/4 in IG",
+    "url": "https://media.pella.com/professional/adm/Vinyl150/Pella-150Series_DoubleHung.pdf"
+   },
+   {
+    "label": "Lowe's — vinyl hung window, rough opening 24 x 36 in, actual 23-1/2 x 35-1/2 in",
+    "url": "https://www.lowes.com/pd/JELD-WEN-V2500-Vinyl-Double-Pane-Double-Strength-Single-Hung-Window-Rough-Opening-24-in-x-36-in-Actual-23-5-in-x-35-5-in/5000000211"
+   }
+  ],
+  "reference": "Frame = RO − 1/2 in (actual 23-1/2 × 35-1/2 for a 24 × 36 RO); 3-1/4 in frame, fin position and glass formulas (AGW = FW − 5-1/4, AGH = FH/2 − 3, VGW = FW − 6-1/4, VGH = FH/2 − 4) from the vinyl double-hung ADM."
+ },
+ {
+  "slug": "openings-window-casement-36x48",
+  "name": "36 × 48 in vinyl casement window",
+  "family": "Vinyl casement windows",
+  "standard": "US new-construction vinyl window, nail fin",
+  "category": "Building",
+  "key": "RO 36×48 · frame 35-1/2×47-1/2×3-1/4 in",
+  "keywords": "casement window vinyl 36x48 3040 crank operator nail fin insulated glass",
+  "summary": "White vinyl casement window for a 36 × 48 in rough opening: 3-1/4 in frame with nail fin, single outswing sash with 3/4 in insulating glass, roto operator with folding crank on the interior sill and a lock handle on the latch jamb.",
+  "specs": [
+   [
+    "Rough opening",
+    "36 × 48 in"
+   ],
+   [
+    "Frame",
+    "35-1/2 × 47-1/2 in, 3-1/4 in deep"
+   ],
+   [
+    "Visible glass",
+    "29-1/2 × 41-1/2 in"
+   ],
+   [
+    "Glazing",
+    "3/4 in IG"
+   ],
+   [
+    "Hardware",
+    "Roto operator + folding crank, single lever lock"
+   ],
+   [
+    "Origin",
+    "Bottom centre of rough opening, sheathing plane (fin); interior +Y"
+   ]
+  ],
+  "tris": 704,
+  "glb": "models/openings-window-casement-36x48.glb",
+  "thumb": "thumbs/openings-window-casement-36x48.jpg",
+  "orbit": "200deg 75deg auto",
+  "sources": [
+   {
+    "label": "Lowe's — vinyl new-construction casement 29-1/2 x 47-1/2 in x 3-1/4 in jamb",
+    "url": "https://lowes.com/pd/Pella-250-Series-29-1-2-in-x-47-1-2-in-x-3-1-4-in-Jamb-1-lite-White-Vinyl-New-Construction-Left-Hinge-Casement-Window-Full-Screen-Included/5015241349"
+   },
+   {
+    "label": "JELD-WEN window sizing guide — rough opening vs frame size, casement egress deductions",
+    "url": "https://edge.sitecorecloud.io/jeldwencanada1-jeldwen-p523-e8d9/media/Project/JeldWen/JeldWenCanada/Articles/Documents-Video/Consumer-Size-Guides/DF_Window_sizing_guide_Mar-2022_1.pdf"
+   },
+   {
+    "label": "Pella 150 Series double-hung ADM — 3-1/4 in frame, 2-0/3-0 frame 23-1/2 x 35-1/2 in, glass formulas, 3/4 in IG",
+    "url": "https://media.pella.com/professional/adm/Vinyl150/Pella-150Series_DoubleHung.pdf"
+   }
+  ],
+  "reference": "Frame size and 3-1/4 in jamb from the 29-1/2 × 47-1/2 × 3-1/4 in casement listing (frame = RO − 1/2 in); rough-opening practice from the JELD-WEN sizing guide; sightlines matched to the same 3-1/4 in vinyl frame family."
+ },
+ {
+  "slug": "openings-window-slider-48x24",
+  "name": "48 × 24 in vinyl sliding window (XO)",
+  "family": "Vinyl sliding windows",
+  "standard": "US new-construction vinyl window, nail fin",
+  "category": "Building",
+  "key": "RO 48×24 · frame 47-1/2×23-1/2×2-11/16 in",
+  "keywords": "sliding window slider vinyl 48x24 4020 xo horizontal slider nail fin",
+  "summary": "White vinyl horizontal sliding window for a 48 × 24 in rough opening: 2-11/16 in frame with nail fin, one sliding and one fixed sash with 3/4 in insulating glass, latch on the interlock and a finger pull.",
+  "specs": [
+   [
+    "Rough opening",
+    "48 × 24 in"
+   ],
+   [
+    "Frame",
+    "47-1/2 × 23-1/2 in, 2-11/16 in deep"
+   ],
+   [
+    "Actual glass (per sash)",
+    "21-1/2 × 19-3/16 in"
+   ],
+   [
+    "Visible glass (per sash)",
+    "20-5/16 × 17-15/16 in"
+   ],
+   [
+    "Configuration",
+    "XO viewed from exterior"
+   ],
+   [
+    "Origin",
+    "Bottom centre of rough opening, sheathing plane (fin); interior +Y"
+   ]
+  ],
+  "tris": 372,
+  "glb": "models/openings-window-slider-48x24.glb",
+  "thumb": "thumbs/openings-window-slider-48x24.jpg",
+  "orbit": "200deg 75deg auto",
+  "sources": [
+   {
+    "label": "Pella 150 Series sliding window ADM — 2-11/16 in frame, 4-0/2-0 frame 47-1/2 x 23-1/2 in, glass formulas",
+    "url": "https://media.pella.com/professional/adm/Vinyl150/Pella-150Series_SlidingWindow.pdf"
+   }
+  ],
+  "reference": "Frame size (4-0/2-0 = 47-1/2 × 23-1/2), 2-11/16 in frame depth, RO = frame + 1/2 in and glass formulas (AGW = FW/2 − 2-1/4, AGH = FH − 4-5/16, VG = AG − 1-3/16 / − 1-1/4) from the vinyl sliding window ADM."
+ },
+ {
+  "slug": "openings-grab-bar-18",
+  "name": "18 in ADA grab bar (Ø1-1/2 in)",
+  "family": "ADA grab bars",
+  "standard": "2010 ADA Standards §609",
+  "category": "Building",
+  "key": "18 in c/c flanges · Ø1-1/2 in · 1-1/2 in wall clearance",
+  "keywords": "grab bar ada 18 inch stainless 1-1/2 diameter bathroom toilet shower safety rail concealed flange",
+  "summary": "Straight 18 in grab bar: Ø1-1/2 in 18-ga satin stainless tube with return bends to concealed 3-1/8 in flanges and snap-on covers, giving the ADA-required 1-1/2 in clearance to the wall.",
+  "specs": [
+   [
+    "Nominal length",
+    "18 in (flange centre to centre)"
+   ],
+   [
+    "Overall length",
+    "21-1/4 in incl. flange covers"
+   ],
+   [
+    "Tube",
+    "Ø1-1/2 in OD, 18 ga (0.048 in) Type 304, satin"
+   ],
+   [
+    "Wall clearance",
+    "1-1/2 in (ADA 609.3)"
+   ],
+   [
+    "Projection from wall",
+    "3 in"
+   ],
+   [
+    "Flanges",
+    "3-1/8 in 11-ga plate + 3-1/4 in × 5/8 in snap cover"
+   ],
+   [
+    "Mounting height",
+    "33–36 in AFF to top of gripping surface (ADA 609.4)"
+   ],
+   [
+    "Origin",
+    "Wall face, bar centre, tube centreline"
+   ]
+  ],
+  "tris": 3516,
+  "glb": "models/openings-grab-bar-18.glb",
+  "thumb": "thumbs/openings-grab-bar-18.jpg",
+  "orbit": "200deg 70deg auto",
+  "sources": [
+   {
+    "label": "2010 ADA Standards §609 — grab bar Ø1-1/4 to 2 in, 1-1/2 in wall clearance, 250 lbf",
+    "url": "https://www.corada.com/documents/2010ADAStandards/609?highlight=609"
+   },
+   {
+    "label": "Concealed-mount grab bar technical data — 3-1/8 in 11-ga flanges, 3-1/4 in snap covers, 18-ga Type 304 tube",
+    "url": "https://www.bobrick.com/wp-content/uploads/B-5806_td.pdf"
+   },
+   {
+    "label": "1-1/2 in diameter 18-ga satin stainless grab bar, nominal length excludes flanges",
+    "url": "https://www.webstaurantstore.com/bobrick-b-6806-series-36-handicapped-restroom-grab-bar/179B6806X36.html"
+   }
+  ],
+  "reference": "Diameter range, 1-1/2 in clearance and mounting height from ADA §609; flange plate, snap cover and tube gauge from commercial concealed-mount grab bar data; nominal length excludes flanges per the 1-1/2 in bar listing."
+ },
+ {
+  "slug": "openings-grab-bar-24",
+  "name": "24 in ADA grab bar (Ø1-1/2 in)",
+  "family": "ADA grab bars",
+  "standard": "2010 ADA Standards §609",
+  "category": "Building",
+  "key": "24 in c/c flanges · Ø1-1/2 in · 1-1/2 in wall clearance",
+  "keywords": "grab bar ada 24 inch stainless 1-1/2 diameter bathroom toilet shower safety rail concealed flange",
+  "summary": "Straight 24 in grab bar: Ø1-1/2 in 18-ga satin stainless tube with return bends to concealed 3-1/8 in flanges and snap-on covers, giving the ADA-required 1-1/2 in clearance to the wall.",
+  "specs": [
+   [
+    "Nominal length",
+    "24 in (flange centre to centre)"
+   ],
+   [
+    "Overall length",
+    "27-1/4 in incl. flange covers"
+   ],
+   [
+    "Tube",
+    "Ø1-1/2 in OD, 18 ga (0.048 in) Type 304, satin"
+   ],
+   [
+    "Wall clearance",
+    "1-1/2 in (ADA 609.3)"
+   ],
+   [
+    "Projection from wall",
+    "3 in"
+   ],
+   [
+    "Flanges",
+    "3-1/8 in 11-ga plate + 3-1/4 in × 5/8 in snap cover"
+   ],
+   [
+    "Mounting height",
+    "33–36 in AFF to top of gripping surface (ADA 609.4)"
+   ],
+   [
+    "Origin",
+    "Wall face, bar centre, tube centreline"
+   ]
+  ],
+  "tris": 3516,
+  "glb": "models/openings-grab-bar-24.glb",
+  "thumb": "thumbs/openings-grab-bar-24.jpg",
+  "orbit": "200deg 70deg auto",
+  "sources": [
+   {
+    "label": "2010 ADA Standards §609 — grab bar Ø1-1/4 to 2 in, 1-1/2 in wall clearance, 250 lbf",
+    "url": "https://www.corada.com/documents/2010ADAStandards/609?highlight=609"
+   },
+   {
+    "label": "Concealed-mount grab bar technical data — 3-1/8 in 11-ga flanges, 3-1/4 in snap covers, 18-ga Type 304 tube",
+    "url": "https://www.bobrick.com/wp-content/uploads/B-5806_td.pdf"
+   },
+   {
+    "label": "1-1/2 in diameter 18-ga satin stainless grab bar, nominal length excludes flanges",
+    "url": "https://www.webstaurantstore.com/bobrick-b-6806-series-36-handicapped-restroom-grab-bar/179B6806X36.html"
+   }
+  ],
+  "reference": "Diameter range, 1-1/2 in clearance and mounting height from ADA §609; flange plate, snap cover and tube gauge from commercial concealed-mount grab bar data; nominal length excludes flanges per the 1-1/2 in bar listing."
+ },
+ {
+  "slug": "openings-grab-bar-36",
+  "name": "36 in ADA grab bar (Ø1-1/2 in)",
+  "family": "ADA grab bars",
+  "standard": "2010 ADA Standards §609",
+  "category": "Building",
+  "key": "36 in c/c flanges · Ø1-1/2 in · 1-1/2 in wall clearance",
+  "keywords": "grab bar ada 36 inch stainless 1-1/2 diameter bathroom toilet shower safety rail concealed flange",
+  "summary": "Straight 36 in grab bar: Ø1-1/2 in 18-ga satin stainless tube with return bends to concealed 3-1/8 in flanges and snap-on covers, giving the ADA-required 1-1/2 in clearance to the wall.",
+  "specs": [
+   [
+    "Nominal length",
+    "36 in (flange centre to centre)"
+   ],
+   [
+    "Overall length",
+    "39-1/4 in incl. flange covers"
+   ],
+   [
+    "Tube",
+    "Ø1-1/2 in OD, 18 ga (0.048 in) Type 304, satin"
+   ],
+   [
+    "Wall clearance",
+    "1-1/2 in (ADA 609.3)"
+   ],
+   [
+    "Projection from wall",
+    "3 in"
+   ],
+   [
+    "Flanges",
+    "3-1/8 in 11-ga plate + 3-1/4 in × 5/8 in snap cover"
+   ],
+   [
+    "Mounting height",
+    "33–36 in AFF to top of gripping surface (ADA 609.4)"
+   ],
+   [
+    "Origin",
+    "Wall face, bar centre, tube centreline"
+   ]
+  ],
+  "tris": 3516,
+  "glb": "models/openings-grab-bar-36.glb",
+  "thumb": "thumbs/openings-grab-bar-36.jpg",
+  "orbit": "200deg 70deg auto",
+  "sources": [
+   {
+    "label": "2010 ADA Standards §609 — grab bar Ø1-1/4 to 2 in, 1-1/2 in wall clearance, 250 lbf",
+    "url": "https://www.corada.com/documents/2010ADAStandards/609?highlight=609"
+   },
+   {
+    "label": "Concealed-mount grab bar technical data — 3-1/8 in 11-ga flanges, 3-1/4 in snap covers, 18-ga Type 304 tube",
+    "url": "https://www.bobrick.com/wp-content/uploads/B-5806_td.pdf"
+   },
+   {
+    "label": "1-1/2 in diameter 18-ga satin stainless grab bar, nominal length excludes flanges",
+    "url": "https://www.webstaurantstore.com/bobrick-b-6806-series-36-handicapped-restroom-grab-bar/179B6806X36.html"
+   }
+  ],
+  "reference": "Diameter range, 1-1/2 in clearance and mounting height from ADA §609; flange plate, snap cover and tube gauge from commercial concealed-mount grab bar data; nominal length excludes flanges per the 1-1/2 in bar listing."
+ },
+ {
+  "slug": "openings-grab-bar-42",
+  "name": "42 in ADA grab bar (Ø1-1/2 in)",
+  "family": "ADA grab bars",
+  "standard": "2010 ADA Standards §609",
+  "category": "Building",
+  "key": "42 in c/c flanges · Ø1-1/2 in · 1-1/2 in wall clearance",
+  "keywords": "grab bar ada 42 inch stainless 1-1/2 diameter bathroom toilet shower safety rail concealed flange",
+  "summary": "Straight 42 in grab bar: Ø1-1/2 in 18-ga satin stainless tube with return bends to concealed 3-1/8 in flanges and snap-on covers, giving the ADA-required 1-1/2 in clearance to the wall.",
+  "specs": [
+   [
+    "Nominal length",
+    "42 in (flange centre to centre)"
+   ],
+   [
+    "Overall length",
+    "45-1/4 in incl. flange covers"
+   ],
+   [
+    "Tube",
+    "Ø1-1/2 in OD, 18 ga (0.048 in) Type 304, satin"
+   ],
+   [
+    "Wall clearance",
+    "1-1/2 in (ADA 609.3)"
+   ],
+   [
+    "Projection from wall",
+    "3 in"
+   ],
+   [
+    "Flanges",
+    "3-1/8 in 11-ga plate + 3-1/4 in × 5/8 in snap cover"
+   ],
+   [
+    "Mounting height",
+    "33–36 in AFF to top of gripping surface (ADA 609.4)"
+   ],
+   [
+    "Origin",
+    "Wall face, bar centre, tube centreline"
+   ]
+  ],
+  "tris": 3516,
+  "glb": "models/openings-grab-bar-42.glb",
+  "thumb": "thumbs/openings-grab-bar-42.jpg",
+  "orbit": "200deg 70deg auto",
+  "sources": [
+   {
+    "label": "2010 ADA Standards §609 — grab bar Ø1-1/4 to 2 in, 1-1/2 in wall clearance, 250 lbf",
+    "url": "https://www.corada.com/documents/2010ADAStandards/609?highlight=609"
+   },
+   {
+    "label": "Concealed-mount grab bar technical data — 3-1/8 in 11-ga flanges, 3-1/4 in snap covers, 18-ga Type 304 tube",
+    "url": "https://www.bobrick.com/wp-content/uploads/B-5806_td.pdf"
+   },
+   {
+    "label": "1-1/2 in diameter 18-ga satin stainless grab bar, nominal length excludes flanges",
+    "url": "https://www.webstaurantstore.com/bobrick-b-6806-series-36-handicapped-restroom-grab-bar/179B6806X36.html"
+   }
+  ],
+  "reference": "Diameter range, 1-1/2 in clearance and mounting height from ADA §609; flange plate, snap cover and tube gauge from commercial concealed-mount grab bar data; nominal length excludes flanges per the 1-1/2 in bar listing."
+ }
+]
