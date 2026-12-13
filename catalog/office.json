@@ -1,0 +1,1000 @@
+[
+ {
+  "slug": "office-a4-ream-500",
+  "name": "A4 copy paper ream, 500 sheets (wrapped)",
+  "family": "Paper",
+  "standard": "ISO 216 A4 · 80 g/m²",
+  "category": "Office",
+  "key": "211 × 298 × 50.5 mm · 500 × 0.1 mm sheets",
+  "keywords": "a4 ream copy paper 500 sheets 80gsm printer paper wrapped pack",
+  "summary": "A sealed 500-sheet ream of A4 80 g/m² copy paper in its paper wrapper, with gift-wrap style folded ends and the underside overlap seam. Height is 500 sheets at ≈0.1 mm each plus wrapper. Unbranded.",
+  "specs": [
+   [
+    "Sheet size",
+    "210 × 297 mm (A4)"
+   ],
+   [
+    "Sheets",
+    "500"
+   ],
+   [
+    "Grammage",
+    "80 g/m²"
+   ],
+   [
+    "Sheet thickness",
+    "≈0.10 mm"
+   ],
+   [
+    "Ream size",
+    "211 × 298 × 50.5 mm"
+   ],
+   [
+    "Mass (approx.)",
+    "≈2.5 kg"
+   ]
+  ],
+  "tris": 184,
+  "glb": "models/office-a4-ream-500.glb",
+  "thumb": "thumbs/office-a4-ream-500.jpg",
+  "orbit": "20deg 55deg auto",
+  "sources": [
+   {
+    "label": "Wikipedia — Paper size (ISO 216 A3/A4/A5 mm; ANSI Letter 8.5×11 in, Legal 8.5×14 in)",
+    "url": "https://en.wikipedia.org/wiki/Paper_size"
+   },
+   {
+    "label": "HP Office Paper spec — 80 g/m², 500 sheets, A4 210 × 297 mm",
+    "url": "https://www.hp.com/ie-en/products/ink-toner/product-details/product-specifications/71403"
+   },
+   {
+    "label": "Wikipedia — Grammage (20 lb bond ≈ 75 g/m² is 97–114 µm thick; ream = 500 sheets)",
+    "url": "https://en.wikipedia.org/wiki/Grammage"
+   }
+  ],
+  "reference": "ISO 216 A4; 500 sheets/ream; caliper from 75–80 g/m² bond (97–114 µm)."
+ },
+ {
+  "slug": "office-sheet-a3",
+  "name": "A3 sheet of paper, 80 g/m²",
+  "family": "Paper",
+  "standard": "ISO 216 · 80 g/m²",
+  "category": "Office",
+  "key": "297.0 × 420.0 × 0.1 mm",
+  "keywords": "a3 paper sheet printer copy paper a3 80gsm blank",
+  "summary": "One blank sheet of A3 office paper, 80 g/m², modelled at its true 0.1 mm thickness with square cut edges.",
+  "specs": [
+   [
+    "Size",
+    "297.0 × 420.0 mm"
+   ],
+   [
+    "Thickness",
+    "0.10 mm"
+   ],
+   [
+    "Grammage",
+    "80 g/m²"
+   ],
+   [
+    "Mass (approx.)",
+    "10.0 g"
+   ]
+  ],
+  "tris": 12,
+  "glb": "models/office-sheet-a3.glb",
+  "thumb": "thumbs/office-sheet-a3.jpg",
+  "orbit": "20deg 55deg auto",
+  "sources": [
+   {
+    "label": "Wikipedia — Paper size (ISO 216 A3/A4/A5 mm; ANSI Letter 8.5×11 in, Legal 8.5×14 in)",
+    "url": "https://en.wikipedia.org/wiki/Paper_size"
+   },
+   {
+    "label": "Wikipedia — Grammage (20 lb bond ≈ 75 g/m² is 97–114 µm thick; ream = 500 sheets)",
+    "url": "https://en.wikipedia.org/wiki/Grammage"
+   }
+  ],
+  "reference": "ISO 216 sheet size; caliper ≈0.1 mm for 75–80 g/m² paper."
+ },
+ {
+  "slug": "office-sheet-a4",
+  "name": "A4 sheet of paper, 80 g/m²",
+  "family": "Paper",
+  "standard": "ISO 216 · 80 g/m²",
+  "category": "Office",
+  "key": "210.0 × 297.0 × 0.1 mm",
+  "keywords": "a4 paper sheet printer copy paper a4 80gsm blank",
+  "summary": "One blank sheet of A4 office paper, 80 g/m², modelled at its true 0.1 mm thickness with square cut edges.",
+  "specs": [
+   [
+    "Size",
+    "210.0 × 297.0 mm"
+   ],
+   [
+    "Thickness",
+    "0.10 mm"
+   ],
+   [
+    "Grammage",
+    "80 g/m²"
+   ],
+   [
+    "Mass (approx.)",
+    "5.0 g"
+   ]
+  ],
+  "tris": 12,
+  "glb": "models/office-sheet-a4.glb",
+  "thumb": "thumbs/office-sheet-a4.jpg",
+  "orbit": "20deg 55deg auto",
+  "sources": [
+   {
+    "label": "Wikipedia — Paper size (ISO 216 A3/A4/A5 mm; ANSI Letter 8.5×11 in, Legal 8.5×14 in)",
+    "url": "https://en.wikipedia.org/wiki/Paper_size"
+   },
+   {
+    "label": "Wikipedia — Grammage (20 lb bond ≈ 75 g/m² is 97–114 µm thick; ream = 500 sheets)",
+    "url": "https://en.wikipedia.org/wiki/Grammage"
+   }
+  ],
+  "reference": "ISO 216 sheet size; caliper ≈0.1 mm for 75–80 g/m² paper."
+ },
+ {
+  "slug": "office-sheet-a5",
+  "name": "A5 sheet of paper, 80 g/m²",
+  "family": "Paper",
+  "standard": "ISO 216 · 80 g/m²",
+  "category": "Office",
+  "key": "148.0 × 210.0 × 0.1 mm",
+  "keywords": "a5 paper sheet printer copy paper a5 80gsm blank",
+  "summary": "One blank sheet of A5 office paper, 80 g/m², modelled at its true 0.1 mm thickness with square cut edges.",
+  "specs": [
+   [
+    "Size",
+    "148.0 × 210.0 mm"
+   ],
+   [
+    "Thickness",
+    "0.10 mm"
+   ],
+   [
+    "Grammage",
+    "80 g/m²"
+   ],
+   [
+    "Mass (approx.)",
+    "2.5 g"
+   ]
+  ],
+  "tris": 12,
+  "glb": "models/office-sheet-a5.glb",
+  "thumb": "thumbs/office-sheet-a5.jpg",
+  "orbit": "20deg 55deg auto",
+  "sources": [
+   {
+    "label": "Wikipedia — Paper size (ISO 216 A3/A4/A5 mm; ANSI Letter 8.5×11 in, Legal 8.5×14 in)",
+    "url": "https://en.wikipedia.org/wiki/Paper_size"
+   },
+   {
+    "label": "Wikipedia — Grammage (20 lb bond ≈ 75 g/m² is 97–114 µm thick; ream = 500 sheets)",
+    "url": "https://en.wikipedia.org/wiki/Grammage"
+   }
+  ],
+  "reference": "ISO 216 sheet size; caliper ≈0.1 mm for 75–80 g/m² paper."
+ },
+ {
+  "slug": "office-sheet-us-letter",
+  "name": "US Letter sheet of paper, 80 g/m²",
+  "family": "Paper",
+  "standard": "ANSI/ASME Y14.1 (ANSI A) · 80 g/m²",
+  "category": "Office",
+  "key": "215.9 × 279.4 × 0.1 mm",
+  "keywords": "us letter paper sheet printer copy paper us-letter 80gsm blank",
+  "summary": "One blank sheet of US Letter office paper (8.5 × 11 in), 80 g/m², modelled at its true 0.1 mm thickness with square cut edges.",
+  "specs": [
+   [
+    "Size",
+    "215.9 × 279.4 mm (8.5 × 11 in)"
+   ],
+   [
+    "Thickness",
+    "0.10 mm"
+   ],
+   [
+    "Grammage",
+    "80 g/m²"
+   ],
+   [
+    "Mass (approx.)",
+    "4.8 g"
+   ]
+  ],
+  "tris": 12,
+  "glb": "models/office-sheet-us-letter.glb",
+  "thumb": "thumbs/office-sheet-us-letter.jpg",
+  "orbit": "20deg 55deg auto",
+  "sources": [
+   {
+    "label": "Wikipedia — Paper size (ISO 216 A3/A4/A5 mm; ANSI Letter 8.5×11 in, Legal 8.5×14 in)",
+    "url": "https://en.wikipedia.org/wiki/Paper_size"
+   },
+   {
+    "label": "Wikipedia — Grammage (20 lb bond ≈ 75 g/m² is 97–114 µm thick; ream = 500 sheets)",
+    "url": "https://en.wikipedia.org/wiki/Grammage"
+   }
+  ],
+  "reference": "ANSI/ASME Y14.1 (ANSI A) sheet size; caliper ≈0.1 mm for 75–80 g/m² paper."
+ },
+ {
+  "slug": "office-sheet-us-legal",
+  "name": "US Legal sheet of paper, 80 g/m²",
+  "family": "Paper",
+  "standard": "North American (ANSI) · 80 g/m²",
+  "category": "Office",
+  "key": "215.9 × 355.6 × 0.1 mm",
+  "keywords": "us legal paper sheet printer copy paper us-legal 80gsm blank",
+  "summary": "One blank sheet of US Legal office paper (8.5 × 14 in), 80 g/m², modelled at its true 0.1 mm thickness with square cut edges.",
+  "specs": [
+   [
+    "Size",
+    "215.9 × 355.6 mm (8.5 × 14 in)"
+   ],
+   [
+    "Thickness",
+    "0.10 mm"
+   ],
+   [
+    "Grammage",
+    "80 g/m²"
+   ],
+   [
+    "Mass (approx.)",
+    "6.1 g"
+   ]
+  ],
+  "tris": 12,
+  "glb": "models/office-sheet-us-legal.glb",
+  "thumb": "thumbs/office-sheet-us-legal.jpg",
+  "orbit": "20deg 55deg auto",
+  "sources": [
+   {
+    "label": "Wikipedia — Paper size (ISO 216 A3/A4/A5 mm; ANSI Letter 8.5×11 in, Legal 8.5×14 in)",
+    "url": "https://en.wikipedia.org/wiki/Paper_size"
+   },
+   {
+    "label": "Wikipedia — Grammage (20 lb bond ≈ 75 g/m² is 97–114 µm thick; ream = 500 sheets)",
+    "url": "https://en.wikipedia.org/wiki/Grammage"
+   }
+  ],
+  "reference": "North American (ANSI) sheet size; caliper ≈0.1 mm for 75–80 g/m² paper."
+ },
+ {
+  "slug": "office-binder-clip-19mm",
+  "name": "19 mm binder clip (small)",
+  "family": "Binder clips",
+  "standard": "Fold-back clip, metric width series",
+  "category": "Office",
+  "key": "19 mm wide · 7 mm span · handles Ø1.2 mm",
+  "keywords": "binder clip foldback clip bulldog 19mm small paper clamp",
+  "summary": "Fold-back (binder) clip, 19 mm wide: a black spring-steel triangle with rolled loops at the jaws holding two nickel-plated wire handles, shown raised. Opening span 7 mm.",
+  "specs": [
+   [
+    "Width",
+    "19 mm"
+   ],
+   [
+    "Span / capacity",
+    "7 mm"
+   ],
+   [
+    "Body depth (spine to jaws)",
+    "12 mm"
+   ],
+   [
+    "Steel thickness",
+    "0.25 mm"
+   ],
+   [
+    "Handle wire",
+    "Ø1.2 mm"
+   ],
+   [
+    "Handle length",
+    "25 mm"
+   ]
+  ],
+  "tris": 1956,
+  "glb": "models/office-binder-clip-19mm.glb",
+  "thumb": "thumbs/office-binder-clip-19mm.jpg",
+  "orbit": "20deg 55deg auto",
+  "sources": [
+   {
+    "label": "Modulor — fold-back clips: widths 19/32/51 mm with span 7/13/28 mm",
+    "url": "https://www.modulor.de/en/foldback-clips-black.html"
+   },
+   {
+    "label": "MAUL 21419 binder clip datasheet (19 mm: 12 mm body, 7 mm span, Ø1.2 mm handle wire, 0.25 mm steel)",
+    "url": "https://manuals.plus/m/c7cb8c7788a1c017eda81357bf412f1da9373eb5afaa1e87e7025c66d1cdf3dc"
+   },
+   {
+    "label": "MAUL 21541 binder clip datasheet (41 mm: Ø1.8 mm handle wire, 0.35 mm steel, 70 mm handles down)",
+    "url": "https://manuals.plus/m/4649b4f9dd11669f1d7384524ad7fe4cc6226a55c3e3a2d8c9cc5ee4cef398eb"
+   }
+  ],
+  "reference": "Widths and spans per Modulor/WEDO metric series; body, sheet and wire gauge scaled from MAUL 19 mm and 41 mm datasheets."
+ },
+ {
+  "slug": "office-binder-clip-32mm",
+  "name": "32 mm binder clip (medium)",
+  "family": "Binder clips",
+  "standard": "Fold-back clip, metric width series",
+  "category": "Office",
+  "key": "32 mm wide · 13 mm span · handles Ø1.5 mm",
+  "keywords": "binder clip foldback clip bulldog 32mm medium paper clamp",
+  "summary": "Fold-back (binder) clip, 32 mm wide: a black spring-steel triangle with rolled loops at the jaws holding two nickel-plated wire handles, shown raised. Opening span 13 mm.",
+  "specs": [
+   [
+    "Width",
+    "32 mm"
+   ],
+   [
+    "Span / capacity",
+    "13 mm"
+   ],
+   [
+    "Body depth (spine to jaws)",
+    "20 mm"
+   ],
+   [
+    "Steel thickness",
+    "0.3 mm"
+   ],
+   [
+    "Handle wire",
+    "Ø1.5 mm"
+   ],
+   [
+    "Handle length",
+    "37 mm"
+   ]
+  ],
+  "tris": 1956,
+  "glb": "models/office-binder-clip-32mm.glb",
+  "thumb": "thumbs/office-binder-clip-32mm.jpg",
+  "orbit": "20deg 55deg auto",
+  "sources": [
+   {
+    "label": "Modulor — fold-back clips: widths 19/32/51 mm with span 7/13/28 mm",
+    "url": "https://www.modulor.de/en/foldback-clips-black.html"
+   },
+   {
+    "label": "MAUL 21419 binder clip datasheet (19 mm: 12 mm body, 7 mm span, Ø1.2 mm handle wire, 0.25 mm steel)",
+    "url": "https://manuals.plus/m/c7cb8c7788a1c017eda81357bf412f1da9373eb5afaa1e87e7025c66d1cdf3dc"
+   },
+   {
+    "label": "MAUL 21541 binder clip datasheet (41 mm: Ø1.8 mm handle wire, 0.35 mm steel, 70 mm handles down)",
+    "url": "https://manuals.plus/m/4649b4f9dd11669f1d7384524ad7fe4cc6226a55c3e3a2d8c9cc5ee4cef398eb"
+   }
+  ],
+  "reference": "Widths and spans per Modulor/WEDO metric series; body, sheet and wire gauge scaled from MAUL 19 mm and 41 mm datasheets."
+ },
+ {
+  "slug": "office-binder-clip-51mm",
+  "name": "51 mm binder clip (large)",
+  "family": "Binder clips",
+  "standard": "Fold-back clip, metric width series",
+  "category": "Office",
+  "key": "51 mm wide · 28 mm span · handles Ø2 mm",
+  "keywords": "binder clip foldback clip bulldog 51mm large paper clamp",
+  "summary": "Fold-back (binder) clip, 51 mm wide: a black spring-steel triangle with rolled loops at the jaws holding two nickel-plated wire handles, shown raised. Opening span 28 mm.",
+  "specs": [
+   [
+    "Width",
+    "51 mm"
+   ],
+   [
+    "Span / capacity",
+    "28 mm"
+   ],
+   [
+    "Body depth (spine to jaws)",
+    "32 mm"
+   ],
+   [
+    "Steel thickness",
+    "0.4 mm"
+   ],
+   [
+    "Handle wire",
+    "Ø2 mm"
+   ],
+   [
+    "Handle length",
+    "52 mm"
+   ]
+  ],
+  "tris": 1956,
+  "glb": "models/office-binder-clip-51mm.glb",
+  "thumb": "thumbs/office-binder-clip-51mm.jpg",
+  "orbit": "20deg 55deg auto",
+  "sources": [
+   {
+    "label": "Modulor — fold-back clips: widths 19/32/51 mm with span 7/13/28 mm",
+    "url": "https://www.modulor.de/en/foldback-clips-black.html"
+   },
+   {
+    "label": "WEDO foldback clip 51 mm, clamp width 28 mm",
+    "url": "https://aio.lv/en/product--wedo-6421451--1674886.md"
+   },
+   {
+    "label": "MAUL 21541 binder clip datasheet (41 mm: Ø1.8 mm handle wire, 0.35 mm steel, 70 mm handles down)",
+    "url": "https://manuals.plus/m/4649b4f9dd11669f1d7384524ad7fe4cc6226a55c3e3a2d8c9cc5ee4cef398eb"
+   }
+  ],
+  "reference": "Widths and spans per Modulor/WEDO metric series; body, sheet and wire gauge scaled from MAUL 19 mm and 41 mm datasheets."
+ },
+ {
+  "slug": "office-paper-clip-no1-33mm",
+  "name": "No. 1 paper clip (33 mm)",
+  "family": "Paper clips",
+  "standard": "Gem-type wire paper clip",
+  "category": "Office",
+  "key": "33 × 8.6 mm · Ø0.84 mm wire (0.033 in)",
+  "keywords": "paper clip gem clip wire jumbo no 1 standard office",
+  "summary": "Gem-type paper clip bent from Ø0.84 mm galvanised steel wire (0.033 in): outer loop with the large end, the narrower return bend at the small end and the short inner tongue, giving the classic two-and-a-half loops.",
+  "specs": [
+   [
+    "Length",
+    "33 mm"
+   ],
+   [
+    "Width",
+    "8.6 mm"
+   ],
+   [
+    "Wire",
+    "Ø0.84 mm (0.033 in)"
+   ],
+   [
+    "Finish",
+    "Galvanised steel"
+   ]
+  ],
+  "tris": 1508,
+  "glb": "models/office-paper-clip-no1-33mm.glb",
+  "thumb": "thumbs/office-paper-clip-no1-33mm.jpg",
+  "orbit": "20deg 55deg auto",
+  "sources": [
+   {
+    "label": "WebstaurantStore / ACCO — paper clip sizes (#1 = 1-3/8 in, Jumbo = 1-3/4 in)",
+    "url": "https://www.webstaurantstore.com/acco-72380-silver-smooth-finish-1-standard-paper-clip-pack/328ACC72380.html"
+   },
+   {
+    "label": "Business Source size 1 regular paper clips — 0.033 in wire",
+    "url": "https://hdsupplysolutions.com/p/self-stick-notes-00-125-40-15-10/business-source-paper-clips-size-1-regular-0033-wire-gauge-silver-package-of-1000-p366103"
+   }
+  ],
+  "reference": "Length per metric 33/50 mm series (US No.1 = 1-3/8 in, Jumbo = 1-3/4 in); wire gauge from distributor listings."
+ },
+ {
+  "slug": "office-paper-clip-jumbo-50mm",
+  "name": "Jumbo paper clip (50 mm)",
+  "family": "Paper clips",
+  "standard": "Gem-type wire paper clip",
+  "category": "Office",
+  "key": "50 × 12.5 mm · Ø1.04 mm wire (0.041 in)",
+  "keywords": "paper clip gem clip wire jumbo no 1 standard office",
+  "summary": "Gem-type paper clip bent from Ø1.04 mm galvanised steel wire (0.041 in): outer loop with the large end, the narrower return bend at the small end and the short inner tongue, giving the classic two-and-a-half loops.",
+  "specs": [
+   [
+    "Length",
+    "50 mm"
+   ],
+   [
+    "Width",
+    "12.5 mm"
+   ],
+   [
+    "Wire",
+    "Ø1.04 mm (0.041 in)"
+   ],
+   [
+    "Finish",
+    "Galvanised steel"
+   ]
+  ],
+  "tris": 1508,
+  "glb": "models/office-paper-clip-jumbo-50mm.glb",
+  "thumb": "thumbs/office-paper-clip-jumbo-50mm.jpg",
+  "orbit": "20deg 55deg auto",
+  "sources": [
+   {
+    "label": "WebstaurantStore / ACCO — paper clip sizes (#1 = 1-3/8 in, Jumbo = 1-3/4 in)",
+    "url": "https://www.webstaurantstore.com/acco-72380-silver-smooth-finish-1-standard-paper-clip-pack/328ACC72380.html"
+   },
+   {
+    "label": "Business Source jumbo paper clips — 0.041 in wire",
+    "url": "https://zoro.com/business-source-paper-clips-jumbo-041-wire-gauge-1000-pk-silver-bsn65639/i/G809203036"
+   }
+  ],
+  "reference": "Length per metric 33/50 mm series (US No.1 = 1-3/8 in, Jumbo = 1-3/4 in); wire gauge from distributor listings."
+ },
+ {
+  "slug": "office-staple-26-6",
+  "name": "26/6 staple (single)",
+  "family": "Staples",
+  "standard": "26/6 (No. 56) office staple",
+  "category": "Office",
+  "key": "12.7 mm crown · 6 mm legs · 26 ga wire",
+  "keywords": "staple 26/6 no 56 standard staple office stapler single",
+  "summary": "One standard 26/6 office staple: 12.7 mm crown, 6 mm legs with chisel points, galvanised 26-gauge wire (modelled as a 0.50 × 0.40 mm flat section).",
+  "specs": [
+   [
+    "Crown (outside)",
+    "12.7 mm"
+   ],
+   [
+    "Leg length",
+    "6 mm"
+   ],
+   [
+    "Wire",
+    "26 AWG (Ø0.405 mm equiv.), 0.50 × 0.40 mm flat"
+   ],
+   [
+    "Capacity",
+    "up to 20 sheets 80 g/m²"
+   ]
+  ],
+  "tris": 84,
+  "glb": "models/office-staple-26-6.glb",
+  "thumb": "thumbs/office-staple-26-6.jpg",
+  "orbit": "20deg 55deg auto",
+  "sources": [
+   {
+    "label": "Wikipedia — Staple (fastener): 26/6 = 12.7 mm crown, 26 AWG (0.405 mm), 6 mm legs; full strip 210",
+    "url": "https://ipfs.ssi.eecc.de/ipns/en.wikipedia-on-ipfs.org/wiki/Staple_(fastener)"
+   },
+   {
+    "label": "Rapid standard staples 26/6 — 6 mm leg, galvanised wire, up to 20 sheets 80 g/m²",
+    "url": "https://www.rapid.com/en-ie/products/stapling--punching/staples-and-accessories/rapid-standard-staples-26-6/"
+   }
+  ],
+  "reference": "Wikipedia staple-size table (26/6 = No. 56)."
+ },
+ {
+  "slug": "office-staple-strip-26-6",
+  "name": "26/6 staple strip (210 staples)",
+  "family": "Staples",
+  "standard": "26/6 (No. 56) office staple",
+  "category": "Office",
+  "key": "210 staples · 105 mm long · 12.7 mm crown",
+  "keywords": "staple strip 26/6 full strip 210 staples refill",
+  "summary": "A full strip of 210 glued 26/6 staples as loaded into a desk stapler, with the fine grooves between individual staples.",
+  "specs": [
+   [
+    "Staples",
+    "210"
+   ],
+   [
+    "Strip length",
+    "105 mm"
+   ],
+   [
+    "Crown (outside)",
+    "12.7 mm"
+   ],
+   [
+    "Leg length",
+    "6 mm"
+   ],
+   [
+    "Pitch",
+    "0.50 mm per staple"
+   ]
+  ],
+  "tris": 27760,
+  "glb": "models/office-staple-strip-26-6.glb",
+  "thumb": "thumbs/office-staple-strip-26-6.jpg",
+  "orbit": "20deg 55deg auto",
+  "sources": [
+   {
+    "label": "Wikipedia — Staple (fastener): 26/6 = 12.7 mm crown, 26 AWG (0.405 mm), 6 mm legs; full strip 210",
+    "url": "https://ipfs.ssi.eecc.de/ipns/en.wikipedia-on-ipfs.org/wiki/Staple_(fastener)"
+   },
+   {
+    "label": "Rapid standard staples 26/6 — 6 mm leg, galvanised wire, up to 20 sheets 80 g/m²",
+    "url": "https://www.rapid.com/en-ie/products/stapling--punching/staples-and-accessories/rapid-standard-staples-26-6/"
+   }
+  ],
+  "reference": "Wikipedia staple-size table; full strip = 210 staples."
+ },
+ {
+  "slug": "office-push-pin",
+  "name": "Push pin (map pin style)",
+  "family": "Pins",
+  "standard": "Push pin, 1/2 in head",
+  "category": "Office",
+  "key": "Ø12.7 mm head · 9.5 mm steel point",
+  "keywords": "push pin thumb tack map pin cork board pin",
+  "summary": "Classic push pin: moulded plastic grip with a 1/2 in (12.7 mm) flange and a 3/8 in (9.5 mm) ground steel point, Ø1 mm with a conical tip.",
+  "specs": [
+   [
+    "Head diameter",
+    "12.7 mm (1/2 in)"
+   ],
+   [
+    "Point length",
+    "9.5 mm (3/8 in)"
+   ],
+   [
+    "Point diameter",
+    "1.0 mm"
+   ],
+   [
+    "Overall height",
+    "22.8 mm"
+   ]
+  ],
+  "tris": 1536,
+  "glb": "models/office-push-pin.glb",
+  "thumb": "thumbs/office-push-pin.jpg",
+  "orbit": "20deg 55deg auto",
+  "sources": [
+   {
+    "label": "School Smart push pins — 1/2 in plastic grip head, 3/8 in ground steel point",
+    "url": "https://zoro.com/school-smart-push-pins-plastic-headsteel-point-38-inches-clear-pack-of-100-pk-1802520t/i/G602569681"
+   }
+  ],
+  "reference": "Head and point length from distributor listing."
+ },
+ {
+  "slug": "office-binder-letter-1in",
+  "name": "1\" letter-size 3-ring binder (D-ring)",
+  "family": "Ring binders",
+  "standard": "US Letter 3-ring binder",
+  "category": "Office",
+  "key": "11.56 × 10.43 in covers · 1.625 in spine · 1 in D-rings",
+  "keywords": "3 ring binder 1 inch d-ring letter binder school office",
+  "summary": "Empty 1\" letter-size vinyl ring binder laid open flat: board covers with welded hinges, and three 1\" D-rings on 4-1/4 in (108 mm) centres riveted to the back cover.",
+  "specs": [
+   [
+    "Ring size",
+    "1 in D-ring"
+   ],
+   [
+    "Cover",
+    "11.56 × 10.43 in (294 × 265 mm)"
+   ],
+   [
+    "Spine width",
+    "1.625 in (41 mm)"
+   ],
+   [
+    "Ring centres",
+    "4-1/4 in (108 mm)"
+   ],
+   [
+    "Board",
+    "3 mm vinyl-covered"
+   ],
+   [
+    "Open size",
+    "22.5 × 11.56 in"
+   ]
+  ],
+  "tris": 7300,
+  "glb": "models/office-binder-letter-1in.glb",
+  "thumb": "thumbs/office-binder-letter-1in.jpg",
+  "orbit": "20deg 55deg auto",
+  "sources": [
+   {
+    "label": "Staples Standard 1\" 3-ring D-ring binder — 11.56 × 10.43 × 1.625 in",
+    "url": "https://www.staples.com/staples-standard-1-3-ring-view-binder-gray-58652/product_24298723"
+   },
+   {
+    "label": "Wikipedia — Hole punch (US 3-hole: centres 4-1/4 in / 108 mm apart)",
+    "url": "https://en.wikipedia.org/wiki/Hole_punch"
+   },
+   {
+    "label": "CompanyFolders — binder ring sizes (D-ring size = straight-edge length)",
+    "url": "https://www.companyfolders.com/binder-sizes"
+   }
+  ],
+  "reference": "Cover and spine sizes from retailer/manufacturer spec sheets; 3-hole spacing per US standard punch."
+ },
+ {
+  "slug": "office-binder-letter-2in",
+  "name": "2\" letter-size 3-ring binder (D-ring)",
+  "family": "Ring binders",
+  "standard": "US Letter 3-ring binder",
+  "category": "Office",
+  "key": "11.6 × 11.4 in covers · 2.8 in spine · 2 in D-rings",
+  "keywords": "3 ring binder 2 inch d-ring letter binder school office",
+  "summary": "Empty 2\" letter-size vinyl ring binder laid open flat: board covers with welded hinges, and three 2\" D-rings on 4-1/4 in (108 mm) centres riveted to the back cover.",
+  "specs": [
+   [
+    "Ring size",
+    "2 in D-ring"
+   ],
+   [
+    "Cover",
+    "11.6 × 11.4 in (295 × 290 mm)"
+   ],
+   [
+    "Spine width",
+    "2.8 in (71 mm)"
+   ],
+   [
+    "Ring centres",
+    "4-1/4 in (108 mm)"
+   ],
+   [
+    "Board",
+    "3 mm vinyl-covered"
+   ],
+   [
+    "Open size",
+    "25.6 × 11.6 in"
+   ]
+  ],
+  "tris": 7300,
+  "glb": "models/office-binder-letter-2in.glb",
+  "thumb": "thumbs/office-binder-letter-2in.jpg",
+  "orbit": "20deg 55deg auto",
+  "sources": [
+   {
+    "label": "Cardinal XtraLife 2\" D-ring binder — 11.6 × 11.4 in covers",
+    "url": "https://www.staples.com/cardinal-xtralife-heavy-duty-2-3-ring-view-binders-d-ring-white-26320/product_CRD26320"
+   },
+   {
+    "label": "Avery 79192 2\" D-ring binder — 2.8 in spine",
+    "url": "https://www.avery.com/products/binders/79192"
+   },
+   {
+    "label": "Wikipedia — Hole punch (US 3-hole: centres 4-1/4 in / 108 mm apart)",
+    "url": "https://en.wikipedia.org/wiki/Hole_punch"
+   }
+  ],
+  "reference": "Cover and spine sizes from retailer/manufacturer spec sheets; 3-hole spacing per US standard punch."
+ },
+ {
+  "slug": "office-binder-letter-3in",
+  "name": "3\" letter-size 3-ring binder (D-ring)",
+  "family": "Ring binders",
+  "standard": "US Letter 3-ring binder",
+  "category": "Office",
+  "key": "11.7 × 11.4 in covers · 3.5 in spine · 3 in D-rings",
+  "keywords": "3 ring binder 3 inch d-ring letter binder school office",
+  "summary": "Empty 3\" letter-size vinyl ring binder laid open flat: board covers with welded hinges, and three 3\" D-rings on 4-1/4 in (108 mm) centres riveted to the back cover.",
+  "specs": [
+   [
+    "Ring size",
+    "3 in D-ring"
+   ],
+   [
+    "Cover",
+    "11.7 × 11.4 in (297 × 290 mm)"
+   ],
+   [
+    "Spine width",
+    "3.5 in (89 mm)"
+   ],
+   [
+    "Ring centres",
+    "4-1/4 in (108 mm)"
+   ],
+   [
+    "Board",
+    "3 mm vinyl-covered"
+   ],
+   [
+    "Open size",
+    "26.3 × 11.7 in"
+   ]
+  ],
+  "tris": 7300,
+  "glb": "models/office-binder-letter-3in.glb",
+  "thumb": "thumbs/office-binder-letter-3in.jpg",
+  "orbit": "20deg 55deg auto",
+  "sources": [
+   {
+    "label": "Cardinal 3\" D-ring binder 10330 — 11.7 × 11.4 in covers",
+    "url": "https://www.staples.com/cardinal-easy-open-clearvue-locking-heavy-duty-3-3-ring-view-binders-d-ring-white-10330/product_463684"
+   },
+   {
+    "label": "Avery 79193 3\" D-ring binder — 3.5 in spine",
+    "url": "https://www.avery.com/products/binders/79193"
+   },
+   {
+    "label": "Wikipedia — Hole punch (US 3-hole: centres 4-1/4 in / 108 mm apart)",
+    "url": "https://en.wikipedia.org/wiki/Hole_punch"
+   }
+  ],
+  "reference": "Cover and spine sizes from retailer/manufacturer spec sheets; 3-hole spacing per US standard punch."
+ },
+ {
+  "slug": "office-envelope-no10",
+  "name": "No. 10 business envelope (flap open)",
+  "family": "Envelopes",
+  "standard": "US No. 10 commercial envelope",
+  "category": "Office",
+  "key": "4-1/8 × 9-1/2 in (104.8 × 241.3 mm)",
+  "keywords": "number 10 envelope business envelope #10 letter mailing commercial flap",
+  "summary": "US No. 10 business envelope, back side up, with its commercial (wallet) flap opened flat showing the gum band and the diagonal-seam back panel. Fits a Letter sheet folded in thirds.",
+  "specs": [
+   [
+    "Size (closed)",
+    "104.8 × 241.3 mm (4-1/8 × 9-1/2 in)"
+   ],
+   [
+    "Flap",
+    "Commercial / wallet, ≈38 mm deep"
+   ],
+   [
+    "Ply thickness",
+    "≈0.1 mm"
+   ]
+  ],
+  "tris": 104,
+  "glb": "models/office-envelope-no10.glb",
+  "thumb": "thumbs/office-envelope-no10.jpg",
+  "orbit": "20deg 55deg auto",
+  "sources": [
+   {
+    "label": "Wikipedia — Envelope (No. 10 = 4-1/8 × 9-1/2 in, 105 × 241 mm; wallet-style long-side flap)",
+    "url": "https://en.wikipedia.org/wiki/Envelope"
+   },
+   {
+    "label": "Wikipedia — Paper size (ISO 216 A3/A4/A5 mm; ANSI Letter 8.5×11 in, Legal 8.5×14 in)",
+    "url": "https://en.wikipedia.org/wiki/Paper_size"
+   }
+  ],
+  "reference": "No. 10 size per Wikipedia Envelope table; flap depth typical of commercial flaps (not standardised)."
+ },
+ {
+  "slug": "office-index-card-3x5",
+  "name": "3 × 5 in index card",
+  "family": "Paper",
+  "standard": "North American index card",
+  "category": "Office",
+  "key": "76.2 × 127.0 × 0.19 mm",
+  "keywords": "index card 3x5 note card flash card blank",
+  "summary": "Blank 3 × 5 inch index card in light card stock (≈0.19 mm).",
+  "specs": [
+   [
+    "Size",
+    "76.2 × 127.0 mm (3 × 5 in)"
+   ],
+   [
+    "Thickness",
+    "≈0.19 mm"
+   ]
+  ],
+  "tris": 12,
+  "glb": "models/office-index-card-3x5.glb",
+  "thumb": "thumbs/office-index-card-3x5.jpg",
+  "orbit": "20deg 55deg auto",
+  "sources": [
+   {
+    "label": "Wikipedia — Index card (3 × 5 in = 76.2 × 127.0 mm; 4 × 6 in = 101.6 × 152.4 mm)",
+    "url": "https://en.wikipedia.org/wiki/Index_card"
+   }
+  ],
+  "reference": "Index card sizes per Wikipedia."
+ },
+ {
+  "slug": "office-index-card-4x6",
+  "name": "4 × 6 in index card",
+  "family": "Paper",
+  "standard": "North American index card",
+  "category": "Office",
+  "key": "101.6 × 152.4 × 0.19 mm",
+  "keywords": "index card 4x6 note card flash card blank",
+  "summary": "Blank 4 × 6 inch index card in light card stock (≈0.19 mm).",
+  "specs": [
+   [
+    "Size",
+    "101.6 × 152.4 mm (4 × 6 in)"
+   ],
+   [
+    "Thickness",
+    "≈0.19 mm"
+   ]
+  ],
+  "tris": 12,
+  "glb": "models/office-index-card-4x6.glb",
+  "thumb": "thumbs/office-index-card-4x6.jpg",
+  "orbit": "20deg 55deg auto",
+  "sources": [
+   {
+    "label": "Wikipedia — Index card (3 × 5 in = 76.2 × 127.0 mm; 4 × 6 in = 101.6 × 152.4 mm)",
+    "url": "https://en.wikipedia.org/wiki/Index_card"
+   }
+  ],
+  "reference": "Index card sizes per Wikipedia."
+ },
+ {
+  "slug": "office-id1-card-blank",
+  "name": "ID-1 card blank (credit-card size)",
+  "family": "Cards",
+  "standard": "ISO/IEC 7810 ID-1",
+  "category": "Office",
+  "key": "85.60 × 53.98 × 0.76 mm · r 3.18 mm",
+  "keywords": "id-1 card blank credit card size iso 7810 pvc card badge",
+  "summary": "Blank ISO/IEC 7810 ID-1 card (the size of bank, ID and access cards) in white PVC with r 3.18 mm corners and lightly eased edges.",
+  "specs": [
+   [
+    "Size",
+    "85.60 × 53.98 mm"
+   ],
+   [
+    "Thickness",
+    "0.76 mm (±0.08)"
+   ],
+   [
+    "Corner radius",
+    "3.18 mm (2.88–3.48)"
+   ]
+  ],
+  "tris": 284,
+  "glb": "models/office-id1-card-blank.glb",
+  "thumb": "thumbs/office-id1-card-blank.jpg",
+  "orbit": "20deg 55deg auto",
+  "sources": [
+   {
+    "label": "Wikipedia — ISO/IEC 7810 (ID-1 85.60 × 53.98 mm, 0.76 mm, corner r 2.88–3.48 mm)",
+    "url": "https://en.wikipedia.org/wiki/ISO/IEC_7810"
+   }
+  ],
+  "reference": "ISO/IEC 7810 ID-1 nominal dimensions."
+ },
+ {
+  "slug": "office-pencil-hb",
+  "name": "Hexagonal HB pencil with eraser",
+  "family": "Writing",
+  "standard": "HB (#2) wood-cased pencil",
+  "category": "Office",
+  "key": "190 mm · 7 mm across corners · Ø2 mm core",
+  "keywords": "pencil hb number 2 graphite wood pencil eraser ferrule hexagonal",
+  "summary": "Sharpened hexagonal HB (#2) pencil: lacquered wood barrel with the scalloped cone left by a sharpener, Ø2 mm graphite core, crimped metal ferrule and rubber eraser plug.",
+  "specs": [
+   [
+    "Length",
+    "190 mm"
+   ],
+   [
+    "Hexagon",
+    "6.1 mm across flats / 7.0 mm across corners"
+   ],
+   [
+    "Core",
+    "Ø2.0 mm HB graphite"
+   ],
+   [
+    "Sharpened cone",
+    "22° included"
+   ],
+   [
+    "Ferrule",
+    "11 mm long, Ø7.4 mm"
+   ],
+   [
+    "Eraser exposed",
+    "5 mm"
+   ]
+  ],
+  "tris": 10916,
+  "glb": "models/office-pencil-hb.glb",
+  "thumb": "thumbs/office-pencil-hb.jpg",
+  "orbit": "0deg 70deg auto",
+  "sources": [
+   {
+    "label": "Wikipedia — Pencil (19 cm long, hexagon ≈6 mm, ≈7 mm outer; HB; crimped ferrule + rubber plug)",
+    "url": "https://en.wikipedia.org/wiki/Pencil"
+   }
+  ],
+  "reference": "Length and hexagon per Wikipedia Pencil; core, ferrule and eraser proportions typical of standard #2 pencils."
+ }
+]
