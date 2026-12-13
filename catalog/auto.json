@@ -1,0 +1,1705 @@
+[
+ {
+  "slug": "auto-lug-nut-m12x1_5-19hex",
+  "name": "M12 x 1.5 capped lug nut, 19 mm hex, 60° cone seat",
+  "family": "Wheel lug nuts",
+  "standard": "Metric wheel nut, 60° conical seat",
+  "category": "Automotive",
+  "key": "M12x1.5 · 19 mm hex · 32.1 mm tall · 60° cone",
+  "keywords": "lug nut wheel nut m12 1.5 m12x1.5 19mm acorn capped closed end conical seat 60 degree chrome",
+  "summary": "Closed-end (acorn) wheel nut with a true helical M12 x 1.5 internal thread, 60° conical seat, 19 mm hex and domed cap. Chrome finish.",
+  "specs": [
+   [
+    "Thread",
+    "M12 x 1.5"
+   ],
+   [
+    "Hex",
+    "19 mm"
+   ],
+   [
+    "Height",
+    "32.1 mm"
+   ],
+   [
+    "Seat",
+    "60° cone, Ø14 - Ø18.8 mm"
+   ],
+   [
+    "Thread depth (modelled)",
+    "22 mm"
+   ],
+   [
+    "Origin",
+    "Seat end, axis +Z"
+   ]
+  ],
+  "tris": 11180,
+  "glb": "models/auto-lug-nut-m12x1_5-19hex.glb",
+  "thumb": "thumbs/auto-lug-nut-m12x1_5-19hex.jpg",
+  "orbit": "20deg 60deg auto",
+  "sources": [
+   {
+    "label": "Lawson Products -- M12-1.50 capped wheel nut, 19 mm hex, 32.1 mm, 60 deg conical seat",
+    "url": "https://www.lawsonproducts.com/products/m12-1-50-capped-wheel-nut-1636098"
+   }
+  ],
+  "reference": "Thread, hex, height and 60° seat from the cited catalogue entry; thread to ISO 68-1 basic profile; seat diameters and dome are representative."
+ },
+ {
+  "slug": "auto-spark-plug-m14x1_25-16hex",
+  "name": "M14 x 1.25 spark plug, 16 mm hex, 19 mm reach",
+  "family": "Spark plugs",
+  "standard": "ISO 1919 (M14 x 1.25 flat seat, long reach)",
+  "category": "Automotive",
+  "key": "M14x1.25 · 19 mm reach · 16 mm hex · 75.6 mm long · 1.1 mm gap",
+  "keywords": "spark plug m14 14mm 16mm 5/8 hex 19mm reach 3/4 gasket flat seat resistor ignition engine",
+  "summary": "Flat-seat spark plug with a true ISO 68-1 helical M14 x 1.25 thread, folded gasket, 16 mm hex shell, crimp, ribbed alumina insulator and solid-post terminal; centre and L-shaped ground electrode set to a 1.1 mm gap.",
+  "specs": [
+   [
+    "Thread",
+    "M14 x 1.25"
+   ],
+   [
+    "Reach",
+    "19 mm"
+   ],
+   [
+    "Hex",
+    "16 mm (5/8\")"
+   ],
+   [
+    "Overall length",
+    "75.6 mm"
+   ],
+   [
+    "Insulator max Ø",
+    "12.2 mm"
+   ],
+   [
+    "Gasket",
+    "Ø19 x 1.6 mm"
+   ],
+   [
+    "Electrode gap",
+    "1.1 mm"
+   ],
+   [
+    "Tightening torque",
+    "28 N·m (aluminium head 20-30 N·m)"
+   ],
+   [
+    "Origin",
+    "Gasket seat plane"
+   ]
+  ],
+  "tris": 17928,
+  "glb": "models/auto-spark-plug-m14x1_25-16hex.glb",
+  "thumb": "thumbs/auto-spark-plug-m14x1_25-16hex.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "ISO 1919:1998 preview -- M14x1.25 flat-seat spark plugs (19 mm long reach, insulator 12.2 mm max, gasket 1.3-2 mm)",
+    "url": "https://cdn.standards.iteh.ai/samples/24581/b4d5e41bd4774fe0a5e4cfb4b180dae1/ISO-1919-1998.pdf"
+   },
+   {
+    "label": "Spark plug catalogue entry -- M14x1.25, 19 mm reach, 16 mm hex, 75.6 mm long, 1.1 mm gap",
+    "url": "https://ap-ecat.boschaftermarket.com/MY/en_MY/products/0242229660"
+   }
+  ],
+  "reference": "Thread, reach, insulator diameter and gasket thickness per ISO 1919; hex, overall length, gap and width per the cited catalogue entry. Rib count and terminal contour are representative."
+ },
+ {
+  "slug": "auto-relay-iso-mini",
+  "name": "ISO mini relay, 5-pin (ISO 280)",
+  "family": "Automotive relays",
+  "standard": "ISO 7588-1 plug-in mini relay (\"ISO 280\")",
+  "category": "Automotive",
+  "key": "25.9 x 25.9 x 24.9 mm · 5 x 6.3 mm tabs · 30/85/86/87/87a",
+  "keywords": "relay iso mini 280 automotive 12v 30a 40a 5 pin spdt changeover 87a bosch style cube",
+  "summary": "Standard 5-pin automotive cube relay (change-over / Form C) without bracket. Black cover and five 6.3 x 0.8 mm tin-plated tabs: coil 85/86 on the sides, 87 / 87a / 30 in a column. No markings modelled.",
+  "specs": [
+   [
+    "Cover (L x W x H)",
+    "25.9 x 25.9 x 24.9 mm"
+   ],
+   [
+    "Tabs",
+    "6.3 x 0.8 mm (ISO 8092), 8.5 mm exposed"
+   ],
+   [
+    "Terminals",
+    "30 common, 87 NO, 87a NC, 85/86 coil"
+   ],
+   [
+    "Tab layout (modelled)",
+    "87-87a-30 at 8.0 mm, 85/86 at ±8.4 mm"
+   ],
+   [
+    "Typical rating",
+    "12 V coil, 30-40 A NO contact"
+   ]
+  ],
+  "tris": 288,
+  "glb": "models/auto-relay-iso-mini.glb",
+  "thumb": "thumbs/auto-relay-iso-mini.jpg",
+  "orbit": "-35deg 110deg auto",
+  "sources": [
+   {
+    "label": "RS Components 690-0798 -- Mini ISO plug-in relay 25.9 x 25.9 x 24.9 mm",
+    "url": "https://uk.rs-online.com/web/p/automotive-relays/6900798"
+   },
+   {
+    "label": "Mini relay data sheet -- 6.3 x 0.8 mm tabs to ISO 8092",
+    "url": "https://myhellalights.com/wp-content/uploads/2021/06/933332081-Data-Sheet.pdf"
+   },
+   {
+    "label": "Mini relay 5-pin change-over -- terminal numbers 30/85/86/87/87a",
+    "url": "https://hella.co.nz/en/products/relays-flashers/mini-relays-changeover/12v-5-pin-change-over-mini-relay-3020a.html"
+   }
+  ],
+  "reference": "Body size from the cited TE F4 mini ISO relay listing; tab size from the cited data sheet; tab pitch is the classic ISO mini pattern at approximately 8 mm (not taken from a dimensioned drawing)."
+ },
+ {
+  "slug": "auto-fuse-ato-10a",
+  "name": "ATO (regular) blade fuse 10 A (red)",
+  "family": "Automotive blade fuses",
+  "standard": "ISO 8820-3 blade fuse",
+  "category": "Automotive",
+  "key": "10 A red · 19.1 x 5.1 x 18.5 mm",
+  "keywords": "fuse blade ato ato (regular) 10a 10 amp red car automotive fusebox",
+  "summary": "ATO (regular) plug-in blade fuse rated 10 A, in the standard red colour. Transparent housing shows the one-piece tin-plated zinc terminals and the necked fusible link between them.",
+  "specs": [
+   [
+    "Outline (L x W x H)",
+    "19.1 x 5.1 x 18.5 mm"
+   ],
+   [
+    "Rating / colour",
+    "10 A / red"
+   ],
+   [
+    "Housing height (modelled)",
+    "10.3 mm"
+   ],
+   [
+    "Blade width x thickness (modelled)",
+    "5.6 x 0.8 mm"
+   ],
+   [
+    "Blade centres (modelled)",
+    "11.3 mm"
+   ],
+   [
+    "Element",
+    "Stamped zinc alloy, tin plated"
+   ]
+  ],
+  "tris": 200,
+  "glb": "models/auto-fuse-ato-10a.glb",
+  "thumb": "thumbs/auto-fuse-ato-10a.jpg",
+  "orbit": "-30deg 70deg auto",
+  "sources": [
+   {
+    "label": "Wikipedia -- Automotive fuse (blade fuse outline dimensions and colour code)",
+    "url": "https://en.wikipedia.org/wiki/Automotive_fuse"
+   }
+  ],
+  "reference": "Overall outline and colour code from the cited blade-fuse size table; blade width/spacing and housing height proportioned within that outline (not from a manufacturer drawing)."
+ },
+ {
+  "slug": "auto-fuse-ato-15a",
+  "name": "ATO (regular) blade fuse 15 A (blue)",
+  "family": "Automotive blade fuses",
+  "standard": "ISO 8820-3 blade fuse",
+  "category": "Automotive",
+  "key": "15 A blue · 19.1 x 5.1 x 18.5 mm",
+  "keywords": "fuse blade ato ato (regular) 15a 15 amp blue car automotive fusebox",
+  "summary": "ATO (regular) plug-in blade fuse rated 15 A, in the standard blue colour. Transparent housing shows the one-piece tin-plated zinc terminals and the necked fusible link between them.",
+  "specs": [
+   [
+    "Outline (L x W x H)",
+    "19.1 x 5.1 x 18.5 mm"
+   ],
+   [
+    "Rating / colour",
+    "15 A / blue"
+   ],
+   [
+    "Housing height (modelled)",
+    "10.3 mm"
+   ],
+   [
+    "Blade width x thickness (modelled)",
+    "5.6 x 0.8 mm"
+   ],
+   [
+    "Blade centres (modelled)",
+    "11.3 mm"
+   ],
+   [
+    "Element",
+    "Stamped zinc alloy, tin plated"
+   ]
+  ],
+  "tris": 200,
+  "glb": "models/auto-fuse-ato-15a.glb",
+  "thumb": "thumbs/auto-fuse-ato-15a.jpg",
+  "orbit": "-30deg 70deg auto",
+  "sources": [
+   {
+    "label": "Wikipedia -- Automotive fuse (blade fuse outline dimensions and colour code)",
+    "url": "https://en.wikipedia.org/wiki/Automotive_fuse"
+   }
+  ],
+  "reference": "Overall outline and colour code from the cited blade-fuse size table; blade width/spacing and housing height proportioned within that outline (not from a manufacturer drawing)."
+ },
+ {
+  "slug": "auto-fuse-ato-20a",
+  "name": "ATO (regular) blade fuse 20 A (yellow)",
+  "family": "Automotive blade fuses",
+  "standard": "ISO 8820-3 blade fuse",
+  "category": "Automotive",
+  "key": "20 A yellow · 19.1 x 5.1 x 18.5 mm",
+  "keywords": "fuse blade ato ato (regular) 20a 20 amp yellow car automotive fusebox",
+  "summary": "ATO (regular) plug-in blade fuse rated 20 A, in the standard yellow colour. Transparent housing shows the one-piece tin-plated zinc terminals and the necked fusible link between them.",
+  "specs": [
+   [
+    "Outline (L x W x H)",
+    "19.1 x 5.1 x 18.5 mm"
+   ],
+   [
+    "Rating / colour",
+    "20 A / yellow"
+   ],
+   [
+    "Housing height (modelled)",
+    "10.3 mm"
+   ],
+   [
+    "Blade width x thickness (modelled)",
+    "5.6 x 0.8 mm"
+   ],
+   [
+    "Blade centres (modelled)",
+    "11.3 mm"
+   ],
+   [
+    "Element",
+    "Stamped zinc alloy, tin plated"
+   ]
+  ],
+  "tris": 200,
+  "glb": "models/auto-fuse-ato-20a.glb",
+  "thumb": "thumbs/auto-fuse-ato-20a.jpg",
+  "orbit": "-30deg 70deg auto",
+  "sources": [
+   {
+    "label": "Wikipedia -- Automotive fuse (blade fuse outline dimensions and colour code)",
+    "url": "https://en.wikipedia.org/wiki/Automotive_fuse"
+   }
+  ],
+  "reference": "Overall outline and colour code from the cited blade-fuse size table; blade width/spacing and housing height proportioned within that outline (not from a manufacturer drawing)."
+ },
+ {
+  "slug": "auto-fuse-ato-30a",
+  "name": "ATO (regular) blade fuse 30 A (green)",
+  "family": "Automotive blade fuses",
+  "standard": "ISO 8820-3 blade fuse",
+  "category": "Automotive",
+  "key": "30 A green · 19.1 x 5.1 x 18.5 mm",
+  "keywords": "fuse blade ato ato (regular) 30a 30 amp green car automotive fusebox",
+  "summary": "ATO (regular) plug-in blade fuse rated 30 A, in the standard green colour. Transparent housing shows the one-piece tin-plated zinc terminals and the necked fusible link between them.",
+  "specs": [
+   [
+    "Outline (L x W x H)",
+    "19.1 x 5.1 x 18.5 mm"
+   ],
+   [
+    "Rating / colour",
+    "30 A / green"
+   ],
+   [
+    "Housing height (modelled)",
+    "10.3 mm"
+   ],
+   [
+    "Blade width x thickness (modelled)",
+    "5.6 x 0.8 mm"
+   ],
+   [
+    "Blade centres (modelled)",
+    "11.3 mm"
+   ],
+   [
+    "Element",
+    "Stamped zinc alloy, tin plated"
+   ]
+  ],
+  "tris": 200,
+  "glb": "models/auto-fuse-ato-30a.glb",
+  "thumb": "thumbs/auto-fuse-ato-30a.jpg",
+  "orbit": "-30deg 70deg auto",
+  "sources": [
+   {
+    "label": "Wikipedia -- Automotive fuse (blade fuse outline dimensions and colour code)",
+    "url": "https://en.wikipedia.org/wiki/Automotive_fuse"
+   }
+  ],
+  "reference": "Overall outline and colour code from the cited blade-fuse size table; blade width/spacing and housing height proportioned within that outline (not from a manufacturer drawing)."
+ },
+ {
+  "slug": "auto-fuse-mini-10a",
+  "name": "Mini (APM/ATM) blade fuse 10 A (red)",
+  "family": "Automotive blade fuses",
+  "standard": "ISO 8820-3 blade fuse",
+  "category": "Automotive",
+  "key": "10 A red · 10.9 x 3.6 x 16.3 mm",
+  "keywords": "fuse blade mini mini (apm/atm) 10a 10 amp red car automotive fusebox",
+  "summary": "Mini (APM/ATM) plug-in blade fuse rated 10 A, in the standard red colour. Transparent housing shows the one-piece tin-plated zinc terminals and the necked fusible link between them.",
+  "specs": [
+   [
+    "Outline (L x W x H)",
+    "10.9 x 3.6 x 16.3 mm"
+   ],
+   [
+    "Rating / colour",
+    "10 A / red"
+   ],
+   [
+    "Housing height (modelled)",
+    "8.8 mm"
+   ],
+   [
+    "Blade width x thickness (modelled)",
+    "2.8 x 0.64 mm"
+   ],
+   [
+    "Blade centres (modelled)",
+    "5.8 mm"
+   ],
+   [
+    "Element",
+    "Stamped zinc alloy, tin plated"
+   ]
+  ],
+  "tris": 200,
+  "glb": "models/auto-fuse-mini-10a.glb",
+  "thumb": "thumbs/auto-fuse-mini-10a.jpg",
+  "orbit": "-30deg 70deg auto",
+  "sources": [
+   {
+    "label": "Wikipedia -- Automotive fuse (blade fuse outline dimensions and colour code)",
+    "url": "https://en.wikipedia.org/wiki/Automotive_fuse"
+   }
+  ],
+  "reference": "Overall outline and colour code from the cited blade-fuse size table; blade width/spacing and housing height proportioned within that outline (not from a manufacturer drawing)."
+ },
+ {
+  "slug": "auto-fuse-mini-15a",
+  "name": "Mini (APM/ATM) blade fuse 15 A (blue)",
+  "family": "Automotive blade fuses",
+  "standard": "ISO 8820-3 blade fuse",
+  "category": "Automotive",
+  "key": "15 A blue · 10.9 x 3.6 x 16.3 mm",
+  "keywords": "fuse blade mini mini (apm/atm) 15a 15 amp blue car automotive fusebox",
+  "summary": "Mini (APM/ATM) plug-in blade fuse rated 15 A, in the standard blue colour. Transparent housing shows the one-piece tin-plated zinc terminals and the necked fusible link between them.",
+  "specs": [
+   [
+    "Outline (L x W x H)",
+    "10.9 x 3.6 x 16.3 mm"
+   ],
+   [
+    "Rating / colour",
+    "15 A / blue"
+   ],
+   [
+    "Housing height (modelled)",
+    "8.8 mm"
+   ],
+   [
+    "Blade width x thickness (modelled)",
+    "2.8 x 0.64 mm"
+   ],
+   [
+    "Blade centres (modelled)",
+    "5.8 mm"
+   ],
+   [
+    "Element",
+    "Stamped zinc alloy, tin plated"
+   ]
+  ],
+  "tris": 200,
+  "glb": "models/auto-fuse-mini-15a.glb",
+  "thumb": "thumbs/auto-fuse-mini-15a.jpg",
+  "orbit": "-30deg 70deg auto",
+  "sources": [
+   {
+    "label": "Wikipedia -- Automotive fuse (blade fuse outline dimensions and colour code)",
+    "url": "https://en.wikipedia.org/wiki/Automotive_fuse"
+   }
+  ],
+  "reference": "Overall outline and colour code from the cited blade-fuse size table; blade width/spacing and housing height proportioned within that outline (not from a manufacturer drawing)."
+ },
+ {
+  "slug": "auto-fuse-mini-20a",
+  "name": "Mini (APM/ATM) blade fuse 20 A (yellow)",
+  "family": "Automotive blade fuses",
+  "standard": "ISO 8820-3 blade fuse",
+  "category": "Automotive",
+  "key": "20 A yellow · 10.9 x 3.6 x 16.3 mm",
+  "keywords": "fuse blade mini mini (apm/atm) 20a 20 amp yellow car automotive fusebox",
+  "summary": "Mini (APM/ATM) plug-in blade fuse rated 20 A, in the standard yellow colour. Transparent housing shows the one-piece tin-plated zinc terminals and the necked fusible link between them.",
+  "specs": [
+   [
+    "Outline (L x W x H)",
+    "10.9 x 3.6 x 16.3 mm"
+   ],
+   [
+    "Rating / colour",
+    "20 A / yellow"
+   ],
+   [
+    "Housing height (modelled)",
+    "8.8 mm"
+   ],
+   [
+    "Blade width x thickness (modelled)",
+    "2.8 x 0.64 mm"
+   ],
+   [
+    "Blade centres (modelled)",
+    "5.8 mm"
+   ],
+   [
+    "Element",
+    "Stamped zinc alloy, tin plated"
+   ]
+  ],
+  "tris": 200,
+  "glb": "models/auto-fuse-mini-20a.glb",
+  "thumb": "thumbs/auto-fuse-mini-20a.jpg",
+  "orbit": "-30deg 70deg auto",
+  "sources": [
+   {
+    "label": "Wikipedia -- Automotive fuse (blade fuse outline dimensions and colour code)",
+    "url": "https://en.wikipedia.org/wiki/Automotive_fuse"
+   }
+  ],
+  "reference": "Overall outline and colour code from the cited blade-fuse size table; blade width/spacing and housing height proportioned within that outline (not from a manufacturer drawing)."
+ },
+ {
+  "slug": "auto-fuse-mini-30a",
+  "name": "Mini (APM/ATM) blade fuse 30 A (green)",
+  "family": "Automotive blade fuses",
+  "standard": "ISO 8820-3 blade fuse",
+  "category": "Automotive",
+  "key": "30 A green · 10.9 x 3.6 x 16.3 mm",
+  "keywords": "fuse blade mini mini (apm/atm) 30a 30 amp green car automotive fusebox",
+  "summary": "Mini (APM/ATM) plug-in blade fuse rated 30 A, in the standard green colour. Transparent housing shows the one-piece tin-plated zinc terminals and the necked fusible link between them.",
+  "specs": [
+   [
+    "Outline (L x W x H)",
+    "10.9 x 3.6 x 16.3 mm"
+   ],
+   [
+    "Rating / colour",
+    "30 A / green"
+   ],
+   [
+    "Housing height (modelled)",
+    "8.8 mm"
+   ],
+   [
+    "Blade width x thickness (modelled)",
+    "2.8 x 0.64 mm"
+   ],
+   [
+    "Blade centres (modelled)",
+    "5.8 mm"
+   ],
+   [
+    "Element",
+    "Stamped zinc alloy, tin plated"
+   ]
+  ],
+  "tris": 200,
+  "glb": "models/auto-fuse-mini-30a.glb",
+  "thumb": "thumbs/auto-fuse-mini-30a.jpg",
+  "orbit": "-30deg 70deg auto",
+  "sources": [
+   {
+    "label": "Wikipedia -- Automotive fuse (blade fuse outline dimensions and colour code)",
+    "url": "https://en.wikipedia.org/wiki/Automotive_fuse"
+   }
+  ],
+  "reference": "Overall outline and colour code from the cited blade-fuse size table; blade width/spacing and housing height proportioned within that outline (not from a manufacturer drawing)."
+ },
+ {
+  "slug": "auto-fuse-lpmini-10a",
+  "name": "Low-profile Mini blade fuse 10 A (red)",
+  "family": "Automotive blade fuses",
+  "standard": "ISO 8820-3 blade fuse",
+  "category": "Automotive",
+  "key": "10 A red · 10.9 x 3.81 x 8.73 mm",
+  "keywords": "fuse blade lpmini low-profile mini 10a 10 amp red car automotive fusebox",
+  "summary": "Low-profile Mini plug-in blade fuse rated 10 A, in the standard red colour. Transparent housing shows the one-piece tin-plated zinc terminals and the necked fusible link between them.",
+  "specs": [
+   [
+    "Outline (L x W x H)",
+    "10.9 x 3.81 x 8.73 mm"
+   ],
+   [
+    "Rating / colour",
+    "10 A / red"
+   ],
+   [
+    "Housing height (modelled)",
+    "5.0 mm"
+   ],
+   [
+    "Blade width x thickness (modelled)",
+    "2.8 x 0.64 mm"
+   ],
+   [
+    "Blade centres (modelled)",
+    "5.8 mm"
+   ],
+   [
+    "Element",
+    "Stamped zinc alloy, tin plated"
+   ]
+  ],
+  "tris": 200,
+  "glb": "models/auto-fuse-lpmini-10a.glb",
+  "thumb": "thumbs/auto-fuse-lpmini-10a.jpg",
+  "orbit": "-30deg 70deg auto",
+  "sources": [
+   {
+    "label": "Wikipedia -- Automotive fuse (blade fuse outline dimensions and colour code)",
+    "url": "https://en.wikipedia.org/wiki/Automotive_fuse"
+   }
+  ],
+  "reference": "Overall outline and colour code from the cited blade-fuse size table; blade width/spacing and housing height proportioned within that outline (not from a manufacturer drawing)."
+ },
+ {
+  "slug": "auto-fuse-lpmini-15a",
+  "name": "Low-profile Mini blade fuse 15 A (blue)",
+  "family": "Automotive blade fuses",
+  "standard": "ISO 8820-3 blade fuse",
+  "category": "Automotive",
+  "key": "15 A blue · 10.9 x 3.81 x 8.73 mm",
+  "keywords": "fuse blade lpmini low-profile mini 15a 15 amp blue car automotive fusebox",
+  "summary": "Low-profile Mini plug-in blade fuse rated 15 A, in the standard blue colour. Transparent housing shows the one-piece tin-plated zinc terminals and the necked fusible link between them.",
+  "specs": [
+   [
+    "Outline (L x W x H)",
+    "10.9 x 3.81 x 8.73 mm"
+   ],
+   [
+    "Rating / colour",
+    "15 A / blue"
+   ],
+   [
+    "Housing height (modelled)",
+    "5.0 mm"
+   ],
+   [
+    "Blade width x thickness (modelled)",
+    "2.8 x 0.64 mm"
+   ],
+   [
+    "Blade centres (modelled)",
+    "5.8 mm"
+   ],
+   [
+    "Element",
+    "Stamped zinc alloy, tin plated"
+   ]
+  ],
+  "tris": 200,
+  "glb": "models/auto-fuse-lpmini-15a.glb",
+  "thumb": "thumbs/auto-fuse-lpmini-15a.jpg",
+  "orbit": "-30deg 70deg auto",
+  "sources": [
+   {
+    "label": "Wikipedia -- Automotive fuse (blade fuse outline dimensions and colour code)",
+    "url": "https://en.wikipedia.org/wiki/Automotive_fuse"
+   }
+  ],
+  "reference": "Overall outline and colour code from the cited blade-fuse size table; blade width/spacing and housing height proportioned within that outline (not from a manufacturer drawing)."
+ },
+ {
+  "slug": "auto-fuse-lpmini-20a",
+  "name": "Low-profile Mini blade fuse 20 A (yellow)",
+  "family": "Automotive blade fuses",
+  "standard": "ISO 8820-3 blade fuse",
+  "category": "Automotive",
+  "key": "20 A yellow · 10.9 x 3.81 x 8.73 mm",
+  "keywords": "fuse blade lpmini low-profile mini 20a 20 amp yellow car automotive fusebox",
+  "summary": "Low-profile Mini plug-in blade fuse rated 20 A, in the standard yellow colour. Transparent housing shows the one-piece tin-plated zinc terminals and the necked fusible link between them.",
+  "specs": [
+   [
+    "Outline (L x W x H)",
+    "10.9 x 3.81 x 8.73 mm"
+   ],
+   [
+    "Rating / colour",
+    "20 A / yellow"
+   ],
+   [
+    "Housing height (modelled)",
+    "5.0 mm"
+   ],
+   [
+    "Blade width x thickness (modelled)",
+    "2.8 x 0.64 mm"
+   ],
+   [
+    "Blade centres (modelled)",
+    "5.8 mm"
+   ],
+   [
+    "Element",
+    "Stamped zinc alloy, tin plated"
+   ]
+  ],
+  "tris": 200,
+  "glb": "models/auto-fuse-lpmini-20a.glb",
+  "thumb": "thumbs/auto-fuse-lpmini-20a.jpg",
+  "orbit": "-30deg 70deg auto",
+  "sources": [
+   {
+    "label": "Wikipedia -- Automotive fuse (blade fuse outline dimensions and colour code)",
+    "url": "https://en.wikipedia.org/wiki/Automotive_fuse"
+   }
+  ],
+  "reference": "Overall outline and colour code from the cited blade-fuse size table; blade width/spacing and housing height proportioned within that outline (not from a manufacturer drawing)."
+ },
+ {
+  "slug": "auto-fuse-lpmini-30a",
+  "name": "Low-profile Mini blade fuse 30 A (green)",
+  "family": "Automotive blade fuses",
+  "standard": "ISO 8820-3 blade fuse",
+  "category": "Automotive",
+  "key": "30 A green · 10.9 x 3.81 x 8.73 mm",
+  "keywords": "fuse blade lpmini low-profile mini 30a 30 amp green car automotive fusebox",
+  "summary": "Low-profile Mini plug-in blade fuse rated 30 A, in the standard green colour. Transparent housing shows the one-piece tin-plated zinc terminals and the necked fusible link between them.",
+  "specs": [
+   [
+    "Outline (L x W x H)",
+    "10.9 x 3.81 x 8.73 mm"
+   ],
+   [
+    "Rating / colour",
+    "30 A / green"
+   ],
+   [
+    "Housing height (modelled)",
+    "5.0 mm"
+   ],
+   [
+    "Blade width x thickness (modelled)",
+    "2.8 x 0.64 mm"
+   ],
+   [
+    "Blade centres (modelled)",
+    "5.8 mm"
+   ],
+   [
+    "Element",
+    "Stamped zinc alloy, tin plated"
+   ]
+  ],
+  "tris": 200,
+  "glb": "models/auto-fuse-lpmini-30a.glb",
+  "thumb": "thumbs/auto-fuse-lpmini-30a.jpg",
+  "orbit": "-30deg 70deg auto",
+  "sources": [
+   {
+    "label": "Wikipedia -- Automotive fuse (blade fuse outline dimensions and colour code)",
+    "url": "https://en.wikipedia.org/wiki/Automotive_fuse"
+   }
+  ],
+  "reference": "Overall outline and colour code from the cited blade-fuse size table; blade width/spacing and housing height proportioned within that outline (not from a manufacturer drawing)."
+ },
+ {
+  "slug": "auto-fuse-micro2-10a",
+  "name": "Micro2 blade fuse 10 A (red)",
+  "family": "Automotive blade fuses",
+  "standard": "ISO 8820-3 blade fuse",
+  "category": "Automotive",
+  "key": "10 A red · 9.1 x 3.8 x 15.3 mm",
+  "keywords": "fuse blade micro2 micro2 10a 10 amp red car automotive fusebox",
+  "summary": "Micro2 plug-in blade fuse rated 10 A, in the standard red colour. Transparent housing shows the one-piece tin-plated zinc terminals and the necked fusible link between them.",
+  "specs": [
+   [
+    "Outline (L x W x H)",
+    "9.1 x 3.8 x 15.3 mm"
+   ],
+   [
+    "Rating / colour",
+    "10 A / red"
+   ],
+   [
+    "Housing height (modelled)",
+    "9.0 mm"
+   ],
+   [
+    "Blade width x thickness (modelled)",
+    "2.8 x 0.8 mm"
+   ],
+   [
+    "Blade centres (modelled)",
+    "5.3 mm"
+   ],
+   [
+    "Element",
+    "Stamped zinc alloy, tin plated"
+   ]
+  ],
+  "tris": 200,
+  "glb": "models/auto-fuse-micro2-10a.glb",
+  "thumb": "thumbs/auto-fuse-micro2-10a.jpg",
+  "orbit": "-30deg 70deg auto",
+  "sources": [
+   {
+    "label": "Wikipedia -- Automotive fuse (blade fuse outline dimensions and colour code)",
+    "url": "https://en.wikipedia.org/wiki/Automotive_fuse"
+   }
+  ],
+  "reference": "Overall outline and colour code from the cited blade-fuse size table; blade width/spacing and housing height proportioned within that outline (not from a manufacturer drawing)."
+ },
+ {
+  "slug": "auto-fuse-micro2-15a",
+  "name": "Micro2 blade fuse 15 A (blue)",
+  "family": "Automotive blade fuses",
+  "standard": "ISO 8820-3 blade fuse",
+  "category": "Automotive",
+  "key": "15 A blue · 9.1 x 3.8 x 15.3 mm",
+  "keywords": "fuse blade micro2 micro2 15a 15 amp blue car automotive fusebox",
+  "summary": "Micro2 plug-in blade fuse rated 15 A, in the standard blue colour. Transparent housing shows the one-piece tin-plated zinc terminals and the necked fusible link between them.",
+  "specs": [
+   [
+    "Outline (L x W x H)",
+    "9.1 x 3.8 x 15.3 mm"
+   ],
+   [
+    "Rating / colour",
+    "15 A / blue"
+   ],
+   [
+    "Housing height (modelled)",
+    "9.0 mm"
+   ],
+   [
+    "Blade width x thickness (modelled)",
+    "2.8 x 0.8 mm"
+   ],
+   [
+    "Blade centres (modelled)",
+    "5.3 mm"
+   ],
+   [
+    "Element",
+    "Stamped zinc alloy, tin plated"
+   ]
+  ],
+  "tris": 200,
+  "glb": "models/auto-fuse-micro2-15a.glb",
+  "thumb": "thumbs/auto-fuse-micro2-15a.jpg",
+  "orbit": "-30deg 70deg auto",
+  "sources": [
+   {
+    "label": "Wikipedia -- Automotive fuse (blade fuse outline dimensions and colour code)",
+    "url": "https://en.wikipedia.org/wiki/Automotive_fuse"
+   }
+  ],
+  "reference": "Overall outline and colour code from the cited blade-fuse size table; blade width/spacing and housing height proportioned within that outline (not from a manufacturer drawing)."
+ },
+ {
+  "slug": "auto-fuse-micro2-20a",
+  "name": "Micro2 blade fuse 20 A (yellow)",
+  "family": "Automotive blade fuses",
+  "standard": "ISO 8820-3 blade fuse",
+  "category": "Automotive",
+  "key": "20 A yellow · 9.1 x 3.8 x 15.3 mm",
+  "keywords": "fuse blade micro2 micro2 20a 20 amp yellow car automotive fusebox",
+  "summary": "Micro2 plug-in blade fuse rated 20 A, in the standard yellow colour. Transparent housing shows the one-piece tin-plated zinc terminals and the necked fusible link between them.",
+  "specs": [
+   [
+    "Outline (L x W x H)",
+    "9.1 x 3.8 x 15.3 mm"
+   ],
+   [
+    "Rating / colour",
+    "20 A / yellow"
+   ],
+   [
+    "Housing height (modelled)",
+    "9.0 mm"
+   ],
+   [
+    "Blade width x thickness (modelled)",
+    "2.8 x 0.8 mm"
+   ],
+   [
+    "Blade centres (modelled)",
+    "5.3 mm"
+   ],
+   [
+    "Element",
+    "Stamped zinc alloy, tin plated"
+   ]
+  ],
+  "tris": 200,
+  "glb": "models/auto-fuse-micro2-20a.glb",
+  "thumb": "thumbs/auto-fuse-micro2-20a.jpg",
+  "orbit": "-30deg 70deg auto",
+  "sources": [
+   {
+    "label": "Wikipedia -- Automotive fuse (blade fuse outline dimensions and colour code)",
+    "url": "https://en.wikipedia.org/wiki/Automotive_fuse"
+   }
+  ],
+  "reference": "Overall outline and colour code from the cited blade-fuse size table; blade width/spacing and housing height proportioned within that outline (not from a manufacturer drawing)."
+ },
+ {
+  "slug": "auto-fuse-micro2-30a",
+  "name": "Micro2 blade fuse 30 A (green)",
+  "family": "Automotive blade fuses",
+  "standard": "ISO 8820-3 blade fuse",
+  "category": "Automotive",
+  "key": "30 A green · 9.1 x 3.8 x 15.3 mm",
+  "keywords": "fuse blade micro2 micro2 30a 30 amp green car automotive fusebox",
+  "summary": "Micro2 plug-in blade fuse rated 30 A, in the standard green colour. Transparent housing shows the one-piece tin-plated zinc terminals and the necked fusible link between them.",
+  "specs": [
+   [
+    "Outline (L x W x H)",
+    "9.1 x 3.8 x 15.3 mm"
+   ],
+   [
+    "Rating / colour",
+    "30 A / green"
+   ],
+   [
+    "Housing height (modelled)",
+    "9.0 mm"
+   ],
+   [
+    "Blade width x thickness (modelled)",
+    "2.8 x 0.8 mm"
+   ],
+   [
+    "Blade centres (modelled)",
+    "5.3 mm"
+   ],
+   [
+    "Element",
+    "Stamped zinc alloy, tin plated"
+   ]
+  ],
+  "tris": 200,
+  "glb": "models/auto-fuse-micro2-30a.glb",
+  "thumb": "thumbs/auto-fuse-micro2-30a.jpg",
+  "orbit": "-30deg 70deg auto",
+  "sources": [
+   {
+    "label": "Wikipedia -- Automotive fuse (blade fuse outline dimensions and colour code)",
+    "url": "https://en.wikipedia.org/wiki/Automotive_fuse"
+   }
+  ],
+  "reference": "Overall outline and colour code from the cited blade-fuse size table; blade width/spacing and housing height proportioned within that outline (not from a manufacturer drawing)."
+ },
+ {
+  "slug": "auto-tire-195-65r15",
+  "name": "195/65R15 tyre on 5-spoke wheel",
+  "family": "Passenger car tyres & wheels",
+  "standard": "ISO 4000-1 / ETRTO metric size; wheel 5 x 114.3 PCD",
+  "category": "Automotive",
+  "key": "OD 634 mm · 195 mm wide · 6J x 15 rim · 5x114.3",
+  "keywords": "tire tyre 195/65r15 195/65/15 15 inch wheel rim alloy 5x114.3 5 lug car passenger",
+  "summary": "195/65R15 radial passenger tyre at its ETRTO design size, mounted on a plain 5-spoke 6J x 15 wheel (the size's measuring rim width). Generic 4-groove tread with notched shoulders; hollow carcass; no sidewall lettering.",
+  "specs": [
+   [
+    "Tyre size",
+    "195/65R15"
+   ],
+   [
+    "Section width (nominal)",
+    "195 mm"
+   ],
+   [
+    "Aspect ratio",
+    "65 %"
+   ],
+   [
+    "Section height",
+    "126.8 mm"
+   ],
+   [
+    "Overall diameter (D = d + 2H)",
+    "634.5 mm (25.0\")"
+   ],
+   [
+    "Published diameter (cross-check)",
+    "25.0\" (~635 mm) published"
+   ],
+   [
+    "Measuring rim",
+    "6J x 15 (152.4 mm)"
+   ],
+   [
+    "Bolt pattern",
+    "5 x 114.3 mm, 15 mm holes, 60° cone seats"
+   ],
+   [
+    "Centre bore",
+    "73.1 mm (typical aftermarket, hub-ring)"
+   ],
+   [
+    "Offset (modelled)",
+    "ET40"
+   ],
+   [
+    "Tread groove depth",
+    "8 mm"
+   ],
+   [
+    "Non-manifold edges",
+    "0"
+   ]
+  ],
+  "tris": 39004,
+  "glb": "models/auto-tire-195-65r15.glb",
+  "thumb": "thumbs/auto-tire-195-65r15.jpg",
+  "orbit": "-35deg 80deg auto",
+  "sources": [
+   {
+    "label": "UK legislation.gov.uk -- Directive 92/23/EEC Annex II 6.1 (tyre outer diameter D = d + 2H, H = S1 x Ra/100)",
+    "url": "https://legislation.gov.uk/eudr/1992/23/annex/II/2006-01-01"
+   },
+   {
+    "label": "tiresize.com -- 195/65R15 spec (measured rim 6\")",
+    "url": "https://tiresize.com/tires/Continental/TrueContact-Tour-195-65R15.htm"
+   },
+   {
+    "label": "Tire Rack -- What is the measuring rim width for a tire?",
+    "url": "https://www.tirerack.com/upgrade-garage/what-is-the-measuring-rim-width-for-a-tire"
+   }
+  ],
+  "reference": "Outer diameter from the ETRTO/ECE design formula D = d + 2 x S1 x Ra/100 with d = rim code x 25.4 mm; measuring rim width from the cited size table. Rim flange contour, ET and centre bore are generic modelling choices."
+ },
+ {
+  "slug": "auto-tire-205-55r16",
+  "name": "205/55R16 tyre on 5-spoke wheel",
+  "family": "Passenger car tyres & wheels",
+  "standard": "ISO 4000-1 / ETRTO metric size; wheel 5 x 114.3 PCD",
+  "category": "Automotive",
+  "key": "OD 632 mm · 205 mm wide · 6.5J x 16 rim · 5x114.3",
+  "keywords": "tire tyre 205/55r16 205/55/16 16 inch wheel rim alloy 5x114.3 5 lug car passenger",
+  "summary": "205/55R16 radial passenger tyre at its ETRTO design size, mounted on a plain 5-spoke 6.5J x 16 wheel (the size's measuring rim width). Generic 4-groove tread with notched shoulders; hollow carcass; no sidewall lettering.",
+  "specs": [
+   [
+    "Tyre size",
+    "205/55R16"
+   ],
+   [
+    "Section width (nominal)",
+    "205 mm"
+   ],
+   [
+    "Aspect ratio",
+    "55 %"
+   ],
+   [
+    "Section height",
+    "112.8 mm"
+   ],
+   [
+    "Overall diameter (D = d + 2H)",
+    "631.9 mm (24.9\")"
+   ],
+   [
+    "Published diameter (cross-check)",
+    "24.9\" (~632 mm) published"
+   ],
+   [
+    "Measuring rim",
+    "6.5J x 16 (165.1 mm)"
+   ],
+   [
+    "Bolt pattern",
+    "5 x 114.3 mm, 15 mm holes, 60° cone seats"
+   ],
+   [
+    "Centre bore",
+    "73.1 mm (typical aftermarket, hub-ring)"
+   ],
+   [
+    "Offset (modelled)",
+    "ET40"
+   ],
+   [
+    "Tread groove depth",
+    "8 mm"
+   ],
+   [
+    "Non-manifold edges",
+    "0"
+   ]
+  ],
+  "tris": 39000,
+  "glb": "models/auto-tire-205-55r16.glb",
+  "thumb": "thumbs/auto-tire-205-55r16.jpg",
+  "orbit": "-35deg 80deg auto",
+  "sources": [
+   {
+    "label": "UK legislation.gov.uk -- Directive 92/23/EEC Annex II 6.1 (tyre outer diameter D = d + 2H, H = S1 x Ra/100)",
+    "url": "https://legislation.gov.uk/eudr/1992/23/annex/II/2006-01-01"
+   },
+   {
+    "label": "Continental ExtremeContact DWS06 Plus size specs (measuring rim in brackets)",
+    "url": "https://continentaltire.com/tires/extremecontact-dws06-plus/specs"
+   },
+   {
+    "label": "Tire Rack -- What is the measuring rim width for a tire?",
+    "url": "https://www.tirerack.com/upgrade-garage/what-is-the-measuring-rim-width-for-a-tire"
+   }
+  ],
+  "reference": "Outer diameter from the ETRTO/ECE design formula D = d + 2 x S1 x Ra/100 with d = rim code x 25.4 mm; measuring rim width from the cited size table. Rim flange contour, ET and centre bore are generic modelling choices."
+ },
+ {
+  "slug": "auto-tire-215-60r16",
+  "name": "215/60R16 tyre on 5-spoke wheel",
+  "family": "Passenger car tyres & wheels",
+  "standard": "ISO 4000-1 / ETRTO metric size; wheel 5 x 114.3 PCD",
+  "category": "Automotive",
+  "key": "OD 664 mm · 215 mm wide · 6J x 16 rim · 5x114.3",
+  "keywords": "tire tyre 215/60r16 215/60/16 16 inch wheel rim alloy 5x114.3 5 lug car passenger",
+  "summary": "215/60R16 radial passenger tyre at its ETRTO design size, mounted on a plain 5-spoke 6J x 16 wheel (the size's measuring rim width). Generic 4-groove tread with notched shoulders; hollow carcass; no sidewall lettering.",
+  "specs": [
+   [
+    "Tyre size",
+    "215/60R16"
+   ],
+   [
+    "Section width (nominal)",
+    "215 mm"
+   ],
+   [
+    "Aspect ratio",
+    "60 %"
+   ],
+   [
+    "Section height",
+    "129.0 mm"
+   ],
+   [
+    "Overall diameter (D = d + 2H)",
+    "664.4 mm (26.2\")"
+   ],
+   [
+    "Published diameter (cross-check)",
+    "662 mm in the 92/23/EEC table"
+   ],
+   [
+    "Measuring rim",
+    "6J x 16 (152.4 mm)"
+   ],
+   [
+    "Bolt pattern",
+    "5 x 114.3 mm, 15 mm holes, 60° cone seats"
+   ],
+   [
+    "Centre bore",
+    "73.1 mm (typical aftermarket, hub-ring)"
+   ],
+   [
+    "Offset (modelled)",
+    "ET40"
+   ],
+   [
+    "Tread groove depth",
+    "8 mm"
+   ],
+   [
+    "Non-manifold edges",
+    "0"
+   ]
+  ],
+  "tris": 39000,
+  "glb": "models/auto-tire-215-60r16.glb",
+  "thumb": "thumbs/auto-tire-215-60r16.jpg",
+  "orbit": "-35deg 80deg auto",
+  "sources": [
+   {
+    "label": "UK legislation.gov.uk -- Directive 92/23/EEC Annex II 6.1 (tyre outer diameter D = d + 2H, H = S1 x Ra/100)",
+    "url": "https://legislation.gov.uk/eudr/1992/23/annex/II/2006-01-01"
+   },
+   {
+    "label": "Directive 92/23/EEC Annex II Appendix 5 (measuring rim / diameter / section width tables)",
+    "url": "https://legislation.gov.uk/eudr/1992/23/annex/II/appendix/5/2006-01-01"
+   },
+   {
+    "label": "Tire Rack -- What is the measuring rim width for a tire?",
+    "url": "https://www.tirerack.com/upgrade-garage/what-is-the-measuring-rim-width-for-a-tire"
+   }
+  ],
+  "reference": "Outer diameter from the ETRTO/ECE design formula D = d + 2 x S1 x Ra/100 with d = rim code x 25.4 mm; measuring rim width from the cited size table. Rim flange contour, ET and centre bore are generic modelling choices."
+ },
+ {
+  "slug": "auto-tire-225-45r17",
+  "name": "225/45R17 tyre on 5-spoke wheel",
+  "family": "Passenger car tyres & wheels",
+  "standard": "ISO 4000-1 / ETRTO metric size; wheel 5 x 114.3 PCD",
+  "category": "Automotive",
+  "key": "OD 634 mm · 225 mm wide · 7.5J x 17 rim · 5x114.3",
+  "keywords": "tire tyre 225/45r17 225/45/17 17 inch wheel rim alloy 5x114.3 5 lug car passenger",
+  "summary": "225/45R17 radial passenger tyre at its ETRTO design size, mounted on a plain 5-spoke 7.5J x 17 wheel (the size's measuring rim width). Generic 4-groove tread with notched shoulders; hollow carcass; no sidewall lettering.",
+  "specs": [
+   [
+    "Tyre size",
+    "225/45R17"
+   ],
+   [
+    "Section width (nominal)",
+    "225 mm"
+   ],
+   [
+    "Aspect ratio",
+    "45 %"
+   ],
+   [
+    "Section height",
+    "101.2 mm"
+   ],
+   [
+    "Overall diameter (D = d + 2H)",
+    "634.3 mm (25.0\")"
+   ],
+   [
+    "Published diameter (cross-check)",
+    "25.0\" (~635 mm) published"
+   ],
+   [
+    "Measuring rim",
+    "7.5J x 17 (190.5 mm)"
+   ],
+   [
+    "Bolt pattern",
+    "5 x 114.3 mm, 15 mm holes, 60° cone seats"
+   ],
+   [
+    "Centre bore",
+    "73.1 mm (typical aftermarket, hub-ring)"
+   ],
+   [
+    "Offset (modelled)",
+    "ET40"
+   ],
+   [
+    "Tread groove depth",
+    "8 mm"
+   ],
+   [
+    "Non-manifold edges",
+    "0"
+   ]
+  ],
+  "tris": 39000,
+  "glb": "models/auto-tire-225-45r17.glb",
+  "thumb": "thumbs/auto-tire-225-45r17.jpg",
+  "orbit": "-35deg 80deg auto",
+  "sources": [
+   {
+    "label": "UK legislation.gov.uk -- Directive 92/23/EEC Annex II 6.1 (tyre outer diameter D = d + 2H, H = S1 x Ra/100)",
+    "url": "https://legislation.gov.uk/eudr/1992/23/annex/II/2006-01-01"
+   },
+   {
+    "label": "Continental ExtremeContact DWS06 Plus size specs (measuring rim in brackets)",
+    "url": "https://continentaltire.com/tires/extremecontact-dws06-plus/specs"
+   },
+   {
+    "label": "Tire Rack -- What is the measuring rim width for a tire?",
+    "url": "https://www.tirerack.com/upgrade-garage/what-is-the-measuring-rim-width-for-a-tire"
+   }
+  ],
+  "reference": "Outer diameter from the ETRTO/ECE design formula D = d + 2 x S1 x Ra/100 with d = rim code x 25.4 mm; measuring rim width from the cited size table. Rim flange contour, ET and centre bore are generic modelling choices."
+ },
+ {
+  "slug": "auto-tire-225-65r17",
+  "name": "225/65R17 tyre on 5-spoke wheel",
+  "family": "Passenger car tyres & wheels",
+  "standard": "ISO 4000-1 / ETRTO metric size; wheel 5 x 114.3 PCD",
+  "category": "Automotive",
+  "key": "OD 724 mm · 225 mm wide · 6.5J x 17 rim · 5x114.3",
+  "keywords": "tire tyre 225/65r17 225/65/17 17 inch wheel rim alloy 5x114.3 5 lug car passenger",
+  "summary": "225/65R17 radial passenger tyre at its ETRTO design size, mounted on a plain 5-spoke 6.5J x 17 wheel (the size's measuring rim width). Generic 4-groove tread with notched shoulders; hollow carcass; no sidewall lettering.",
+  "specs": [
+   [
+    "Tyre size",
+    "225/65R17"
+   ],
+   [
+    "Section width (nominal)",
+    "225 mm"
+   ],
+   [
+    "Aspect ratio",
+    "65 %"
+   ],
+   [
+    "Section height",
+    "146.2 mm"
+   ],
+   [
+    "Overall diameter (D = d + 2H)",
+    "724.3 mm (28.5\")"
+   ],
+   [
+    "Published diameter (cross-check)",
+    "28.5\" (~724 mm) published"
+   ],
+   [
+    "Measuring rim",
+    "6.5J x 17 (165.1 mm)"
+   ],
+   [
+    "Bolt pattern",
+    "5 x 114.3 mm, 15 mm holes, 60° cone seats"
+   ],
+   [
+    "Centre bore",
+    "73.1 mm (typical aftermarket, hub-ring)"
+   ],
+   [
+    "Offset (modelled)",
+    "ET40"
+   ],
+   [
+    "Tread groove depth",
+    "8 mm"
+   ],
+   [
+    "Non-manifold edges",
+    "0"
+   ]
+  ],
+  "tris": 38992,
+  "glb": "models/auto-tire-225-65r17.glb",
+  "thumb": "thumbs/auto-tire-225-65r17.jpg",
+  "orbit": "-35deg 80deg auto",
+  "sources": [
+   {
+    "label": "UK legislation.gov.uk -- Directive 92/23/EEC Annex II 6.1 (tyre outer diameter D = d + 2H, H = S1 x Ra/100)",
+    "url": "https://legislation.gov.uk/eudr/1992/23/annex/II/2006-01-01"
+   },
+   {
+    "label": "Continental CrossContact LX25 size specs (measuring rim in brackets)",
+    "url": "https://continentaltire.com/tires/crosscontact-lx25/specs"
+   },
+   {
+    "label": "Tire Rack -- What is the measuring rim width for a tire?",
+    "url": "https://www.tirerack.com/upgrade-garage/what-is-the-measuring-rim-width-for-a-tire"
+   }
+  ],
+  "reference": "Outer diameter from the ETRTO/ECE design formula D = d + 2 x S1 x Ra/100 with d = rim code x 25.4 mm; measuring rim width from the cited size table. Rim flange contour, ET and centre bore are generic modelling choices."
+ },
+ {
+  "slug": "auto-tire-235-45r18",
+  "name": "235/45R18 tyre on 5-spoke wheel",
+  "family": "Passenger car tyres & wheels",
+  "standard": "ISO 4000-1 / ETRTO metric size; wheel 5 x 114.3 PCD",
+  "category": "Automotive",
+  "key": "OD 669 mm · 235 mm wide · 8J x 18 rim · 5x114.3",
+  "keywords": "tire tyre 235/45r18 235/45/18 18 inch wheel rim alloy 5x114.3 5 lug car passenger",
+  "summary": "235/45R18 radial passenger tyre at its ETRTO design size, mounted on a plain 5-spoke 8J x 18 wheel (the size's measuring rim width). Generic 4-groove tread with notched shoulders; hollow carcass; no sidewall lettering.",
+  "specs": [
+   [
+    "Tyre size",
+    "235/45R18"
+   ],
+   [
+    "Section width (nominal)",
+    "235 mm"
+   ],
+   [
+    "Aspect ratio",
+    "45 %"
+   ],
+   [
+    "Section height",
+    "105.8 mm"
+   ],
+   [
+    "Overall diameter (D = d + 2H)",
+    "668.7 mm (26.3\")"
+   ],
+   [
+    "Published diameter (cross-check)",
+    "26.3\" (~668 mm) published"
+   ],
+   [
+    "Measuring rim",
+    "8J x 18 (203.2 mm)"
+   ],
+   [
+    "Bolt pattern",
+    "5 x 114.3 mm, 15 mm holes, 60° cone seats"
+   ],
+   [
+    "Centre bore",
+    "73.1 mm (typical aftermarket, hub-ring)"
+   ],
+   [
+    "Offset (modelled)",
+    "ET40"
+   ],
+   [
+    "Tread groove depth",
+    "8 mm"
+   ],
+   [
+    "Non-manifold edges",
+    "0"
+   ]
+  ],
+  "tris": 39000,
+  "glb": "models/auto-tire-235-45r18.glb",
+  "thumb": "thumbs/auto-tire-235-45r18.jpg",
+  "orbit": "-35deg 80deg auto",
+  "sources": [
+   {
+    "label": "UK legislation.gov.uk -- Directive 92/23/EEC Annex II 6.1 (tyre outer diameter D = d + 2H, H = S1 x Ra/100)",
+    "url": "https://legislation.gov.uk/eudr/1992/23/annex/II/2006-01-01"
+   },
+   {
+    "label": "Continental ExtremeContact DWS06 Plus size specs (measuring rim in brackets)",
+    "url": "https://continentaltire.com/tires/extremecontact-dws06-plus/specs"
+   },
+   {
+    "label": "Tire Rack -- What is the measuring rim width for a tire?",
+    "url": "https://www.tirerack.com/upgrade-garage/what-is-the-measuring-rim-width-for-a-tire"
+   }
+  ],
+  "reference": "Outer diameter from the ETRTO/ECE design formula D = d + 2 x S1 x Ra/100 with d = rim code x 25.4 mm; measuring rim width from the cited size table. Rim flange contour, ET and centre bore are generic modelling choices."
+ },
+ {
+  "slug": "auto-tire-245-40r18",
+  "name": "245/40R18 tyre on 5-spoke wheel",
+  "family": "Passenger car tyres & wheels",
+  "standard": "ISO 4000-1 / ETRTO metric size; wheel 5 x 114.3 PCD",
+  "category": "Automotive",
+  "key": "OD 653 mm · 245 mm wide · 8.5J x 18 rim · 5x114.3",
+  "keywords": "tire tyre 245/40r18 245/40/18 18 inch wheel rim alloy 5x114.3 5 lug car passenger",
+  "summary": "245/40R18 radial passenger tyre at its ETRTO design size, mounted on a plain 5-spoke 8.5J x 18 wheel (the size's measuring rim width). Generic 4-groove tread with notched shoulders; hollow carcass; no sidewall lettering.",
+  "specs": [
+   [
+    "Tyre size",
+    "245/40R18"
+   ],
+   [
+    "Section width (nominal)",
+    "245 mm"
+   ],
+   [
+    "Aspect ratio",
+    "40 %"
+   ],
+   [
+    "Section height",
+    "98.0 mm"
+   ],
+   [
+    "Overall diameter (D = d + 2H)",
+    "653.2 mm (25.7\")"
+   ],
+   [
+    "Published diameter (cross-check)",
+    "25.7\" (~653 mm) published"
+   ],
+   [
+    "Measuring rim",
+    "8.5J x 18 (215.9 mm)"
+   ],
+   [
+    "Bolt pattern",
+    "5 x 114.3 mm, 15 mm holes, 60° cone seats"
+   ],
+   [
+    "Centre bore",
+    "73.1 mm (typical aftermarket, hub-ring)"
+   ],
+   [
+    "Offset (modelled)",
+    "ET40"
+   ],
+   [
+    "Tread groove depth",
+    "8 mm"
+   ],
+   [
+    "Non-manifold edges",
+    "0"
+   ]
+  ],
+  "tris": 39000,
+  "glb": "models/auto-tire-245-40r18.glb",
+  "thumb": "thumbs/auto-tire-245-40r18.jpg",
+  "orbit": "-35deg 80deg auto",
+  "sources": [
+   {
+    "label": "UK legislation.gov.uk -- Directive 92/23/EEC Annex II 6.1 (tyre outer diameter D = d + 2H, H = S1 x Ra/100)",
+    "url": "https://legislation.gov.uk/eudr/1992/23/annex/II/2006-01-01"
+   },
+   {
+    "label": "Continental ExtremeContact DWS06 Plus size specs (measuring rim in brackets)",
+    "url": "https://continentaltire.com/tires/extremecontact-dws06-plus/specs"
+   },
+   {
+    "label": "Tire Rack -- What is the measuring rim width for a tire?",
+    "url": "https://www.tirerack.com/upgrade-garage/what-is-the-measuring-rim-width-for-a-tire"
+   }
+  ],
+  "reference": "Outer diameter from the ETRTO/ECE design formula D = d + 2 x S1 x Ra/100 with d = rim code x 25.4 mm; measuring rim width from the cited size table. Rim flange contour, ET and centre bore are generic modelling choices."
+ },
+ {
+  "slug": "auto-tire-255-55r18",
+  "name": "255/55R18 tyre on 5-spoke wheel",
+  "family": "Passenger car tyres & wheels",
+  "standard": "ISO 4000-1 / ETRTO metric size; wheel 5 x 114.3 PCD",
+  "category": "Automotive",
+  "key": "OD 738 mm · 255 mm wide · 8J x 18 rim · 5x114.3",
+  "keywords": "tire tyre 255/55r18 255/55/18 18 inch wheel rim alloy 5x114.3 5 lug car passenger",
+  "summary": "255/55R18 radial passenger tyre at its ETRTO design size, mounted on a plain 5-spoke 8J x 18 wheel (the size's measuring rim width). Generic 4-groove tread with notched shoulders; hollow carcass; no sidewall lettering.",
+  "specs": [
+   [
+    "Tyre size",
+    "255/55R18"
+   ],
+   [
+    "Section width (nominal)",
+    "255 mm"
+   ],
+   [
+    "Aspect ratio",
+    "55 %"
+   ],
+   [
+    "Section height",
+    "140.2 mm"
+   ],
+   [
+    "Overall diameter (D = d + 2H)",
+    "737.7 mm (29.0\")"
+   ],
+   [
+    "Published diameter (cross-check)",
+    "29.0\" (~737 mm) published"
+   ],
+   [
+    "Measuring rim",
+    "8J x 18 (203.2 mm)"
+   ],
+   [
+    "Bolt pattern",
+    "5 x 114.3 mm, 15 mm holes, 60° cone seats"
+   ],
+   [
+    "Centre bore",
+    "73.1 mm (typical aftermarket, hub-ring)"
+   ],
+   [
+    "Offset (modelled)",
+    "ET40"
+   ],
+   [
+    "Tread groove depth",
+    "8 mm"
+   ],
+   [
+    "Non-manifold edges",
+    "0"
+   ]
+  ],
+  "tris": 39000,
+  "glb": "models/auto-tire-255-55r18.glb",
+  "thumb": "thumbs/auto-tire-255-55r18.jpg",
+  "orbit": "-35deg 80deg auto",
+  "sources": [
+   {
+    "label": "UK legislation.gov.uk -- Directive 92/23/EEC Annex II 6.1 (tyre outer diameter D = d + 2H, H = S1 x Ra/100)",
+    "url": "https://legislation.gov.uk/eudr/1992/23/annex/II/2006-01-01"
+   },
+   {
+    "label": "Continental CrossContact LX25 size specs (measuring rim in brackets)",
+    "url": "https://continentaltire.com/tires/crosscontact-lx25/specs"
+   },
+   {
+    "label": "Tire Rack -- What is the measuring rim width for a tire?",
+    "url": "https://www.tirerack.com/upgrade-garage/what-is-the-measuring-rim-width-for-a-tire"
+   }
+  ],
+  "reference": "Outer diameter from the ETRTO/ECE design formula D = d + 2 x S1 x Ra/100 with d = rim code x 25.4 mm; measuring rim width from the cited size table. Rim flange contour, ET and centre bore are generic modelling choices."
+ },
+ {
+  "slug": "auto-tire-265-70r17",
+  "name": "265/70R17 tyre on 5-spoke wheel",
+  "family": "Passenger car tyres & wheels",
+  "standard": "ISO 4000-1 / ETRTO metric size; wheel 5 x 114.3 PCD",
+  "category": "Automotive",
+  "key": "OD 803 mm · 265 mm wide · 8J x 17 rim · 5x114.3",
+  "keywords": "tire tyre 265/70r17 265/70/17 17 inch wheel rim alloy 5x114.3 5 lug car passenger",
+  "summary": "265/70R17 radial passenger tyre at its ETRTO design size, mounted on a plain 5-spoke 8J x 17 wheel (the size's measuring rim width). Generic 4-groove tread with notched shoulders; hollow carcass; no sidewall lettering.",
+  "specs": [
+   [
+    "Tyre size",
+    "265/70R17"
+   ],
+   [
+    "Section width (nominal)",
+    "265 mm"
+   ],
+   [
+    "Aspect ratio",
+    "70 %"
+   ],
+   [
+    "Section height",
+    "185.5 mm"
+   ],
+   [
+    "Overall diameter (D = d + 2H)",
+    "802.8 mm (31.6\")"
+   ],
+   [
+    "Published diameter (cross-check)",
+    "31.6\" (~803 mm) published"
+   ],
+   [
+    "Measuring rim",
+    "8J x 17 (203.2 mm)"
+   ],
+   [
+    "Bolt pattern",
+    "5 x 114.3 mm, 15 mm holes, 60° cone seats"
+   ],
+   [
+    "Centre bore",
+    "73.1 mm (typical aftermarket, hub-ring)"
+   ],
+   [
+    "Offset (modelled)",
+    "ET40"
+   ],
+   [
+    "Tread groove depth",
+    "8 mm"
+   ],
+   [
+    "Non-manifold edges",
+    "0"
+   ]
+  ],
+  "tris": 39000,
+  "glb": "models/auto-tire-265-70r17.glb",
+  "thumb": "thumbs/auto-tire-265-70r17.jpg",
+  "orbit": "-35deg 80deg auto",
+  "sources": [
+   {
+    "label": "UK legislation.gov.uk -- Directive 92/23/EEC Annex II 6.1 (tyre outer diameter D = d + 2H, H = S1 x Ra/100)",
+    "url": "https://legislation.gov.uk/eudr/1992/23/annex/II/2006-01-01"
+   },
+   {
+    "label": "tiresize.com -- 265/70R17 spec (measured rim 8\")",
+    "url": "https://tiresize.com/tires/Continental/TerrainContact-HT-265-70R17.htm"
+   },
+   {
+    "label": "Tire Rack -- What is the measuring rim width for a tire?",
+    "url": "https://www.tirerack.com/upgrade-garage/what-is-the-measuring-rim-width-for-a-tire"
+   }
+  ],
+  "reference": "Outer diameter from the ETRTO/ECE design formula D = d + 2 x S1 x Ra/100 with d = rim code x 25.4 mm; measuring rim width from the cited size table. Rim flange contour, ET and centre bore are generic modelling choices."
+ },
+ {
+  "slug": "auto-tire-275-55r20",
+  "name": "275/55R20 tyre on 5-spoke wheel",
+  "family": "Passenger car tyres & wheels",
+  "standard": "ISO 4000-1 / ETRTO metric size; wheel 5 x 114.3 PCD",
+  "category": "Automotive",
+  "key": "OD 810 mm · 275 mm wide · 8.5J x 20 rim · 5x114.3",
+  "keywords": "tire tyre 275/55r20 275/55/20 20 inch wheel rim alloy 5x114.3 5 lug car passenger",
+  "summary": "275/55R20 radial passenger tyre at its ETRTO design size, mounted on a plain 5-spoke 8.5J x 20 wheel (the size's measuring rim width). Generic 4-groove tread with notched shoulders; hollow carcass; no sidewall lettering.",
+  "specs": [
+   [
+    "Tyre size",
+    "275/55R20"
+   ],
+   [
+    "Section width (nominal)",
+    "275 mm"
+   ],
+   [
+    "Aspect ratio",
+    "55 %"
+   ],
+   [
+    "Section height",
+    "151.2 mm"
+   ],
+   [
+    "Overall diameter (D = d + 2H)",
+    "810.5 mm (31.9\")"
+   ],
+   [
+    "Published diameter (cross-check)",
+    "31.9\" (~810 mm) published"
+   ],
+   [
+    "Measuring rim",
+    "8.5J x 20 (215.9 mm)"
+   ],
+   [
+    "Bolt pattern",
+    "5 x 114.3 mm, 15 mm holes, 60° cone seats"
+   ],
+   [
+    "Centre bore",
+    "73.1 mm (typical aftermarket, hub-ring)"
+   ],
+   [
+    "Offset (modelled)",
+    "ET40"
+   ],
+   [
+    "Tread groove depth",
+    "8 mm"
+   ],
+   [
+    "Non-manifold edges",
+    "0"
+   ]
+  ],
+  "tris": 38992,
+  "glb": "models/auto-tire-275-55r20.glb",
+  "thumb": "thumbs/auto-tire-275-55r20.jpg",
+  "orbit": "-35deg 80deg auto",
+  "sources": [
+   {
+    "label": "UK legislation.gov.uk -- Directive 92/23/EEC Annex II 6.1 (tyre outer diameter D = d + 2H, H = S1 x Ra/100)",
+    "url": "https://legislation.gov.uk/eudr/1992/23/annex/II/2006-01-01"
+   },
+   {
+    "label": "Continental TerrainContact AT size specs (measuring rim in brackets)",
+    "url": "https://continentaltire.com/tires/terraincontact-at/specs"
+   },
+   {
+    "label": "Tire Rack -- What is the measuring rim width for a tire?",
+    "url": "https://www.tirerack.com/upgrade-garage/what-is-the-measuring-rim-width-for-a-tire"
+   }
+  ],
+  "reference": "Outer diameter from the ETRTO/ECE design formula D = d + 2 x S1 x Ra/100 with d = rim code x 25.4 mm; measuring rim width from the cited size table. Rim flange contour, ET and centre bore are generic modelling choices."
+ }
+]
