@@ -1,0 +1,3323 @@
+[
+ {
+  "slug": "bearing-623-zz",
+  "name": "623-ZZ deep groove ball bearing (3×10×4)",
+  "family": "Deep groove ball bearings",
+  "standard": "ISO 15 boundary dimensions / ISO 582 chamfers",
+  "category": "Bearings",
+  "key": "3 × 10 × 4 mm · ZZ shielded · r min 0.15 mm",
+  "keywords": "623 623zz 623-2z 6232rs 623-2rs ball bearing deep groove 3x10x4 3mm bore shielded metal shield miniature skate printer",
+  "summary": "Single-row deep groove ball bearing 623 (miniature series), 3 mm bore, 10 mm OD, 4 mm wide, with two pressed-steel shields (ZZ) crimped into a groove in the outer ring, with an embossed step ring and a small non-contact gap to the inner ring. Rings are bearing steel with ISO 582 edge radii; the balls sit hidden behind the shields and are not modelled.",
+  "specs": [
+   [
+    "Designation",
+    "623-ZZ"
+   ],
+   [
+    "Bore d",
+    "3 mm"
+   ],
+   [
+    "Outside diameter D",
+    "10 mm"
+   ],
+   [
+    "Width B",
+    "4 mm"
+   ],
+   [
+    "Chamfer r s min",
+    "0.15 mm (modelled 0.21 mm)"
+   ],
+   [
+    "Series",
+    "Miniature — ISO 15 diameter series 2 (miniature 62x / 60x)"
+   ],
+   [
+    "Closure",
+    "2 steel shields (non-contact)"
+   ],
+   [
+    "Material",
+    "Bearing steel rings, steel shields"
+   ],
+   [
+    "Origin",
+    "Centre of bearing, axis +Z"
+   ]
+  ],
+  "tris": 18240,
+  "glb": "models/bearing-623-zz.glb",
+  "thumb": "thumbs/bearing-623-zz.jpg",
+  "orbit": "20deg 40deg auto",
+  "sources": [
+   {
+    "label": "NSK — Miniature ball bearings catalog (d, D, B, r min)",
+    "url": "https://www.nsk.com/content/dam/nsk/am/en_us/documents/bearings-americas/Miniature%20Ball%20Bearings.pdf"
+   },
+   {
+    "label": "Kinex — Miniature single row deep groove ball bearings (dimension table)",
+    "url": "https://www.kinex.sk/products/miniature-single-row-deep-groove-ball-bearings/"
+   }
+  ],
+  "reference": "d × D × B and r s min from the ISO 15 tables reproduced by the sources; edge radius 1.4 × r s min (within ISO 582 limits); shield/seal and land proportions typical of single-row deep groove bearings."
+ },
+ {
+  "slug": "bearing-624-zz",
+  "name": "624-ZZ deep groove ball bearing (4×13×5)",
+  "family": "Deep groove ball bearings",
+  "standard": "ISO 15 boundary dimensions / ISO 582 chamfers",
+  "category": "Bearings",
+  "key": "4 × 13 × 5 mm · ZZ shielded · r min 0.2 mm",
+  "keywords": "624 624zz 624-2z 6242rs 624-2rs ball bearing deep groove 4x13x5 4mm bore shielded metal shield miniature skate printer",
+  "summary": "Single-row deep groove ball bearing 624 (miniature series), 4 mm bore, 13 mm OD, 5 mm wide, with two pressed-steel shields (ZZ) crimped into a groove in the outer ring, with an embossed step ring and a small non-contact gap to the inner ring. Rings are bearing steel with ISO 582 edge radii; the balls sit hidden behind the shields and are not modelled.",
+  "specs": [
+   [
+    "Designation",
+    "624-ZZ"
+   ],
+   [
+    "Bore d",
+    "4 mm"
+   ],
+   [
+    "Outside diameter D",
+    "13 mm"
+   ],
+   [
+    "Width B",
+    "5 mm"
+   ],
+   [
+    "Chamfer r s min",
+    "0.2 mm (modelled 0.28 mm)"
+   ],
+   [
+    "Series",
+    "Miniature — ISO 15 diameter series 2 (miniature 62x / 60x)"
+   ],
+   [
+    "Closure",
+    "2 steel shields (non-contact)"
+   ],
+   [
+    "Material",
+    "Bearing steel rings, steel shields"
+   ],
+   [
+    "Origin",
+    "Centre of bearing, axis +Z"
+   ]
+  ],
+  "tris": 19520,
+  "glb": "models/bearing-624-zz.glb",
+  "thumb": "thumbs/bearing-624-zz.jpg",
+  "orbit": "20deg 40deg auto",
+  "sources": [
+   {
+    "label": "NSK — Miniature ball bearings catalog (d, D, B, r min)",
+    "url": "https://www.nsk.com/content/dam/nsk/am/en_us/documents/bearings-americas/Miniature%20Ball%20Bearings.pdf"
+   },
+   {
+    "label": "Kinex — Miniature single row deep groove ball bearings (dimension table)",
+    "url": "https://www.kinex.sk/products/miniature-single-row-deep-groove-ball-bearings/"
+   }
+  ],
+  "reference": "d × D × B and r s min from the ISO 15 tables reproduced by the sources; edge radius 1.4 × r s min (within ISO 582 limits); shield/seal and land proportions typical of single-row deep groove bearings."
+ },
+ {
+  "slug": "bearing-625-zz",
+  "name": "625-ZZ deep groove ball bearing (5×16×5)",
+  "family": "Deep groove ball bearings",
+  "standard": "ISO 15 boundary dimensions / ISO 582 chamfers",
+  "category": "Bearings",
+  "key": "5 × 16 × 5 mm · ZZ shielded · r min 0.3 mm",
+  "keywords": "625 625zz 625-2z 6252rs 625-2rs ball bearing deep groove 5x16x5 5mm bore shielded metal shield miniature skate printer",
+  "summary": "Single-row deep groove ball bearing 625 (miniature series), 5 mm bore, 16 mm OD, 5 mm wide, with two pressed-steel shields (ZZ) crimped into a groove in the outer ring, with an embossed step ring and a small non-contact gap to the inner ring. Rings are bearing steel with ISO 582 edge radii; the balls sit hidden behind the shields and are not modelled.",
+  "specs": [
+   [
+    "Designation",
+    "625-ZZ"
+   ],
+   [
+    "Bore d",
+    "5 mm"
+   ],
+   [
+    "Outside diameter D",
+    "16 mm"
+   ],
+   [
+    "Width B",
+    "5 mm"
+   ],
+   [
+    "Chamfer r s min",
+    "0.3 mm (modelled 0.42 mm)"
+   ],
+   [
+    "Series",
+    "Miniature — ISO 15 diameter series 2 (miniature 62x / 60x)"
+   ],
+   [
+    "Closure",
+    "2 steel shields (non-contact)"
+   ],
+   [
+    "Material",
+    "Bearing steel rings, steel shields"
+   ],
+   [
+    "Origin",
+    "Centre of bearing, axis +Z"
+   ]
+  ],
+  "tris": 19520,
+  "glb": "models/bearing-625-zz.glb",
+  "thumb": "thumbs/bearing-625-zz.jpg",
+  "orbit": "20deg 40deg auto",
+  "sources": [
+   {
+    "label": "NSK — Miniature ball bearings catalog (d, D, B, r min)",
+    "url": "https://www.nsk.com/content/dam/nsk/am/en_us/documents/bearings-americas/Miniature%20Ball%20Bearings.pdf"
+   },
+   {
+    "label": "Kinex — Miniature single row deep groove ball bearings (dimension table)",
+    "url": "https://www.kinex.sk/products/miniature-single-row-deep-groove-ball-bearings/"
+   }
+  ],
+  "reference": "d × D × B and r s min from the ISO 15 tables reproduced by the sources; edge radius 1.4 × r s min (within ISO 582 limits); shield/seal and land proportions typical of single-row deep groove bearings."
+ },
+ {
+  "slug": "bearing-626-zz",
+  "name": "626-ZZ deep groove ball bearing (6×19×6)",
+  "family": "Deep groove ball bearings",
+  "standard": "ISO 15 boundary dimensions / ISO 582 chamfers",
+  "category": "Bearings",
+  "key": "6 × 19 × 6 mm · ZZ shielded · r min 0.3 mm",
+  "keywords": "626 626zz 626-2z 6262rs 626-2rs ball bearing deep groove 6x19x6 6mm bore shielded metal shield miniature skate printer",
+  "summary": "Single-row deep groove ball bearing 626 (miniature series), 6 mm bore, 19 mm OD, 6 mm wide, with two pressed-steel shields (ZZ) crimped into a groove in the outer ring, with an embossed step ring and a small non-contact gap to the inner ring. Rings are bearing steel with ISO 582 edge radii; the balls sit hidden behind the shields and are not modelled.",
+  "specs": [
+   [
+    "Designation",
+    "626-ZZ"
+   ],
+   [
+    "Bore d",
+    "6 mm"
+   ],
+   [
+    "Outside diameter D",
+    "19 mm"
+   ],
+   [
+    "Width B",
+    "6 mm"
+   ],
+   [
+    "Chamfer r s min",
+    "0.3 mm (modelled 0.42 mm)"
+   ],
+   [
+    "Series",
+    "Miniature — ISO 15 diameter series 2 (miniature 62x / 60x)"
+   ],
+   [
+    "Closure",
+    "2 steel shields (non-contact)"
+   ],
+   [
+    "Material",
+    "Bearing steel rings, steel shields"
+   ],
+   [
+    "Origin",
+    "Centre of bearing, axis +Z"
+   ]
+  ],
+  "tris": 19520,
+  "glb": "models/bearing-626-zz.glb",
+  "thumb": "thumbs/bearing-626-zz.jpg",
+  "orbit": "20deg 40deg auto",
+  "sources": [
+   {
+    "label": "NSK — Miniature ball bearings catalog (d, D, B, r min)",
+    "url": "https://www.nsk.com/content/dam/nsk/am/en_us/documents/bearings-americas/Miniature%20Ball%20Bearings.pdf"
+   },
+   {
+    "label": "Kinex — Miniature single row deep groove ball bearings (dimension table)",
+    "url": "https://www.kinex.sk/products/miniature-single-row-deep-groove-ball-bearings/"
+   }
+  ],
+  "reference": "d × D × B and r s min from the ISO 15 tables reproduced by the sources; edge radius 1.4 × r s min (within ISO 582 limits); shield/seal and land proportions typical of single-row deep groove bearings."
+ },
+ {
+  "slug": "bearing-627-zz",
+  "name": "627-ZZ deep groove ball bearing (7×22×7)",
+  "family": "Deep groove ball bearings",
+  "standard": "ISO 15 boundary dimensions / ISO 582 chamfers",
+  "category": "Bearings",
+  "key": "7 × 22 × 7 mm · ZZ shielded · r min 0.3 mm",
+  "keywords": "627 627zz 627-2z 6272rs 627-2rs ball bearing deep groove 7x22x7 7mm bore shielded metal shield miniature skate printer",
+  "summary": "Single-row deep groove ball bearing 627 (miniature series), 7 mm bore, 22 mm OD, 7 mm wide, with two pressed-steel shields (ZZ) crimped into a groove in the outer ring, with an embossed step ring and a small non-contact gap to the inner ring. Rings are bearing steel with ISO 582 edge radii; the balls sit hidden behind the shields and are not modelled.",
+  "specs": [
+   [
+    "Designation",
+    "627-ZZ"
+   ],
+   [
+    "Bore d",
+    "7 mm"
+   ],
+   [
+    "Outside diameter D",
+    "22 mm"
+   ],
+   [
+    "Width B",
+    "7 mm"
+   ],
+   [
+    "Chamfer r s min",
+    "0.3 mm (modelled 0.42 mm)"
+   ],
+   [
+    "Series",
+    "Miniature — ISO 15 diameter series 2 (miniature 62x / 60x)"
+   ],
+   [
+    "Closure",
+    "2 steel shields (non-contact)"
+   ],
+   [
+    "Material",
+    "Bearing steel rings, steel shields"
+   ],
+   [
+    "Origin",
+    "Centre of bearing, axis +Z"
+   ]
+  ],
+  "tris": 19520,
+  "glb": "models/bearing-627-zz.glb",
+  "thumb": "thumbs/bearing-627-zz.jpg",
+  "orbit": "20deg 40deg auto",
+  "sources": [
+   {
+    "label": "NSK — Miniature ball bearings catalog (d, D, B, r min)",
+    "url": "https://www.nsk.com/content/dam/nsk/am/en_us/documents/bearings-americas/Miniature%20Ball%20Bearings.pdf"
+   },
+   {
+    "label": "Kinex — Miniature single row deep groove ball bearings (dimension table)",
+    "url": "https://www.kinex.sk/products/miniature-single-row-deep-groove-ball-bearings/"
+   }
+  ],
+  "reference": "d × D × B and r s min from the ISO 15 tables reproduced by the sources; edge radius 1.4 × r s min (within ISO 582 limits); shield/seal and land proportions typical of single-row deep groove bearings."
+ },
+ {
+  "slug": "bearing-608-zz",
+  "name": "608-ZZ deep groove ball bearing (8×22×7)",
+  "family": "Deep groove ball bearings",
+  "standard": "ISO 15 boundary dimensions / ISO 582 chamfers",
+  "category": "Bearings",
+  "key": "8 × 22 × 7 mm · ZZ shielded · r min 0.3 mm",
+  "keywords": "608 608zz 608-2z 6082rs 608-2rs ball bearing deep groove 8x22x7 8mm bore shielded metal shield miniature skate printer",
+  "summary": "Single-row deep groove ball bearing 608 (miniature series), 8 mm bore, 22 mm OD, 7 mm wide, with two pressed-steel shields (ZZ) crimped into a groove in the outer ring, with an embossed step ring and a small non-contact gap to the inner ring. Rings are bearing steel with ISO 582 edge radii; the balls sit hidden behind the shields and are not modelled.",
+  "specs": [
+   [
+    "Designation",
+    "608-ZZ"
+   ],
+   [
+    "Bore d",
+    "8 mm"
+   ],
+   [
+    "Outside diameter D",
+    "22 mm"
+   ],
+   [
+    "Width B",
+    "7 mm"
+   ],
+   [
+    "Chamfer r s min",
+    "0.3 mm (modelled 0.42 mm)"
+   ],
+   [
+    "Series",
+    "Miniature — ISO 15 diameter series 2 (miniature 62x / 60x)"
+   ],
+   [
+    "Closure",
+    "2 steel shields (non-contact)"
+   ],
+   [
+    "Material",
+    "Bearing steel rings, steel shields"
+   ],
+   [
+    "Origin",
+    "Centre of bearing, axis +Z"
+   ]
+  ],
+  "tris": 19520,
+  "glb": "models/bearing-608-zz.glb",
+  "thumb": "thumbs/bearing-608-zz.jpg",
+  "orbit": "20deg 40deg auto",
+  "sources": [
+   {
+    "label": "NSK — Miniature ball bearings catalog (d, D, B, r min)",
+    "url": "https://www.nsk.com/content/dam/nsk/am/en_us/documents/bearings-americas/Miniature%20Ball%20Bearings.pdf"
+   },
+   {
+    "label": "Kinex — Miniature single row deep groove ball bearings (dimension table)",
+    "url": "https://www.kinex.sk/products/miniature-single-row-deep-groove-ball-bearings/"
+   }
+  ],
+  "reference": "d × D × B and r s min from the ISO 15 tables reproduced by the sources; edge radius 1.4 × r s min (within ISO 582 limits); shield/seal and land proportions typical of single-row deep groove bearings."
+ },
+ {
+  "slug": "bearing-609-zz",
+  "name": "609-ZZ deep groove ball bearing (9×24×7)",
+  "family": "Deep groove ball bearings",
+  "standard": "ISO 15 boundary dimensions / ISO 582 chamfers",
+  "category": "Bearings",
+  "key": "9 × 24 × 7 mm · ZZ shielded · r min 0.3 mm",
+  "keywords": "609 609zz 609-2z 6092rs 609-2rs ball bearing deep groove 9x24x7 9mm bore shielded metal shield miniature skate printer",
+  "summary": "Single-row deep groove ball bearing 609 (miniature series), 9 mm bore, 24 mm OD, 7 mm wide, with two pressed-steel shields (ZZ) crimped into a groove in the outer ring, with an embossed step ring and a small non-contact gap to the inner ring. Rings are bearing steel with ISO 582 edge radii; the balls sit hidden behind the shields and are not modelled.",
+  "specs": [
+   [
+    "Designation",
+    "609-ZZ"
+   ],
+   [
+    "Bore d",
+    "9 mm"
+   ],
+   [
+    "Outside diameter D",
+    "24 mm"
+   ],
+   [
+    "Width B",
+    "7 mm"
+   ],
+   [
+    "Chamfer r s min",
+    "0.3 mm (modelled 0.42 mm)"
+   ],
+   [
+    "Series",
+    "Miniature — ISO 15 diameter series 2 (miniature 62x / 60x)"
+   ],
+   [
+    "Closure",
+    "2 steel shields (non-contact)"
+   ],
+   [
+    "Material",
+    "Bearing steel rings, steel shields"
+   ],
+   [
+    "Origin",
+    "Centre of bearing, axis +Z"
+   ]
+  ],
+  "tris": 19520,
+  "glb": "models/bearing-609-zz.glb",
+  "thumb": "thumbs/bearing-609-zz.jpg",
+  "orbit": "20deg 40deg auto",
+  "sources": [
+   {
+    "label": "NSK — Miniature ball bearings catalog (d, D, B, r min)",
+    "url": "https://www.nsk.com/content/dam/nsk/am/en_us/documents/bearings-americas/Miniature%20Ball%20Bearings.pdf"
+   },
+   {
+    "label": "Kinex — Miniature single row deep groove ball bearings (dimension table)",
+    "url": "https://www.kinex.sk/products/miniature-single-row-deep-groove-ball-bearings/"
+   }
+  ],
+  "reference": "d × D × B and r s min from the ISO 15 tables reproduced by the sources; edge radius 1.4 × r s min (within ISO 582 limits); shield/seal and land proportions typical of single-row deep groove bearings."
+ },
+ {
+  "slug": "bearing-6800-zz",
+  "name": "6800-ZZ deep groove ball bearing (10×19×5)",
+  "family": "Deep groove ball bearings",
+  "standard": "ISO 15 boundary dimensions / ISO 582 chamfers",
+  "category": "Bearings",
+  "key": "10 × 19 × 5 mm · ZZ shielded · r min 0.3 mm",
+  "keywords": "6800 6800zz 6800-2z 68002rs 6800-2rs ball bearing deep groove 10x19x5 10mm bore shielded metal shield thin section skate printer",
+  "summary": "Single-row deep groove ball bearing 6800 (thin section series), 10 mm bore, 19 mm OD, 5 mm wide, with two pressed-steel shields (ZZ) crimped into a groove in the outer ring, with an embossed step ring and a small non-contact gap to the inner ring. Rings are bearing steel with ISO 582 edge radii; the balls sit hidden behind the shields and are not modelled.",
+  "specs": [
+   [
+    "Designation",
+    "6800-ZZ"
+   ],
+   [
+    "Bore d",
+    "10 mm"
+   ],
+   [
+    "Outside diameter D",
+    "19 mm"
+   ],
+   [
+    "Width B",
+    "5 mm"
+   ],
+   [
+    "Chamfer r s min",
+    "0.3 mm (modelled 0.42 mm)"
+   ],
+   [
+    "Series",
+    "Thin section — ISO 15 dimension series 18"
+   ],
+   [
+    "Closure",
+    "2 steel shields (non-contact)"
+   ],
+   [
+    "Material",
+    "Bearing steel rings, steel shields"
+   ],
+   [
+    "Origin",
+    "Centre of bearing, axis +Z"
+   ]
+  ],
+  "tris": 19520,
+  "glb": "models/bearing-6800-zz.glb",
+  "thumb": "thumbs/bearing-6800-zz.jpg",
+  "orbit": "20deg 40deg auto",
+  "sources": [
+   {
+    "label": "igus — Ball bearing dimension table (6800/6900 series d x D x B)",
+    "url": "https://www.igus.co.uk/ball-bearings/wiki/ball-bearing-dimension-table"
+   },
+   {
+    "label": "6000/6200/6300/6800/6900 dimension table incl. r min (PDF)",
+    "url": "https://cdn.shopify.com/s/files/1/0263/9193/7069/files/6000-6200-6300-6800-6900-NR.pdf"
+   }
+  ],
+  "reference": "d × D × B and r s min from the ISO 15 tables reproduced by the sources; edge radius 1.4 × r s min (within ISO 582 limits); shield/seal and land proportions typical of single-row deep groove bearings."
+ },
+ {
+  "slug": "bearing-6801-zz",
+  "name": "6801-ZZ deep groove ball bearing (12×21×5)",
+  "family": "Deep groove ball bearings",
+  "standard": "ISO 15 boundary dimensions / ISO 582 chamfers",
+  "category": "Bearings",
+  "key": "12 × 21 × 5 mm · ZZ shielded · r min 0.3 mm",
+  "keywords": "6801 6801zz 6801-2z 68012rs 6801-2rs ball bearing deep groove 12x21x5 12mm bore shielded metal shield thin section skate printer",
+  "summary": "Single-row deep groove ball bearing 6801 (thin section series), 12 mm bore, 21 mm OD, 5 mm wide, with two pressed-steel shields (ZZ) crimped into a groove in the outer ring, with an embossed step ring and a small non-contact gap to the inner ring. Rings are bearing steel with ISO 582 edge radii; the balls sit hidden behind the shields and are not modelled.",
+  "specs": [
+   [
+    "Designation",
+    "6801-ZZ"
+   ],
+   [
+    "Bore d",
+    "12 mm"
+   ],
+   [
+    "Outside diameter D",
+    "21 mm"
+   ],
+   [
+    "Width B",
+    "5 mm"
+   ],
+   [
+    "Chamfer r s min",
+    "0.3 mm (modelled 0.42 mm)"
+   ],
+   [
+    "Series",
+    "Thin section — ISO 15 dimension series 18"
+   ],
+   [
+    "Closure",
+    "2 steel shields (non-contact)"
+   ],
+   [
+    "Material",
+    "Bearing steel rings, steel shields"
+   ],
+   [
+    "Origin",
+    "Centre of bearing, axis +Z"
+   ]
+  ],
+  "tris": 19520,
+  "glb": "models/bearing-6801-zz.glb",
+  "thumb": "thumbs/bearing-6801-zz.jpg",
+  "orbit": "20deg 40deg auto",
+  "sources": [
+   {
+    "label": "igus — Ball bearing dimension table (6800/6900 series d x D x B)",
+    "url": "https://www.igus.co.uk/ball-bearings/wiki/ball-bearing-dimension-table"
+   },
+   {
+    "label": "6000/6200/6300/6800/6900 dimension table incl. r min (PDF)",
+    "url": "https://cdn.shopify.com/s/files/1/0263/9193/7069/files/6000-6200-6300-6800-6900-NR.pdf"
+   }
+  ],
+  "reference": "d × D × B and r s min from the ISO 15 tables reproduced by the sources; edge radius 1.4 × r s min (within ISO 582 limits); shield/seal and land proportions typical of single-row deep groove bearings."
+ },
+ {
+  "slug": "bearing-6802-zz",
+  "name": "6802-ZZ deep groove ball bearing (15×24×5)",
+  "family": "Deep groove ball bearings",
+  "standard": "ISO 15 boundary dimensions / ISO 582 chamfers",
+  "category": "Bearings",
+  "key": "15 × 24 × 5 mm · ZZ shielded · r min 0.3 mm",
+  "keywords": "6802 6802zz 6802-2z 68022rs 6802-2rs ball bearing deep groove 15x24x5 15mm bore shielded metal shield thin section skate printer",
+  "summary": "Single-row deep groove ball bearing 6802 (thin section series), 15 mm bore, 24 mm OD, 5 mm wide, with two pressed-steel shields (ZZ) crimped into a groove in the outer ring, with an embossed step ring and a small non-contact gap to the inner ring. Rings are bearing steel with ISO 582 edge radii; the balls sit hidden behind the shields and are not modelled.",
+  "specs": [
+   [
+    "Designation",
+    "6802-ZZ"
+   ],
+   [
+    "Bore d",
+    "15 mm"
+   ],
+   [
+    "Outside diameter D",
+    "24 mm"
+   ],
+   [
+    "Width B",
+    "5 mm"
+   ],
+   [
+    "Chamfer r s min",
+    "0.3 mm (modelled 0.42 mm)"
+   ],
+   [
+    "Series",
+    "Thin section — ISO 15 dimension series 18"
+   ],
+   [
+    "Closure",
+    "2 steel shields (non-contact)"
+   ],
+   [
+    "Material",
+    "Bearing steel rings, steel shields"
+   ],
+   [
+    "Origin",
+    "Centre of bearing, axis +Z"
+   ]
+  ],
+  "tris": 19520,
+  "glb": "models/bearing-6802-zz.glb",
+  "thumb": "thumbs/bearing-6802-zz.jpg",
+  "orbit": "20deg 40deg auto",
+  "sources": [
+   {
+    "label": "igus — Ball bearing dimension table (6800/6900 series d x D x B)",
+    "url": "https://www.igus.co.uk/ball-bearings/wiki/ball-bearing-dimension-table"
+   },
+   {
+    "label": "6000/6200/6300/6800/6900 dimension table incl. r min (PDF)",
+    "url": "https://cdn.shopify.com/s/files/1/0263/9193/7069/files/6000-6200-6300-6800-6900-NR.pdf"
+   }
+  ],
+  "reference": "d × D × B and r s min from the ISO 15 tables reproduced by the sources; edge radius 1.4 × r s min (within ISO 582 limits); shield/seal and land proportions typical of single-row deep groove bearings."
+ },
+ {
+  "slug": "bearing-6803-zz",
+  "name": "6803-ZZ deep groove ball bearing (17×26×5)",
+  "family": "Deep groove ball bearings",
+  "standard": "ISO 15 boundary dimensions / ISO 582 chamfers",
+  "category": "Bearings",
+  "key": "17 × 26 × 5 mm · ZZ shielded · r min 0.3 mm",
+  "keywords": "6803 6803zz 6803-2z 68032rs 6803-2rs ball bearing deep groove 17x26x5 17mm bore shielded metal shield thin section skate printer",
+  "summary": "Single-row deep groove ball bearing 6803 (thin section series), 17 mm bore, 26 mm OD, 5 mm wide, with two pressed-steel shields (ZZ) crimped into a groove in the outer ring, with an embossed step ring and a small non-contact gap to the inner ring. Rings are bearing steel with ISO 582 edge radii; the balls sit hidden behind the shields and are not modelled.",
+  "specs": [
+   [
+    "Designation",
+    "6803-ZZ"
+   ],
+   [
+    "Bore d",
+    "17 mm"
+   ],
+   [
+    "Outside diameter D",
+    "26 mm"
+   ],
+   [
+    "Width B",
+    "5 mm"
+   ],
+   [
+    "Chamfer r s min",
+    "0.3 mm (modelled 0.42 mm)"
+   ],
+   [
+    "Series",
+    "Thin section — ISO 15 dimension series 18"
+   ],
+   [
+    "Closure",
+    "2 steel shields (non-contact)"
+   ],
+   [
+    "Material",
+    "Bearing steel rings, steel shields"
+   ],
+   [
+    "Origin",
+    "Centre of bearing, axis +Z"
+   ]
+  ],
+  "tris": 19520,
+  "glb": "models/bearing-6803-zz.glb",
+  "thumb": "thumbs/bearing-6803-zz.jpg",
+  "orbit": "20deg 40deg auto",
+  "sources": [
+   {
+    "label": "igus — Ball bearing dimension table (6800/6900 series d x D x B)",
+    "url": "https://www.igus.co.uk/ball-bearings/wiki/ball-bearing-dimension-table"
+   },
+   {
+    "label": "6000/6200/6300/6800/6900 dimension table incl. r min (PDF)",
+    "url": "https://cdn.shopify.com/s/files/1/0263/9193/7069/files/6000-6200-6300-6800-6900-NR.pdf"
+   }
+  ],
+  "reference": "d × D × B and r s min from the ISO 15 tables reproduced by the sources; edge radius 1.4 × r s min (within ISO 582 limits); shield/seal and land proportions typical of single-row deep groove bearings."
+ },
+ {
+  "slug": "bearing-6804-zz",
+  "name": "6804-ZZ deep groove ball bearing (20×32×7)",
+  "family": "Deep groove ball bearings",
+  "standard": "ISO 15 boundary dimensions / ISO 582 chamfers",
+  "category": "Bearings",
+  "key": "20 × 32 × 7 mm · ZZ shielded · r min 0.3 mm",
+  "keywords": "6804 6804zz 6804-2z 68042rs 6804-2rs ball bearing deep groove 20x32x7 20mm bore shielded metal shield thin section skate printer",
+  "summary": "Single-row deep groove ball bearing 6804 (thin section series), 20 mm bore, 32 mm OD, 7 mm wide, with two pressed-steel shields (ZZ) crimped into a groove in the outer ring, with an embossed step ring and a small non-contact gap to the inner ring. Rings are bearing steel with ISO 582 edge radii; the balls sit hidden behind the shields and are not modelled.",
+  "specs": [
+   [
+    "Designation",
+    "6804-ZZ"
+   ],
+   [
+    "Bore d",
+    "20 mm"
+   ],
+   [
+    "Outside diameter D",
+    "32 mm"
+   ],
+   [
+    "Width B",
+    "7 mm"
+   ],
+   [
+    "Chamfer r s min",
+    "0.3 mm (modelled 0.42 mm)"
+   ],
+   [
+    "Series",
+    "Thin section — ISO 15 dimension series 18"
+   ],
+   [
+    "Closure",
+    "2 steel shields (non-contact)"
+   ],
+   [
+    "Material",
+    "Bearing steel rings, steel shields"
+   ],
+   [
+    "Origin",
+    "Centre of bearing, axis +Z"
+   ]
+  ],
+  "tris": 23424,
+  "glb": "models/bearing-6804-zz.glb",
+  "thumb": "thumbs/bearing-6804-zz.jpg",
+  "orbit": "20deg 40deg auto",
+  "sources": [
+   {
+    "label": "igus — Ball bearing dimension table (6800/6900 series d x D x B)",
+    "url": "https://www.igus.co.uk/ball-bearings/wiki/ball-bearing-dimension-table"
+   },
+   {
+    "label": "6000/6200/6300/6800/6900 dimension table incl. r min (PDF)",
+    "url": "https://cdn.shopify.com/s/files/1/0263/9193/7069/files/6000-6200-6300-6800-6900-NR.pdf"
+   }
+  ],
+  "reference": "d × D × B and r s min from the ISO 15 tables reproduced by the sources; edge radius 1.4 × r s min (within ISO 582 limits); shield/seal and land proportions typical of single-row deep groove bearings."
+ },
+ {
+  "slug": "bearing-6805-zz",
+  "name": "6805-ZZ deep groove ball bearing (25×37×7)",
+  "family": "Deep groove ball bearings",
+  "standard": "ISO 15 boundary dimensions / ISO 582 chamfers",
+  "category": "Bearings",
+  "key": "25 × 37 × 7 mm · ZZ shielded · r min 0.3 mm",
+  "keywords": "6805 6805zz 6805-2z 68052rs 6805-2rs ball bearing deep groove 25x37x7 25mm bore shielded metal shield thin section skate printer",
+  "summary": "Single-row deep groove ball bearing 6805 (thin section series), 25 mm bore, 37 mm OD, 7 mm wide, with two pressed-steel shields (ZZ) crimped into a groove in the outer ring, with an embossed step ring and a small non-contact gap to the inner ring. Rings are bearing steel with ISO 582 edge radii; the balls sit hidden behind the shields and are not modelled.",
+  "specs": [
+   [
+    "Designation",
+    "6805-ZZ"
+   ],
+   [
+    "Bore d",
+    "25 mm"
+   ],
+   [
+    "Outside diameter D",
+    "37 mm"
+   ],
+   [
+    "Width B",
+    "7 mm"
+   ],
+   [
+    "Chamfer r s min",
+    "0.3 mm (modelled 0.42 mm)"
+   ],
+   [
+    "Series",
+    "Thin section — ISO 15 dimension series 18"
+   ],
+   [
+    "Closure",
+    "2 steel shields (non-contact)"
+   ],
+   [
+    "Material",
+    "Bearing steel rings, steel shields"
+   ],
+   [
+    "Origin",
+    "Centre of bearing, axis +Z"
+   ]
+  ],
+  "tris": 23424,
+  "glb": "models/bearing-6805-zz.glb",
+  "thumb": "thumbs/bearing-6805-zz.jpg",
+  "orbit": "20deg 40deg auto",
+  "sources": [
+   {
+    "label": "igus — Ball bearing dimension table (6800/6900 series d x D x B)",
+    "url": "https://www.igus.co.uk/ball-bearings/wiki/ball-bearing-dimension-table"
+   },
+   {
+    "label": "6000/6200/6300/6800/6900 dimension table incl. r min (PDF)",
+    "url": "https://cdn.shopify.com/s/files/1/0263/9193/7069/files/6000-6200-6300-6800-6900-NR.pdf"
+   }
+  ],
+  "reference": "d × D × B and r s min from the ISO 15 tables reproduced by the sources; edge radius 1.4 × r s min (within ISO 582 limits); shield/seal and land proportions typical of single-row deep groove bearings."
+ },
+ {
+  "slug": "bearing-6806-zz",
+  "name": "6806-ZZ deep groove ball bearing (30×42×7)",
+  "family": "Deep groove ball bearings",
+  "standard": "ISO 15 boundary dimensions / ISO 582 chamfers",
+  "category": "Bearings",
+  "key": "30 × 42 × 7 mm · ZZ shielded · r min 0.3 mm",
+  "keywords": "6806 6806zz 6806-2z 68062rs 6806-2rs ball bearing deep groove 30x42x7 30mm bore shielded metal shield thin section skate printer",
+  "summary": "Single-row deep groove ball bearing 6806 (thin section series), 30 mm bore, 42 mm OD, 7 mm wide, with two pressed-steel shields (ZZ) crimped into a groove in the outer ring, with an embossed step ring and a small non-contact gap to the inner ring. Rings are bearing steel with ISO 582 edge radii; the balls sit hidden behind the shields and are not modelled.",
+  "specs": [
+   [
+    "Designation",
+    "6806-ZZ"
+   ],
+   [
+    "Bore d",
+    "30 mm"
+   ],
+   [
+    "Outside diameter D",
+    "42 mm"
+   ],
+   [
+    "Width B",
+    "7 mm"
+   ],
+   [
+    "Chamfer r s min",
+    "0.3 mm (modelled 0.42 mm)"
+   ],
+   [
+    "Series",
+    "Thin section — ISO 15 dimension series 18"
+   ],
+   [
+    "Closure",
+    "2 steel shields (non-contact)"
+   ],
+   [
+    "Material",
+    "Bearing steel rings, steel shields"
+   ],
+   [
+    "Origin",
+    "Centre of bearing, axis +Z"
+   ]
+  ],
+  "tris": 23424,
+  "glb": "models/bearing-6806-zz.glb",
+  "thumb": "thumbs/bearing-6806-zz.jpg",
+  "orbit": "20deg 40deg auto",
+  "sources": [
+   {
+    "label": "igus — Ball bearing dimension table (6800/6900 series d x D x B)",
+    "url": "https://www.igus.co.uk/ball-bearings/wiki/ball-bearing-dimension-table"
+   },
+   {
+    "label": "6000/6200/6300/6800/6900 dimension table incl. r min (PDF)",
+    "url": "https://cdn.shopify.com/s/files/1/0263/9193/7069/files/6000-6200-6300-6800-6900-NR.pdf"
+   }
+  ],
+  "reference": "d × D × B and r s min from the ISO 15 tables reproduced by the sources; edge radius 1.4 × r s min (within ISO 582 limits); shield/seal and land proportions typical of single-row deep groove bearings."
+ },
+ {
+  "slug": "bearing-6900-zz",
+  "name": "6900-ZZ deep groove ball bearing (10×22×6)",
+  "family": "Deep groove ball bearings",
+  "standard": "ISO 15 boundary dimensions / ISO 582 chamfers",
+  "category": "Bearings",
+  "key": "10 × 22 × 6 mm · ZZ shielded · r min 0.3 mm",
+  "keywords": "6900 6900zz 6900-2z 69002rs 6900-2rs ball bearing deep groove 10x22x6 10mm bore shielded metal shield thin section skate printer",
+  "summary": "Single-row deep groove ball bearing 6900 (thin section series), 10 mm bore, 22 mm OD, 6 mm wide, with two pressed-steel shields (ZZ) crimped into a groove in the outer ring, with an embossed step ring and a small non-contact gap to the inner ring. Rings are bearing steel with ISO 582 edge radii; the balls sit hidden behind the shields and are not modelled.",
+  "specs": [
+   [
+    "Designation",
+    "6900-ZZ"
+   ],
+   [
+    "Bore d",
+    "10 mm"
+   ],
+   [
+    "Outside diameter D",
+    "22 mm"
+   ],
+   [
+    "Width B",
+    "6 mm"
+   ],
+   [
+    "Chamfer r s min",
+    "0.3 mm (modelled 0.42 mm)"
+   ],
+   [
+    "Series",
+    "Thin section — ISO 15 dimension series 19"
+   ],
+   [
+    "Closure",
+    "2 steel shields (non-contact)"
+   ],
+   [
+    "Material",
+    "Bearing steel rings, steel shields"
+   ],
+   [
+    "Origin",
+    "Centre of bearing, axis +Z"
+   ]
+  ],
+  "tris": 19520,
+  "glb": "models/bearing-6900-zz.glb",
+  "thumb": "thumbs/bearing-6900-zz.jpg",
+  "orbit": "20deg 40deg auto",
+  "sources": [
+   {
+    "label": "igus — Ball bearing dimension table (6800/6900 series d x D x B)",
+    "url": "https://www.igus.co.uk/ball-bearings/wiki/ball-bearing-dimension-table"
+   },
+   {
+    "label": "6000/6200/6300/6800/6900 dimension table incl. r min (PDF)",
+    "url": "https://cdn.shopify.com/s/files/1/0263/9193/7069/files/6000-6200-6300-6800-6900-NR.pdf"
+   }
+  ],
+  "reference": "d × D × B and r s min from the ISO 15 tables reproduced by the sources; edge radius 1.4 × r s min (within ISO 582 limits); shield/seal and land proportions typical of single-row deep groove bearings."
+ },
+ {
+  "slug": "bearing-6901-zz",
+  "name": "6901-ZZ deep groove ball bearing (12×24×6)",
+  "family": "Deep groove ball bearings",
+  "standard": "ISO 15 boundary dimensions / ISO 582 chamfers",
+  "category": "Bearings",
+  "key": "12 × 24 × 6 mm · ZZ shielded · r min 0.3 mm",
+  "keywords": "6901 6901zz 6901-2z 69012rs 6901-2rs ball bearing deep groove 12x24x6 12mm bore shielded metal shield thin section skate printer",
+  "summary": "Single-row deep groove ball bearing 6901 (thin section series), 12 mm bore, 24 mm OD, 6 mm wide, with two pressed-steel shields (ZZ) crimped into a groove in the outer ring, with an embossed step ring and a small non-contact gap to the inner ring. Rings are bearing steel with ISO 582 edge radii; the balls sit hidden behind the shields and are not modelled.",
+  "specs": [
+   [
+    "Designation",
+    "6901-ZZ"
+   ],
+   [
+    "Bore d",
+    "12 mm"
+   ],
+   [
+    "Outside diameter D",
+    "24 mm"
+   ],
+   [
+    "Width B",
+    "6 mm"
+   ],
+   [
+    "Chamfer r s min",
+    "0.3 mm (modelled 0.42 mm)"
+   ],
+   [
+    "Series",
+    "Thin section — ISO 15 dimension series 19"
+   ],
+   [
+    "Closure",
+    "2 steel shields (non-contact)"
+   ],
+   [
+    "Material",
+    "Bearing steel rings, steel shields"
+   ],
+   [
+    "Origin",
+    "Centre of bearing, axis +Z"
+   ]
+  ],
+  "tris": 19520,
+  "glb": "models/bearing-6901-zz.glb",
+  "thumb": "thumbs/bearing-6901-zz.jpg",
+  "orbit": "20deg 40deg auto",
+  "sources": [
+   {
+    "label": "igus — Ball bearing dimension table (6800/6900 series d x D x B)",
+    "url": "https://www.igus.co.uk/ball-bearings/wiki/ball-bearing-dimension-table"
+   },
+   {
+    "label": "6000/6200/6300/6800/6900 dimension table incl. r min (PDF)",
+    "url": "https://cdn.shopify.com/s/files/1/0263/9193/7069/files/6000-6200-6300-6800-6900-NR.pdf"
+   }
+  ],
+  "reference": "d × D × B and r s min from the ISO 15 tables reproduced by the sources; edge radius 1.4 × r s min (within ISO 582 limits); shield/seal and land proportions typical of single-row deep groove bearings."
+ },
+ {
+  "slug": "bearing-6902-zz",
+  "name": "6902-ZZ deep groove ball bearing (15×28×7)",
+  "family": "Deep groove ball bearings",
+  "standard": "ISO 15 boundary dimensions / ISO 582 chamfers",
+  "category": "Bearings",
+  "key": "15 × 28 × 7 mm · ZZ shielded · r min 0.3 mm",
+  "keywords": "6902 6902zz 6902-2z 69022rs 6902-2rs ball bearing deep groove 15x28x7 15mm bore shielded metal shield thin section skate printer",
+  "summary": "Single-row deep groove ball bearing 6902 (thin section series), 15 mm bore, 28 mm OD, 7 mm wide, with two pressed-steel shields (ZZ) crimped into a groove in the outer ring, with an embossed step ring and a small non-contact gap to the inner ring. Rings are bearing steel with ISO 582 edge radii; the balls sit hidden behind the shields and are not modelled.",
+  "specs": [
+   [
+    "Designation",
+    "6902-ZZ"
+   ],
+   [
+    "Bore d",
+    "15 mm"
+   ],
+   [
+    "Outside diameter D",
+    "28 mm"
+   ],
+   [
+    "Width B",
+    "7 mm"
+   ],
+   [
+    "Chamfer r s min",
+    "0.3 mm (modelled 0.42 mm)"
+   ],
+   [
+    "Series",
+    "Thin section — ISO 15 dimension series 19"
+   ],
+   [
+    "Closure",
+    "2 steel shields (non-contact)"
+   ],
+   [
+    "Material",
+    "Bearing steel rings, steel shields"
+   ],
+   [
+    "Origin",
+    "Centre of bearing, axis +Z"
+   ]
+  ],
+  "tris": 23424,
+  "glb": "models/bearing-6902-zz.glb",
+  "thumb": "thumbs/bearing-6902-zz.jpg",
+  "orbit": "20deg 40deg auto",
+  "sources": [
+   {
+    "label": "igus — Ball bearing dimension table (6800/6900 series d x D x B)",
+    "url": "https://www.igus.co.uk/ball-bearings/wiki/ball-bearing-dimension-table"
+   },
+   {
+    "label": "6000/6200/6300/6800/6900 dimension table incl. r min (PDF)",
+    "url": "https://cdn.shopify.com/s/files/1/0263/9193/7069/files/6000-6200-6300-6800-6900-NR.pdf"
+   }
+  ],
+  "reference": "d × D × B and r s min from the ISO 15 tables reproduced by the sources; edge radius 1.4 × r s min (within ISO 582 limits); shield/seal and land proportions typical of single-row deep groove bearings."
+ },
+ {
+  "slug": "bearing-6903-zz",
+  "name": "6903-ZZ deep groove ball bearing (17×30×7)",
+  "family": "Deep groove ball bearings",
+  "standard": "ISO 15 boundary dimensions / ISO 582 chamfers",
+  "category": "Bearings",
+  "key": "17 × 30 × 7 mm · ZZ shielded · r min 0.3 mm",
+  "keywords": "6903 6903zz 6903-2z 69032rs 6903-2rs ball bearing deep groove 17x30x7 17mm bore shielded metal shield thin section skate printer",
+  "summary": "Single-row deep groove ball bearing 6903 (thin section series), 17 mm bore, 30 mm OD, 7 mm wide, with two pressed-steel shields (ZZ) crimped into a groove in the outer ring, with an embossed step ring and a small non-contact gap to the inner ring. Rings are bearing steel with ISO 582 edge radii; the balls sit hidden behind the shields and are not modelled.",
+  "specs": [
+   [
+    "Designation",
+    "6903-ZZ"
+   ],
+   [
+    "Bore d",
+    "17 mm"
+   ],
+   [
+    "Outside diameter D",
+    "30 mm"
+   ],
+   [
+    "Width B",
+    "7 mm"
+   ],
+   [
+    "Chamfer r s min",
+    "0.3 mm (modelled 0.42 mm)"
+   ],
+   [
+    "Series",
+    "Thin section — ISO 15 dimension series 19"
+   ],
+   [
+    "Closure",
+    "2 steel shields (non-contact)"
+   ],
+   [
+    "Material",
+    "Bearing steel rings, steel shields"
+   ],
+   [
+    "Origin",
+    "Centre of bearing, axis +Z"
+   ]
+  ],
+  "tris": 23424,
+  "glb": "models/bearing-6903-zz.glb",
+  "thumb": "thumbs/bearing-6903-zz.jpg",
+  "orbit": "20deg 40deg auto",
+  "sources": [
+   {
+    "label": "igus — Ball bearing dimension table (6800/6900 series d x D x B)",
+    "url": "https://www.igus.co.uk/ball-bearings/wiki/ball-bearing-dimension-table"
+   },
+   {
+    "label": "6000/6200/6300/6800/6900 dimension table incl. r min (PDF)",
+    "url": "https://cdn.shopify.com/s/files/1/0263/9193/7069/files/6000-6200-6300-6800-6900-NR.pdf"
+   }
+  ],
+  "reference": "d × D × B and r s min from the ISO 15 tables reproduced by the sources; edge radius 1.4 × r s min (within ISO 582 limits); shield/seal and land proportions typical of single-row deep groove bearings."
+ },
+ {
+  "slug": "bearing-6904-zz",
+  "name": "6904-ZZ deep groove ball bearing (20×37×9)",
+  "family": "Deep groove ball bearings",
+  "standard": "ISO 15 boundary dimensions / ISO 582 chamfers",
+  "category": "Bearings",
+  "key": "20 × 37 × 9 mm · ZZ shielded · r min 0.3 mm",
+  "keywords": "6904 6904zz 6904-2z 69042rs 6904-2rs ball bearing deep groove 20x37x9 20mm bore shielded metal shield thin section skate printer",
+  "summary": "Single-row deep groove ball bearing 6904 (thin section series), 20 mm bore, 37 mm OD, 9 mm wide, with two pressed-steel shields (ZZ) crimped into a groove in the outer ring, with an embossed step ring and a small non-contact gap to the inner ring. Rings are bearing steel with ISO 582 edge radii; the balls sit hidden behind the shields and are not modelled.",
+  "specs": [
+   [
+    "Designation",
+    "6904-ZZ"
+   ],
+   [
+    "Bore d",
+    "20 mm"
+   ],
+   [
+    "Outside diameter D",
+    "37 mm"
+   ],
+   [
+    "Width B",
+    "9 mm"
+   ],
+   [
+    "Chamfer r s min",
+    "0.3 mm (modelled 0.42 mm)"
+   ],
+   [
+    "Series",
+    "Thin section — ISO 15 dimension series 19"
+   ],
+   [
+    "Closure",
+    "2 steel shields (non-contact)"
+   ],
+   [
+    "Material",
+    "Bearing steel rings, steel shields"
+   ],
+   [
+    "Origin",
+    "Centre of bearing, axis +Z"
+   ]
+  ],
+  "tris": 23424,
+  "glb": "models/bearing-6904-zz.glb",
+  "thumb": "thumbs/bearing-6904-zz.jpg",
+  "orbit": "20deg 40deg auto",
+  "sources": [
+   {
+    "label": "igus — Ball bearing dimension table (6800/6900 series d x D x B)",
+    "url": "https://www.igus.co.uk/ball-bearings/wiki/ball-bearing-dimension-table"
+   },
+   {
+    "label": "6000/6200/6300/6800/6900 dimension table incl. r min (PDF)",
+    "url": "https://cdn.shopify.com/s/files/1/0263/9193/7069/files/6000-6200-6300-6800-6900-NR.pdf"
+   }
+  ],
+  "reference": "d × D × B and r s min from the ISO 15 tables reproduced by the sources; edge radius 1.4 × r s min (within ISO 582 limits); shield/seal and land proportions typical of single-row deep groove bearings."
+ },
+ {
+  "slug": "bearing-6905-zz",
+  "name": "6905-ZZ deep groove ball bearing (25×42×9)",
+  "family": "Deep groove ball bearings",
+  "standard": "ISO 15 boundary dimensions / ISO 582 chamfers",
+  "category": "Bearings",
+  "key": "25 × 42 × 9 mm · ZZ shielded · r min 0.3 mm",
+  "keywords": "6905 6905zz 6905-2z 69052rs 6905-2rs ball bearing deep groove 25x42x9 25mm bore shielded metal shield thin section skate printer",
+  "summary": "Single-row deep groove ball bearing 6905 (thin section series), 25 mm bore, 42 mm OD, 9 mm wide, with two pressed-steel shields (ZZ) crimped into a groove in the outer ring, with an embossed step ring and a small non-contact gap to the inner ring. Rings are bearing steel with ISO 582 edge radii; the balls sit hidden behind the shields and are not modelled.",
+  "specs": [
+   [
+    "Designation",
+    "6905-ZZ"
+   ],
+   [
+    "Bore d",
+    "25 mm"
+   ],
+   [
+    "Outside diameter D",
+    "42 mm"
+   ],
+   [
+    "Width B",
+    "9 mm"
+   ],
+   [
+    "Chamfer r s min",
+    "0.3 mm (modelled 0.42 mm)"
+   ],
+   [
+    "Series",
+    "Thin section — ISO 15 dimension series 19"
+   ],
+   [
+    "Closure",
+    "2 steel shields (non-contact)"
+   ],
+   [
+    "Material",
+    "Bearing steel rings, steel shields"
+   ],
+   [
+    "Origin",
+    "Centre of bearing, axis +Z"
+   ]
+  ],
+  "tris": 23424,
+  "glb": "models/bearing-6905-zz.glb",
+  "thumb": "thumbs/bearing-6905-zz.jpg",
+  "orbit": "20deg 40deg auto",
+  "sources": [
+   {
+    "label": "igus — Ball bearing dimension table (6800/6900 series d x D x B)",
+    "url": "https://www.igus.co.uk/ball-bearings/wiki/ball-bearing-dimension-table"
+   },
+   {
+    "label": "6000/6200/6300/6800/6900 dimension table incl. r min (PDF)",
+    "url": "https://cdn.shopify.com/s/files/1/0263/9193/7069/files/6000-6200-6300-6800-6900-NR.pdf"
+   }
+  ],
+  "reference": "d × D × B and r s min from the ISO 15 tables reproduced by the sources; edge radius 1.4 × r s min (within ISO 582 limits); shield/seal and land proportions typical of single-row deep groove bearings."
+ },
+ {
+  "slug": "bearing-6906-zz",
+  "name": "6906-ZZ deep groove ball bearing (30×47×9)",
+  "family": "Deep groove ball bearings",
+  "standard": "ISO 15 boundary dimensions / ISO 582 chamfers",
+  "category": "Bearings",
+  "key": "30 × 47 × 9 mm · ZZ shielded · r min 0.3 mm",
+  "keywords": "6906 6906zz 6906-2z 69062rs 6906-2rs ball bearing deep groove 30x47x9 30mm bore shielded metal shield thin section skate printer",
+  "summary": "Single-row deep groove ball bearing 6906 (thin section series), 30 mm bore, 47 mm OD, 9 mm wide, with two pressed-steel shields (ZZ) crimped into a groove in the outer ring, with an embossed step ring and a small non-contact gap to the inner ring. Rings are bearing steel with ISO 582 edge radii; the balls sit hidden behind the shields and are not modelled.",
+  "specs": [
+   [
+    "Designation",
+    "6906-ZZ"
+   ],
+   [
+    "Bore d",
+    "30 mm"
+   ],
+   [
+    "Outside diameter D",
+    "47 mm"
+   ],
+   [
+    "Width B",
+    "9 mm"
+   ],
+   [
+    "Chamfer r s min",
+    "0.3 mm (modelled 0.42 mm)"
+   ],
+   [
+    "Series",
+    "Thin section — ISO 15 dimension series 19"
+   ],
+   [
+    "Closure",
+    "2 steel shields (non-contact)"
+   ],
+   [
+    "Material",
+    "Bearing steel rings, steel shields"
+   ],
+   [
+    "Origin",
+    "Centre of bearing, axis +Z"
+   ]
+  ],
+  "tris": 27328,
+  "glb": "models/bearing-6906-zz.glb",
+  "thumb": "thumbs/bearing-6906-zz.jpg",
+  "orbit": "20deg 40deg auto",
+  "sources": [
+   {
+    "label": "igus — Ball bearing dimension table (6800/6900 series d x D x B)",
+    "url": "https://www.igus.co.uk/ball-bearings/wiki/ball-bearing-dimension-table"
+   },
+   {
+    "label": "6000/6200/6300/6800/6900 dimension table incl. r min (PDF)",
+    "url": "https://cdn.shopify.com/s/files/1/0263/9193/7069/files/6000-6200-6300-6800-6900-NR.pdf"
+   }
+  ],
+  "reference": "d × D × B and r s min from the ISO 15 tables reproduced by the sources; edge radius 1.4 × r s min (within ISO 582 limits); shield/seal and land proportions typical of single-row deep groove bearings."
+ },
+ {
+  "slug": "bearing-6000-zz",
+  "name": "6000-ZZ deep groove ball bearing (10×26×8)",
+  "family": "Deep groove ball bearings",
+  "standard": "ISO 15 boundary dimensions / ISO 582 chamfers",
+  "category": "Bearings",
+  "key": "10 × 26 × 8 mm · ZZ shielded · r min 0.3 mm",
+  "keywords": "6000 6000zz 6000-2z 60002rs 6000-2rs ball bearing deep groove 10x26x8 10mm bore shielded metal shield extra light skate printer",
+  "summary": "Single-row deep groove ball bearing 6000 (extra light series), 10 mm bore, 26 mm OD, 8 mm wide, with two pressed-steel shields (ZZ) crimped into a groove in the outer ring, with an embossed step ring and a small non-contact gap to the inner ring. Rings are bearing steel with ISO 582 edge radii; the balls sit hidden behind the shields and are not modelled.",
+  "specs": [
+   [
+    "Designation",
+    "6000-ZZ"
+   ],
+   [
+    "Bore d",
+    "10 mm"
+   ],
+   [
+    "Outside diameter D",
+    "26 mm"
+   ],
+   [
+    "Width B",
+    "8 mm"
+   ],
+   [
+    "Chamfer r s min",
+    "0.3 mm (modelled 0.42 mm)"
+   ],
+   [
+    "Series",
+    "Extra light — ISO 15 dimension series 10"
+   ],
+   [
+    "Closure",
+    "2 steel shields (non-contact)"
+   ],
+   [
+    "Material",
+    "Bearing steel rings, steel shields"
+   ],
+   [
+    "Origin",
+    "Centre of bearing, axis +Z"
+   ]
+  ],
+  "tris": 19520,
+  "glb": "models/bearing-6000-zz.glb",
+  "thumb": "thumbs/bearing-6000-zz.jpg",
+  "orbit": "20deg 40deg auto",
+  "sources": [
+   {
+    "label": "Miki Pulley — Ball bearing standard dimensions table (excerpt from JIS B 1512 / ISO 15)",
+    "url": "https://www.mikipulley.co.jp/en/resources/standards-bearing-mounting-dimensions"
+   },
+   {
+    "label": "6000/6200/6300/6800/6900 dimension table incl. r min (PDF)",
+    "url": "https://cdn.shopify.com/s/files/1/0263/9193/7069/files/6000-6200-6300-6800-6900-NR.pdf"
+   },
+   {
+    "label": "igus — Ball bearing dimension table",
+    "url": "https://www.igus.co.uk/ball-bearings/wiki/ball-bearing-dimension-table"
+   }
+  ],
+  "reference": "d × D × B and r s min from the ISO 15 tables reproduced by the sources; edge radius 1.4 × r s min (within ISO 582 limits); shield/seal and land proportions typical of single-row deep groove bearings."
+ },
+ {
+  "slug": "bearing-6001-zz",
+  "name": "6001-ZZ deep groove ball bearing (12×28×8)",
+  "family": "Deep groove ball bearings",
+  "standard": "ISO 15 boundary dimensions / ISO 582 chamfers",
+  "category": "Bearings",
+  "key": "12 × 28 × 8 mm · ZZ shielded · r min 0.3 mm",
+  "keywords": "6001 6001zz 6001-2z 60012rs 6001-2rs ball bearing deep groove 12x28x8 12mm bore shielded metal shield extra light skate printer",
+  "summary": "Single-row deep groove ball bearing 6001 (extra light series), 12 mm bore, 28 mm OD, 8 mm wide, with two pressed-steel shields (ZZ) crimped into a groove in the outer ring, with an embossed step ring and a small non-contact gap to the inner ring. Rings are bearing steel with ISO 582 edge radii; the balls sit hidden behind the shields and are not modelled.",
+  "specs": [
+   [
+    "Designation",
+    "6001-ZZ"
+   ],
+   [
+    "Bore d",
+    "12 mm"
+   ],
+   [
+    "Outside diameter D",
+    "28 mm"
+   ],
+   [
+    "Width B",
+    "8 mm"
+   ],
+   [
+    "Chamfer r s min",
+    "0.3 mm (modelled 0.42 mm)"
+   ],
+   [
+    "Series",
+    "Extra light — ISO 15 dimension series 10"
+   ],
+   [
+    "Closure",
+    "2 steel shields (non-contact)"
+   ],
+   [
+    "Material",
+    "Bearing steel rings, steel shields"
+   ],
+   [
+    "Origin",
+    "Centre of bearing, axis +Z"
+   ]
+  ],
+  "tris": 23424,
+  "glb": "models/bearing-6001-zz.glb",
+  "thumb": "thumbs/bearing-6001-zz.jpg",
+  "orbit": "20deg 40deg auto",
+  "sources": [
+   {
+    "label": "Miki Pulley — Ball bearing standard dimensions table (excerpt from JIS B 1512 / ISO 15)",
+    "url": "https://www.mikipulley.co.jp/en/resources/standards-bearing-mounting-dimensions"
+   },
+   {
+    "label": "6000/6200/6300/6800/6900 dimension table incl. r min (PDF)",
+    "url": "https://cdn.shopify.com/s/files/1/0263/9193/7069/files/6000-6200-6300-6800-6900-NR.pdf"
+   },
+   {
+    "label": "igus — Ball bearing dimension table",
+    "url": "https://www.igus.co.uk/ball-bearings/wiki/ball-bearing-dimension-table"
+   }
+  ],
+  "reference": "d × D × B and r s min from the ISO 15 tables reproduced by the sources; edge radius 1.4 × r s min (within ISO 582 limits); shield/seal and land proportions typical of single-row deep groove bearings."
+ },
+ {
+  "slug": "bearing-6002-zz",
+  "name": "6002-ZZ deep groove ball bearing (15×32×9)",
+  "family": "Deep groove ball bearings",
+  "standard": "ISO 15 boundary dimensions / ISO 582 chamfers",
+  "category": "Bearings",
+  "key": "15 × 32 × 9 mm · ZZ shielded · r min 0.3 mm",
+  "keywords": "6002 6002zz 6002-2z 60022rs 6002-2rs ball bearing deep groove 15x32x9 15mm bore shielded metal shield extra light skate printer",
+  "summary": "Single-row deep groove ball bearing 6002 (extra light series), 15 mm bore, 32 mm OD, 9 mm wide, with two pressed-steel shields (ZZ) crimped into a groove in the outer ring, with an embossed step ring and a small non-contact gap to the inner ring. Rings are bearing steel with ISO 582 edge radii; the balls sit hidden behind the shields and are not modelled.",
+  "specs": [
+   [
+    "Designation",
+    "6002-ZZ"
+   ],
+   [
+    "Bore d",
+    "15 mm"
+   ],
+   [
+    "Outside diameter D",
+    "32 mm"
+   ],
+   [
+    "Width B",
+    "9 mm"
+   ],
+   [
+    "Chamfer r s min",
+    "0.3 mm (modelled 0.42 mm)"
+   ],
+   [
+    "Series",
+    "Extra light — ISO 15 dimension series 10"
+   ],
+   [
+    "Closure",
+    "2 steel shields (non-contact)"
+   ],
+   [
+    "Material",
+    "Bearing steel rings, steel shields"
+   ],
+   [
+    "Origin",
+    "Centre of bearing, axis +Z"
+   ]
+  ],
+  "tris": 23424,
+  "glb": "models/bearing-6002-zz.glb",
+  "thumb": "thumbs/bearing-6002-zz.jpg",
+  "orbit": "20deg 40deg auto",
+  "sources": [
+   {
+    "label": "Miki Pulley — Ball bearing standard dimensions table (excerpt from JIS B 1512 / ISO 15)",
+    "url": "https://www.mikipulley.co.jp/en/resources/standards-bearing-mounting-dimensions"
+   },
+   {
+    "label": "6000/6200/6300/6800/6900 dimension table incl. r min (PDF)",
+    "url": "https://cdn.shopify.com/s/files/1/0263/9193/7069/files/6000-6200-6300-6800-6900-NR.pdf"
+   },
+   {
+    "label": "igus — Ball bearing dimension table",
+    "url": "https://www.igus.co.uk/ball-bearings/wiki/ball-bearing-dimension-table"
+   }
+  ],
+  "reference": "d × D × B and r s min from the ISO 15 tables reproduced by the sources; edge radius 1.4 × r s min (within ISO 582 limits); shield/seal and land proportions typical of single-row deep groove bearings."
+ },
+ {
+  "slug": "bearing-6003-zz",
+  "name": "6003-ZZ deep groove ball bearing (17×35×10)",
+  "family": "Deep groove ball bearings",
+  "standard": "ISO 15 boundary dimensions / ISO 582 chamfers",
+  "category": "Bearings",
+  "key": "17 × 35 × 10 mm · ZZ shielded · r min 0.3 mm",
+  "keywords": "6003 6003zz 6003-2z 60032rs 6003-2rs ball bearing deep groove 17x35x10 17mm bore shielded metal shield extra light skate printer",
+  "summary": "Single-row deep groove ball bearing 6003 (extra light series), 17 mm bore, 35 mm OD, 10 mm wide, with two pressed-steel shields (ZZ) crimped into a groove in the outer ring, with an embossed step ring and a small non-contact gap to the inner ring. Rings are bearing steel with ISO 582 edge radii; the balls sit hidden behind the shields and are not modelled.",
+  "specs": [
+   [
+    "Designation",
+    "6003-ZZ"
+   ],
+   [
+    "Bore d",
+    "17 mm"
+   ],
+   [
+    "Outside diameter D",
+    "35 mm"
+   ],
+   [
+    "Width B",
+    "10 mm"
+   ],
+   [
+    "Chamfer r s min",
+    "0.3 mm (modelled 0.42 mm)"
+   ],
+   [
+    "Series",
+    "Extra light — ISO 15 dimension series 10"
+   ],
+   [
+    "Closure",
+    "2 steel shields (non-contact)"
+   ],
+   [
+    "Material",
+    "Bearing steel rings, steel shields"
+   ],
+   [
+    "Origin",
+    "Centre of bearing, axis +Z"
+   ]
+  ],
+  "tris": 23424,
+  "glb": "models/bearing-6003-zz.glb",
+  "thumb": "thumbs/bearing-6003-zz.jpg",
+  "orbit": "20deg 40deg auto",
+  "sources": [
+   {
+    "label": "Miki Pulley — Ball bearing standard dimensions table (excerpt from JIS B 1512 / ISO 15)",
+    "url": "https://www.mikipulley.co.jp/en/resources/standards-bearing-mounting-dimensions"
+   },
+   {
+    "label": "6000/6200/6300/6800/6900 dimension table incl. r min (PDF)",
+    "url": "https://cdn.shopify.com/s/files/1/0263/9193/7069/files/6000-6200-6300-6800-6900-NR.pdf"
+   },
+   {
+    "label": "igus — Ball bearing dimension table",
+    "url": "https://www.igus.co.uk/ball-bearings/wiki/ball-bearing-dimension-table"
+   }
+  ],
+  "reference": "d × D × B and r s min from the ISO 15 tables reproduced by the sources; edge radius 1.4 × r s min (within ISO 582 limits); shield/seal and land proportions typical of single-row deep groove bearings."
+ },
+ {
+  "slug": "bearing-6004-zz",
+  "name": "6004-ZZ deep groove ball bearing (20×42×12)",
+  "family": "Deep groove ball bearings",
+  "standard": "ISO 15 boundary dimensions / ISO 582 chamfers",
+  "category": "Bearings",
+  "key": "20 × 42 × 12 mm · ZZ shielded · r min 0.6 mm",
+  "keywords": "6004 6004zz 6004-2z 60042rs 6004-2rs ball bearing deep groove 20x42x12 20mm bore shielded metal shield extra light skate printer",
+  "summary": "Single-row deep groove ball bearing 6004 (extra light series), 20 mm bore, 42 mm OD, 12 mm wide, with two pressed-steel shields (ZZ) crimped into a groove in the outer ring, with an embossed step ring and a small non-contact gap to the inner ring. Rings are bearing steel with ISO 582 edge radii; the balls sit hidden behind the shields and are not modelled.",
+  "specs": [
+   [
+    "Designation",
+    "6004-ZZ"
+   ],
+   [
+    "Bore d",
+    "20 mm"
+   ],
+   [
+    "Outside diameter D",
+    "42 mm"
+   ],
+   [
+    "Width B",
+    "12 mm"
+   ],
+   [
+    "Chamfer r s min",
+    "0.6 mm (modelled 0.84 mm)"
+   ],
+   [
+    "Series",
+    "Extra light — ISO 15 dimension series 10"
+   ],
+   [
+    "Closure",
+    "2 steel shields (non-contact)"
+   ],
+   [
+    "Material",
+    "Bearing steel rings, steel shields"
+   ],
+   [
+    "Origin",
+    "Centre of bearing, axis +Z"
+   ]
+  ],
+  "tris": 23424,
+  "glb": "models/bearing-6004-zz.glb",
+  "thumb": "thumbs/bearing-6004-zz.jpg",
+  "orbit": "20deg 40deg auto",
+  "sources": [
+   {
+    "label": "Miki Pulley — Ball bearing standard dimensions table (excerpt from JIS B 1512 / ISO 15)",
+    "url": "https://www.mikipulley.co.jp/en/resources/standards-bearing-mounting-dimensions"
+   },
+   {
+    "label": "6000/6200/6300/6800/6900 dimension table incl. r min (PDF)",
+    "url": "https://cdn.shopify.com/s/files/1/0263/9193/7069/files/6000-6200-6300-6800-6900-NR.pdf"
+   },
+   {
+    "label": "igus — Ball bearing dimension table",
+    "url": "https://www.igus.co.uk/ball-bearings/wiki/ball-bearing-dimension-table"
+   }
+  ],
+  "reference": "d × D × B and r s min from the ISO 15 tables reproduced by the sources; edge radius 1.4 × r s min (within ISO 582 limits); shield/seal and land proportions typical of single-row deep groove bearings."
+ },
+ {
+  "slug": "bearing-6005-zz",
+  "name": "6005-ZZ deep groove ball bearing (25×47×12)",
+  "family": "Deep groove ball bearings",
+  "standard": "ISO 15 boundary dimensions / ISO 582 chamfers",
+  "category": "Bearings",
+  "key": "25 × 47 × 12 mm · ZZ shielded · r min 0.6 mm",
+  "keywords": "6005 6005zz 6005-2z 60052rs 6005-2rs ball bearing deep groove 25x47x12 25mm bore shielded metal shield extra light skate printer",
+  "summary": "Single-row deep groove ball bearing 6005 (extra light series), 25 mm bore, 47 mm OD, 12 mm wide, with two pressed-steel shields (ZZ) crimped into a groove in the outer ring, with an embossed step ring and a small non-contact gap to the inner ring. Rings are bearing steel with ISO 582 edge radii; the balls sit hidden behind the shields and are not modelled.",
+  "specs": [
+   [
+    "Designation",
+    "6005-ZZ"
+   ],
+   [
+    "Bore d",
+    "25 mm"
+   ],
+   [
+    "Outside diameter D",
+    "47 mm"
+   ],
+   [
+    "Width B",
+    "12 mm"
+   ],
+   [
+    "Chamfer r s min",
+    "0.6 mm (modelled 0.84 mm)"
+   ],
+   [
+    "Series",
+    "Extra light — ISO 15 dimension series 10"
+   ],
+   [
+    "Closure",
+    "2 steel shields (non-contact)"
+   ],
+   [
+    "Material",
+    "Bearing steel rings, steel shields"
+   ],
+   [
+    "Origin",
+    "Centre of bearing, axis +Z"
+   ]
+  ],
+  "tris": 27328,
+  "glb": "models/bearing-6005-zz.glb",
+  "thumb": "thumbs/bearing-6005-zz.jpg",
+  "orbit": "20deg 40deg auto",
+  "sources": [
+   {
+    "label": "Miki Pulley — Ball bearing standard dimensions table (excerpt from JIS B 1512 / ISO 15)",
+    "url": "https://www.mikipulley.co.jp/en/resources/standards-bearing-mounting-dimensions"
+   },
+   {
+    "label": "6000/6200/6300/6800/6900 dimension table incl. r min (PDF)",
+    "url": "https://cdn.shopify.com/s/files/1/0263/9193/7069/files/6000-6200-6300-6800-6900-NR.pdf"
+   },
+   {
+    "label": "igus — Ball bearing dimension table",
+    "url": "https://www.igus.co.uk/ball-bearings/wiki/ball-bearing-dimension-table"
+   }
+  ],
+  "reference": "d × D × B and r s min from the ISO 15 tables reproduced by the sources; edge radius 1.4 × r s min (within ISO 582 limits); shield/seal and land proportions typical of single-row deep groove bearings."
+ },
+ {
+  "slug": "bearing-6006-zz",
+  "name": "6006-ZZ deep groove ball bearing (30×55×13)",
+  "family": "Deep groove ball bearings",
+  "standard": "ISO 15 boundary dimensions / ISO 582 chamfers",
+  "category": "Bearings",
+  "key": "30 × 55 × 13 mm · ZZ shielded · r min 1 mm",
+  "keywords": "6006 6006zz 6006-2z 60062rs 6006-2rs ball bearing deep groove 30x55x13 30mm bore shielded metal shield extra light skate printer",
+  "summary": "Single-row deep groove ball bearing 6006 (extra light series), 30 mm bore, 55 mm OD, 13 mm wide, with two pressed-steel shields (ZZ) crimped into a groove in the outer ring, with an embossed step ring and a small non-contact gap to the inner ring. Rings are bearing steel with ISO 582 edge radii; the balls sit hidden behind the shields and are not modelled.",
+  "specs": [
+   [
+    "Designation",
+    "6006-ZZ"
+   ],
+   [
+    "Bore d",
+    "30 mm"
+   ],
+   [
+    "Outside diameter D",
+    "55 mm"
+   ],
+   [
+    "Width B",
+    "13 mm"
+   ],
+   [
+    "Chamfer r s min",
+    "1 mm (modelled 1.40 mm)"
+   ],
+   [
+    "Series",
+    "Extra light — ISO 15 dimension series 10"
+   ],
+   [
+    "Closure",
+    "2 steel shields (non-contact)"
+   ],
+   [
+    "Material",
+    "Bearing steel rings, steel shields"
+   ],
+   [
+    "Origin",
+    "Centre of bearing, axis +Z"
+   ]
+  ],
+  "tris": 28224,
+  "glb": "models/bearing-6006-zz.glb",
+  "thumb": "thumbs/bearing-6006-zz.jpg",
+  "orbit": "20deg 40deg auto",
+  "sources": [
+   {
+    "label": "Miki Pulley — Ball bearing standard dimensions table (excerpt from JIS B 1512 / ISO 15)",
+    "url": "https://www.mikipulley.co.jp/en/resources/standards-bearing-mounting-dimensions"
+   },
+   {
+    "label": "6000/6200/6300/6800/6900 dimension table incl. r min (PDF)",
+    "url": "https://cdn.shopify.com/s/files/1/0263/9193/7069/files/6000-6200-6300-6800-6900-NR.pdf"
+   },
+   {
+    "label": "igus — Ball bearing dimension table",
+    "url": "https://www.igus.co.uk/ball-bearings/wiki/ball-bearing-dimension-table"
+   }
+  ],
+  "reference": "d × D × B and r s min from the ISO 15 tables reproduced by the sources; edge radius 1.4 × r s min (within ISO 582 limits); shield/seal and land proportions typical of single-row deep groove bearings."
+ },
+ {
+  "slug": "bearing-6200-zz",
+  "name": "6200-ZZ deep groove ball bearing (10×30×9)",
+  "family": "Deep groove ball bearings",
+  "standard": "ISO 15 boundary dimensions / ISO 582 chamfers",
+  "category": "Bearings",
+  "key": "10 × 30 × 9 mm · ZZ shielded · r min 0.6 mm",
+  "keywords": "6200 6200zz 6200-2z 62002rs 6200-2rs ball bearing deep groove 10x30x9 10mm bore shielded metal shield light skate printer",
+  "summary": "Single-row deep groove ball bearing 6200 (light series), 10 mm bore, 30 mm OD, 9 mm wide, with two pressed-steel shields (ZZ) crimped into a groove in the outer ring, with an embossed step ring and a small non-contact gap to the inner ring. Rings are bearing steel with ISO 582 edge radii; the balls sit hidden behind the shields and are not modelled.",
+  "specs": [
+   [
+    "Designation",
+    "6200-ZZ"
+   ],
+   [
+    "Bore d",
+    "10 mm"
+   ],
+   [
+    "Outside diameter D",
+    "30 mm"
+   ],
+   [
+    "Width B",
+    "9 mm"
+   ],
+   [
+    "Chamfer r s min",
+    "0.6 mm (modelled 0.84 mm)"
+   ],
+   [
+    "Series",
+    "Light — ISO 15 dimension series 02"
+   ],
+   [
+    "Closure",
+    "2 steel shields (non-contact)"
+   ],
+   [
+    "Material",
+    "Bearing steel rings, steel shields"
+   ],
+   [
+    "Origin",
+    "Centre of bearing, axis +Z"
+   ]
+  ],
+  "tris": 23424,
+  "glb": "models/bearing-6200-zz.glb",
+  "thumb": "thumbs/bearing-6200-zz.jpg",
+  "orbit": "20deg 40deg auto",
+  "sources": [
+   {
+    "label": "Miki Pulley — Ball bearing standard dimensions table (excerpt from JIS B 1512 / ISO 15)",
+    "url": "https://www.mikipulley.co.jp/en/resources/standards-bearing-mounting-dimensions"
+   },
+   {
+    "label": "6000/6200/6300/6800/6900 dimension table incl. r min (PDF)",
+    "url": "https://cdn.shopify.com/s/files/1/0263/9193/7069/files/6000-6200-6300-6800-6900-NR.pdf"
+   },
+   {
+    "label": "igus — Ball bearing dimension table",
+    "url": "https://www.igus.co.uk/ball-bearings/wiki/ball-bearing-dimension-table"
+   }
+  ],
+  "reference": "d × D × B and r s min from the ISO 15 tables reproduced by the sources; edge radius 1.4 × r s min (within ISO 582 limits); shield/seal and land proportions typical of single-row deep groove bearings."
+ },
+ {
+  "slug": "bearing-6201-zz",
+  "name": "6201-ZZ deep groove ball bearing (12×32×10)",
+  "family": "Deep groove ball bearings",
+  "standard": "ISO 15 boundary dimensions / ISO 582 chamfers",
+  "category": "Bearings",
+  "key": "12 × 32 × 10 mm · ZZ shielded · r min 0.6 mm",
+  "keywords": "6201 6201zz 6201-2z 62012rs 6201-2rs ball bearing deep groove 12x32x10 12mm bore shielded metal shield light skate printer",
+  "summary": "Single-row deep groove ball bearing 6201 (light series), 12 mm bore, 32 mm OD, 10 mm wide, with two pressed-steel shields (ZZ) crimped into a groove in the outer ring, with an embossed step ring and a small non-contact gap to the inner ring. Rings are bearing steel with ISO 582 edge radii; the balls sit hidden behind the shields and are not modelled.",
+  "specs": [
+   [
+    "Designation",
+    "6201-ZZ"
+   ],
+   [
+    "Bore d",
+    "12 mm"
+   ],
+   [
+    "Outside diameter D",
+    "32 mm"
+   ],
+   [
+    "Width B",
+    "10 mm"
+   ],
+   [
+    "Chamfer r s min",
+    "0.6 mm (modelled 0.84 mm)"
+   ],
+   [
+    "Series",
+    "Light — ISO 15 dimension series 02"
+   ],
+   [
+    "Closure",
+    "2 steel shields (non-contact)"
+   ],
+   [
+    "Material",
+    "Bearing steel rings, steel shields"
+   ],
+   [
+    "Origin",
+    "Centre of bearing, axis +Z"
+   ]
+  ],
+  "tris": 23424,
+  "glb": "models/bearing-6201-zz.glb",
+  "thumb": "thumbs/bearing-6201-zz.jpg",
+  "orbit": "20deg 40deg auto",
+  "sources": [
+   {
+    "label": "Miki Pulley — Ball bearing standard dimensions table (excerpt from JIS B 1512 / ISO 15)",
+    "url": "https://www.mikipulley.co.jp/en/resources/standards-bearing-mounting-dimensions"
+   },
+   {
+    "label": "6000/6200/6300/6800/6900 dimension table incl. r min (PDF)",
+    "url": "https://cdn.shopify.com/s/files/1/0263/9193/7069/files/6000-6200-6300-6800-6900-NR.pdf"
+   },
+   {
+    "label": "igus — Ball bearing dimension table",
+    "url": "https://www.igus.co.uk/ball-bearings/wiki/ball-bearing-dimension-table"
+   }
+  ],
+  "reference": "d × D × B and r s min from the ISO 15 tables reproduced by the sources; edge radius 1.4 × r s min (within ISO 582 limits); shield/seal and land proportions typical of single-row deep groove bearings."
+ },
+ {
+  "slug": "bearing-6202-zz",
+  "name": "6202-ZZ deep groove ball bearing (15×35×11)",
+  "family": "Deep groove ball bearings",
+  "standard": "ISO 15 boundary dimensions / ISO 582 chamfers",
+  "category": "Bearings",
+  "key": "15 × 35 × 11 mm · ZZ shielded · r min 0.6 mm",
+  "keywords": "6202 6202zz 6202-2z 62022rs 6202-2rs ball bearing deep groove 15x35x11 15mm bore shielded metal shield light skate printer",
+  "summary": "Single-row deep groove ball bearing 6202 (light series), 15 mm bore, 35 mm OD, 11 mm wide, with two pressed-steel shields (ZZ) crimped into a groove in the outer ring, with an embossed step ring and a small non-contact gap to the inner ring. Rings are bearing steel with ISO 582 edge radii; the balls sit hidden behind the shields and are not modelled.",
+  "specs": [
+   [
+    "Designation",
+    "6202-ZZ"
+   ],
+   [
+    "Bore d",
+    "15 mm"
+   ],
+   [
+    "Outside diameter D",
+    "35 mm"
+   ],
+   [
+    "Width B",
+    "11 mm"
+   ],
+   [
+    "Chamfer r s min",
+    "0.6 mm (modelled 0.84 mm)"
+   ],
+   [
+    "Series",
+    "Light — ISO 15 dimension series 02"
+   ],
+   [
+    "Closure",
+    "2 steel shields (non-contact)"
+   ],
+   [
+    "Material",
+    "Bearing steel rings, steel shields"
+   ],
+   [
+    "Origin",
+    "Centre of bearing, axis +Z"
+   ]
+  ],
+  "tris": 23424,
+  "glb": "models/bearing-6202-zz.glb",
+  "thumb": "thumbs/bearing-6202-zz.jpg",
+  "orbit": "20deg 40deg auto",
+  "sources": [
+   {
+    "label": "Miki Pulley — Ball bearing standard dimensions table (excerpt from JIS B 1512 / ISO 15)",
+    "url": "https://www.mikipulley.co.jp/en/resources/standards-bearing-mounting-dimensions"
+   },
+   {
+    "label": "6000/6200/6300/6800/6900 dimension table incl. r min (PDF)",
+    "url": "https://cdn.shopify.com/s/files/1/0263/9193/7069/files/6000-6200-6300-6800-6900-NR.pdf"
+   },
+   {
+    "label": "igus — Ball bearing dimension table",
+    "url": "https://www.igus.co.uk/ball-bearings/wiki/ball-bearing-dimension-table"
+   }
+  ],
+  "reference": "d × D × B and r s min from the ISO 15 tables reproduced by the sources; edge radius 1.4 × r s min (within ISO 582 limits); shield/seal and land proportions typical of single-row deep groove bearings."
+ },
+ {
+  "slug": "bearing-6203-zz",
+  "name": "6203-ZZ deep groove ball bearing (17×40×12)",
+  "family": "Deep groove ball bearings",
+  "standard": "ISO 15 boundary dimensions / ISO 582 chamfers",
+  "category": "Bearings",
+  "key": "17 × 40 × 12 mm · ZZ shielded · r min 0.6 mm",
+  "keywords": "6203 6203zz 6203-2z 62032rs 6203-2rs ball bearing deep groove 17x40x12 17mm bore shielded metal shield light skate printer",
+  "summary": "Single-row deep groove ball bearing 6203 (light series), 17 mm bore, 40 mm OD, 12 mm wide, with two pressed-steel shields (ZZ) crimped into a groove in the outer ring, with an embossed step ring and a small non-contact gap to the inner ring. Rings are bearing steel with ISO 582 edge radii; the balls sit hidden behind the shields and are not modelled.",
+  "specs": [
+   [
+    "Designation",
+    "6203-ZZ"
+   ],
+   [
+    "Bore d",
+    "17 mm"
+   ],
+   [
+    "Outside diameter D",
+    "40 mm"
+   ],
+   [
+    "Width B",
+    "12 mm"
+   ],
+   [
+    "Chamfer r s min",
+    "0.6 mm (modelled 0.84 mm)"
+   ],
+   [
+    "Series",
+    "Light — ISO 15 dimension series 02"
+   ],
+   [
+    "Closure",
+    "2 steel shields (non-contact)"
+   ],
+   [
+    "Material",
+    "Bearing steel rings, steel shields"
+   ],
+   [
+    "Origin",
+    "Centre of bearing, axis +Z"
+   ]
+  ],
+  "tris": 23424,
+  "glb": "models/bearing-6203-zz.glb",
+  "thumb": "thumbs/bearing-6203-zz.jpg",
+  "orbit": "20deg 40deg auto",
+  "sources": [
+   {
+    "label": "Miki Pulley — Ball bearing standard dimensions table (excerpt from JIS B 1512 / ISO 15)",
+    "url": "https://www.mikipulley.co.jp/en/resources/standards-bearing-mounting-dimensions"
+   },
+   {
+    "label": "6000/6200/6300/6800/6900 dimension table incl. r min (PDF)",
+    "url": "https://cdn.shopify.com/s/files/1/0263/9193/7069/files/6000-6200-6300-6800-6900-NR.pdf"
+   },
+   {
+    "label": "igus — Ball bearing dimension table",
+    "url": "https://www.igus.co.uk/ball-bearings/wiki/ball-bearing-dimension-table"
+   }
+  ],
+  "reference": "d × D × B and r s min from the ISO 15 tables reproduced by the sources; edge radius 1.4 × r s min (within ISO 582 limits); shield/seal and land proportions typical of single-row deep groove bearings."
+ },
+ {
+  "slug": "bearing-6204-zz",
+  "name": "6204-ZZ deep groove ball bearing (20×47×14)",
+  "family": "Deep groove ball bearings",
+  "standard": "ISO 15 boundary dimensions / ISO 582 chamfers",
+  "category": "Bearings",
+  "key": "20 × 47 × 14 mm · ZZ shielded · r min 1 mm",
+  "keywords": "6204 6204zz 6204-2z 62042rs 6204-2rs ball bearing deep groove 20x47x14 20mm bore shielded metal shield light skate printer",
+  "summary": "Single-row deep groove ball bearing 6204 (light series), 20 mm bore, 47 mm OD, 14 mm wide, with two pressed-steel shields (ZZ) crimped into a groove in the outer ring, with an embossed step ring and a small non-contact gap to the inner ring. Rings are bearing steel with ISO 582 edge radii; the balls sit hidden behind the shields and are not modelled.",
+  "specs": [
+   [
+    "Designation",
+    "6204-ZZ"
+   ],
+   [
+    "Bore d",
+    "20 mm"
+   ],
+   [
+    "Outside diameter D",
+    "47 mm"
+   ],
+   [
+    "Width B",
+    "14 mm"
+   ],
+   [
+    "Chamfer r s min",
+    "1 mm (modelled 1.40 mm)"
+   ],
+   [
+    "Series",
+    "Light — ISO 15 dimension series 02"
+   ],
+   [
+    "Closure",
+    "2 steel shields (non-contact)"
+   ],
+   [
+    "Material",
+    "Bearing steel rings, steel shields"
+   ],
+   [
+    "Origin",
+    "Centre of bearing, axis +Z"
+   ]
+  ],
+  "tris": 28224,
+  "glb": "models/bearing-6204-zz.glb",
+  "thumb": "thumbs/bearing-6204-zz.jpg",
+  "orbit": "20deg 40deg auto",
+  "sources": [
+   {
+    "label": "Miki Pulley — Ball bearing standard dimensions table (excerpt from JIS B 1512 / ISO 15)",
+    "url": "https://www.mikipulley.co.jp/en/resources/standards-bearing-mounting-dimensions"
+   },
+   {
+    "label": "6000/6200/6300/6800/6900 dimension table incl. r min (PDF)",
+    "url": "https://cdn.shopify.com/s/files/1/0263/9193/7069/files/6000-6200-6300-6800-6900-NR.pdf"
+   },
+   {
+    "label": "igus — Ball bearing dimension table",
+    "url": "https://www.igus.co.uk/ball-bearings/wiki/ball-bearing-dimension-table"
+   }
+  ],
+  "reference": "d × D × B and r s min from the ISO 15 tables reproduced by the sources; edge radius 1.4 × r s min (within ISO 582 limits); shield/seal and land proportions typical of single-row deep groove bearings."
+ },
+ {
+  "slug": "bearing-6205-zz",
+  "name": "6205-ZZ deep groove ball bearing (25×52×15)",
+  "family": "Deep groove ball bearings",
+  "standard": "ISO 15 boundary dimensions / ISO 582 chamfers",
+  "category": "Bearings",
+  "key": "25 × 52 × 15 mm · ZZ shielded · r min 1 mm",
+  "keywords": "6205 6205zz 6205-2z 62052rs 6205-2rs ball bearing deep groove 25x52x15 25mm bore shielded metal shield light skate printer",
+  "summary": "Single-row deep groove ball bearing 6205 (light series), 25 mm bore, 52 mm OD, 15 mm wide, with two pressed-steel shields (ZZ) crimped into a groove in the outer ring, with an embossed step ring and a small non-contact gap to the inner ring. Rings are bearing steel with ISO 582 edge radii; the balls sit hidden behind the shields and are not modelled.",
+  "specs": [
+   [
+    "Designation",
+    "6205-ZZ"
+   ],
+   [
+    "Bore d",
+    "25 mm"
+   ],
+   [
+    "Outside diameter D",
+    "52 mm"
+   ],
+   [
+    "Width B",
+    "15 mm"
+   ],
+   [
+    "Chamfer r s min",
+    "1 mm (modelled 1.40 mm)"
+   ],
+   [
+    "Series",
+    "Light — ISO 15 dimension series 02"
+   ],
+   [
+    "Closure",
+    "2 steel shields (non-contact)"
+   ],
+   [
+    "Material",
+    "Bearing steel rings, steel shields"
+   ],
+   [
+    "Origin",
+    "Centre of bearing, axis +Z"
+   ]
+  ],
+  "tris": 28224,
+  "glb": "models/bearing-6205-zz.glb",
+  "thumb": "thumbs/bearing-6205-zz.jpg",
+  "orbit": "20deg 40deg auto",
+  "sources": [
+   {
+    "label": "Miki Pulley — Ball bearing standard dimensions table (excerpt from JIS B 1512 / ISO 15)",
+    "url": "https://www.mikipulley.co.jp/en/resources/standards-bearing-mounting-dimensions"
+   },
+   {
+    "label": "6000/6200/6300/6800/6900 dimension table incl. r min (PDF)",
+    "url": "https://cdn.shopify.com/s/files/1/0263/9193/7069/files/6000-6200-6300-6800-6900-NR.pdf"
+   },
+   {
+    "label": "igus — Ball bearing dimension table",
+    "url": "https://www.igus.co.uk/ball-bearings/wiki/ball-bearing-dimension-table"
+   }
+  ],
+  "reference": "d × D × B and r s min from the ISO 15 tables reproduced by the sources; edge radius 1.4 × r s min (within ISO 582 limits); shield/seal and land proportions typical of single-row deep groove bearings."
+ },
+ {
+  "slug": "bearing-6206-zz",
+  "name": "6206-ZZ deep groove ball bearing (30×62×16)",
+  "family": "Deep groove ball bearings",
+  "standard": "ISO 15 boundary dimensions / ISO 582 chamfers",
+  "category": "Bearings",
+  "key": "30 × 62 × 16 mm · ZZ shielded · r min 1 mm",
+  "keywords": "6206 6206zz 6206-2z 62062rs 6206-2rs ball bearing deep groove 30x62x16 30mm bore shielded metal shield light skate printer",
+  "summary": "Single-row deep groove ball bearing 6206 (light series), 30 mm bore, 62 mm OD, 16 mm wide, with two pressed-steel shields (ZZ) crimped into a groove in the outer ring, with an embossed step ring and a small non-contact gap to the inner ring. Rings are bearing steel with ISO 582 edge radii; the balls sit hidden behind the shields and are not modelled.",
+  "specs": [
+   [
+    "Designation",
+    "6206-ZZ"
+   ],
+   [
+    "Bore d",
+    "30 mm"
+   ],
+   [
+    "Outside diameter D",
+    "62 mm"
+   ],
+   [
+    "Width B",
+    "16 mm"
+   ],
+   [
+    "Chamfer r s min",
+    "1 mm (modelled 1.40 mm)"
+   ],
+   [
+    "Series",
+    "Light — ISO 15 dimension series 02"
+   ],
+   [
+    "Closure",
+    "2 steel shields (non-contact)"
+   ],
+   [
+    "Material",
+    "Bearing steel rings, steel shields"
+   ],
+   [
+    "Origin",
+    "Centre of bearing, axis +Z"
+   ]
+  ],
+  "tris": 29120,
+  "glb": "models/bearing-6206-zz.glb",
+  "thumb": "thumbs/bearing-6206-zz.jpg",
+  "orbit": "20deg 40deg auto",
+  "sources": [
+   {
+    "label": "Miki Pulley — Ball bearing standard dimensions table (excerpt from JIS B 1512 / ISO 15)",
+    "url": "https://www.mikipulley.co.jp/en/resources/standards-bearing-mounting-dimensions"
+   },
+   {
+    "label": "6000/6200/6300/6800/6900 dimension table incl. r min (PDF)",
+    "url": "https://cdn.shopify.com/s/files/1/0263/9193/7069/files/6000-6200-6300-6800-6900-NR.pdf"
+   },
+   {
+    "label": "igus — Ball bearing dimension table",
+    "url": "https://www.igus.co.uk/ball-bearings/wiki/ball-bearing-dimension-table"
+   }
+  ],
+  "reference": "d × D × B and r s min from the ISO 15 tables reproduced by the sources; edge radius 1.4 × r s min (within ISO 582 limits); shield/seal and land proportions typical of single-row deep groove bearings."
+ },
+ {
+  "slug": "bearing-6300-zz",
+  "name": "6300-ZZ deep groove ball bearing (10×35×11)",
+  "family": "Deep groove ball bearings",
+  "standard": "ISO 15 boundary dimensions / ISO 582 chamfers",
+  "category": "Bearings",
+  "key": "10 × 35 × 11 mm · ZZ shielded · r min 0.6 mm",
+  "keywords": "6300 6300zz 6300-2z 63002rs 6300-2rs ball bearing deep groove 10x35x11 10mm bore shielded metal shield medium skate printer",
+  "summary": "Single-row deep groove ball bearing 6300 (medium series), 10 mm bore, 35 mm OD, 11 mm wide, with two pressed-steel shields (ZZ) crimped into a groove in the outer ring, with an embossed step ring and a small non-contact gap to the inner ring. Rings are bearing steel with ISO 582 edge radii; the balls sit hidden behind the shields and are not modelled.",
+  "specs": [
+   [
+    "Designation",
+    "6300-ZZ"
+   ],
+   [
+    "Bore d",
+    "10 mm"
+   ],
+   [
+    "Outside diameter D",
+    "35 mm"
+   ],
+   [
+    "Width B",
+    "11 mm"
+   ],
+   [
+    "Chamfer r s min",
+    "0.6 mm (modelled 0.84 mm)"
+   ],
+   [
+    "Series",
+    "Medium — ISO 15 dimension series 03"
+   ],
+   [
+    "Closure",
+    "2 steel shields (non-contact)"
+   ],
+   [
+    "Material",
+    "Bearing steel rings, steel shields"
+   ],
+   [
+    "Origin",
+    "Centre of bearing, axis +Z"
+   ]
+  ],
+  "tris": 23424,
+  "glb": "models/bearing-6300-zz.glb",
+  "thumb": "thumbs/bearing-6300-zz.jpg",
+  "orbit": "20deg 40deg auto",
+  "sources": [
+   {
+    "label": "Miki Pulley — Ball bearing standard dimensions table (excerpt from JIS B 1512 / ISO 15)",
+    "url": "https://www.mikipulley.co.jp/en/resources/standards-bearing-mounting-dimensions"
+   },
+   {
+    "label": "6000/6200/6300/6800/6900 dimension table incl. r min (PDF)",
+    "url": "https://cdn.shopify.com/s/files/1/0263/9193/7069/files/6000-6200-6300-6800-6900-NR.pdf"
+   },
+   {
+    "label": "igus — Ball bearing dimension table",
+    "url": "https://www.igus.co.uk/ball-bearings/wiki/ball-bearing-dimension-table"
+   }
+  ],
+  "reference": "d × D × B and r s min from the ISO 15 tables reproduced by the sources; edge radius 1.4 × r s min (within ISO 582 limits); shield/seal and land proportions typical of single-row deep groove bearings."
+ },
+ {
+  "slug": "bearing-6301-zz",
+  "name": "6301-ZZ deep groove ball bearing (12×37×12)",
+  "family": "Deep groove ball bearings",
+  "standard": "ISO 15 boundary dimensions / ISO 582 chamfers",
+  "category": "Bearings",
+  "key": "12 × 37 × 12 mm · ZZ shielded · r min 1 mm",
+  "keywords": "6301 6301zz 6301-2z 63012rs 6301-2rs ball bearing deep groove 12x37x12 12mm bore shielded metal shield medium skate printer",
+  "summary": "Single-row deep groove ball bearing 6301 (medium series), 12 mm bore, 37 mm OD, 12 mm wide, with two pressed-steel shields (ZZ) crimped into a groove in the outer ring, with an embossed step ring and a small non-contact gap to the inner ring. Rings are bearing steel with ISO 582 edge radii; the balls sit hidden behind the shields and are not modelled.",
+  "specs": [
+   [
+    "Designation",
+    "6301-ZZ"
+   ],
+   [
+    "Bore d",
+    "12 mm"
+   ],
+   [
+    "Outside diameter D",
+    "37 mm"
+   ],
+   [
+    "Width B",
+    "12 mm"
+   ],
+   [
+    "Chamfer r s min",
+    "1 mm (modelled 1.40 mm)"
+   ],
+   [
+    "Series",
+    "Medium — ISO 15 dimension series 03"
+   ],
+   [
+    "Closure",
+    "2 steel shields (non-contact)"
+   ],
+   [
+    "Material",
+    "Bearing steel rings, steel shields"
+   ],
+   [
+    "Origin",
+    "Centre of bearing, axis +Z"
+   ]
+  ],
+  "tris": 24192,
+  "glb": "models/bearing-6301-zz.glb",
+  "thumb": "thumbs/bearing-6301-zz.jpg",
+  "orbit": "20deg 40deg auto",
+  "sources": [
+   {
+    "label": "Miki Pulley — Ball bearing standard dimensions table (excerpt from JIS B 1512 / ISO 15)",
+    "url": "https://www.mikipulley.co.jp/en/resources/standards-bearing-mounting-dimensions"
+   },
+   {
+    "label": "6000/6200/6300/6800/6900 dimension table incl. r min (PDF)",
+    "url": "https://cdn.shopify.com/s/files/1/0263/9193/7069/files/6000-6200-6300-6800-6900-NR.pdf"
+   },
+   {
+    "label": "igus — Ball bearing dimension table",
+    "url": "https://www.igus.co.uk/ball-bearings/wiki/ball-bearing-dimension-table"
+   }
+  ],
+  "reference": "d × D × B and r s min from the ISO 15 tables reproduced by the sources; edge radius 1.4 × r s min (within ISO 582 limits); shield/seal and land proportions typical of single-row deep groove bearings."
+ },
+ {
+  "slug": "bearing-6302-zz",
+  "name": "6302-ZZ deep groove ball bearing (15×42×13)",
+  "family": "Deep groove ball bearings",
+  "standard": "ISO 15 boundary dimensions / ISO 582 chamfers",
+  "category": "Bearings",
+  "key": "15 × 42 × 13 mm · ZZ shielded · r min 1 mm",
+  "keywords": "6302 6302zz 6302-2z 63022rs 6302-2rs ball bearing deep groove 15x42x13 15mm bore shielded metal shield medium skate printer",
+  "summary": "Single-row deep groove ball bearing 6302 (medium series), 15 mm bore, 42 mm OD, 13 mm wide, with two pressed-steel shields (ZZ) crimped into a groove in the outer ring, with an embossed step ring and a small non-contact gap to the inner ring. Rings are bearing steel with ISO 582 edge radii; the balls sit hidden behind the shields and are not modelled.",
+  "specs": [
+   [
+    "Designation",
+    "6302-ZZ"
+   ],
+   [
+    "Bore d",
+    "15 mm"
+   ],
+   [
+    "Outside diameter D",
+    "42 mm"
+   ],
+   [
+    "Width B",
+    "13 mm"
+   ],
+   [
+    "Chamfer r s min",
+    "1 mm (modelled 1.40 mm)"
+   ],
+   [
+    "Series",
+    "Medium — ISO 15 dimension series 03"
+   ],
+   [
+    "Closure",
+    "2 steel shields (non-contact)"
+   ],
+   [
+    "Material",
+    "Bearing steel rings, steel shields"
+   ],
+   [
+    "Origin",
+    "Centre of bearing, axis +Z"
+   ]
+  ],
+  "tris": 24192,
+  "glb": "models/bearing-6302-zz.glb",
+  "thumb": "thumbs/bearing-6302-zz.jpg",
+  "orbit": "20deg 40deg auto",
+  "sources": [
+   {
+    "label": "Miki Pulley — Ball bearing standard dimensions table (excerpt from JIS B 1512 / ISO 15)",
+    "url": "https://www.mikipulley.co.jp/en/resources/standards-bearing-mounting-dimensions"
+   },
+   {
+    "label": "6000/6200/6300/6800/6900 dimension table incl. r min (PDF)",
+    "url": "https://cdn.shopify.com/s/files/1/0263/9193/7069/files/6000-6200-6300-6800-6900-NR.pdf"
+   },
+   {
+    "label": "igus — Ball bearing dimension table",
+    "url": "https://www.igus.co.uk/ball-bearings/wiki/ball-bearing-dimension-table"
+   }
+  ],
+  "reference": "d × D × B and r s min from the ISO 15 tables reproduced by the sources; edge radius 1.4 × r s min (within ISO 582 limits); shield/seal and land proportions typical of single-row deep groove bearings."
+ },
+ {
+  "slug": "bearing-6303-zz",
+  "name": "6303-ZZ deep groove ball bearing (17×47×14)",
+  "family": "Deep groove ball bearings",
+  "standard": "ISO 15 boundary dimensions / ISO 582 chamfers",
+  "category": "Bearings",
+  "key": "17 × 47 × 14 mm · ZZ shielded · r min 1 mm",
+  "keywords": "6303 6303zz 6303-2z 63032rs 6303-2rs ball bearing deep groove 17x47x14 17mm bore shielded metal shield medium skate printer",
+  "summary": "Single-row deep groove ball bearing 6303 (medium series), 17 mm bore, 47 mm OD, 14 mm wide, with two pressed-steel shields (ZZ) crimped into a groove in the outer ring, with an embossed step ring and a small non-contact gap to the inner ring. Rings are bearing steel with ISO 582 edge radii; the balls sit hidden behind the shields and are not modelled.",
+  "specs": [
+   [
+    "Designation",
+    "6303-ZZ"
+   ],
+   [
+    "Bore d",
+    "17 mm"
+   ],
+   [
+    "Outside diameter D",
+    "47 mm"
+   ],
+   [
+    "Width B",
+    "14 mm"
+   ],
+   [
+    "Chamfer r s min",
+    "1 mm (modelled 1.40 mm)"
+   ],
+   [
+    "Series",
+    "Medium — ISO 15 dimension series 03"
+   ],
+   [
+    "Closure",
+    "2 steel shields (non-contact)"
+   ],
+   [
+    "Material",
+    "Bearing steel rings, steel shields"
+   ],
+   [
+    "Origin",
+    "Centre of bearing, axis +Z"
+   ]
+  ],
+  "tris": 28224,
+  "glb": "models/bearing-6303-zz.glb",
+  "thumb": "thumbs/bearing-6303-zz.jpg",
+  "orbit": "20deg 40deg auto",
+  "sources": [
+   {
+    "label": "Miki Pulley — Ball bearing standard dimensions table (excerpt from JIS B 1512 / ISO 15)",
+    "url": "https://www.mikipulley.co.jp/en/resources/standards-bearing-mounting-dimensions"
+   },
+   {
+    "label": "6000/6200/6300/6800/6900 dimension table incl. r min (PDF)",
+    "url": "https://cdn.shopify.com/s/files/1/0263/9193/7069/files/6000-6200-6300-6800-6900-NR.pdf"
+   },
+   {
+    "label": "igus — Ball bearing dimension table",
+    "url": "https://www.igus.co.uk/ball-bearings/wiki/ball-bearing-dimension-table"
+   }
+  ],
+  "reference": "d × D × B and r s min from the ISO 15 tables reproduced by the sources; edge radius 1.4 × r s min (within ISO 582 limits); shield/seal and land proportions typical of single-row deep groove bearings."
+ },
+ {
+  "slug": "bearing-6304-zz",
+  "name": "6304-ZZ deep groove ball bearing (20×52×15)",
+  "family": "Deep groove ball bearings",
+  "standard": "ISO 15 boundary dimensions / ISO 582 chamfers",
+  "category": "Bearings",
+  "key": "20 × 52 × 15 mm · ZZ shielded · r min 1.1 mm",
+  "keywords": "6304 6304zz 6304-2z 63042rs 6304-2rs ball bearing deep groove 20x52x15 20mm bore shielded metal shield medium skate printer",
+  "summary": "Single-row deep groove ball bearing 6304 (medium series), 20 mm bore, 52 mm OD, 15 mm wide, with two pressed-steel shields (ZZ) crimped into a groove in the outer ring, with an embossed step ring and a small non-contact gap to the inner ring. Rings are bearing steel with ISO 582 edge radii; the balls sit hidden behind the shields and are not modelled.",
+  "specs": [
+   [
+    "Designation",
+    "6304-ZZ"
+   ],
+   [
+    "Bore d",
+    "20 mm"
+   ],
+   [
+    "Outside diameter D",
+    "52 mm"
+   ],
+   [
+    "Width B",
+    "15 mm"
+   ],
+   [
+    "Chamfer r s min",
+    "1.1 mm (modelled 1.54 mm)"
+   ],
+   [
+    "Series",
+    "Medium — ISO 15 dimension series 03"
+   ],
+   [
+    "Closure",
+    "2 steel shields (non-contact)"
+   ],
+   [
+    "Material",
+    "Bearing steel rings, steel shields"
+   ],
+   [
+    "Origin",
+    "Centre of bearing, axis +Z"
+   ]
+  ],
+  "tris": 28224,
+  "glb": "models/bearing-6304-zz.glb",
+  "thumb": "thumbs/bearing-6304-zz.jpg",
+  "orbit": "20deg 40deg auto",
+  "sources": [
+   {
+    "label": "Miki Pulley — Ball bearing standard dimensions table (excerpt from JIS B 1512 / ISO 15)",
+    "url": "https://www.mikipulley.co.jp/en/resources/standards-bearing-mounting-dimensions"
+   },
+   {
+    "label": "6000/6200/6300/6800/6900 dimension table incl. r min (PDF)",
+    "url": "https://cdn.shopify.com/s/files/1/0263/9193/7069/files/6000-6200-6300-6800-6900-NR.pdf"
+   },
+   {
+    "label": "igus — Ball bearing dimension table",
+    "url": "https://www.igus.co.uk/ball-bearings/wiki/ball-bearing-dimension-table"
+   }
+  ],
+  "reference": "d × D × B and r s min from the ISO 15 tables reproduced by the sources; edge radius 1.4 × r s min (within ISO 582 limits); shield/seal and land proportions typical of single-row deep groove bearings."
+ },
+ {
+  "slug": "bearing-6305-zz",
+  "name": "6305-ZZ deep groove ball bearing (25×62×17)",
+  "family": "Deep groove ball bearings",
+  "standard": "ISO 15 boundary dimensions / ISO 582 chamfers",
+  "category": "Bearings",
+  "key": "25 × 62 × 17 mm · ZZ shielded · r min 1.1 mm",
+  "keywords": "6305 6305zz 6305-2z 63052rs 6305-2rs ball bearing deep groove 25x62x17 25mm bore shielded metal shield medium skate printer",
+  "summary": "Single-row deep groove ball bearing 6305 (medium series), 25 mm bore, 62 mm OD, 17 mm wide, with two pressed-steel shields (ZZ) crimped into a groove in the outer ring, with an embossed step ring and a small non-contact gap to the inner ring. Rings are bearing steel with ISO 582 edge radii; the balls sit hidden behind the shields and are not modelled.",
+  "specs": [
+   [
+    "Designation",
+    "6305-ZZ"
+   ],
+   [
+    "Bore d",
+    "25 mm"
+   ],
+   [
+    "Outside diameter D",
+    "62 mm"
+   ],
+   [
+    "Width B",
+    "17 mm"
+   ],
+   [
+    "Chamfer r s min",
+    "1.1 mm (modelled 1.54 mm)"
+   ],
+   [
+    "Series",
+    "Medium — ISO 15 dimension series 03"
+   ],
+   [
+    "Closure",
+    "2 steel shields (non-contact)"
+   ],
+   [
+    "Material",
+    "Bearing steel rings, steel shields"
+   ],
+   [
+    "Origin",
+    "Centre of bearing, axis +Z"
+   ]
+  ],
+  "tris": 29120,
+  "glb": "models/bearing-6305-zz.glb",
+  "thumb": "thumbs/bearing-6305-zz.jpg",
+  "orbit": "20deg 40deg auto",
+  "sources": [
+   {
+    "label": "Miki Pulley — Ball bearing standard dimensions table (excerpt from JIS B 1512 / ISO 15)",
+    "url": "https://www.mikipulley.co.jp/en/resources/standards-bearing-mounting-dimensions"
+   },
+   {
+    "label": "6000/6200/6300/6800/6900 dimension table incl. r min (PDF)",
+    "url": "https://cdn.shopify.com/s/files/1/0263/9193/7069/files/6000-6200-6300-6800-6900-NR.pdf"
+   },
+   {
+    "label": "igus — Ball bearing dimension table",
+    "url": "https://www.igus.co.uk/ball-bearings/wiki/ball-bearing-dimension-table"
+   }
+  ],
+  "reference": "d × D × B and r s min from the ISO 15 tables reproduced by the sources; edge radius 1.4 × r s min (within ISO 582 limits); shield/seal and land proportions typical of single-row deep groove bearings."
+ },
+ {
+  "slug": "bearing-625-2rs",
+  "name": "625-2RS deep groove ball bearing (5×16×5)",
+  "family": "Deep groove ball bearings",
+  "standard": "ISO 15 boundary dimensions / ISO 582 chamfers",
+  "category": "Bearings",
+  "key": "5 × 16 × 5 mm · 2RS sealed · r min 0.3 mm",
+  "keywords": "625 625zz 625-2z 6252rs 625-2rs ball bearing deep groove 5x16x5 5mm bore sealed rubber seal miniature skate printer",
+  "summary": "Single-row deep groove ball bearing 625 (miniature series), 5 mm bore, 16 mm OD, 5 mm wide, with two nitrile-rubber contact seals (2RS) held in the outer-ring groove, with a lip running on the inner ring. Rings are bearing steel with ISO 582 edge radii; the balls sit hidden behind the seals and are not modelled.",
+  "specs": [
+   [
+    "Designation",
+    "625-2RS"
+   ],
+   [
+    "Bore d",
+    "5 mm"
+   ],
+   [
+    "Outside diameter D",
+    "16 mm"
+   ],
+   [
+    "Width B",
+    "5 mm"
+   ],
+   [
+    "Chamfer r s min",
+    "0.3 mm (modelled 0.42 mm)"
+   ],
+   [
+    "Series",
+    "Miniature — ISO 15 diameter series 2 (miniature 62x / 60x)"
+   ],
+   [
+    "Closure",
+    "2 rubber contact seals"
+   ],
+   [
+    "Material",
+    "Bearing steel rings, NBR seals"
+   ],
+   [
+    "Origin",
+    "Centre of bearing, axis +Z"
+   ]
+  ],
+  "tris": 25280,
+  "glb": "models/bearing-625-2rs.glb",
+  "thumb": "thumbs/bearing-625-2rs.jpg",
+  "orbit": "20deg 40deg auto",
+  "sources": [
+   {
+    "label": "NSK — Miniature ball bearings catalog (d, D, B, r min)",
+    "url": "https://www.nsk.com/content/dam/nsk/am/en_us/documents/bearings-americas/Miniature%20Ball%20Bearings.pdf"
+   },
+   {
+    "label": "Kinex — Miniature single row deep groove ball bearings (dimension table)",
+    "url": "https://www.kinex.sk/products/miniature-single-row-deep-groove-ball-bearings/"
+   }
+  ],
+  "reference": "d × D × B and r s min from the ISO 15 tables reproduced by the sources; edge radius 1.4 × r s min (within ISO 582 limits); shield/seal and land proportions typical of single-row deep groove bearings."
+ },
+ {
+  "slug": "bearing-626-2rs",
+  "name": "626-2RS deep groove ball bearing (6×19×6)",
+  "family": "Deep groove ball bearings",
+  "standard": "ISO 15 boundary dimensions / ISO 582 chamfers",
+  "category": "Bearings",
+  "key": "6 × 19 × 6 mm · 2RS sealed · r min 0.3 mm",
+  "keywords": "626 626zz 626-2z 6262rs 626-2rs ball bearing deep groove 6x19x6 6mm bore sealed rubber seal miniature skate printer",
+  "summary": "Single-row deep groove ball bearing 626 (miniature series), 6 mm bore, 19 mm OD, 6 mm wide, with two nitrile-rubber contact seals (2RS) held in the outer-ring groove, with a lip running on the inner ring. Rings are bearing steel with ISO 582 edge radii; the balls sit hidden behind the seals and are not modelled.",
+  "specs": [
+   [
+    "Designation",
+    "626-2RS"
+   ],
+   [
+    "Bore d",
+    "6 mm"
+   ],
+   [
+    "Outside diameter D",
+    "19 mm"
+   ],
+   [
+    "Width B",
+    "6 mm"
+   ],
+   [
+    "Chamfer r s min",
+    "0.3 mm (modelled 0.42 mm)"
+   ],
+   [
+    "Series",
+    "Miniature — ISO 15 diameter series 2 (miniature 62x / 60x)"
+   ],
+   [
+    "Closure",
+    "2 rubber contact seals"
+   ],
+   [
+    "Material",
+    "Bearing steel rings, NBR seals"
+   ],
+   [
+    "Origin",
+    "Centre of bearing, axis +Z"
+   ]
+  ],
+  "tris": 25280,
+  "glb": "models/bearing-626-2rs.glb",
+  "thumb": "thumbs/bearing-626-2rs.jpg",
+  "orbit": "20deg 40deg auto",
+  "sources": [
+   {
+    "label": "NSK — Miniature ball bearings catalog (d, D, B, r min)",
+    "url": "https://www.nsk.com/content/dam/nsk/am/en_us/documents/bearings-americas/Miniature%20Ball%20Bearings.pdf"
+   },
+   {
+    "label": "Kinex — Miniature single row deep groove ball bearings (dimension table)",
+    "url": "https://www.kinex.sk/products/miniature-single-row-deep-groove-ball-bearings/"
+   }
+  ],
+  "reference": "d × D × B and r s min from the ISO 15 tables reproduced by the sources; edge radius 1.4 × r s min (within ISO 582 limits); shield/seal and land proportions typical of single-row deep groove bearings."
+ },
+ {
+  "slug": "bearing-608-2rs",
+  "name": "608-2RS deep groove ball bearing (8×22×7)",
+  "family": "Deep groove ball bearings",
+  "standard": "ISO 15 boundary dimensions / ISO 582 chamfers",
+  "category": "Bearings",
+  "key": "8 × 22 × 7 mm · 2RS sealed · r min 0.3 mm",
+  "keywords": "608 608zz 608-2z 6082rs 608-2rs ball bearing deep groove 8x22x7 8mm bore sealed rubber seal miniature skate printer",
+  "summary": "Single-row deep groove ball bearing 608 (miniature series), 8 mm bore, 22 mm OD, 7 mm wide, with two nitrile-rubber contact seals (2RS) held in the outer-ring groove, with a lip running on the inner ring. Rings are bearing steel with ISO 582 edge radii; the balls sit hidden behind the seals and are not modelled.",
+  "specs": [
+   [
+    "Designation",
+    "608-2RS"
+   ],
+   [
+    "Bore d",
+    "8 mm"
+   ],
+   [
+    "Outside diameter D",
+    "22 mm"
+   ],
+   [
+    "Width B",
+    "7 mm"
+   ],
+   [
+    "Chamfer r s min",
+    "0.3 mm (modelled 0.42 mm)"
+   ],
+   [
+    "Series",
+    "Miniature — ISO 15 diameter series 2 (miniature 62x / 60x)"
+   ],
+   [
+    "Closure",
+    "2 rubber contact seals"
+   ],
+   [
+    "Material",
+    "Bearing steel rings, NBR seals"
+   ],
+   [
+    "Origin",
+    "Centre of bearing, axis +Z"
+   ]
+  ],
+  "tris": 25280,
+  "glb": "models/bearing-608-2rs.glb",
+  "thumb": "thumbs/bearing-608-2rs.jpg",
+  "orbit": "20deg 40deg auto",
+  "sources": [
+   {
+    "label": "NSK — Miniature ball bearings catalog (d, D, B, r min)",
+    "url": "https://www.nsk.com/content/dam/nsk/am/en_us/documents/bearings-americas/Miniature%20Ball%20Bearings.pdf"
+   },
+   {
+    "label": "Kinex — Miniature single row deep groove ball bearings (dimension table)",
+    "url": "https://www.kinex.sk/products/miniature-single-row-deep-groove-ball-bearings/"
+   }
+  ],
+  "reference": "d × D × B and r s min from the ISO 15 tables reproduced by the sources; edge radius 1.4 × r s min (within ISO 582 limits); shield/seal and land proportions typical of single-row deep groove bearings."
+ },
+ {
+  "slug": "bearing-6000-2rs",
+  "name": "6000-2RS deep groove ball bearing (10×26×8)",
+  "family": "Deep groove ball bearings",
+  "standard": "ISO 15 boundary dimensions / ISO 582 chamfers",
+  "category": "Bearings",
+  "key": "10 × 26 × 8 mm · 2RS sealed · r min 0.3 mm",
+  "keywords": "6000 6000zz 6000-2z 60002rs 6000-2rs ball bearing deep groove 10x26x8 10mm bore sealed rubber seal extra light skate printer",
+  "summary": "Single-row deep groove ball bearing 6000 (extra light series), 10 mm bore, 26 mm OD, 8 mm wide, with two nitrile-rubber contact seals (2RS) held in the outer-ring groove, with a lip running on the inner ring. Rings are bearing steel with ISO 582 edge radii; the balls sit hidden behind the seals and are not modelled.",
+  "specs": [
+   [
+    "Designation",
+    "6000-2RS"
+   ],
+   [
+    "Bore d",
+    "10 mm"
+   ],
+   [
+    "Outside diameter D",
+    "26 mm"
+   ],
+   [
+    "Width B",
+    "8 mm"
+   ],
+   [
+    "Chamfer r s min",
+    "0.3 mm (modelled 0.42 mm)"
+   ],
+   [
+    "Series",
+    "Extra light — ISO 15 dimension series 10"
+   ],
+   [
+    "Closure",
+    "2 rubber contact seals"
+   ],
+   [
+    "Material",
+    "Bearing steel rings, NBR seals"
+   ],
+   [
+    "Origin",
+    "Centre of bearing, axis +Z"
+   ]
+  ],
+  "tris": 25280,
+  "glb": "models/bearing-6000-2rs.glb",
+  "thumb": "thumbs/bearing-6000-2rs.jpg",
+  "orbit": "20deg 40deg auto",
+  "sources": [
+   {
+    "label": "Miki Pulley — Ball bearing standard dimensions table (excerpt from JIS B 1512 / ISO 15)",
+    "url": "https://www.mikipulley.co.jp/en/resources/standards-bearing-mounting-dimensions"
+   },
+   {
+    "label": "6000/6200/6300/6800/6900 dimension table incl. r min (PDF)",
+    "url": "https://cdn.shopify.com/s/files/1/0263/9193/7069/files/6000-6200-6300-6800-6900-NR.pdf"
+   },
+   {
+    "label": "igus — Ball bearing dimension table",
+    "url": "https://www.igus.co.uk/ball-bearings/wiki/ball-bearing-dimension-table"
+   }
+  ],
+  "reference": "d × D × B and r s min from the ISO 15 tables reproduced by the sources; edge radius 1.4 × r s min (within ISO 582 limits); shield/seal and land proportions typical of single-row deep groove bearings."
+ },
+ {
+  "slug": "bearing-6001-2rs",
+  "name": "6001-2RS deep groove ball bearing (12×28×8)",
+  "family": "Deep groove ball bearings",
+  "standard": "ISO 15 boundary dimensions / ISO 582 chamfers",
+  "category": "Bearings",
+  "key": "12 × 28 × 8 mm · 2RS sealed · r min 0.3 mm",
+  "keywords": "6001 6001zz 6001-2z 60012rs 6001-2rs ball bearing deep groove 12x28x8 12mm bore sealed rubber seal extra light skate printer",
+  "summary": "Single-row deep groove ball bearing 6001 (extra light series), 12 mm bore, 28 mm OD, 8 mm wide, with two nitrile-rubber contact seals (2RS) held in the outer-ring groove, with a lip running on the inner ring. Rings are bearing steel with ISO 582 edge radii; the balls sit hidden behind the seals and are not modelled.",
+  "specs": [
+   [
+    "Designation",
+    "6001-2RS"
+   ],
+   [
+    "Bore d",
+    "12 mm"
+   ],
+   [
+    "Outside diameter D",
+    "28 mm"
+   ],
+   [
+    "Width B",
+    "8 mm"
+   ],
+   [
+    "Chamfer r s min",
+    "0.3 mm (modelled 0.42 mm)"
+   ],
+   [
+    "Series",
+    "Extra light — ISO 15 dimension series 10"
+   ],
+   [
+    "Closure",
+    "2 rubber contact seals"
+   ],
+   [
+    "Material",
+    "Bearing steel rings, NBR seals"
+   ],
+   [
+    "Origin",
+    "Centre of bearing, axis +Z"
+   ]
+  ],
+  "tris": 30336,
+  "glb": "models/bearing-6001-2rs.glb",
+  "thumb": "thumbs/bearing-6001-2rs.jpg",
+  "orbit": "20deg 40deg auto",
+  "sources": [
+   {
+    "label": "Miki Pulley — Ball bearing standard dimensions table (excerpt from JIS B 1512 / ISO 15)",
+    "url": "https://www.mikipulley.co.jp/en/resources/standards-bearing-mounting-dimensions"
+   },
+   {
+    "label": "6000/6200/6300/6800/6900 dimension table incl. r min (PDF)",
+    "url": "https://cdn.shopify.com/s/files/1/0263/9193/7069/files/6000-6200-6300-6800-6900-NR.pdf"
+   },
+   {
+    "label": "igus — Ball bearing dimension table",
+    "url": "https://www.igus.co.uk/ball-bearings/wiki/ball-bearing-dimension-table"
+   }
+  ],
+  "reference": "d × D × B and r s min from the ISO 15 tables reproduced by the sources; edge radius 1.4 × r s min (within ISO 582 limits); shield/seal and land proportions typical of single-row deep groove bearings."
+ },
+ {
+  "slug": "bearing-6200-2rs",
+  "name": "6200-2RS deep groove ball bearing (10×30×9)",
+  "family": "Deep groove ball bearings",
+  "standard": "ISO 15 boundary dimensions / ISO 582 chamfers",
+  "category": "Bearings",
+  "key": "10 × 30 × 9 mm · 2RS sealed · r min 0.6 mm",
+  "keywords": "6200 6200zz 6200-2z 62002rs 6200-2rs ball bearing deep groove 10x30x9 10mm bore sealed rubber seal light skate printer",
+  "summary": "Single-row deep groove ball bearing 6200 (light series), 10 mm bore, 30 mm OD, 9 mm wide, with two nitrile-rubber contact seals (2RS) held in the outer-ring groove, with a lip running on the inner ring. Rings are bearing steel with ISO 582 edge radii; the balls sit hidden behind the seals and are not modelled.",
+  "specs": [
+   [
+    "Designation",
+    "6200-2RS"
+   ],
+   [
+    "Bore d",
+    "10 mm"
+   ],
+   [
+    "Outside diameter D",
+    "30 mm"
+   ],
+   [
+    "Width B",
+    "9 mm"
+   ],
+   [
+    "Chamfer r s min",
+    "0.6 mm (modelled 0.84 mm)"
+   ],
+   [
+    "Series",
+    "Light — ISO 15 dimension series 02"
+   ],
+   [
+    "Closure",
+    "2 rubber contact seals"
+   ],
+   [
+    "Material",
+    "Bearing steel rings, NBR seals"
+   ],
+   [
+    "Origin",
+    "Centre of bearing, axis +Z"
+   ]
+  ],
+  "tris": 30336,
+  "glb": "models/bearing-6200-2rs.glb",
+  "thumb": "thumbs/bearing-6200-2rs.jpg",
+  "orbit": "20deg 40deg auto",
+  "sources": [
+   {
+    "label": "Miki Pulley — Ball bearing standard dimensions table (excerpt from JIS B 1512 / ISO 15)",
+    "url": "https://www.mikipulley.co.jp/en/resources/standards-bearing-mounting-dimensions"
+   },
+   {
+    "label": "6000/6200/6300/6800/6900 dimension table incl. r min (PDF)",
+    "url": "https://cdn.shopify.com/s/files/1/0263/9193/7069/files/6000-6200-6300-6800-6900-NR.pdf"
+   },
+   {
+    "label": "igus — Ball bearing dimension table",
+    "url": "https://www.igus.co.uk/ball-bearings/wiki/ball-bearing-dimension-table"
+   }
+  ],
+  "reference": "d × D × B and r s min from the ISO 15 tables reproduced by the sources; edge radius 1.4 × r s min (within ISO 582 limits); shield/seal and land proportions typical of single-row deep groove bearings."
+ },
+ {
+  "slug": "bearing-6201-2rs",
+  "name": "6201-2RS deep groove ball bearing (12×32×10)",
+  "family": "Deep groove ball bearings",
+  "standard": "ISO 15 boundary dimensions / ISO 582 chamfers",
+  "category": "Bearings",
+  "key": "12 × 32 × 10 mm · 2RS sealed · r min 0.6 mm",
+  "keywords": "6201 6201zz 6201-2z 62012rs 6201-2rs ball bearing deep groove 12x32x10 12mm bore sealed rubber seal light skate printer",
+  "summary": "Single-row deep groove ball bearing 6201 (light series), 12 mm bore, 32 mm OD, 10 mm wide, with two nitrile-rubber contact seals (2RS) held in the outer-ring groove, with a lip running on the inner ring. Rings are bearing steel with ISO 582 edge radii; the balls sit hidden behind the seals and are not modelled.",
+  "specs": [
+   [
+    "Designation",
+    "6201-2RS"
+   ],
+   [
+    "Bore d",
+    "12 mm"
+   ],
+   [
+    "Outside diameter D",
+    "32 mm"
+   ],
+   [
+    "Width B",
+    "10 mm"
+   ],
+   [
+    "Chamfer r s min",
+    "0.6 mm (modelled 0.84 mm)"
+   ],
+   [
+    "Series",
+    "Light — ISO 15 dimension series 02"
+   ],
+   [
+    "Closure",
+    "2 rubber contact seals"
+   ],
+   [
+    "Material",
+    "Bearing steel rings, NBR seals"
+   ],
+   [
+    "Origin",
+    "Centre of bearing, axis +Z"
+   ]
+  ],
+  "tris": 30336,
+  "glb": "models/bearing-6201-2rs.glb",
+  "thumb": "thumbs/bearing-6201-2rs.jpg",
+  "orbit": "20deg 40deg auto",
+  "sources": [
+   {
+    "label": "Miki Pulley — Ball bearing standard dimensions table (excerpt from JIS B 1512 / ISO 15)",
+    "url": "https://www.mikipulley.co.jp/en/resources/standards-bearing-mounting-dimensions"
+   },
+   {
+    "label": "6000/6200/6300/6800/6900 dimension table incl. r min (PDF)",
+    "url": "https://cdn.shopify.com/s/files/1/0263/9193/7069/files/6000-6200-6300-6800-6900-NR.pdf"
+   },
+   {
+    "label": "igus — Ball bearing dimension table",
+    "url": "https://www.igus.co.uk/ball-bearings/wiki/ball-bearing-dimension-table"
+   }
+  ],
+  "reference": "d × D × B and r s min from the ISO 15 tables reproduced by the sources; edge radius 1.4 × r s min (within ISO 582 limits); shield/seal and land proportions typical of single-row deep groove bearings."
+ },
+ {
+  "slug": "bearing-6202-2rs",
+  "name": "6202-2RS deep groove ball bearing (15×35×11)",
+  "family": "Deep groove ball bearings",
+  "standard": "ISO 15 boundary dimensions / ISO 582 chamfers",
+  "category": "Bearings",
+  "key": "15 × 35 × 11 mm · 2RS sealed · r min 0.6 mm",
+  "keywords": "6202 6202zz 6202-2z 62022rs 6202-2rs ball bearing deep groove 15x35x11 15mm bore sealed rubber seal light skate printer",
+  "summary": "Single-row deep groove ball bearing 6202 (light series), 15 mm bore, 35 mm OD, 11 mm wide, with two nitrile-rubber contact seals (2RS) held in the outer-ring groove, with a lip running on the inner ring. Rings are bearing steel with ISO 582 edge radii; the balls sit hidden behind the seals and are not modelled.",
+  "specs": [
+   [
+    "Designation",
+    "6202-2RS"
+   ],
+   [
+    "Bore d",
+    "15 mm"
+   ],
+   [
+    "Outside diameter D",
+    "35 mm"
+   ],
+   [
+    "Width B",
+    "11 mm"
+   ],
+   [
+    "Chamfer r s min",
+    "0.6 mm (modelled 0.84 mm)"
+   ],
+   [
+    "Series",
+    "Light — ISO 15 dimension series 02"
+   ],
+   [
+    "Closure",
+    "2 rubber contact seals"
+   ],
+   [
+    "Material",
+    "Bearing steel rings, NBR seals"
+   ],
+   [
+    "Origin",
+    "Centre of bearing, axis +Z"
+   ]
+  ],
+  "tris": 30336,
+  "glb": "models/bearing-6202-2rs.glb",
+  "thumb": "thumbs/bearing-6202-2rs.jpg",
+  "orbit": "20deg 40deg auto",
+  "sources": [
+   {
+    "label": "Miki Pulley — Ball bearing standard dimensions table (excerpt from JIS B 1512 / ISO 15)",
+    "url": "https://www.mikipulley.co.jp/en/resources/standards-bearing-mounting-dimensions"
+   },
+   {
+    "label": "6000/6200/6300/6800/6900 dimension table incl. r min (PDF)",
+    "url": "https://cdn.shopify.com/s/files/1/0263/9193/7069/files/6000-6200-6300-6800-6900-NR.pdf"
+   },
+   {
+    "label": "igus — Ball bearing dimension table",
+    "url": "https://www.igus.co.uk/ball-bearings/wiki/ball-bearing-dimension-table"
+   }
+  ],
+  "reference": "d × D × B and r s min from the ISO 15 tables reproduced by the sources; edge radius 1.4 × r s min (within ISO 582 limits); shield/seal and land proportions typical of single-row deep groove bearings."
+ },
+ {
+  "slug": "bearing-6203-2rs",
+  "name": "6203-2RS deep groove ball bearing (17×40×12)",
+  "family": "Deep groove ball bearings",
+  "standard": "ISO 15 boundary dimensions / ISO 582 chamfers",
+  "category": "Bearings",
+  "key": "17 × 40 × 12 mm · 2RS sealed · r min 0.6 mm",
+  "keywords": "6203 6203zz 6203-2z 62032rs 6203-2rs ball bearing deep groove 17x40x12 17mm bore sealed rubber seal light skate printer",
+  "summary": "Single-row deep groove ball bearing 6203 (light series), 17 mm bore, 40 mm OD, 12 mm wide, with two nitrile-rubber contact seals (2RS) held in the outer-ring groove, with a lip running on the inner ring. Rings are bearing steel with ISO 582 edge radii; the balls sit hidden behind the seals and are not modelled.",
+  "specs": [
+   [
+    "Designation",
+    "6203-2RS"
+   ],
+   [
+    "Bore d",
+    "17 mm"
+   ],
+   [
+    "Outside diameter D",
+    "40 mm"
+   ],
+   [
+    "Width B",
+    "12 mm"
+   ],
+   [
+    "Chamfer r s min",
+    "0.6 mm (modelled 0.84 mm)"
+   ],
+   [
+    "Series",
+    "Light — ISO 15 dimension series 02"
+   ],
+   [
+    "Closure",
+    "2 rubber contact seals"
+   ],
+   [
+    "Material",
+    "Bearing steel rings, NBR seals"
+   ],
+   [
+    "Origin",
+    "Centre of bearing, axis +Z"
+   ]
+  ],
+  "tris": 30336,
+  "glb": "models/bearing-6203-2rs.glb",
+  "thumb": "thumbs/bearing-6203-2rs.jpg",
+  "orbit": "20deg 40deg auto",
+  "sources": [
+   {
+    "label": "Miki Pulley — Ball bearing standard dimensions table (excerpt from JIS B 1512 / ISO 15)",
+    "url": "https://www.mikipulley.co.jp/en/resources/standards-bearing-mounting-dimensions"
+   },
+   {
+    "label": "6000/6200/6300/6800/6900 dimension table incl. r min (PDF)",
+    "url": "https://cdn.shopify.com/s/files/1/0263/9193/7069/files/6000-6200-6300-6800-6900-NR.pdf"
+   },
+   {
+    "label": "igus — Ball bearing dimension table",
+    "url": "https://www.igus.co.uk/ball-bearings/wiki/ball-bearing-dimension-table"
+   }
+  ],
+  "reference": "d × D × B and r s min from the ISO 15 tables reproduced by the sources; edge radius 1.4 × r s min (within ISO 582 limits); shield/seal and land proportions typical of single-row deep groove bearings."
+ },
+ {
+  "slug": "bearing-6204-2rs",
+  "name": "6204-2RS deep groove ball bearing (20×47×14)",
+  "family": "Deep groove ball bearings",
+  "standard": "ISO 15 boundary dimensions / ISO 582 chamfers",
+  "category": "Bearings",
+  "key": "20 × 47 × 14 mm · 2RS sealed · r min 1 mm",
+  "keywords": "6204 6204zz 6204-2z 62042rs 6204-2rs ball bearing deep groove 20x47x14 20mm bore sealed rubber seal light skate printer",
+  "summary": "Single-row deep groove ball bearing 6204 (light series), 20 mm bore, 47 mm OD, 14 mm wide, with two nitrile-rubber contact seals (2RS) held in the outer-ring groove, with a lip running on the inner ring. Rings are bearing steel with ISO 582 edge radii; the balls sit hidden behind the seals and are not modelled.",
+  "specs": [
+   [
+    "Designation",
+    "6204-2RS"
+   ],
+   [
+    "Bore d",
+    "20 mm"
+   ],
+   [
+    "Outside diameter D",
+    "47 mm"
+   ],
+   [
+    "Width B",
+    "14 mm"
+   ],
+   [
+    "Chamfer r s min",
+    "1 mm (modelled 1.40 mm)"
+   ],
+   [
+    "Series",
+    "Light — ISO 15 dimension series 02"
+   ],
+   [
+    "Closure",
+    "2 rubber contact seals"
+   ],
+   [
+    "Material",
+    "Bearing steel rings, NBR seals"
+   ],
+   [
+    "Origin",
+    "Centre of bearing, axis +Z"
+   ]
+  ],
+  "tris": 38976,
+  "glb": "models/bearing-6204-2rs.glb",
+  "thumb": "thumbs/bearing-6204-2rs.jpg",
+  "orbit": "20deg 40deg auto",
+  "sources": [
+   {
+    "label": "Miki Pulley — Ball bearing standard dimensions table (excerpt from JIS B 1512 / ISO 15)",
+    "url": "https://www.mikipulley.co.jp/en/resources/standards-bearing-mounting-dimensions"
+   },
+   {
+    "label": "6000/6200/6300/6800/6900 dimension table incl. r min (PDF)",
+    "url": "https://cdn.shopify.com/s/files/1/0263/9193/7069/files/6000-6200-6300-6800-6900-NR.pdf"
+   },
+   {
+    "label": "igus — Ball bearing dimension table",
+    "url": "https://www.igus.co.uk/ball-bearings/wiki/ball-bearing-dimension-table"
+   }
+  ],
+  "reference": "d × D × B and r s min from the ISO 15 tables reproduced by the sources; edge radius 1.4 × r s min (within ISO 582 limits); shield/seal and land proportions typical of single-row deep groove bearings."
+ }
+]
