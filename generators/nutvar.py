@@ -131,15 +131,13 @@ def build_nylock(dn):
     bridge(bm, last, top, N)
     # nylon ring (separate closed shell, material slot 1)
     g = 0.01; z0 = m + g; z1 = h - w - g; ch = min(0.25 * (rbore - rny), 0.2 * (z1 - z0))
-    nv0 = len(bm.verts)
+    steel_faces = set(bm.faces)       # (indices are unreliable: bmesh reuses freed slots after weld)
     first = circle(bm, rny, z0, N)
     nspecs = [lambda j: (rbore - g, z0), lambda j: (rbore - g, z1), lambda j: (rny + ch, z1), lambda j: (rny, z1 - ch)]
     last = add_rings(bm, first, nspecs, N)
     bridge(bm, last, first, N)
-    bm.verts.ensure_lookup_table()
-    nyl = set(bm.verts[i] for i in range(nv0, len(bm.verts)))
     for f in bm.faces:
-        if f.verts[0] in nyl: f.material_index = 1
+        f.material_index = 0 if f in steel_faces else 1
     to_m(bm)
     o = finish(bm, f"DIN985_M{fmt(dn)}", ZINC)
     o.data.materials.append(NYLON)
