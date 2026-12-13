@@ -1,0 +1,3483 @@
+[
+ {
+  "slug": "iso4762-m6x8",
+  "name": "M6 × 8 socket head cap screw",
+  "family": "Socket head cap screws",
+  "standard": "ISO 4762 / DIN 912",
+  "category": "Hardware",
+  "key": "M6×1 · L 8 mm · 5 mm hex key",
+  "keywords": "m6 allen bolt shcs din 912 iso 4762 8mm cap screw",
+  "summary": "Hexagon socket head cap screw, M6 coarse thread, 8 mm long, fully threaded. Modelled thread is the true ISO 68-1 helical profile, with a chamfered tip and a drill-point socket bottom. Black-oxide alloy steel (class 12.9).",
+  "specs": [
+   [
+    "Thread",
+    "M6 × 1 (coarse)"
+   ],
+   [
+    "Length (under head)",
+    "8 mm"
+   ],
+   [
+    "Head diameter dk",
+    "10 mm"
+   ],
+   [
+    "Head height k",
+    "6 mm"
+   ],
+   [
+    "Hex socket s",
+    "5 mm"
+   ],
+   [
+    "Socket depth t (min)",
+    "3 mm"
+   ],
+   [
+    "Thread length b",
+    "full"
+   ],
+   [
+    "Origin",
+    "Underside of head (bearing face)"
+   ]
+  ],
+  "tris": 5898,
+  "glb": "models/iso4762-m6x8.glb",
+  "thumb": "thumbs/iso4762-m6x8.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "fasten.it — DIN EN ISO 4762 dimension table",
+    "url": "https://fasten.it/norms/norm/din_en_iso_4762"
+   },
+   {
+    "label": "AMES — Metric socket head cap screw dimensions (ISO 4762:2004)",
+    "url": "https://amesweb.info/Fasteners/Screws/Metric-Hexagon-Socket-Head-Cap-Screw-Dimensions.aspx"
+   }
+  ],
+  "reference": "ISO 4762 nominal dimensions; thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "iso4762-m6x10",
+  "name": "M6 × 10 socket head cap screw",
+  "family": "Socket head cap screws",
+  "standard": "ISO 4762 / DIN 912",
+  "category": "Hardware",
+  "key": "M6×1 · L 10 mm · 5 mm hex key",
+  "keywords": "m6 allen bolt shcs din 912 iso 4762 10mm cap screw",
+  "summary": "Hexagon socket head cap screw, M6 coarse thread, 10 mm long, fully threaded. Modelled thread is the true ISO 68-1 helical profile, with a chamfered tip and a drill-point socket bottom. Black-oxide alloy steel (class 12.9).",
+  "specs": [
+   [
+    "Thread",
+    "M6 × 1 (coarse)"
+   ],
+   [
+    "Length (under head)",
+    "10 mm"
+   ],
+   [
+    "Head diameter dk",
+    "10 mm"
+   ],
+   [
+    "Head height k",
+    "6 mm"
+   ],
+   [
+    "Hex socket s",
+    "5 mm"
+   ],
+   [
+    "Socket depth t (min)",
+    "3 mm"
+   ],
+   [
+    "Thread length b",
+    "full"
+   ],
+   [
+    "Origin",
+    "Underside of head (bearing face)"
+   ]
+  ],
+  "tris": 7050,
+  "glb": "models/iso4762-m6x10.glb",
+  "thumb": "thumbs/iso4762-m6x10.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "fasten.it — DIN EN ISO 4762 dimension table",
+    "url": "https://fasten.it/norms/norm/din_en_iso_4762"
+   },
+   {
+    "label": "AMES — Metric socket head cap screw dimensions (ISO 4762:2004)",
+    "url": "https://amesweb.info/Fasteners/Screws/Metric-Hexagon-Socket-Head-Cap-Screw-Dimensions.aspx"
+   }
+  ],
+  "reference": "ISO 4762 nominal dimensions; thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "iso4762-m6x12",
+  "name": "M6 × 12 socket head cap screw",
+  "family": "Socket head cap screws",
+  "standard": "ISO 4762 / DIN 912",
+  "category": "Hardware",
+  "key": "M6×1 · L 12 mm · 5 mm hex key",
+  "keywords": "m6 allen bolt shcs din 912 iso 4762 12mm cap screw",
+  "summary": "Hexagon socket head cap screw, M6 coarse thread, 12 mm long, fully threaded. Modelled thread is the true ISO 68-1 helical profile, with a chamfered tip and a drill-point socket bottom. Black-oxide alloy steel (class 12.9).",
+  "specs": [
+   [
+    "Thread",
+    "M6 × 1 (coarse)"
+   ],
+   [
+    "Length (under head)",
+    "12 mm"
+   ],
+   [
+    "Head diameter dk",
+    "10 mm"
+   ],
+   [
+    "Head height k",
+    "6 mm"
+   ],
+   [
+    "Hex socket s",
+    "5 mm"
+   ],
+   [
+    "Socket depth t (min)",
+    "3 mm"
+   ],
+   [
+    "Thread length b",
+    "full"
+   ],
+   [
+    "Origin",
+    "Underside of head (bearing face)"
+   ]
+  ],
+  "tris": 8202,
+  "glb": "models/iso4762-m6x12.glb",
+  "thumb": "thumbs/iso4762-m6x12.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "fasten.it — DIN EN ISO 4762 dimension table",
+    "url": "https://fasten.it/norms/norm/din_en_iso_4762"
+   },
+   {
+    "label": "AMES — Metric socket head cap screw dimensions (ISO 4762:2004)",
+    "url": "https://amesweb.info/Fasteners/Screws/Metric-Hexagon-Socket-Head-Cap-Screw-Dimensions.aspx"
+   }
+  ],
+  "reference": "ISO 4762 nominal dimensions; thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "iso4762-m6x16",
+  "name": "M6 × 16 socket head cap screw",
+  "family": "Socket head cap screws",
+  "standard": "ISO 4762 / DIN 912",
+  "category": "Hardware",
+  "key": "M6×1 · L 16 mm · 5 mm hex key",
+  "keywords": "m6 allen bolt shcs din 912 iso 4762 16mm cap screw",
+  "summary": "Hexagon socket head cap screw, M6 coarse thread, 16 mm long, fully threaded. Modelled thread is the true ISO 68-1 helical profile, with a chamfered tip and a drill-point socket bottom. Black-oxide alloy steel (class 12.9).",
+  "specs": [
+   [
+    "Thread",
+    "M6 × 1 (coarse)"
+   ],
+   [
+    "Length (under head)",
+    "16 mm"
+   ],
+   [
+    "Head diameter dk",
+    "10 mm"
+   ],
+   [
+    "Head height k",
+    "6 mm"
+   ],
+   [
+    "Hex socket s",
+    "5 mm"
+   ],
+   [
+    "Socket depth t (min)",
+    "3 mm"
+   ],
+   [
+    "Thread length b",
+    "full"
+   ],
+   [
+    "Origin",
+    "Underside of head (bearing face)"
+   ]
+  ],
+  "tris": 10506,
+  "glb": "models/iso4762-m6x16.glb",
+  "thumb": "thumbs/iso4762-m6x16.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "fasten.it — DIN EN ISO 4762 dimension table",
+    "url": "https://fasten.it/norms/norm/din_en_iso_4762"
+   },
+   {
+    "label": "AMES — Metric socket head cap screw dimensions (ISO 4762:2004)",
+    "url": "https://amesweb.info/Fasteners/Screws/Metric-Hexagon-Socket-Head-Cap-Screw-Dimensions.aspx"
+   }
+  ],
+  "reference": "ISO 4762 nominal dimensions; thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "iso4762-m6x20",
+  "name": "M6 × 20 socket head cap screw",
+  "family": "Socket head cap screws",
+  "standard": "ISO 4762 / DIN 912",
+  "category": "Hardware",
+  "key": "M6×1 · L 20 mm · 5 mm hex key",
+  "keywords": "m6 allen bolt shcs din 912 iso 4762 20mm cap screw",
+  "summary": "Hexagon socket head cap screw, M6 coarse thread, 20 mm long, fully threaded. Modelled thread is the true ISO 68-1 helical profile, with a chamfered tip and a drill-point socket bottom. Black-oxide alloy steel (class 12.9).",
+  "specs": [
+   [
+    "Thread",
+    "M6 × 1 (coarse)"
+   ],
+   [
+    "Length (under head)",
+    "20 mm"
+   ],
+   [
+    "Head diameter dk",
+    "10 mm"
+   ],
+   [
+    "Head height k",
+    "6 mm"
+   ],
+   [
+    "Hex socket s",
+    "5 mm"
+   ],
+   [
+    "Socket depth t (min)",
+    "3 mm"
+   ],
+   [
+    "Thread length b",
+    "full"
+   ],
+   [
+    "Origin",
+    "Underside of head (bearing face)"
+   ]
+  ],
+  "tris": 12810,
+  "glb": "models/iso4762-m6x20.glb",
+  "thumb": "thumbs/iso4762-m6x20.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "fasten.it — DIN EN ISO 4762 dimension table",
+    "url": "https://fasten.it/norms/norm/din_en_iso_4762"
+   },
+   {
+    "label": "AMES — Metric socket head cap screw dimensions (ISO 4762:2004)",
+    "url": "https://amesweb.info/Fasteners/Screws/Metric-Hexagon-Socket-Head-Cap-Screw-Dimensions.aspx"
+   }
+  ],
+  "reference": "ISO 4762 nominal dimensions; thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "iso4762-m6x25",
+  "name": "M6 × 25 socket head cap screw",
+  "family": "Socket head cap screws",
+  "standard": "ISO 4762 / DIN 912",
+  "category": "Hardware",
+  "key": "M6×1 · L 25 mm · 5 mm hex key",
+  "keywords": "m6 allen bolt shcs din 912 iso 4762 25mm cap screw",
+  "summary": "Hexagon socket head cap screw, M6 coarse thread, 25 mm long, fully threaded. Modelled thread is the true ISO 68-1 helical profile, with a chamfered tip and a drill-point socket bottom. Black-oxide alloy steel (class 12.9).",
+  "specs": [
+   [
+    "Thread",
+    "M6 × 1 (coarse)"
+   ],
+   [
+    "Length (under head)",
+    "25 mm"
+   ],
+   [
+    "Head diameter dk",
+    "10 mm"
+   ],
+   [
+    "Head height k",
+    "6 mm"
+   ],
+   [
+    "Hex socket s",
+    "5 mm"
+   ],
+   [
+    "Socket depth t (min)",
+    "3 mm"
+   ],
+   [
+    "Thread length b",
+    "full"
+   ],
+   [
+    "Origin",
+    "Underside of head (bearing face)"
+   ]
+  ],
+  "tris": 15690,
+  "glb": "models/iso4762-m6x25.glb",
+  "thumb": "thumbs/iso4762-m6x25.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "fasten.it — DIN EN ISO 4762 dimension table",
+    "url": "https://fasten.it/norms/norm/din_en_iso_4762"
+   },
+   {
+    "label": "AMES — Metric socket head cap screw dimensions (ISO 4762:2004)",
+    "url": "https://amesweb.info/Fasteners/Screws/Metric-Hexagon-Socket-Head-Cap-Screw-Dimensions.aspx"
+   }
+  ],
+  "reference": "ISO 4762 nominal dimensions; thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "iso4762-m6x30",
+  "name": "M6 × 30 socket head cap screw",
+  "family": "Socket head cap screws",
+  "standard": "ISO 4762 / DIN 912",
+  "category": "Hardware",
+  "key": "M6×1 · L 30 mm · 5 mm hex key",
+  "keywords": "m6 allen bolt shcs din 912 iso 4762 30mm cap screw",
+  "summary": "Hexagon socket head cap screw, M6 coarse thread, 30 mm long, fully threaded. Modelled thread is the true ISO 68-1 helical profile, with a chamfered tip and a drill-point socket bottom. Black-oxide alloy steel (class 12.9).",
+  "specs": [
+   [
+    "Thread",
+    "M6 × 1 (coarse)"
+   ],
+   [
+    "Length (under head)",
+    "30 mm"
+   ],
+   [
+    "Head diameter dk",
+    "10 mm"
+   ],
+   [
+    "Head height k",
+    "6 mm"
+   ],
+   [
+    "Hex socket s",
+    "5 mm"
+   ],
+   [
+    "Socket depth t (min)",
+    "3 mm"
+   ],
+   [
+    "Thread length b",
+    "full"
+   ],
+   [
+    "Origin",
+    "Underside of head (bearing face)"
+   ]
+  ],
+  "tris": 18570,
+  "glb": "models/iso4762-m6x30.glb",
+  "thumb": "thumbs/iso4762-m6x30.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "fasten.it — DIN EN ISO 4762 dimension table",
+    "url": "https://fasten.it/norms/norm/din_en_iso_4762"
+   },
+   {
+    "label": "AMES — Metric socket head cap screw dimensions (ISO 4762:2004)",
+    "url": "https://amesweb.info/Fasteners/Screws/Metric-Hexagon-Socket-Head-Cap-Screw-Dimensions.aspx"
+   }
+  ],
+  "reference": "ISO 4762 nominal dimensions; thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "iso4762-m6x35",
+  "name": "M6 × 35 socket head cap screw",
+  "family": "Socket head cap screws",
+  "standard": "ISO 4762 / DIN 912",
+  "category": "Hardware",
+  "key": "M6×1 · L 35 mm · 5 mm hex key",
+  "keywords": "m6 allen bolt shcs din 912 iso 4762 35mm cap screw",
+  "summary": "Hexagon socket head cap screw, M6 coarse thread, 35 mm long, partially threaded (24 mm thread). Modelled thread is the true ISO 68-1 helical profile, with a chamfered tip and a drill-point socket bottom. Black-oxide alloy steel (class 12.9).",
+  "specs": [
+   [
+    "Thread",
+    "M6 × 1 (coarse)"
+   ],
+   [
+    "Length (under head)",
+    "35 mm"
+   ],
+   [
+    "Head diameter dk",
+    "10 mm"
+   ],
+   [
+    "Head height k",
+    "6 mm"
+   ],
+   [
+    "Hex socket s",
+    "5 mm"
+   ],
+   [
+    "Socket depth t (min)",
+    "3 mm"
+   ],
+   [
+    "Thread length b",
+    "24 mm"
+   ],
+   [
+    "Origin",
+    "Underside of head (bearing face)"
+   ]
+  ],
+  "tris": 21450,
+  "glb": "models/iso4762-m6x35.glb",
+  "thumb": "thumbs/iso4762-m6x35.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "fasten.it — DIN EN ISO 4762 dimension table",
+    "url": "https://fasten.it/norms/norm/din_en_iso_4762"
+   },
+   {
+    "label": "AMES — Metric socket head cap screw dimensions (ISO 4762:2004)",
+    "url": "https://amesweb.info/Fasteners/Screws/Metric-Hexagon-Socket-Head-Cap-Screw-Dimensions.aspx"
+   }
+  ],
+  "reference": "ISO 4762 nominal dimensions; thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "iso4762-m6x40",
+  "name": "M6 × 40 socket head cap screw",
+  "family": "Socket head cap screws",
+  "standard": "ISO 4762 / DIN 912",
+  "category": "Hardware",
+  "key": "M6×1 · L 40 mm · 5 mm hex key",
+  "keywords": "m6 allen bolt shcs din 912 iso 4762 40mm cap screw",
+  "summary": "Hexagon socket head cap screw, M6 coarse thread, 40 mm long, partially threaded (24 mm thread). Modelled thread is the true ISO 68-1 helical profile, with a chamfered tip and a drill-point socket bottom. Black-oxide alloy steel (class 12.9).",
+  "specs": [
+   [
+    "Thread",
+    "M6 × 1 (coarse)"
+   ],
+   [
+    "Length (under head)",
+    "40 mm"
+   ],
+   [
+    "Head diameter dk",
+    "10 mm"
+   ],
+   [
+    "Head height k",
+    "6 mm"
+   ],
+   [
+    "Hex socket s",
+    "5 mm"
+   ],
+   [
+    "Socket depth t (min)",
+    "3 mm"
+   ],
+   [
+    "Thread length b",
+    "24 mm"
+   ],
+   [
+    "Origin",
+    "Underside of head (bearing face)"
+   ]
+  ],
+  "tris": 24330,
+  "glb": "models/iso4762-m6x40.glb",
+  "thumb": "thumbs/iso4762-m6x40.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "fasten.it — DIN EN ISO 4762 dimension table",
+    "url": "https://fasten.it/norms/norm/din_en_iso_4762"
+   },
+   {
+    "label": "AMES — Metric socket head cap screw dimensions (ISO 4762:2004)",
+    "url": "https://amesweb.info/Fasteners/Screws/Metric-Hexagon-Socket-Head-Cap-Screw-Dimensions.aspx"
+   }
+  ],
+  "reference": "ISO 4762 nominal dimensions; thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "iso4762-m6x50",
+  "name": "M6 × 50 socket head cap screw",
+  "family": "Socket head cap screws",
+  "standard": "ISO 4762 / DIN 912",
+  "category": "Hardware",
+  "key": "M6×1 · L 50 mm · 5 mm hex key",
+  "keywords": "m6 allen bolt shcs din 912 iso 4762 50mm cap screw",
+  "summary": "Hexagon socket head cap screw, M6 coarse thread, 50 mm long, partially threaded (24 mm thread). Modelled thread is the true ISO 68-1 helical profile, with a chamfered tip and a drill-point socket bottom. Black-oxide alloy steel (class 12.9).",
+  "specs": [
+   [
+    "Thread",
+    "M6 × 1 (coarse)"
+   ],
+   [
+    "Length (under head)",
+    "50 mm"
+   ],
+   [
+    "Head diameter dk",
+    "10 mm"
+   ],
+   [
+    "Head height k",
+    "6 mm"
+   ],
+   [
+    "Hex socket s",
+    "5 mm"
+   ],
+   [
+    "Socket depth t (min)",
+    "3 mm"
+   ],
+   [
+    "Thread length b",
+    "24 mm"
+   ],
+   [
+    "Origin",
+    "Underside of head (bearing face)"
+   ]
+  ],
+  "tris": 30090,
+  "glb": "models/iso4762-m6x50.glb",
+  "thumb": "thumbs/iso4762-m6x50.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "fasten.it — DIN EN ISO 4762 dimension table",
+    "url": "https://fasten.it/norms/norm/din_en_iso_4762"
+   },
+   {
+    "label": "AMES — Metric socket head cap screw dimensions (ISO 4762:2004)",
+    "url": "https://amesweb.info/Fasteners/Screws/Metric-Hexagon-Socket-Head-Cap-Screw-Dimensions.aspx"
+   }
+  ],
+  "reference": "ISO 4762 nominal dimensions; thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "iso4762-m6x60",
+  "name": "M6 × 60 socket head cap screw",
+  "family": "Socket head cap screws",
+  "standard": "ISO 4762 / DIN 912",
+  "category": "Hardware",
+  "key": "M6×1 · L 60 mm · 5 mm hex key",
+  "keywords": "m6 allen bolt shcs din 912 iso 4762 60mm cap screw",
+  "summary": "Hexagon socket head cap screw, M6 coarse thread, 60 mm long, partially threaded (24 mm thread). Modelled thread is the true ISO 68-1 helical profile, with a chamfered tip and a drill-point socket bottom. Black-oxide alloy steel (class 12.9).",
+  "specs": [
+   [
+    "Thread",
+    "M6 × 1 (coarse)"
+   ],
+   [
+    "Length (under head)",
+    "60 mm"
+   ],
+   [
+    "Head diameter dk",
+    "10 mm"
+   ],
+   [
+    "Head height k",
+    "6 mm"
+   ],
+   [
+    "Hex socket s",
+    "5 mm"
+   ],
+   [
+    "Socket depth t (min)",
+    "3 mm"
+   ],
+   [
+    "Thread length b",
+    "24 mm"
+   ],
+   [
+    "Origin",
+    "Underside of head (bearing face)"
+   ]
+  ],
+  "tris": 35850,
+  "glb": "models/iso4762-m6x60.glb",
+  "thumb": "thumbs/iso4762-m6x60.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "fasten.it — DIN EN ISO 4762 dimension table",
+    "url": "https://fasten.it/norms/norm/din_en_iso_4762"
+   },
+   {
+    "label": "AMES — Metric socket head cap screw dimensions (ISO 4762:2004)",
+    "url": "https://amesweb.info/Fasteners/Screws/Metric-Hexagon-Socket-Head-Cap-Screw-Dimensions.aspx"
+   }
+  ],
+  "reference": "ISO 4762 nominal dimensions; thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "iso4762-m6x70",
+  "name": "M6 × 70 socket head cap screw",
+  "family": "Socket head cap screws",
+  "standard": "ISO 4762 / DIN 912",
+  "category": "Hardware",
+  "key": "M6×1 · L 70 mm · 5 mm hex key",
+  "keywords": "m6 allen bolt shcs din 912 iso 4762 70mm cap screw",
+  "summary": "Hexagon socket head cap screw, M6 coarse thread, 70 mm long, partially threaded (24 mm thread). Modelled thread is the true ISO 68-1 helical profile, with a chamfered tip and a drill-point socket bottom. Black-oxide alloy steel (class 12.9).",
+  "specs": [
+   [
+    "Thread",
+    "M6 × 1 (coarse)"
+   ],
+   [
+    "Length (under head)",
+    "70 mm"
+   ],
+   [
+    "Head diameter dk",
+    "10 mm"
+   ],
+   [
+    "Head height k",
+    "6 mm"
+   ],
+   [
+    "Hex socket s",
+    "5 mm"
+   ],
+   [
+    "Socket depth t (min)",
+    "3 mm"
+   ],
+   [
+    "Thread length b",
+    "24 mm"
+   ],
+   [
+    "Origin",
+    "Underside of head (bearing face)"
+   ]
+  ],
+  "tris": 41610,
+  "glb": "models/iso4762-m6x70.glb",
+  "thumb": "thumbs/iso4762-m6x70.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "fasten.it — DIN EN ISO 4762 dimension table",
+    "url": "https://fasten.it/norms/norm/din_en_iso_4762"
+   },
+   {
+    "label": "AMES — Metric socket head cap screw dimensions (ISO 4762:2004)",
+    "url": "https://amesweb.info/Fasteners/Screws/Metric-Hexagon-Socket-Head-Cap-Screw-Dimensions.aspx"
+   }
+  ],
+  "reference": "ISO 4762 nominal dimensions; thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "iso4762-m6x80",
+  "name": "M6 × 80 socket head cap screw",
+  "family": "Socket head cap screws",
+  "standard": "ISO 4762 / DIN 912",
+  "category": "Hardware",
+  "key": "M6×1 · L 80 mm · 5 mm hex key",
+  "keywords": "m6 allen bolt shcs din 912 iso 4762 80mm cap screw",
+  "summary": "Hexagon socket head cap screw, M6 coarse thread, 80 mm long, partially threaded (24 mm thread). Modelled thread is the true ISO 68-1 helical profile, with a chamfered tip and a drill-point socket bottom. Black-oxide alloy steel (class 12.9).",
+  "specs": [
+   [
+    "Thread",
+    "M6 × 1 (coarse)"
+   ],
+   [
+    "Length (under head)",
+    "80 mm"
+   ],
+   [
+    "Head diameter dk",
+    "10 mm"
+   ],
+   [
+    "Head height k",
+    "6 mm"
+   ],
+   [
+    "Hex socket s",
+    "5 mm"
+   ],
+   [
+    "Socket depth t (min)",
+    "3 mm"
+   ],
+   [
+    "Thread length b",
+    "24 mm"
+   ],
+   [
+    "Origin",
+    "Underside of head (bearing face)"
+   ]
+  ],
+  "tris": 47370,
+  "glb": "models/iso4762-m6x80.glb",
+  "thumb": "thumbs/iso4762-m6x80.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "fasten.it — DIN EN ISO 4762 dimension table",
+    "url": "https://fasten.it/norms/norm/din_en_iso_4762"
+   },
+   {
+    "label": "AMES — Metric socket head cap screw dimensions (ISO 4762:2004)",
+    "url": "https://amesweb.info/Fasteners/Screws/Metric-Hexagon-Socket-Head-Cap-Screw-Dimensions.aspx"
+   }
+  ],
+  "reference": "ISO 4762 nominal dimensions; thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "iso4762-m8x10",
+  "name": "M8 × 10 socket head cap screw",
+  "family": "Socket head cap screws",
+  "standard": "ISO 4762 / DIN 912",
+  "category": "Hardware",
+  "key": "M8×1.25 · L 10 mm · 6 mm hex key",
+  "keywords": "m8 allen bolt shcs din 912 iso 4762 10mm cap screw",
+  "summary": "Hexagon socket head cap screw, M8 coarse thread, 10 mm long, fully threaded. Modelled thread is the true ISO 68-1 helical profile, with a chamfered tip and a drill-point socket bottom. Black-oxide alloy steel (class 12.9).",
+  "specs": [
+   [
+    "Thread",
+    "M8 × 1.25 (coarse)"
+   ],
+   [
+    "Length (under head)",
+    "10 mm"
+   ],
+   [
+    "Head diameter dk",
+    "13 mm"
+   ],
+   [
+    "Head height k",
+    "8 mm"
+   ],
+   [
+    "Hex socket s",
+    "6 mm"
+   ],
+   [
+    "Socket depth t (min)",
+    "4 mm"
+   ],
+   [
+    "Thread length b",
+    "full"
+   ],
+   [
+    "Origin",
+    "Underside of head (bearing face)"
+   ]
+  ],
+  "tris": 5898,
+  "glb": "models/iso4762-m8x10.glb",
+  "thumb": "thumbs/iso4762-m8x10.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "fasten.it — DIN EN ISO 4762 dimension table",
+    "url": "https://fasten.it/norms/norm/din_en_iso_4762"
+   },
+   {
+    "label": "AMES — Metric socket head cap screw dimensions (ISO 4762:2004)",
+    "url": "https://amesweb.info/Fasteners/Screws/Metric-Hexagon-Socket-Head-Cap-Screw-Dimensions.aspx"
+   }
+  ],
+  "reference": "ISO 4762 nominal dimensions; thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "iso4762-m8x12",
+  "name": "M8 × 12 socket head cap screw",
+  "family": "Socket head cap screws",
+  "standard": "ISO 4762 / DIN 912",
+  "category": "Hardware",
+  "key": "M8×1.25 · L 12 mm · 6 mm hex key",
+  "keywords": "m8 allen bolt shcs din 912 iso 4762 12mm cap screw",
+  "summary": "Hexagon socket head cap screw, M8 coarse thread, 12 mm long, fully threaded. Modelled thread is the true ISO 68-1 helical profile, with a chamfered tip and a drill-point socket bottom. Black-oxide alloy steel (class 12.9).",
+  "specs": [
+   [
+    "Thread",
+    "M8 × 1.25 (coarse)"
+   ],
+   [
+    "Length (under head)",
+    "12 mm"
+   ],
+   [
+    "Head diameter dk",
+    "13 mm"
+   ],
+   [
+    "Head height k",
+    "8 mm"
+   ],
+   [
+    "Hex socket s",
+    "6 mm"
+   ],
+   [
+    "Socket depth t (min)",
+    "4 mm"
+   ],
+   [
+    "Thread length b",
+    "full"
+   ],
+   [
+    "Origin",
+    "Underside of head (bearing face)"
+   ]
+  ],
+  "tris": 6822,
+  "glb": "models/iso4762-m8x12.glb",
+  "thumb": "thumbs/iso4762-m8x12.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "fasten.it — DIN EN ISO 4762 dimension table",
+    "url": "https://fasten.it/norms/norm/din_en_iso_4762"
+   },
+   {
+    "label": "AMES — Metric socket head cap screw dimensions (ISO 4762:2004)",
+    "url": "https://amesweb.info/Fasteners/Screws/Metric-Hexagon-Socket-Head-Cap-Screw-Dimensions.aspx"
+   }
+  ],
+  "reference": "ISO 4762 nominal dimensions; thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "iso4762-m8x16",
+  "name": "M8 × 16 socket head cap screw",
+  "family": "Socket head cap screws",
+  "standard": "ISO 4762 / DIN 912",
+  "category": "Hardware",
+  "key": "M8×1.25 · L 16 mm · 6 mm hex key",
+  "keywords": "m8 allen bolt shcs din 912 iso 4762 16mm cap screw",
+  "summary": "Hexagon socket head cap screw, M8 coarse thread, 16 mm long, fully threaded. Modelled thread is the true ISO 68-1 helical profile, with a chamfered tip and a drill-point socket bottom. Black-oxide alloy steel (class 12.9).",
+  "specs": [
+   [
+    "Thread",
+    "M8 × 1.25 (coarse)"
+   ],
+   [
+    "Length (under head)",
+    "16 mm"
+   ],
+   [
+    "Head diameter dk",
+    "13 mm"
+   ],
+   [
+    "Head height k",
+    "8 mm"
+   ],
+   [
+    "Hex socket s",
+    "6 mm"
+   ],
+   [
+    "Socket depth t (min)",
+    "4 mm"
+   ],
+   [
+    "Thread length b",
+    "full"
+   ],
+   [
+    "Origin",
+    "Underside of head (bearing face)"
+   ]
+  ],
+  "tris": 8666,
+  "glb": "models/iso4762-m8x16.glb",
+  "thumb": "thumbs/iso4762-m8x16.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "fasten.it — DIN EN ISO 4762 dimension table",
+    "url": "https://fasten.it/norms/norm/din_en_iso_4762"
+   },
+   {
+    "label": "AMES — Metric socket head cap screw dimensions (ISO 4762:2004)",
+    "url": "https://amesweb.info/Fasteners/Screws/Metric-Hexagon-Socket-Head-Cap-Screw-Dimensions.aspx"
+   }
+  ],
+  "reference": "ISO 4762 nominal dimensions; thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "iso4762-m8x20",
+  "name": "M8 × 20 socket head cap screw",
+  "family": "Socket head cap screws",
+  "standard": "ISO 4762 / DIN 912",
+  "category": "Hardware",
+  "key": "M8×1.25 · L 20 mm · 6 mm hex key",
+  "keywords": "m8 allen bolt shcs din 912 iso 4762 20mm cap screw",
+  "summary": "Hexagon socket head cap screw, M8 coarse thread, 20 mm long, fully threaded. Modelled thread is the true ISO 68-1 helical profile, with a chamfered tip and a drill-point socket bottom. Black-oxide alloy steel (class 12.9).",
+  "specs": [
+   [
+    "Thread",
+    "M8 × 1.25 (coarse)"
+   ],
+   [
+    "Length (under head)",
+    "20 mm"
+   ],
+   [
+    "Head diameter dk",
+    "13 mm"
+   ],
+   [
+    "Head height k",
+    "8 mm"
+   ],
+   [
+    "Hex socket s",
+    "6 mm"
+   ],
+   [
+    "Socket depth t (min)",
+    "4 mm"
+   ],
+   [
+    "Thread length b",
+    "full"
+   ],
+   [
+    "Origin",
+    "Underside of head (bearing face)"
+   ]
+  ],
+  "tris": 10506,
+  "glb": "models/iso4762-m8x20.glb",
+  "thumb": "thumbs/iso4762-m8x20.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "fasten.it — DIN EN ISO 4762 dimension table",
+    "url": "https://fasten.it/norms/norm/din_en_iso_4762"
+   },
+   {
+    "label": "AMES — Metric socket head cap screw dimensions (ISO 4762:2004)",
+    "url": "https://amesweb.info/Fasteners/Screws/Metric-Hexagon-Socket-Head-Cap-Screw-Dimensions.aspx"
+   }
+  ],
+  "reference": "ISO 4762 nominal dimensions; thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "iso4762-m8x25",
+  "name": "M8 × 25 socket head cap screw",
+  "family": "Socket head cap screws",
+  "standard": "ISO 4762 / DIN 912",
+  "category": "Hardware",
+  "key": "M8×1.25 · L 25 mm · 6 mm hex key",
+  "keywords": "m8 allen bolt shcs din 912 iso 4762 25mm cap screw",
+  "summary": "Hexagon socket head cap screw, M8 coarse thread, 25 mm long, fully threaded. Modelled thread is the true ISO 68-1 helical profile, with a chamfered tip and a drill-point socket bottom. Black-oxide alloy steel (class 12.9).",
+  "specs": [
+   [
+    "Thread",
+    "M8 × 1.25 (coarse)"
+   ],
+   [
+    "Length (under head)",
+    "25 mm"
+   ],
+   [
+    "Head diameter dk",
+    "13 mm"
+   ],
+   [
+    "Head height k",
+    "8 mm"
+   ],
+   [
+    "Hex socket s",
+    "6 mm"
+   ],
+   [
+    "Socket depth t (min)",
+    "4 mm"
+   ],
+   [
+    "Thread length b",
+    "full"
+   ],
+   [
+    "Origin",
+    "Underside of head (bearing face)"
+   ]
+  ],
+  "tris": 12810,
+  "glb": "models/iso4762-m8x25.glb",
+  "thumb": "thumbs/iso4762-m8x25.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "fasten.it — DIN EN ISO 4762 dimension table",
+    "url": "https://fasten.it/norms/norm/din_en_iso_4762"
+   },
+   {
+    "label": "AMES — Metric socket head cap screw dimensions (ISO 4762:2004)",
+    "url": "https://amesweb.info/Fasteners/Screws/Metric-Hexagon-Socket-Head-Cap-Screw-Dimensions.aspx"
+   }
+  ],
+  "reference": "ISO 4762 nominal dimensions; thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "iso4762-m8x30",
+  "name": "M8 × 30 socket head cap screw",
+  "family": "Socket head cap screws",
+  "standard": "ISO 4762 / DIN 912",
+  "category": "Hardware",
+  "key": "M8×1.25 · L 30 mm · 6 mm hex key",
+  "keywords": "m8 allen bolt shcs din 912 iso 4762 30mm cap screw",
+  "summary": "Hexagon socket head cap screw, M8 coarse thread, 30 mm long, fully threaded. Modelled thread is the true ISO 68-1 helical profile, with a chamfered tip and a drill-point socket bottom. Black-oxide alloy steel (class 12.9).",
+  "specs": [
+   [
+    "Thread",
+    "M8 × 1.25 (coarse)"
+   ],
+   [
+    "Length (under head)",
+    "30 mm"
+   ],
+   [
+    "Head diameter dk",
+    "13 mm"
+   ],
+   [
+    "Head height k",
+    "8 mm"
+   ],
+   [
+    "Hex socket s",
+    "6 mm"
+   ],
+   [
+    "Socket depth t (min)",
+    "4 mm"
+   ],
+   [
+    "Thread length b",
+    "full"
+   ],
+   [
+    "Origin",
+    "Underside of head (bearing face)"
+   ]
+  ],
+  "tris": 15114,
+  "glb": "models/iso4762-m8x30.glb",
+  "thumb": "thumbs/iso4762-m8x30.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "fasten.it — DIN EN ISO 4762 dimension table",
+    "url": "https://fasten.it/norms/norm/din_en_iso_4762"
+   },
+   {
+    "label": "AMES — Metric socket head cap screw dimensions (ISO 4762:2004)",
+    "url": "https://amesweb.info/Fasteners/Screws/Metric-Hexagon-Socket-Head-Cap-Screw-Dimensions.aspx"
+   }
+  ],
+  "reference": "ISO 4762 nominal dimensions; thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "iso4762-m8x35",
+  "name": "M8 × 35 socket head cap screw",
+  "family": "Socket head cap screws",
+  "standard": "ISO 4762 / DIN 912",
+  "category": "Hardware",
+  "key": "M8×1.25 · L 35 mm · 6 mm hex key",
+  "keywords": "m8 allen bolt shcs din 912 iso 4762 35mm cap screw",
+  "summary": "Hexagon socket head cap screw, M8 coarse thread, 35 mm long, fully threaded. Modelled thread is the true ISO 68-1 helical profile, with a chamfered tip and a drill-point socket bottom. Black-oxide alloy steel (class 12.9).",
+  "specs": [
+   [
+    "Thread",
+    "M8 × 1.25 (coarse)"
+   ],
+   [
+    "Length (under head)",
+    "35 mm"
+   ],
+   [
+    "Head diameter dk",
+    "13 mm"
+   ],
+   [
+    "Head height k",
+    "8 mm"
+   ],
+   [
+    "Hex socket s",
+    "6 mm"
+   ],
+   [
+    "Socket depth t (min)",
+    "4 mm"
+   ],
+   [
+    "Thread length b",
+    "full"
+   ],
+   [
+    "Origin",
+    "Underside of head (bearing face)"
+   ]
+  ],
+  "tris": 17418,
+  "glb": "models/iso4762-m8x35.glb",
+  "thumb": "thumbs/iso4762-m8x35.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "fasten.it — DIN EN ISO 4762 dimension table",
+    "url": "https://fasten.it/norms/norm/din_en_iso_4762"
+   },
+   {
+    "label": "AMES — Metric socket head cap screw dimensions (ISO 4762:2004)",
+    "url": "https://amesweb.info/Fasteners/Screws/Metric-Hexagon-Socket-Head-Cap-Screw-Dimensions.aspx"
+   }
+  ],
+  "reference": "ISO 4762 nominal dimensions; thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "iso4762-m8x40",
+  "name": "M8 × 40 socket head cap screw",
+  "family": "Socket head cap screws",
+  "standard": "ISO 4762 / DIN 912",
+  "category": "Hardware",
+  "key": "M8×1.25 · L 40 mm · 6 mm hex key",
+  "keywords": "m8 allen bolt shcs din 912 iso 4762 40mm cap screw",
+  "summary": "Hexagon socket head cap screw, M8 coarse thread, 40 mm long, partially threaded (28 mm thread). Modelled thread is the true ISO 68-1 helical profile, with a chamfered tip and a drill-point socket bottom. Black-oxide alloy steel (class 12.9).",
+  "specs": [
+   [
+    "Thread",
+    "M8 × 1.25 (coarse)"
+   ],
+   [
+    "Length (under head)",
+    "40 mm"
+   ],
+   [
+    "Head diameter dk",
+    "13 mm"
+   ],
+   [
+    "Head height k",
+    "8 mm"
+   ],
+   [
+    "Hex socket s",
+    "6 mm"
+   ],
+   [
+    "Socket depth t (min)",
+    "4 mm"
+   ],
+   [
+    "Thread length b",
+    "28 mm"
+   ],
+   [
+    "Origin",
+    "Underside of head (bearing face)"
+   ]
+  ],
+  "tris": 19722,
+  "glb": "models/iso4762-m8x40.glb",
+  "thumb": "thumbs/iso4762-m8x40.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "fasten.it — DIN EN ISO 4762 dimension table",
+    "url": "https://fasten.it/norms/norm/din_en_iso_4762"
+   },
+   {
+    "label": "AMES — Metric socket head cap screw dimensions (ISO 4762:2004)",
+    "url": "https://amesweb.info/Fasteners/Screws/Metric-Hexagon-Socket-Head-Cap-Screw-Dimensions.aspx"
+   }
+  ],
+  "reference": "ISO 4762 nominal dimensions; thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "iso4762-m8x50",
+  "name": "M8 × 50 socket head cap screw",
+  "family": "Socket head cap screws",
+  "standard": "ISO 4762 / DIN 912",
+  "category": "Hardware",
+  "key": "M8×1.25 · L 50 mm · 6 mm hex key",
+  "keywords": "m8 allen bolt shcs din 912 iso 4762 50mm cap screw",
+  "summary": "Hexagon socket head cap screw, M8 coarse thread, 50 mm long, partially threaded (28 mm thread). Modelled thread is the true ISO 68-1 helical profile, with a chamfered tip and a drill-point socket bottom. Black-oxide alloy steel (class 12.9).",
+  "specs": [
+   [
+    "Thread",
+    "M8 × 1.25 (coarse)"
+   ],
+   [
+    "Length (under head)",
+    "50 mm"
+   ],
+   [
+    "Head diameter dk",
+    "13 mm"
+   ],
+   [
+    "Head height k",
+    "8 mm"
+   ],
+   [
+    "Hex socket s",
+    "6 mm"
+   ],
+   [
+    "Socket depth t (min)",
+    "4 mm"
+   ],
+   [
+    "Thread length b",
+    "28 mm"
+   ],
+   [
+    "Origin",
+    "Underside of head (bearing face)"
+   ]
+  ],
+  "tris": 24330,
+  "glb": "models/iso4762-m8x50.glb",
+  "thumb": "thumbs/iso4762-m8x50.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "fasten.it — DIN EN ISO 4762 dimension table",
+    "url": "https://fasten.it/norms/norm/din_en_iso_4762"
+   },
+   {
+    "label": "AMES — Metric socket head cap screw dimensions (ISO 4762:2004)",
+    "url": "https://amesweb.info/Fasteners/Screws/Metric-Hexagon-Socket-Head-Cap-Screw-Dimensions.aspx"
+   }
+  ],
+  "reference": "ISO 4762 nominal dimensions; thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "iso4762-m8x60",
+  "name": "M8 × 60 socket head cap screw",
+  "family": "Socket head cap screws",
+  "standard": "ISO 4762 / DIN 912",
+  "category": "Hardware",
+  "key": "M8×1.25 · L 60 mm · 6 mm hex key",
+  "keywords": "m8 allen bolt shcs din 912 iso 4762 60mm cap screw",
+  "summary": "Hexagon socket head cap screw, M8 coarse thread, 60 mm long, partially threaded (28 mm thread). Modelled thread is the true ISO 68-1 helical profile, with a chamfered tip and a drill-point socket bottom. Black-oxide alloy steel (class 12.9).",
+  "specs": [
+   [
+    "Thread",
+    "M8 × 1.25 (coarse)"
+   ],
+   [
+    "Length (under head)",
+    "60 mm"
+   ],
+   [
+    "Head diameter dk",
+    "13 mm"
+   ],
+   [
+    "Head height k",
+    "8 mm"
+   ],
+   [
+    "Hex socket s",
+    "6 mm"
+   ],
+   [
+    "Socket depth t (min)",
+    "4 mm"
+   ],
+   [
+    "Thread length b",
+    "28 mm"
+   ],
+   [
+    "Origin",
+    "Underside of head (bearing face)"
+   ]
+  ],
+  "tris": 28938,
+  "glb": "models/iso4762-m8x60.glb",
+  "thumb": "thumbs/iso4762-m8x60.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "fasten.it — DIN EN ISO 4762 dimension table",
+    "url": "https://fasten.it/norms/norm/din_en_iso_4762"
+   },
+   {
+    "label": "AMES — Metric socket head cap screw dimensions (ISO 4762:2004)",
+    "url": "https://amesweb.info/Fasteners/Screws/Metric-Hexagon-Socket-Head-Cap-Screw-Dimensions.aspx"
+   }
+  ],
+  "reference": "ISO 4762 nominal dimensions; thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "iso4762-m8x70",
+  "name": "M8 × 70 socket head cap screw",
+  "family": "Socket head cap screws",
+  "standard": "ISO 4762 / DIN 912",
+  "category": "Hardware",
+  "key": "M8×1.25 · L 70 mm · 6 mm hex key",
+  "keywords": "m8 allen bolt shcs din 912 iso 4762 70mm cap screw",
+  "summary": "Hexagon socket head cap screw, M8 coarse thread, 70 mm long, partially threaded (28 mm thread). Modelled thread is the true ISO 68-1 helical profile, with a chamfered tip and a drill-point socket bottom. Black-oxide alloy steel (class 12.9).",
+  "specs": [
+   [
+    "Thread",
+    "M8 × 1.25 (coarse)"
+   ],
+   [
+    "Length (under head)",
+    "70 mm"
+   ],
+   [
+    "Head diameter dk",
+    "13 mm"
+   ],
+   [
+    "Head height k",
+    "8 mm"
+   ],
+   [
+    "Hex socket s",
+    "6 mm"
+   ],
+   [
+    "Socket depth t (min)",
+    "4 mm"
+   ],
+   [
+    "Thread length b",
+    "28 mm"
+   ],
+   [
+    "Origin",
+    "Underside of head (bearing face)"
+   ]
+  ],
+  "tris": 33546,
+  "glb": "models/iso4762-m8x70.glb",
+  "thumb": "thumbs/iso4762-m8x70.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "fasten.it — DIN EN ISO 4762 dimension table",
+    "url": "https://fasten.it/norms/norm/din_en_iso_4762"
+   },
+   {
+    "label": "AMES — Metric socket head cap screw dimensions (ISO 4762:2004)",
+    "url": "https://amesweb.info/Fasteners/Screws/Metric-Hexagon-Socket-Head-Cap-Screw-Dimensions.aspx"
+   }
+  ],
+  "reference": "ISO 4762 nominal dimensions; thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "iso4762-m8x80",
+  "name": "M8 × 80 socket head cap screw",
+  "family": "Socket head cap screws",
+  "standard": "ISO 4762 / DIN 912",
+  "category": "Hardware",
+  "key": "M8×1.25 · L 80 mm · 6 mm hex key",
+  "keywords": "m8 allen bolt shcs din 912 iso 4762 80mm cap screw",
+  "summary": "Hexagon socket head cap screw, M8 coarse thread, 80 mm long, partially threaded (28 mm thread). Modelled thread is the true ISO 68-1 helical profile, with a chamfered tip and a drill-point socket bottom. Black-oxide alloy steel (class 12.9).",
+  "specs": [
+   [
+    "Thread",
+    "M8 × 1.25 (coarse)"
+   ],
+   [
+    "Length (under head)",
+    "80 mm"
+   ],
+   [
+    "Head diameter dk",
+    "13 mm"
+   ],
+   [
+    "Head height k",
+    "8 mm"
+   ],
+   [
+    "Hex socket s",
+    "6 mm"
+   ],
+   [
+    "Socket depth t (min)",
+    "4 mm"
+   ],
+   [
+    "Thread length b",
+    "28 mm"
+   ],
+   [
+    "Origin",
+    "Underside of head (bearing face)"
+   ]
+  ],
+  "tris": 38154,
+  "glb": "models/iso4762-m8x80.glb",
+  "thumb": "thumbs/iso4762-m8x80.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "fasten.it — DIN EN ISO 4762 dimension table",
+    "url": "https://fasten.it/norms/norm/din_en_iso_4762"
+   },
+   {
+    "label": "AMES — Metric socket head cap screw dimensions (ISO 4762:2004)",
+    "url": "https://amesweb.info/Fasteners/Screws/Metric-Hexagon-Socket-Head-Cap-Screw-Dimensions.aspx"
+   }
+  ],
+  "reference": "ISO 4762 nominal dimensions; thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "iso4762-m8x100",
+  "name": "M8 × 100 socket head cap screw",
+  "family": "Socket head cap screws",
+  "standard": "ISO 4762 / DIN 912",
+  "category": "Hardware",
+  "key": "M8×1.25 · L 100 mm · 6 mm hex key",
+  "keywords": "m8 allen bolt shcs din 912 iso 4762 100mm cap screw",
+  "summary": "Hexagon socket head cap screw, M8 coarse thread, 100 mm long, partially threaded (28 mm thread). Modelled thread is the true ISO 68-1 helical profile, with a chamfered tip and a drill-point socket bottom. Black-oxide alloy steel (class 12.9).",
+  "specs": [
+   [
+    "Thread",
+    "M8 × 1.25 (coarse)"
+   ],
+   [
+    "Length (under head)",
+    "100 mm"
+   ],
+   [
+    "Head diameter dk",
+    "13 mm"
+   ],
+   [
+    "Head height k",
+    "8 mm"
+   ],
+   [
+    "Hex socket s",
+    "6 mm"
+   ],
+   [
+    "Socket depth t (min)",
+    "4 mm"
+   ],
+   [
+    "Thread length b",
+    "28 mm"
+   ],
+   [
+    "Origin",
+    "Underside of head (bearing face)"
+   ]
+  ],
+  "tris": 47370,
+  "glb": "models/iso4762-m8x100.glb",
+  "thumb": "thumbs/iso4762-m8x100.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "fasten.it — DIN EN ISO 4762 dimension table",
+    "url": "https://fasten.it/norms/norm/din_en_iso_4762"
+   },
+   {
+    "label": "AMES — Metric socket head cap screw dimensions (ISO 4762:2004)",
+    "url": "https://amesweb.info/Fasteners/Screws/Metric-Hexagon-Socket-Head-Cap-Screw-Dimensions.aspx"
+   }
+  ],
+  "reference": "ISO 4762 nominal dimensions; thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "iso4762-m10x16",
+  "name": "M10 × 16 socket head cap screw",
+  "family": "Socket head cap screws",
+  "standard": "ISO 4762 / DIN 912",
+  "category": "Hardware",
+  "key": "M10×1.5 · L 16 mm · 8 mm hex key",
+  "keywords": "m10 allen bolt shcs din 912 iso 4762 16mm cap screw",
+  "summary": "Hexagon socket head cap screw, M10 coarse thread, 16 mm long, fully threaded. Modelled thread is the true ISO 68-1 helical profile, with a chamfered tip and a drill-point socket bottom. Black-oxide alloy steel (class 12.9).",
+  "specs": [
+   [
+    "Thread",
+    "M10 × 1.5 (coarse)"
+   ],
+   [
+    "Length (under head)",
+    "16 mm"
+   ],
+   [
+    "Head diameter dk",
+    "16 mm"
+   ],
+   [
+    "Head height k",
+    "10 mm"
+   ],
+   [
+    "Hex socket s",
+    "8 mm"
+   ],
+   [
+    "Socket depth t (min)",
+    "5 mm"
+   ],
+   [
+    "Thread length b",
+    "full"
+   ],
+   [
+    "Origin",
+    "Underside of head (bearing face)"
+   ]
+  ],
+  "tris": 7434,
+  "glb": "models/iso4762-m10x16.glb",
+  "thumb": "thumbs/iso4762-m10x16.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "fasten.it — DIN EN ISO 4762 dimension table",
+    "url": "https://fasten.it/norms/norm/din_en_iso_4762"
+   },
+   {
+    "label": "AMES — Metric socket head cap screw dimensions (ISO 4762:2004)",
+    "url": "https://amesweb.info/Fasteners/Screws/Metric-Hexagon-Socket-Head-Cap-Screw-Dimensions.aspx"
+   }
+  ],
+  "reference": "ISO 4762 nominal dimensions; thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "iso4762-m10x20",
+  "name": "M10 × 20 socket head cap screw",
+  "family": "Socket head cap screws",
+  "standard": "ISO 4762 / DIN 912",
+  "category": "Hardware",
+  "key": "M10×1.5 · L 20 mm · 8 mm hex key",
+  "keywords": "m10 allen bolt shcs din 912 iso 4762 20mm cap screw",
+  "summary": "Hexagon socket head cap screw, M10 coarse thread, 20 mm long, fully threaded. Modelled thread is the true ISO 68-1 helical profile, with a chamfered tip and a drill-point socket bottom. Black-oxide alloy steel (class 12.9).",
+  "specs": [
+   [
+    "Thread",
+    "M10 × 1.5 (coarse)"
+   ],
+   [
+    "Length (under head)",
+    "20 mm"
+   ],
+   [
+    "Head diameter dk",
+    "16 mm"
+   ],
+   [
+    "Head height k",
+    "10 mm"
+   ],
+   [
+    "Hex socket s",
+    "8 mm"
+   ],
+   [
+    "Socket depth t (min)",
+    "5 mm"
+   ],
+   [
+    "Thread length b",
+    "full"
+   ],
+   [
+    "Origin",
+    "Underside of head (bearing face)"
+   ]
+  ],
+  "tris": 8970,
+  "glb": "models/iso4762-m10x20.glb",
+  "thumb": "thumbs/iso4762-m10x20.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "fasten.it — DIN EN ISO 4762 dimension table",
+    "url": "https://fasten.it/norms/norm/din_en_iso_4762"
+   },
+   {
+    "label": "AMES — Metric socket head cap screw dimensions (ISO 4762:2004)",
+    "url": "https://amesweb.info/Fasteners/Screws/Metric-Hexagon-Socket-Head-Cap-Screw-Dimensions.aspx"
+   }
+  ],
+  "reference": "ISO 4762 nominal dimensions; thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "iso4762-m10x25",
+  "name": "M10 × 25 socket head cap screw",
+  "family": "Socket head cap screws",
+  "standard": "ISO 4762 / DIN 912",
+  "category": "Hardware",
+  "key": "M10×1.5 · L 25 mm · 8 mm hex key",
+  "keywords": "m10 allen bolt shcs din 912 iso 4762 25mm cap screw",
+  "summary": "Hexagon socket head cap screw, M10 coarse thread, 25 mm long, fully threaded. Modelled thread is the true ISO 68-1 helical profile, with a chamfered tip and a drill-point socket bottom. Black-oxide alloy steel (class 12.9).",
+  "specs": [
+   [
+    "Thread",
+    "M10 × 1.5 (coarse)"
+   ],
+   [
+    "Length (under head)",
+    "25 mm"
+   ],
+   [
+    "Head diameter dk",
+    "16 mm"
+   ],
+   [
+    "Head height k",
+    "10 mm"
+   ],
+   [
+    "Hex socket s",
+    "8 mm"
+   ],
+   [
+    "Socket depth t (min)",
+    "5 mm"
+   ],
+   [
+    "Thread length b",
+    "full"
+   ],
+   [
+    "Origin",
+    "Underside of head (bearing face)"
+   ]
+  ],
+  "tris": 10890,
+  "glb": "models/iso4762-m10x25.glb",
+  "thumb": "thumbs/iso4762-m10x25.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "fasten.it — DIN EN ISO 4762 dimension table",
+    "url": "https://fasten.it/norms/norm/din_en_iso_4762"
+   },
+   {
+    "label": "AMES — Metric socket head cap screw dimensions (ISO 4762:2004)",
+    "url": "https://amesweb.info/Fasteners/Screws/Metric-Hexagon-Socket-Head-Cap-Screw-Dimensions.aspx"
+   }
+  ],
+  "reference": "ISO 4762 nominal dimensions; thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "iso4762-m10x30",
+  "name": "M10 × 30 socket head cap screw",
+  "family": "Socket head cap screws",
+  "standard": "ISO 4762 / DIN 912",
+  "category": "Hardware",
+  "key": "M10×1.5 · L 30 mm · 8 mm hex key",
+  "keywords": "m10 allen bolt shcs din 912 iso 4762 30mm cap screw",
+  "summary": "Hexagon socket head cap screw, M10 coarse thread, 30 mm long, fully threaded. Modelled thread is the true ISO 68-1 helical profile, with a chamfered tip and a drill-point socket bottom. Black-oxide alloy steel (class 12.9).",
+  "specs": [
+   [
+    "Thread",
+    "M10 × 1.5 (coarse)"
+   ],
+   [
+    "Length (under head)",
+    "30 mm"
+   ],
+   [
+    "Head diameter dk",
+    "16 mm"
+   ],
+   [
+    "Head height k",
+    "10 mm"
+   ],
+   [
+    "Hex socket s",
+    "8 mm"
+   ],
+   [
+    "Socket depth t (min)",
+    "5 mm"
+   ],
+   [
+    "Thread length b",
+    "full"
+   ],
+   [
+    "Origin",
+    "Underside of head (bearing face)"
+   ]
+  ],
+  "tris": 12810,
+  "glb": "models/iso4762-m10x30.glb",
+  "thumb": "thumbs/iso4762-m10x30.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "fasten.it — DIN EN ISO 4762 dimension table",
+    "url": "https://fasten.it/norms/norm/din_en_iso_4762"
+   },
+   {
+    "label": "AMES — Metric socket head cap screw dimensions (ISO 4762:2004)",
+    "url": "https://amesweb.info/Fasteners/Screws/Metric-Hexagon-Socket-Head-Cap-Screw-Dimensions.aspx"
+   }
+  ],
+  "reference": "ISO 4762 nominal dimensions; thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "iso4762-m10x35",
+  "name": "M10 × 35 socket head cap screw",
+  "family": "Socket head cap screws",
+  "standard": "ISO 4762 / DIN 912",
+  "category": "Hardware",
+  "key": "M10×1.5 · L 35 mm · 8 mm hex key",
+  "keywords": "m10 allen bolt shcs din 912 iso 4762 35mm cap screw",
+  "summary": "Hexagon socket head cap screw, M10 coarse thread, 35 mm long, fully threaded. Modelled thread is the true ISO 68-1 helical profile, with a chamfered tip and a drill-point socket bottom. Black-oxide alloy steel (class 12.9).",
+  "specs": [
+   [
+    "Thread",
+    "M10 × 1.5 (coarse)"
+   ],
+   [
+    "Length (under head)",
+    "35 mm"
+   ],
+   [
+    "Head diameter dk",
+    "16 mm"
+   ],
+   [
+    "Head height k",
+    "10 mm"
+   ],
+   [
+    "Hex socket s",
+    "8 mm"
+   ],
+   [
+    "Socket depth t (min)",
+    "5 mm"
+   ],
+   [
+    "Thread length b",
+    "full"
+   ],
+   [
+    "Origin",
+    "Underside of head (bearing face)"
+   ]
+  ],
+  "tris": 14730,
+  "glb": "models/iso4762-m10x35.glb",
+  "thumb": "thumbs/iso4762-m10x35.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "fasten.it — DIN EN ISO 4762 dimension table",
+    "url": "https://fasten.it/norms/norm/din_en_iso_4762"
+   },
+   {
+    "label": "AMES — Metric socket head cap screw dimensions (ISO 4762:2004)",
+    "url": "https://amesweb.info/Fasteners/Screws/Metric-Hexagon-Socket-Head-Cap-Screw-Dimensions.aspx"
+   }
+  ],
+  "reference": "ISO 4762 nominal dimensions; thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "iso4762-m10x40",
+  "name": "M10 × 40 socket head cap screw",
+  "family": "Socket head cap screws",
+  "standard": "ISO 4762 / DIN 912",
+  "category": "Hardware",
+  "key": "M10×1.5 · L 40 mm · 8 mm hex key",
+  "keywords": "m10 allen bolt shcs din 912 iso 4762 40mm cap screw",
+  "summary": "Hexagon socket head cap screw, M10 coarse thread, 40 mm long, fully threaded. Modelled thread is the true ISO 68-1 helical profile, with a chamfered tip and a drill-point socket bottom. Black-oxide alloy steel (class 12.9).",
+  "specs": [
+   [
+    "Thread",
+    "M10 × 1.5 (coarse)"
+   ],
+   [
+    "Length (under head)",
+    "40 mm"
+   ],
+   [
+    "Head diameter dk",
+    "16 mm"
+   ],
+   [
+    "Head height k",
+    "10 mm"
+   ],
+   [
+    "Hex socket s",
+    "8 mm"
+   ],
+   [
+    "Socket depth t (min)",
+    "5 mm"
+   ],
+   [
+    "Thread length b",
+    "full"
+   ],
+   [
+    "Origin",
+    "Underside of head (bearing face)"
+   ]
+  ],
+  "tris": 16650,
+  "glb": "models/iso4762-m10x40.glb",
+  "thumb": "thumbs/iso4762-m10x40.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "fasten.it — DIN EN ISO 4762 dimension table",
+    "url": "https://fasten.it/norms/norm/din_en_iso_4762"
+   },
+   {
+    "label": "AMES — Metric socket head cap screw dimensions (ISO 4762:2004)",
+    "url": "https://amesweb.info/Fasteners/Screws/Metric-Hexagon-Socket-Head-Cap-Screw-Dimensions.aspx"
+   }
+  ],
+  "reference": "ISO 4762 nominal dimensions; thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "iso4762-m10x50",
+  "name": "M10 × 50 socket head cap screw",
+  "family": "Socket head cap screws",
+  "standard": "ISO 4762 / DIN 912",
+  "category": "Hardware",
+  "key": "M10×1.5 · L 50 mm · 8 mm hex key",
+  "keywords": "m10 allen bolt shcs din 912 iso 4762 50mm cap screw",
+  "summary": "Hexagon socket head cap screw, M10 coarse thread, 50 mm long, partially threaded (32 mm thread). Modelled thread is the true ISO 68-1 helical profile, with a chamfered tip and a drill-point socket bottom. Black-oxide alloy steel (class 12.9).",
+  "specs": [
+   [
+    "Thread",
+    "M10 × 1.5 (coarse)"
+   ],
+   [
+    "Length (under head)",
+    "50 mm"
+   ],
+   [
+    "Head diameter dk",
+    "16 mm"
+   ],
+   [
+    "Head height k",
+    "10 mm"
+   ],
+   [
+    "Hex socket s",
+    "8 mm"
+   ],
+   [
+    "Socket depth t (min)",
+    "5 mm"
+   ],
+   [
+    "Thread length b",
+    "32 mm"
+   ],
+   [
+    "Origin",
+    "Underside of head (bearing face)"
+   ]
+  ],
+  "tris": 20490,
+  "glb": "models/iso4762-m10x50.glb",
+  "thumb": "thumbs/iso4762-m10x50.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "fasten.it — DIN EN ISO 4762 dimension table",
+    "url": "https://fasten.it/norms/norm/din_en_iso_4762"
+   },
+   {
+    "label": "AMES — Metric socket head cap screw dimensions (ISO 4762:2004)",
+    "url": "https://amesweb.info/Fasteners/Screws/Metric-Hexagon-Socket-Head-Cap-Screw-Dimensions.aspx"
+   }
+  ],
+  "reference": "ISO 4762 nominal dimensions; thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "iso4762-m10x60",
+  "name": "M10 × 60 socket head cap screw",
+  "family": "Socket head cap screws",
+  "standard": "ISO 4762 / DIN 912",
+  "category": "Hardware",
+  "key": "M10×1.5 · L 60 mm · 8 mm hex key",
+  "keywords": "m10 allen bolt shcs din 912 iso 4762 60mm cap screw",
+  "summary": "Hexagon socket head cap screw, M10 coarse thread, 60 mm long, partially threaded (32 mm thread). Modelled thread is the true ISO 68-1 helical profile, with a chamfered tip and a drill-point socket bottom. Black-oxide alloy steel (class 12.9).",
+  "specs": [
+   [
+    "Thread",
+    "M10 × 1.5 (coarse)"
+   ],
+   [
+    "Length (under head)",
+    "60 mm"
+   ],
+   [
+    "Head diameter dk",
+    "16 mm"
+   ],
+   [
+    "Head height k",
+    "10 mm"
+   ],
+   [
+    "Hex socket s",
+    "8 mm"
+   ],
+   [
+    "Socket depth t (min)",
+    "5 mm"
+   ],
+   [
+    "Thread length b",
+    "32 mm"
+   ],
+   [
+    "Origin",
+    "Underside of head (bearing face)"
+   ]
+  ],
+  "tris": 24330,
+  "glb": "models/iso4762-m10x60.glb",
+  "thumb": "thumbs/iso4762-m10x60.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "fasten.it — DIN EN ISO 4762 dimension table",
+    "url": "https://fasten.it/norms/norm/din_en_iso_4762"
+   },
+   {
+    "label": "AMES — Metric socket head cap screw dimensions (ISO 4762:2004)",
+    "url": "https://amesweb.info/Fasteners/Screws/Metric-Hexagon-Socket-Head-Cap-Screw-Dimensions.aspx"
+   }
+  ],
+  "reference": "ISO 4762 nominal dimensions; thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "iso4762-m10x70",
+  "name": "M10 × 70 socket head cap screw",
+  "family": "Socket head cap screws",
+  "standard": "ISO 4762 / DIN 912",
+  "category": "Hardware",
+  "key": "M10×1.5 · L 70 mm · 8 mm hex key",
+  "keywords": "m10 allen bolt shcs din 912 iso 4762 70mm cap screw",
+  "summary": "Hexagon socket head cap screw, M10 coarse thread, 70 mm long, partially threaded (32 mm thread). Modelled thread is the true ISO 68-1 helical profile, with a chamfered tip and a drill-point socket bottom. Black-oxide alloy steel (class 12.9).",
+  "specs": [
+   [
+    "Thread",
+    "M10 × 1.5 (coarse)"
+   ],
+   [
+    "Length (under head)",
+    "70 mm"
+   ],
+   [
+    "Head diameter dk",
+    "16 mm"
+   ],
+   [
+    "Head height k",
+    "10 mm"
+   ],
+   [
+    "Hex socket s",
+    "8 mm"
+   ],
+   [
+    "Socket depth t (min)",
+    "5 mm"
+   ],
+   [
+    "Thread length b",
+    "32 mm"
+   ],
+   [
+    "Origin",
+    "Underside of head (bearing face)"
+   ]
+  ],
+  "tris": 28170,
+  "glb": "models/iso4762-m10x70.glb",
+  "thumb": "thumbs/iso4762-m10x70.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "fasten.it — DIN EN ISO 4762 dimension table",
+    "url": "https://fasten.it/norms/norm/din_en_iso_4762"
+   },
+   {
+    "label": "AMES — Metric socket head cap screw dimensions (ISO 4762:2004)",
+    "url": "https://amesweb.info/Fasteners/Screws/Metric-Hexagon-Socket-Head-Cap-Screw-Dimensions.aspx"
+   }
+  ],
+  "reference": "ISO 4762 nominal dimensions; thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "iso4762-m10x80",
+  "name": "M10 × 80 socket head cap screw",
+  "family": "Socket head cap screws",
+  "standard": "ISO 4762 / DIN 912",
+  "category": "Hardware",
+  "key": "M10×1.5 · L 80 mm · 8 mm hex key",
+  "keywords": "m10 allen bolt shcs din 912 iso 4762 80mm cap screw",
+  "summary": "Hexagon socket head cap screw, M10 coarse thread, 80 mm long, partially threaded (32 mm thread). Modelled thread is the true ISO 68-1 helical profile, with a chamfered tip and a drill-point socket bottom. Black-oxide alloy steel (class 12.9).",
+  "specs": [
+   [
+    "Thread",
+    "M10 × 1.5 (coarse)"
+   ],
+   [
+    "Length (under head)",
+    "80 mm"
+   ],
+   [
+    "Head diameter dk",
+    "16 mm"
+   ],
+   [
+    "Head height k",
+    "10 mm"
+   ],
+   [
+    "Hex socket s",
+    "8 mm"
+   ],
+   [
+    "Socket depth t (min)",
+    "5 mm"
+   ],
+   [
+    "Thread length b",
+    "32 mm"
+   ],
+   [
+    "Origin",
+    "Underside of head (bearing face)"
+   ]
+  ],
+  "tris": 32010,
+  "glb": "models/iso4762-m10x80.glb",
+  "thumb": "thumbs/iso4762-m10x80.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "fasten.it — DIN EN ISO 4762 dimension table",
+    "url": "https://fasten.it/norms/norm/din_en_iso_4762"
+   },
+   {
+    "label": "AMES — Metric socket head cap screw dimensions (ISO 4762:2004)",
+    "url": "https://amesweb.info/Fasteners/Screws/Metric-Hexagon-Socket-Head-Cap-Screw-Dimensions.aspx"
+   }
+  ],
+  "reference": "ISO 4762 nominal dimensions; thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "iso4762-m10x100",
+  "name": "M10 × 100 socket head cap screw",
+  "family": "Socket head cap screws",
+  "standard": "ISO 4762 / DIN 912",
+  "category": "Hardware",
+  "key": "M10×1.5 · L 100 mm · 8 mm hex key",
+  "keywords": "m10 allen bolt shcs din 912 iso 4762 100mm cap screw",
+  "summary": "Hexagon socket head cap screw, M10 coarse thread, 100 mm long, partially threaded (32 mm thread). Modelled thread is the true ISO 68-1 helical profile, with a chamfered tip and a drill-point socket bottom. Black-oxide alloy steel (class 12.9).",
+  "specs": [
+   [
+    "Thread",
+    "M10 × 1.5 (coarse)"
+   ],
+   [
+    "Length (under head)",
+    "100 mm"
+   ],
+   [
+    "Head diameter dk",
+    "16 mm"
+   ],
+   [
+    "Head height k",
+    "10 mm"
+   ],
+   [
+    "Hex socket s",
+    "8 mm"
+   ],
+   [
+    "Socket depth t (min)",
+    "5 mm"
+   ],
+   [
+    "Thread length b",
+    "32 mm"
+   ],
+   [
+    "Origin",
+    "Underside of head (bearing face)"
+   ]
+  ],
+  "tris": 39690,
+  "glb": "models/iso4762-m10x100.glb",
+  "thumb": "thumbs/iso4762-m10x100.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "fasten.it — DIN EN ISO 4762 dimension table",
+    "url": "https://fasten.it/norms/norm/din_en_iso_4762"
+   },
+   {
+    "label": "AMES — Metric socket head cap screw dimensions (ISO 4762:2004)",
+    "url": "https://amesweb.info/Fasteners/Screws/Metric-Hexagon-Socket-Head-Cap-Screw-Dimensions.aspx"
+   }
+  ],
+  "reference": "ISO 4762 nominal dimensions; thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "iso4762-m12x20",
+  "name": "M12 × 20 socket head cap screw",
+  "family": "Socket head cap screws",
+  "standard": "ISO 4762 / DIN 912",
+  "category": "Hardware",
+  "key": "M12×1.75 · L 20 mm · 10 mm hex key",
+  "keywords": "m12 allen bolt shcs din 912 iso 4762 20mm cap screw",
+  "summary": "Hexagon socket head cap screw, M12 coarse thread, 20 mm long, fully threaded. Modelled thread is the true ISO 68-1 helical profile, with a chamfered tip and a drill-point socket bottom. Black-oxide alloy steel (class 12.9).",
+  "specs": [
+   [
+    "Thread",
+    "M12 × 1.75 (coarse)"
+   ],
+   [
+    "Length (under head)",
+    "20 mm"
+   ],
+   [
+    "Head diameter dk",
+    "18 mm"
+   ],
+   [
+    "Head height k",
+    "12 mm"
+   ],
+   [
+    "Hex socket s",
+    "10 mm"
+   ],
+   [
+    "Socket depth t (min)",
+    "6 mm"
+   ],
+   [
+    "Thread length b",
+    "full"
+   ],
+   [
+    "Origin",
+    "Underside of head (bearing face)"
+   ]
+  ],
+  "tris": 7874,
+  "glb": "models/iso4762-m12x20.glb",
+  "thumb": "thumbs/iso4762-m12x20.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "fasten.it — DIN EN ISO 4762 dimension table",
+    "url": "https://fasten.it/norms/norm/din_en_iso_4762"
+   },
+   {
+    "label": "AMES — Metric socket head cap screw dimensions (ISO 4762:2004)",
+    "url": "https://amesweb.info/Fasteners/Screws/Metric-Hexagon-Socket-Head-Cap-Screw-Dimensions.aspx"
+   }
+  ],
+  "reference": "ISO 4762 nominal dimensions; thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "iso4762-m12x25",
+  "name": "M12 × 25 socket head cap screw",
+  "family": "Socket head cap screws",
+  "standard": "ISO 4762 / DIN 912",
+  "category": "Hardware",
+  "key": "M12×1.75 · L 25 mm · 10 mm hex key",
+  "keywords": "m12 allen bolt shcs din 912 iso 4762 25mm cap screw",
+  "summary": "Hexagon socket head cap screw, M12 coarse thread, 25 mm long, fully threaded. Modelled thread is the true ISO 68-1 helical profile, with a chamfered tip and a drill-point socket bottom. Black-oxide alloy steel (class 12.9).",
+  "specs": [
+   [
+    "Thread",
+    "M12 × 1.75 (coarse)"
+   ],
+   [
+    "Length (under head)",
+    "25 mm"
+   ],
+   [
+    "Head diameter dk",
+    "18 mm"
+   ],
+   [
+    "Head height k",
+    "12 mm"
+   ],
+   [
+    "Hex socket s",
+    "10 mm"
+   ],
+   [
+    "Socket depth t (min)",
+    "6 mm"
+   ],
+   [
+    "Thread length b",
+    "full"
+   ],
+   [
+    "Origin",
+    "Underside of head (bearing face)"
+   ]
+  ],
+  "tris": 9522,
+  "glb": "models/iso4762-m12x25.glb",
+  "thumb": "thumbs/iso4762-m12x25.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "fasten.it — DIN EN ISO 4762 dimension table",
+    "url": "https://fasten.it/norms/norm/din_en_iso_4762"
+   },
+   {
+    "label": "AMES — Metric socket head cap screw dimensions (ISO 4762:2004)",
+    "url": "https://amesweb.info/Fasteners/Screws/Metric-Hexagon-Socket-Head-Cap-Screw-Dimensions.aspx"
+   }
+  ],
+  "reference": "ISO 4762 nominal dimensions; thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "iso4762-m12x30",
+  "name": "M12 × 30 socket head cap screw",
+  "family": "Socket head cap screws",
+  "standard": "ISO 4762 / DIN 912",
+  "category": "Hardware",
+  "key": "M12×1.75 · L 30 mm · 10 mm hex key",
+  "keywords": "m12 allen bolt shcs din 912 iso 4762 30mm cap screw",
+  "summary": "Hexagon socket head cap screw, M12 coarse thread, 30 mm long, fully threaded. Modelled thread is the true ISO 68-1 helical profile, with a chamfered tip and a drill-point socket bottom. Black-oxide alloy steel (class 12.9).",
+  "specs": [
+   [
+    "Thread",
+    "M12 × 1.75 (coarse)"
+   ],
+   [
+    "Length (under head)",
+    "30 mm"
+   ],
+   [
+    "Head diameter dk",
+    "18 mm"
+   ],
+   [
+    "Head height k",
+    "12 mm"
+   ],
+   [
+    "Hex socket s",
+    "10 mm"
+   ],
+   [
+    "Socket depth t (min)",
+    "6 mm"
+   ],
+   [
+    "Thread length b",
+    "full"
+   ],
+   [
+    "Origin",
+    "Underside of head (bearing face)"
+   ]
+  ],
+  "tris": 11166,
+  "glb": "models/iso4762-m12x30.glb",
+  "thumb": "thumbs/iso4762-m12x30.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "fasten.it — DIN EN ISO 4762 dimension table",
+    "url": "https://fasten.it/norms/norm/din_en_iso_4762"
+   },
+   {
+    "label": "AMES — Metric socket head cap screw dimensions (ISO 4762:2004)",
+    "url": "https://amesweb.info/Fasteners/Screws/Metric-Hexagon-Socket-Head-Cap-Screw-Dimensions.aspx"
+   }
+  ],
+  "reference": "ISO 4762 nominal dimensions; thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "iso4762-m12x35",
+  "name": "M12 × 35 socket head cap screw",
+  "family": "Socket head cap screws",
+  "standard": "ISO 4762 / DIN 912",
+  "category": "Hardware",
+  "key": "M12×1.75 · L 35 mm · 10 mm hex key",
+  "keywords": "m12 allen bolt shcs din 912 iso 4762 35mm cap screw",
+  "summary": "Hexagon socket head cap screw, M12 coarse thread, 35 mm long, fully threaded. Modelled thread is the true ISO 68-1 helical profile, with a chamfered tip and a drill-point socket bottom. Black-oxide alloy steel (class 12.9).",
+  "specs": [
+   [
+    "Thread",
+    "M12 × 1.75 (coarse)"
+   ],
+   [
+    "Length (under head)",
+    "35 mm"
+   ],
+   [
+    "Head diameter dk",
+    "18 mm"
+   ],
+   [
+    "Head height k",
+    "12 mm"
+   ],
+   [
+    "Hex socket s",
+    "10 mm"
+   ],
+   [
+    "Socket depth t (min)",
+    "6 mm"
+   ],
+   [
+    "Thread length b",
+    "full"
+   ],
+   [
+    "Origin",
+    "Underside of head (bearing face)"
+   ]
+  ],
+  "tris": 12810,
+  "glb": "models/iso4762-m12x35.glb",
+  "thumb": "thumbs/iso4762-m12x35.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "fasten.it — DIN EN ISO 4762 dimension table",
+    "url": "https://fasten.it/norms/norm/din_en_iso_4762"
+   },
+   {
+    "label": "AMES — Metric socket head cap screw dimensions (ISO 4762:2004)",
+    "url": "https://amesweb.info/Fasteners/Screws/Metric-Hexagon-Socket-Head-Cap-Screw-Dimensions.aspx"
+   }
+  ],
+  "reference": "ISO 4762 nominal dimensions; thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "iso4762-m12x40",
+  "name": "M12 × 40 socket head cap screw",
+  "family": "Socket head cap screws",
+  "standard": "ISO 4762 / DIN 912",
+  "category": "Hardware",
+  "key": "M12×1.75 · L 40 mm · 10 mm hex key",
+  "keywords": "m12 allen bolt shcs din 912 iso 4762 40mm cap screw",
+  "summary": "Hexagon socket head cap screw, M12 coarse thread, 40 mm long, fully threaded. Modelled thread is the true ISO 68-1 helical profile, with a chamfered tip and a drill-point socket bottom. Black-oxide alloy steel (class 12.9).",
+  "specs": [
+   [
+    "Thread",
+    "M12 × 1.75 (coarse)"
+   ],
+   [
+    "Length (under head)",
+    "40 mm"
+   ],
+   [
+    "Head diameter dk",
+    "18 mm"
+   ],
+   [
+    "Head height k",
+    "12 mm"
+   ],
+   [
+    "Hex socket s",
+    "10 mm"
+   ],
+   [
+    "Socket depth t (min)",
+    "6 mm"
+   ],
+   [
+    "Thread length b",
+    "full"
+   ],
+   [
+    "Origin",
+    "Underside of head (bearing face)"
+   ]
+  ],
+  "tris": 14458,
+  "glb": "models/iso4762-m12x40.glb",
+  "thumb": "thumbs/iso4762-m12x40.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "fasten.it — DIN EN ISO 4762 dimension table",
+    "url": "https://fasten.it/norms/norm/din_en_iso_4762"
+   },
+   {
+    "label": "AMES — Metric socket head cap screw dimensions (ISO 4762:2004)",
+    "url": "https://amesweb.info/Fasteners/Screws/Metric-Hexagon-Socket-Head-Cap-Screw-Dimensions.aspx"
+   }
+  ],
+  "reference": "ISO 4762 nominal dimensions; thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "iso4762-m12x50",
+  "name": "M12 × 50 socket head cap screw",
+  "family": "Socket head cap screws",
+  "standard": "ISO 4762 / DIN 912",
+  "category": "Hardware",
+  "key": "M12×1.75 · L 50 mm · 10 mm hex key",
+  "keywords": "m12 allen bolt shcs din 912 iso 4762 50mm cap screw",
+  "summary": "Hexagon socket head cap screw, M12 coarse thread, 50 mm long, partially threaded (36 mm thread). Modelled thread is the true ISO 68-1 helical profile, with a chamfered tip and a drill-point socket bottom. Black-oxide alloy steel (class 12.9).",
+  "specs": [
+   [
+    "Thread",
+    "M12 × 1.75 (coarse)"
+   ],
+   [
+    "Length (under head)",
+    "50 mm"
+   ],
+   [
+    "Head diameter dk",
+    "18 mm"
+   ],
+   [
+    "Head height k",
+    "12 mm"
+   ],
+   [
+    "Hex socket s",
+    "10 mm"
+   ],
+   [
+    "Socket depth t (min)",
+    "6 mm"
+   ],
+   [
+    "Thread length b",
+    "36 mm"
+   ],
+   [
+    "Origin",
+    "Underside of head (bearing face)"
+   ]
+  ],
+  "tris": 17750,
+  "glb": "models/iso4762-m12x50.glb",
+  "thumb": "thumbs/iso4762-m12x50.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "fasten.it — DIN EN ISO 4762 dimension table",
+    "url": "https://fasten.it/norms/norm/din_en_iso_4762"
+   },
+   {
+    "label": "AMES — Metric socket head cap screw dimensions (ISO 4762:2004)",
+    "url": "https://amesweb.info/Fasteners/Screws/Metric-Hexagon-Socket-Head-Cap-Screw-Dimensions.aspx"
+   }
+  ],
+  "reference": "ISO 4762 nominal dimensions; thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "iso4762-m12x60",
+  "name": "M12 × 60 socket head cap screw",
+  "family": "Socket head cap screws",
+  "standard": "ISO 4762 / DIN 912",
+  "category": "Hardware",
+  "key": "M12×1.75 · L 60 mm · 10 mm hex key",
+  "keywords": "m12 allen bolt shcs din 912 iso 4762 60mm cap screw",
+  "summary": "Hexagon socket head cap screw, M12 coarse thread, 60 mm long, partially threaded (36 mm thread). Modelled thread is the true ISO 68-1 helical profile, with a chamfered tip and a drill-point socket bottom. Black-oxide alloy steel (class 12.9).",
+  "specs": [
+   [
+    "Thread",
+    "M12 × 1.75 (coarse)"
+   ],
+   [
+    "Length (under head)",
+    "60 mm"
+   ],
+   [
+    "Head diameter dk",
+    "18 mm"
+   ],
+   [
+    "Head height k",
+    "12 mm"
+   ],
+   [
+    "Hex socket s",
+    "10 mm"
+   ],
+   [
+    "Socket depth t (min)",
+    "6 mm"
+   ],
+   [
+    "Thread length b",
+    "36 mm"
+   ],
+   [
+    "Origin",
+    "Underside of head (bearing face)"
+   ]
+  ],
+  "tris": 21042,
+  "glb": "models/iso4762-m12x60.glb",
+  "thumb": "thumbs/iso4762-m12x60.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "fasten.it — DIN EN ISO 4762 dimension table",
+    "url": "https://fasten.it/norms/norm/din_en_iso_4762"
+   },
+   {
+    "label": "AMES — Metric socket head cap screw dimensions (ISO 4762:2004)",
+    "url": "https://amesweb.info/Fasteners/Screws/Metric-Hexagon-Socket-Head-Cap-Screw-Dimensions.aspx"
+   }
+  ],
+  "reference": "ISO 4762 nominal dimensions; thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "iso4762-m12x70",
+  "name": "M12 × 70 socket head cap screw",
+  "family": "Socket head cap screws",
+  "standard": "ISO 4762 / DIN 912",
+  "category": "Hardware",
+  "key": "M12×1.75 · L 70 mm · 10 mm hex key",
+  "keywords": "m12 allen bolt shcs din 912 iso 4762 70mm cap screw",
+  "summary": "Hexagon socket head cap screw, M12 coarse thread, 70 mm long, partially threaded (36 mm thread). Modelled thread is the true ISO 68-1 helical profile, with a chamfered tip and a drill-point socket bottom. Black-oxide alloy steel (class 12.9).",
+  "specs": [
+   [
+    "Thread",
+    "M12 × 1.75 (coarse)"
+   ],
+   [
+    "Length (under head)",
+    "70 mm"
+   ],
+   [
+    "Head diameter dk",
+    "18 mm"
+   ],
+   [
+    "Head height k",
+    "12 mm"
+   ],
+   [
+    "Hex socket s",
+    "10 mm"
+   ],
+   [
+    "Socket depth t (min)",
+    "6 mm"
+   ],
+   [
+    "Thread length b",
+    "36 mm"
+   ],
+   [
+    "Origin",
+    "Underside of head (bearing face)"
+   ]
+  ],
+  "tris": 24330,
+  "glb": "models/iso4762-m12x70.glb",
+  "thumb": "thumbs/iso4762-m12x70.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "fasten.it — DIN EN ISO 4762 dimension table",
+    "url": "https://fasten.it/norms/norm/din_en_iso_4762"
+   },
+   {
+    "label": "AMES — Metric socket head cap screw dimensions (ISO 4762:2004)",
+    "url": "https://amesweb.info/Fasteners/Screws/Metric-Hexagon-Socket-Head-Cap-Screw-Dimensions.aspx"
+   }
+  ],
+  "reference": "ISO 4762 nominal dimensions; thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "iso4762-m12x80",
+  "name": "M12 × 80 socket head cap screw",
+  "family": "Socket head cap screws",
+  "standard": "ISO 4762 / DIN 912",
+  "category": "Hardware",
+  "key": "M12×1.75 · L 80 mm · 10 mm hex key",
+  "keywords": "m12 allen bolt shcs din 912 iso 4762 80mm cap screw",
+  "summary": "Hexagon socket head cap screw, M12 coarse thread, 80 mm long, partially threaded (36 mm thread). Modelled thread is the true ISO 68-1 helical profile, with a chamfered tip and a drill-point socket bottom. Black-oxide alloy steel (class 12.9).",
+  "specs": [
+   [
+    "Thread",
+    "M12 × 1.75 (coarse)"
+   ],
+   [
+    "Length (under head)",
+    "80 mm"
+   ],
+   [
+    "Head diameter dk",
+    "18 mm"
+   ],
+   [
+    "Head height k",
+    "12 mm"
+   ],
+   [
+    "Hex socket s",
+    "10 mm"
+   ],
+   [
+    "Socket depth t (min)",
+    "6 mm"
+   ],
+   [
+    "Thread length b",
+    "36 mm"
+   ],
+   [
+    "Origin",
+    "Underside of head (bearing face)"
+   ]
+  ],
+  "tris": 27622,
+  "glb": "models/iso4762-m12x80.glb",
+  "thumb": "thumbs/iso4762-m12x80.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "fasten.it — DIN EN ISO 4762 dimension table",
+    "url": "https://fasten.it/norms/norm/din_en_iso_4762"
+   },
+   {
+    "label": "AMES — Metric socket head cap screw dimensions (ISO 4762:2004)",
+    "url": "https://amesweb.info/Fasteners/Screws/Metric-Hexagon-Socket-Head-Cap-Screw-Dimensions.aspx"
+   }
+  ],
+  "reference": "ISO 4762 nominal dimensions; thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "iso4762-m12x100",
+  "name": "M12 × 100 socket head cap screw",
+  "family": "Socket head cap screws",
+  "standard": "ISO 4762 / DIN 912",
+  "category": "Hardware",
+  "key": "M12×1.75 · L 100 mm · 10 mm hex key",
+  "keywords": "m12 allen bolt shcs din 912 iso 4762 100mm cap screw",
+  "summary": "Hexagon socket head cap screw, M12 coarse thread, 100 mm long, partially threaded (36 mm thread). Modelled thread is the true ISO 68-1 helical profile, with a chamfered tip and a drill-point socket bottom. Black-oxide alloy steel (class 12.9).",
+  "specs": [
+   [
+    "Thread",
+    "M12 × 1.75 (coarse)"
+   ],
+   [
+    "Length (under head)",
+    "100 mm"
+   ],
+   [
+    "Head diameter dk",
+    "18 mm"
+   ],
+   [
+    "Head height k",
+    "12 mm"
+   ],
+   [
+    "Hex socket s",
+    "10 mm"
+   ],
+   [
+    "Socket depth t (min)",
+    "6 mm"
+   ],
+   [
+    "Thread length b",
+    "36 mm"
+   ],
+   [
+    "Origin",
+    "Underside of head (bearing face)"
+   ]
+  ],
+  "tris": 34206,
+  "glb": "models/iso4762-m12x100.glb",
+  "thumb": "thumbs/iso4762-m12x100.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "fasten.it — DIN EN ISO 4762 dimension table",
+    "url": "https://fasten.it/norms/norm/din_en_iso_4762"
+   },
+   {
+    "label": "AMES — Metric socket head cap screw dimensions (ISO 4762:2004)",
+    "url": "https://amesweb.info/Fasteners/Screws/Metric-Hexagon-Socket-Head-Cap-Screw-Dimensions.aspx"
+   }
+  ],
+  "reference": "ISO 4762 nominal dimensions; thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "iso4762-m12x120",
+  "name": "M12 × 120 socket head cap screw",
+  "family": "Socket head cap screws",
+  "standard": "ISO 4762 / DIN 912",
+  "category": "Hardware",
+  "key": "M12×1.75 · L 120 mm · 10 mm hex key",
+  "keywords": "m12 allen bolt shcs din 912 iso 4762 120mm cap screw",
+  "summary": "Hexagon socket head cap screw, M12 coarse thread, 120 mm long, partially threaded (36 mm thread). Modelled thread is the true ISO 68-1 helical profile, with a chamfered tip and a drill-point socket bottom. Black-oxide alloy steel (class 12.9).",
+  "specs": [
+   [
+    "Thread",
+    "M12 × 1.75 (coarse)"
+   ],
+   [
+    "Length (under head)",
+    "120 mm"
+   ],
+   [
+    "Head diameter dk",
+    "18 mm"
+   ],
+   [
+    "Head height k",
+    "12 mm"
+   ],
+   [
+    "Hex socket s",
+    "10 mm"
+   ],
+   [
+    "Socket depth t (min)",
+    "6 mm"
+   ],
+   [
+    "Thread length b",
+    "36 mm"
+   ],
+   [
+    "Origin",
+    "Underside of head (bearing face)"
+   ]
+  ],
+  "tris": 40790,
+  "glb": "models/iso4762-m12x120.glb",
+  "thumb": "thumbs/iso4762-m12x120.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "fasten.it — DIN EN ISO 4762 dimension table",
+    "url": "https://fasten.it/norms/norm/din_en_iso_4762"
+   },
+   {
+    "label": "AMES — Metric socket head cap screw dimensions (ISO 4762:2004)",
+    "url": "https://amesweb.info/Fasteners/Screws/Metric-Hexagon-Socket-Head-Cap-Screw-Dimensions.aspx"
+   }
+  ],
+  "reference": "ISO 4762 nominal dimensions; thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "iso4762-m16x30",
+  "name": "M16 × 30 socket head cap screw",
+  "family": "Socket head cap screws",
+  "standard": "ISO 4762 / DIN 912",
+  "category": "Hardware",
+  "key": "M16×2 · L 30 mm · 14 mm hex key",
+  "keywords": "m16 allen bolt shcs din 912 iso 4762 30mm cap screw",
+  "summary": "Hexagon socket head cap screw, M16 coarse thread, 30 mm long, fully threaded. Modelled thread is the true ISO 68-1 helical profile, with a chamfered tip and a drill-point socket bottom. Black-oxide alloy steel (class 12.9).",
+  "specs": [
+   [
+    "Thread",
+    "M16 × 2 (coarse)"
+   ],
+   [
+    "Length (under head)",
+    "30 mm"
+   ],
+   [
+    "Head diameter dk",
+    "24 mm"
+   ],
+   [
+    "Head height k",
+    "16 mm"
+   ],
+   [
+    "Hex socket s",
+    "14 mm"
+   ],
+   [
+    "Socket depth t (min)",
+    "8 mm"
+   ],
+   [
+    "Thread length b",
+    "full"
+   ],
+   [
+    "Origin",
+    "Underside of head (bearing face)"
+   ]
+  ],
+  "tris": 9930,
+  "glb": "models/iso4762-m16x30.glb",
+  "thumb": "thumbs/iso4762-m16x30.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "fasten.it — DIN EN ISO 4762 dimension table",
+    "url": "https://fasten.it/norms/norm/din_en_iso_4762"
+   },
+   {
+    "label": "AMES — Metric socket head cap screw dimensions (ISO 4762:2004)",
+    "url": "https://amesweb.info/Fasteners/Screws/Metric-Hexagon-Socket-Head-Cap-Screw-Dimensions.aspx"
+   }
+  ],
+  "reference": "ISO 4762 nominal dimensions; thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "iso4762-m16x40",
+  "name": "M16 × 40 socket head cap screw",
+  "family": "Socket head cap screws",
+  "standard": "ISO 4762 / DIN 912",
+  "category": "Hardware",
+  "key": "M16×2 · L 40 mm · 14 mm hex key",
+  "keywords": "m16 allen bolt shcs din 912 iso 4762 40mm cap screw",
+  "summary": "Hexagon socket head cap screw, M16 coarse thread, 40 mm long, fully threaded. Modelled thread is the true ISO 68-1 helical profile, with a chamfered tip and a drill-point socket bottom. Black-oxide alloy steel (class 12.9).",
+  "specs": [
+   [
+    "Thread",
+    "M16 × 2 (coarse)"
+   ],
+   [
+    "Length (under head)",
+    "40 mm"
+   ],
+   [
+    "Head diameter dk",
+    "24 mm"
+   ],
+   [
+    "Head height k",
+    "16 mm"
+   ],
+   [
+    "Hex socket s",
+    "14 mm"
+   ],
+   [
+    "Socket depth t (min)",
+    "8 mm"
+   ],
+   [
+    "Thread length b",
+    "full"
+   ],
+   [
+    "Origin",
+    "Underside of head (bearing face)"
+   ]
+  ],
+  "tris": 12810,
+  "glb": "models/iso4762-m16x40.glb",
+  "thumb": "thumbs/iso4762-m16x40.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "fasten.it — DIN EN ISO 4762 dimension table",
+    "url": "https://fasten.it/norms/norm/din_en_iso_4762"
+   },
+   {
+    "label": "AMES — Metric socket head cap screw dimensions (ISO 4762:2004)",
+    "url": "https://amesweb.info/Fasteners/Screws/Metric-Hexagon-Socket-Head-Cap-Screw-Dimensions.aspx"
+   }
+  ],
+  "reference": "ISO 4762 nominal dimensions; thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "iso4762-m16x50",
+  "name": "M16 × 50 socket head cap screw",
+  "family": "Socket head cap screws",
+  "standard": "ISO 4762 / DIN 912",
+  "category": "Hardware",
+  "key": "M16×2 · L 50 mm · 14 mm hex key",
+  "keywords": "m16 allen bolt shcs din 912 iso 4762 50mm cap screw",
+  "summary": "Hexagon socket head cap screw, M16 coarse thread, 50 mm long, fully threaded. Modelled thread is the true ISO 68-1 helical profile, with a chamfered tip and a drill-point socket bottom. Black-oxide alloy steel (class 12.9).",
+  "specs": [
+   [
+    "Thread",
+    "M16 × 2 (coarse)"
+   ],
+   [
+    "Length (under head)",
+    "50 mm"
+   ],
+   [
+    "Head diameter dk",
+    "24 mm"
+   ],
+   [
+    "Head height k",
+    "16 mm"
+   ],
+   [
+    "Hex socket s",
+    "14 mm"
+   ],
+   [
+    "Socket depth t (min)",
+    "8 mm"
+   ],
+   [
+    "Thread length b",
+    "full"
+   ],
+   [
+    "Origin",
+    "Underside of head (bearing face)"
+   ]
+  ],
+  "tris": 15690,
+  "glb": "models/iso4762-m16x50.glb",
+  "thumb": "thumbs/iso4762-m16x50.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "fasten.it — DIN EN ISO 4762 dimension table",
+    "url": "https://fasten.it/norms/norm/din_en_iso_4762"
+   },
+   {
+    "label": "AMES — Metric socket head cap screw dimensions (ISO 4762:2004)",
+    "url": "https://amesweb.info/Fasteners/Screws/Metric-Hexagon-Socket-Head-Cap-Screw-Dimensions.aspx"
+   }
+  ],
+  "reference": "ISO 4762 nominal dimensions; thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "iso4762-m16x60",
+  "name": "M16 × 60 socket head cap screw",
+  "family": "Socket head cap screws",
+  "standard": "ISO 4762 / DIN 912",
+  "category": "Hardware",
+  "key": "M16×2 · L 60 mm · 14 mm hex key",
+  "keywords": "m16 allen bolt shcs din 912 iso 4762 60mm cap screw",
+  "summary": "Hexagon socket head cap screw, M16 coarse thread, 60 mm long, partially threaded (44 mm thread). Modelled thread is the true ISO 68-1 helical profile, with a chamfered tip and a drill-point socket bottom. Black-oxide alloy steel (class 12.9).",
+  "specs": [
+   [
+    "Thread",
+    "M16 × 2 (coarse)"
+   ],
+   [
+    "Length (under head)",
+    "60 mm"
+   ],
+   [
+    "Head diameter dk",
+    "24 mm"
+   ],
+   [
+    "Head height k",
+    "16 mm"
+   ],
+   [
+    "Hex socket s",
+    "14 mm"
+   ],
+   [
+    "Socket depth t (min)",
+    "8 mm"
+   ],
+   [
+    "Thread length b",
+    "44 mm"
+   ],
+   [
+    "Origin",
+    "Underside of head (bearing face)"
+   ]
+  ],
+  "tris": 18570,
+  "glb": "models/iso4762-m16x60.glb",
+  "thumb": "thumbs/iso4762-m16x60.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "fasten.it — DIN EN ISO 4762 dimension table",
+    "url": "https://fasten.it/norms/norm/din_en_iso_4762"
+   },
+   {
+    "label": "AMES — Metric socket head cap screw dimensions (ISO 4762:2004)",
+    "url": "https://amesweb.info/Fasteners/Screws/Metric-Hexagon-Socket-Head-Cap-Screw-Dimensions.aspx"
+   }
+  ],
+  "reference": "ISO 4762 nominal dimensions; thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "iso4762-m16x80",
+  "name": "M16 × 80 socket head cap screw",
+  "family": "Socket head cap screws",
+  "standard": "ISO 4762 / DIN 912",
+  "category": "Hardware",
+  "key": "M16×2 · L 80 mm · 14 mm hex key",
+  "keywords": "m16 allen bolt shcs din 912 iso 4762 80mm cap screw",
+  "summary": "Hexagon socket head cap screw, M16 coarse thread, 80 mm long, partially threaded (44 mm thread). Modelled thread is the true ISO 68-1 helical profile, with a chamfered tip and a drill-point socket bottom. Black-oxide alloy steel (class 12.9).",
+  "specs": [
+   [
+    "Thread",
+    "M16 × 2 (coarse)"
+   ],
+   [
+    "Length (under head)",
+    "80 mm"
+   ],
+   [
+    "Head diameter dk",
+    "24 mm"
+   ],
+   [
+    "Head height k",
+    "16 mm"
+   ],
+   [
+    "Hex socket s",
+    "14 mm"
+   ],
+   [
+    "Socket depth t (min)",
+    "8 mm"
+   ],
+   [
+    "Thread length b",
+    "44 mm"
+   ],
+   [
+    "Origin",
+    "Underside of head (bearing face)"
+   ]
+  ],
+  "tris": 24330,
+  "glb": "models/iso4762-m16x80.glb",
+  "thumb": "thumbs/iso4762-m16x80.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "fasten.it — DIN EN ISO 4762 dimension table",
+    "url": "https://fasten.it/norms/norm/din_en_iso_4762"
+   },
+   {
+    "label": "AMES — Metric socket head cap screw dimensions (ISO 4762:2004)",
+    "url": "https://amesweb.info/Fasteners/Screws/Metric-Hexagon-Socket-Head-Cap-Screw-Dimensions.aspx"
+   }
+  ],
+  "reference": "ISO 4762 nominal dimensions; thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "iso4762-m16x100",
+  "name": "M16 × 100 socket head cap screw",
+  "family": "Socket head cap screws",
+  "standard": "ISO 4762 / DIN 912",
+  "category": "Hardware",
+  "key": "M16×2 · L 100 mm · 14 mm hex key",
+  "keywords": "m16 allen bolt shcs din 912 iso 4762 100mm cap screw",
+  "summary": "Hexagon socket head cap screw, M16 coarse thread, 100 mm long, partially threaded (44 mm thread). Modelled thread is the true ISO 68-1 helical profile, with a chamfered tip and a drill-point socket bottom. Black-oxide alloy steel (class 12.9).",
+  "specs": [
+   [
+    "Thread",
+    "M16 × 2 (coarse)"
+   ],
+   [
+    "Length (under head)",
+    "100 mm"
+   ],
+   [
+    "Head diameter dk",
+    "24 mm"
+   ],
+   [
+    "Head height k",
+    "16 mm"
+   ],
+   [
+    "Hex socket s",
+    "14 mm"
+   ],
+   [
+    "Socket depth t (min)",
+    "8 mm"
+   ],
+   [
+    "Thread length b",
+    "44 mm"
+   ],
+   [
+    "Origin",
+    "Underside of head (bearing face)"
+   ]
+  ],
+  "tris": 30090,
+  "glb": "models/iso4762-m16x100.glb",
+  "thumb": "thumbs/iso4762-m16x100.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "fasten.it — DIN EN ISO 4762 dimension table",
+    "url": "https://fasten.it/norms/norm/din_en_iso_4762"
+   },
+   {
+    "label": "AMES — Metric socket head cap screw dimensions (ISO 4762:2004)",
+    "url": "https://amesweb.info/Fasteners/Screws/Metric-Hexagon-Socket-Head-Cap-Screw-Dimensions.aspx"
+   }
+  ],
+  "reference": "ISO 4762 nominal dimensions; thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "iso4762-m20x40",
+  "name": "M20 × 40 socket head cap screw",
+  "family": "Socket head cap screws",
+  "standard": "ISO 4762 / DIN 912",
+  "category": "Hardware",
+  "key": "M20×2.5 · L 40 mm · 17 mm hex key",
+  "keywords": "m20 allen bolt shcs din 912 iso 4762 40mm cap screw",
+  "summary": "Hexagon socket head cap screw, M20 coarse thread, 40 mm long, fully threaded. Modelled thread is the true ISO 68-1 helical profile, with a chamfered tip and a drill-point socket bottom. Black-oxide alloy steel (class 12.9).",
+  "specs": [
+   [
+    "Thread",
+    "M20 × 2.5 (coarse)"
+   ],
+   [
+    "Length (under head)",
+    "40 mm"
+   ],
+   [
+    "Head diameter dk",
+    "30 mm"
+   ],
+   [
+    "Head height k",
+    "20 mm"
+   ],
+   [
+    "Hex socket s",
+    "17 mm"
+   ],
+   [
+    "Socket depth t (min)",
+    "10 mm"
+   ],
+   [
+    "Thread length b",
+    "full"
+   ],
+   [
+    "Origin",
+    "Underside of head (bearing face)"
+   ]
+  ],
+  "tris": 10506,
+  "glb": "models/iso4762-m20x40.glb",
+  "thumb": "thumbs/iso4762-m20x40.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "fasten.it — DIN EN ISO 4762 dimension table",
+    "url": "https://fasten.it/norms/norm/din_en_iso_4762"
+   },
+   {
+    "label": "AMES — Metric socket head cap screw dimensions (ISO 4762:2004)",
+    "url": "https://amesweb.info/Fasteners/Screws/Metric-Hexagon-Socket-Head-Cap-Screw-Dimensions.aspx"
+   }
+  ],
+  "reference": "ISO 4762 nominal dimensions; thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "iso4762-m20x50",
+  "name": "M20 × 50 socket head cap screw",
+  "family": "Socket head cap screws",
+  "standard": "ISO 4762 / DIN 912",
+  "category": "Hardware",
+  "key": "M20×2.5 · L 50 mm · 17 mm hex key",
+  "keywords": "m20 allen bolt shcs din 912 iso 4762 50mm cap screw",
+  "summary": "Hexagon socket head cap screw, M20 coarse thread, 50 mm long, fully threaded. Modelled thread is the true ISO 68-1 helical profile, with a chamfered tip and a drill-point socket bottom. Black-oxide alloy steel (class 12.9).",
+  "specs": [
+   [
+    "Thread",
+    "M20 × 2.5 (coarse)"
+   ],
+   [
+    "Length (under head)",
+    "50 mm"
+   ],
+   [
+    "Head diameter dk",
+    "30 mm"
+   ],
+   [
+    "Head height k",
+    "20 mm"
+   ],
+   [
+    "Hex socket s",
+    "17 mm"
+   ],
+   [
+    "Socket depth t (min)",
+    "10 mm"
+   ],
+   [
+    "Thread length b",
+    "full"
+   ],
+   [
+    "Origin",
+    "Underside of head (bearing face)"
+   ]
+  ],
+  "tris": 12810,
+  "glb": "models/iso4762-m20x50.glb",
+  "thumb": "thumbs/iso4762-m20x50.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "fasten.it — DIN EN ISO 4762 dimension table",
+    "url": "https://fasten.it/norms/norm/din_en_iso_4762"
+   },
+   {
+    "label": "AMES — Metric socket head cap screw dimensions (ISO 4762:2004)",
+    "url": "https://amesweb.info/Fasteners/Screws/Metric-Hexagon-Socket-Head-Cap-Screw-Dimensions.aspx"
+   }
+  ],
+  "reference": "ISO 4762 nominal dimensions; thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "iso4762-m20x60",
+  "name": "M20 × 60 socket head cap screw",
+  "family": "Socket head cap screws",
+  "standard": "ISO 4762 / DIN 912",
+  "category": "Hardware",
+  "key": "M20×2.5 · L 60 mm · 17 mm hex key",
+  "keywords": "m20 allen bolt shcs din 912 iso 4762 60mm cap screw",
+  "summary": "Hexagon socket head cap screw, M20 coarse thread, 60 mm long, fully threaded. Modelled thread is the true ISO 68-1 helical profile, with a chamfered tip and a drill-point socket bottom. Black-oxide alloy steel (class 12.9).",
+  "specs": [
+   [
+    "Thread",
+    "M20 × 2.5 (coarse)"
+   ],
+   [
+    "Length (under head)",
+    "60 mm"
+   ],
+   [
+    "Head diameter dk",
+    "30 mm"
+   ],
+   [
+    "Head height k",
+    "20 mm"
+   ],
+   [
+    "Hex socket s",
+    "17 mm"
+   ],
+   [
+    "Socket depth t (min)",
+    "10 mm"
+   ],
+   [
+    "Thread length b",
+    "full"
+   ],
+   [
+    "Origin",
+    "Underside of head (bearing face)"
+   ]
+  ],
+  "tris": 15114,
+  "glb": "models/iso4762-m20x60.glb",
+  "thumb": "thumbs/iso4762-m20x60.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "fasten.it — DIN EN ISO 4762 dimension table",
+    "url": "https://fasten.it/norms/norm/din_en_iso_4762"
+   },
+   {
+    "label": "AMES — Metric socket head cap screw dimensions (ISO 4762:2004)",
+    "url": "https://amesweb.info/Fasteners/Screws/Metric-Hexagon-Socket-Head-Cap-Screw-Dimensions.aspx"
+   }
+  ],
+  "reference": "ISO 4762 nominal dimensions; thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "iso4762-m20x80",
+  "name": "M20 × 80 socket head cap screw",
+  "family": "Socket head cap screws",
+  "standard": "ISO 4762 / DIN 912",
+  "category": "Hardware",
+  "key": "M20×2.5 · L 80 mm · 17 mm hex key",
+  "keywords": "m20 allen bolt shcs din 912 iso 4762 80mm cap screw",
+  "summary": "Hexagon socket head cap screw, M20 coarse thread, 80 mm long, partially threaded (52 mm thread). Modelled thread is the true ISO 68-1 helical profile, with a chamfered tip and a drill-point socket bottom. Black-oxide alloy steel (class 12.9).",
+  "specs": [
+   [
+    "Thread",
+    "M20 × 2.5 (coarse)"
+   ],
+   [
+    "Length (under head)",
+    "80 mm"
+   ],
+   [
+    "Head diameter dk",
+    "30 mm"
+   ],
+   [
+    "Head height k",
+    "20 mm"
+   ],
+   [
+    "Hex socket s",
+    "17 mm"
+   ],
+   [
+    "Socket depth t (min)",
+    "10 mm"
+   ],
+   [
+    "Thread length b",
+    "52 mm"
+   ],
+   [
+    "Origin",
+    "Underside of head (bearing face)"
+   ]
+  ],
+  "tris": 19722,
+  "glb": "models/iso4762-m20x80.glb",
+  "thumb": "thumbs/iso4762-m20x80.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "fasten.it — DIN EN ISO 4762 dimension table",
+    "url": "https://fasten.it/norms/norm/din_en_iso_4762"
+   },
+   {
+    "label": "AMES — Metric socket head cap screw dimensions (ISO 4762:2004)",
+    "url": "https://amesweb.info/Fasteners/Screws/Metric-Hexagon-Socket-Head-Cap-Screw-Dimensions.aspx"
+   }
+  ],
+  "reference": "ISO 4762 nominal dimensions; thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "iso4762-m20x100",
+  "name": "M20 × 100 socket head cap screw",
+  "family": "Socket head cap screws",
+  "standard": "ISO 4762 / DIN 912",
+  "category": "Hardware",
+  "key": "M20×2.5 · L 100 mm · 17 mm hex key",
+  "keywords": "m20 allen bolt shcs din 912 iso 4762 100mm cap screw",
+  "summary": "Hexagon socket head cap screw, M20 coarse thread, 100 mm long, partially threaded (52 mm thread). Modelled thread is the true ISO 68-1 helical profile, with a chamfered tip and a drill-point socket bottom. Black-oxide alloy steel (class 12.9).",
+  "specs": [
+   [
+    "Thread",
+    "M20 × 2.5 (coarse)"
+   ],
+   [
+    "Length (under head)",
+    "100 mm"
+   ],
+   [
+    "Head diameter dk",
+    "30 mm"
+   ],
+   [
+    "Head height k",
+    "20 mm"
+   ],
+   [
+    "Hex socket s",
+    "17 mm"
+   ],
+   [
+    "Socket depth t (min)",
+    "10 mm"
+   ],
+   [
+    "Thread length b",
+    "52 mm"
+   ],
+   [
+    "Origin",
+    "Underside of head (bearing face)"
+   ]
+  ],
+  "tris": 24330,
+  "glb": "models/iso4762-m20x100.glb",
+  "thumb": "thumbs/iso4762-m20x100.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "fasten.it — DIN EN ISO 4762 dimension table",
+    "url": "https://fasten.it/norms/norm/din_en_iso_4762"
+   },
+   {
+    "label": "AMES — Metric socket head cap screw dimensions (ISO 4762:2004)",
+    "url": "https://amesweb.info/Fasteners/Screws/Metric-Hexagon-Socket-Head-Cap-Screw-Dimensions.aspx"
+   }
+  ],
+  "reference": "ISO 4762 nominal dimensions; thread to ISO 68-1 basic profile."
+ }
+]

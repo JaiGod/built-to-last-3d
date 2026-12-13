@@ -1,0 +1,518 @@
+[
+ {
+  "slug": "iso7089-m2",
+  "name": "M2 flat washer",
+  "family": "Flat washers",
+  "standard": "ISO 7089 / DIN 125-A",
+  "category": "Hardware",
+  "key": "Ø2.2 / Ø5 × 0.3 mm",
+  "keywords": "m2 washer plain flat iso 7089 din 125",
+  "summary": "Plain washer, normal series, for M2 bolts. Stamped edge rounding on the die-roll side. A2 stainless steel.",
+  "specs": [
+   [
+    "Bolt size",
+    "M2"
+   ],
+   [
+    "Inner diameter d1",
+    "2.2 mm"
+   ],
+   [
+    "Outer diameter d2",
+    "5 mm"
+   ],
+   [
+    "Thickness h",
+    "0.3 mm"
+   ]
+  ],
+  "tris": 1344,
+  "glb": "models/iso7089-m2.glb",
+  "thumb": "thumbs/iso7089-m2.jpg",
+  "orbit": "20deg 50deg auto",
+  "sources": [
+   {
+    "label": "Westfield Fasteners — ISO 7089 washer table",
+    "url": "https://westfieldfasteners.co.uk/Standards/Washer-ISO7089-M.pdf"
+   },
+   {
+    "label": "AMES — Metric flat washer chart (ISO 7089:2000)",
+    "url": "https://amesweb.info/Fasteners/Washers/Standard-Metric-Flat-Washer-Sizes-Dimensions-Chart.aspx"
+   }
+  ],
+  "reference": "ISO 7089 nominal dimensions."
+ },
+ {
+  "slug": "iso7089-m2_5",
+  "name": "M2.5 flat washer",
+  "family": "Flat washers",
+  "standard": "ISO 7089 / DIN 125-A",
+  "category": "Hardware",
+  "key": "Ø2.7 / Ø6 × 0.5 mm",
+  "keywords": "m2.5 washer plain flat iso 7089 din 125",
+  "summary": "Plain washer, normal series, for M2.5 bolts. Stamped edge rounding on the die-roll side. A2 stainless steel.",
+  "specs": [
+   [
+    "Bolt size",
+    "M2.5"
+   ],
+   [
+    "Inner diameter d1",
+    "2.7 mm"
+   ],
+   [
+    "Outer diameter d2",
+    "6 mm"
+   ],
+   [
+    "Thickness h",
+    "0.5 mm"
+   ]
+  ],
+  "tris": 1344,
+  "glb": "models/iso7089-m2_5.glb",
+  "thumb": "thumbs/iso7089-m2_5.jpg",
+  "orbit": "20deg 50deg auto",
+  "sources": [
+   {
+    "label": "Westfield Fasteners — ISO 7089 washer table",
+    "url": "https://westfieldfasteners.co.uk/Standards/Washer-ISO7089-M.pdf"
+   },
+   {
+    "label": "AMES — Metric flat washer chart (ISO 7089:2000)",
+    "url": "https://amesweb.info/Fasteners/Washers/Standard-Metric-Flat-Washer-Sizes-Dimensions-Chart.aspx"
+   }
+  ],
+  "reference": "ISO 7089 nominal dimensions."
+ },
+ {
+  "slug": "iso7089-m3",
+  "name": "M3 flat washer",
+  "family": "Flat washers",
+  "standard": "ISO 7089 / DIN 125-A",
+  "category": "Hardware",
+  "key": "Ø3.2 / Ø7 × 0.5 mm",
+  "keywords": "m3 washer plain flat iso 7089 din 125",
+  "summary": "Plain washer, normal series, for M3 bolts. Stamped edge rounding on the die-roll side. A2 stainless steel.",
+  "specs": [
+   [
+    "Bolt size",
+    "M3"
+   ],
+   [
+    "Inner diameter d1",
+    "3.2 mm"
+   ],
+   [
+    "Outer diameter d2",
+    "7 mm"
+   ],
+   [
+    "Thickness h",
+    "0.5 mm"
+   ]
+  ],
+  "tris": 1344,
+  "glb": "models/iso7089-m3.glb",
+  "thumb": "thumbs/iso7089-m3.jpg",
+  "orbit": "20deg 50deg auto",
+  "sources": [
+   {
+    "label": "Westfield Fasteners — ISO 7089 washer table",
+    "url": "https://westfieldfasteners.co.uk/Standards/Washer-ISO7089-M.pdf"
+   },
+   {
+    "label": "AMES — Metric flat washer chart (ISO 7089:2000)",
+    "url": "https://amesweb.info/Fasteners/Washers/Standard-Metric-Flat-Washer-Sizes-Dimensions-Chart.aspx"
+   }
+  ],
+  "reference": "ISO 7089 nominal dimensions."
+ },
+ {
+  "slug": "iso7089-m4",
+  "name": "M4 flat washer",
+  "family": "Flat washers",
+  "standard": "ISO 7089 / DIN 125-A",
+  "category": "Hardware",
+  "key": "Ø4.3 / Ø9 × 0.8 mm",
+  "keywords": "m4 washer plain flat iso 7089 din 125",
+  "summary": "Plain washer, normal series, for M4 bolts. Stamped edge rounding on the die-roll side. A2 stainless steel.",
+  "specs": [
+   [
+    "Bolt size",
+    "M4"
+   ],
+   [
+    "Inner diameter d1",
+    "4.3 mm"
+   ],
+   [
+    "Outer diameter d2",
+    "9 mm"
+   ],
+   [
+    "Thickness h",
+    "0.8 mm"
+   ]
+  ],
+  "tris": 1344,
+  "glb": "models/iso7089-m4.glb",
+  "thumb": "thumbs/iso7089-m4.jpg",
+  "orbit": "20deg 50deg auto",
+  "sources": [
+   {
+    "label": "Westfield Fasteners — ISO 7089 washer table",
+    "url": "https://westfieldfasteners.co.uk/Standards/Washer-ISO7089-M.pdf"
+   },
+   {
+    "label": "AMES — Metric flat washer chart (ISO 7089:2000)",
+    "url": "https://amesweb.info/Fasteners/Washers/Standard-Metric-Flat-Washer-Sizes-Dimensions-Chart.aspx"
+   }
+  ],
+  "reference": "ISO 7089 nominal dimensions."
+ },
+ {
+  "slug": "iso7089-m5",
+  "name": "M5 flat washer",
+  "family": "Flat washers",
+  "standard": "ISO 7089 / DIN 125-A",
+  "category": "Hardware",
+  "key": "Ø5.3 / Ø10 × 1 mm",
+  "keywords": "m5 washer plain flat iso 7089 din 125",
+  "summary": "Plain washer, normal series, for M5 bolts. Stamped edge rounding on the die-roll side. A2 stainless steel.",
+  "specs": [
+   [
+    "Bolt size",
+    "M5"
+   ],
+   [
+    "Inner diameter d1",
+    "5.3 mm"
+   ],
+   [
+    "Outer diameter d2",
+    "10 mm"
+   ],
+   [
+    "Thickness h",
+    "1 mm"
+   ]
+  ],
+  "tris": 1344,
+  "glb": "models/iso7089-m5.glb",
+  "thumb": "thumbs/iso7089-m5.jpg",
+  "orbit": "20deg 50deg auto",
+  "sources": [
+   {
+    "label": "Westfield Fasteners — ISO 7089 washer table",
+    "url": "https://westfieldfasteners.co.uk/Standards/Washer-ISO7089-M.pdf"
+   },
+   {
+    "label": "AMES — Metric flat washer chart (ISO 7089:2000)",
+    "url": "https://amesweb.info/Fasteners/Washers/Standard-Metric-Flat-Washer-Sizes-Dimensions-Chart.aspx"
+   }
+  ],
+  "reference": "ISO 7089 nominal dimensions."
+ },
+ {
+  "slug": "iso7089-m6",
+  "name": "M6 flat washer",
+  "family": "Flat washers",
+  "standard": "ISO 7089 / DIN 125-A",
+  "category": "Hardware",
+  "key": "Ø6.4 / Ø12 × 1.6 mm",
+  "keywords": "m6 washer plain flat iso 7089 din 125",
+  "summary": "Plain washer, normal series, for M6 bolts. Stamped edge rounding on the die-roll side. A2 stainless steel.",
+  "specs": [
+   [
+    "Bolt size",
+    "M6"
+   ],
+   [
+    "Inner diameter d1",
+    "6.4 mm"
+   ],
+   [
+    "Outer diameter d2",
+    "12 mm"
+   ],
+   [
+    "Thickness h",
+    "1.6 mm"
+   ]
+  ],
+  "tris": 1344,
+  "glb": "models/iso7089-m6.glb",
+  "thumb": "thumbs/iso7089-m6.jpg",
+  "orbit": "20deg 50deg auto",
+  "sources": [
+   {
+    "label": "Westfield Fasteners — ISO 7089 washer table",
+    "url": "https://westfieldfasteners.co.uk/Standards/Washer-ISO7089-M.pdf"
+   },
+   {
+    "label": "AMES — Metric flat washer chart (ISO 7089:2000)",
+    "url": "https://amesweb.info/Fasteners/Washers/Standard-Metric-Flat-Washer-Sizes-Dimensions-Chart.aspx"
+   }
+  ],
+  "reference": "ISO 7089 nominal dimensions."
+ },
+ {
+  "slug": "iso7089-m8",
+  "name": "M8 flat washer",
+  "family": "Flat washers",
+  "standard": "ISO 7089 / DIN 125-A",
+  "category": "Hardware",
+  "key": "Ø8.4 / Ø16 × 1.6 mm",
+  "keywords": "m8 washer plain flat iso 7089 din 125",
+  "summary": "Plain washer, normal series, for M8 bolts. Stamped edge rounding on the die-roll side. A2 stainless steel.",
+  "specs": [
+   [
+    "Bolt size",
+    "M8"
+   ],
+   [
+    "Inner diameter d1",
+    "8.4 mm"
+   ],
+   [
+    "Outer diameter d2",
+    "16 mm"
+   ],
+   [
+    "Thickness h",
+    "1.6 mm"
+   ]
+  ],
+  "tris": 1344,
+  "glb": "models/iso7089-m8.glb",
+  "thumb": "thumbs/iso7089-m8.jpg",
+  "orbit": "20deg 50deg auto",
+  "sources": [
+   {
+    "label": "Westfield Fasteners — ISO 7089 washer table",
+    "url": "https://westfieldfasteners.co.uk/Standards/Washer-ISO7089-M.pdf"
+   },
+   {
+    "label": "AMES — Metric flat washer chart (ISO 7089:2000)",
+    "url": "https://amesweb.info/Fasteners/Washers/Standard-Metric-Flat-Washer-Sizes-Dimensions-Chart.aspx"
+   }
+  ],
+  "reference": "ISO 7089 nominal dimensions."
+ },
+ {
+  "slug": "iso7089-m10",
+  "name": "M10 flat washer",
+  "family": "Flat washers",
+  "standard": "ISO 7089 / DIN 125-A",
+  "category": "Hardware",
+  "key": "Ø10.5 / Ø20 × 2 mm",
+  "keywords": "m10 washer plain flat iso 7089 din 125",
+  "summary": "Plain washer, normal series, for M10 bolts. Stamped edge rounding on the die-roll side. A2 stainless steel.",
+  "specs": [
+   [
+    "Bolt size",
+    "M10"
+   ],
+   [
+    "Inner diameter d1",
+    "10.5 mm"
+   ],
+   [
+    "Outer diameter d2",
+    "20 mm"
+   ],
+   [
+    "Thickness h",
+    "2 mm"
+   ]
+  ],
+  "tris": 1344,
+  "glb": "models/iso7089-m10.glb",
+  "thumb": "thumbs/iso7089-m10.jpg",
+  "orbit": "20deg 50deg auto",
+  "sources": [
+   {
+    "label": "Westfield Fasteners — ISO 7089 washer table",
+    "url": "https://westfieldfasteners.co.uk/Standards/Washer-ISO7089-M.pdf"
+   },
+   {
+    "label": "AMES — Metric flat washer chart (ISO 7089:2000)",
+    "url": "https://amesweb.info/Fasteners/Washers/Standard-Metric-Flat-Washer-Sizes-Dimensions-Chart.aspx"
+   }
+  ],
+  "reference": "ISO 7089 nominal dimensions."
+ },
+ {
+  "slug": "iso7089-m12",
+  "name": "M12 flat washer",
+  "family": "Flat washers",
+  "standard": "ISO 7089 / DIN 125-A",
+  "category": "Hardware",
+  "key": "Ø13 / Ø24 × 2.5 mm",
+  "keywords": "m12 washer plain flat iso 7089 din 125",
+  "summary": "Plain washer, normal series, for M12 bolts. Stamped edge rounding on the die-roll side. A2 stainless steel.",
+  "specs": [
+   [
+    "Bolt size",
+    "M12"
+   ],
+   [
+    "Inner diameter d1",
+    "13 mm"
+   ],
+   [
+    "Outer diameter d2",
+    "24 mm"
+   ],
+   [
+    "Thickness h",
+    "2.5 mm"
+   ]
+  ],
+  "tris": 1344,
+  "glb": "models/iso7089-m12.glb",
+  "thumb": "thumbs/iso7089-m12.jpg",
+  "orbit": "20deg 50deg auto",
+  "sources": [
+   {
+    "label": "Westfield Fasteners — ISO 7089 washer table",
+    "url": "https://westfieldfasteners.co.uk/Standards/Washer-ISO7089-M.pdf"
+   },
+   {
+    "label": "AMES — Metric flat washer chart (ISO 7089:2000)",
+    "url": "https://amesweb.info/Fasteners/Washers/Standard-Metric-Flat-Washer-Sizes-Dimensions-Chart.aspx"
+   }
+  ],
+  "reference": "ISO 7089 nominal dimensions."
+ },
+ {
+  "slug": "iso7089-m16",
+  "name": "M16 flat washer",
+  "family": "Flat washers",
+  "standard": "ISO 7089 / DIN 125-A",
+  "category": "Hardware",
+  "key": "Ø17 / Ø30 × 3 mm",
+  "keywords": "m16 washer plain flat iso 7089 din 125",
+  "summary": "Plain washer, normal series, for M16 bolts. Stamped edge rounding on the die-roll side. A2 stainless steel.",
+  "specs": [
+   [
+    "Bolt size",
+    "M16"
+   ],
+   [
+    "Inner diameter d1",
+    "17 mm"
+   ],
+   [
+    "Outer diameter d2",
+    "30 mm"
+   ],
+   [
+    "Thickness h",
+    "3 mm"
+   ]
+  ],
+  "tris": 1344,
+  "glb": "models/iso7089-m16.glb",
+  "thumb": "thumbs/iso7089-m16.jpg",
+  "orbit": "20deg 50deg auto",
+  "sources": [
+   {
+    "label": "Westfield Fasteners — ISO 7089 washer table",
+    "url": "https://westfieldfasteners.co.uk/Standards/Washer-ISO7089-M.pdf"
+   },
+   {
+    "label": "AMES — Metric flat washer chart (ISO 7089:2000)",
+    "url": "https://amesweb.info/Fasteners/Washers/Standard-Metric-Flat-Washer-Sizes-Dimensions-Chart.aspx"
+   }
+  ],
+  "reference": "ISO 7089 nominal dimensions."
+ },
+ {
+  "slug": "iso7089-m20",
+  "name": "M20 flat washer",
+  "family": "Flat washers",
+  "standard": "ISO 7089 / DIN 125-A",
+  "category": "Hardware",
+  "key": "Ø21 / Ø37 × 3 mm",
+  "keywords": "m20 washer plain flat iso 7089 din 125",
+  "summary": "Plain washer, normal series, for M20 bolts. Stamped edge rounding on the die-roll side. A2 stainless steel.",
+  "specs": [
+   [
+    "Bolt size",
+    "M20"
+   ],
+   [
+    "Inner diameter d1",
+    "21 mm"
+   ],
+   [
+    "Outer diameter d2",
+    "37 mm"
+   ],
+   [
+    "Thickness h",
+    "3 mm"
+   ]
+  ],
+  "tris": 1344,
+  "glb": "models/iso7089-m20.glb",
+  "thumb": "thumbs/iso7089-m20.jpg",
+  "orbit": "20deg 50deg auto",
+  "sources": [
+   {
+    "label": "Westfield Fasteners — ISO 7089 washer table",
+    "url": "https://westfieldfasteners.co.uk/Standards/Washer-ISO7089-M.pdf"
+   },
+   {
+    "label": "AMES — Metric flat washer chart (ISO 7089:2000)",
+    "url": "https://amesweb.info/Fasteners/Washers/Standard-Metric-Flat-Washer-Sizes-Dimensions-Chart.aspx"
+   }
+  ],
+  "reference": "ISO 7089 nominal dimensions."
+ },
+ {
+  "slug": "iso7089-m24",
+  "name": "M24 flat washer",
+  "family": "Flat washers",
+  "standard": "ISO 7089 / DIN 125-A",
+  "category": "Hardware",
+  "key": "Ø25 / Ø44 × 4 mm",
+  "keywords": "m24 washer plain flat iso 7089 din 125",
+  "summary": "Plain washer, normal series, for M24 bolts. Stamped edge rounding on the die-roll side. A2 stainless steel.",
+  "specs": [
+   [
+    "Bolt size",
+    "M24"
+   ],
+   [
+    "Inner diameter d1",
+    "25 mm"
+   ],
+   [
+    "Outer diameter d2",
+    "44 mm"
+   ],
+   [
+    "Thickness h",
+    "4 mm"
+   ]
+  ],
+  "tris": 1344,
+  "glb": "models/iso7089-m24.glb",
+  "thumb": "thumbs/iso7089-m24.jpg",
+  "orbit": "20deg 50deg auto",
+  "sources": [
+   {
+    "label": "Westfield Fasteners — ISO 7089 washer table",
+    "url": "https://westfieldfasteners.co.uk/Standards/Washer-ISO7089-M.pdf"
+   },
+   {
+    "label": "AMES — Metric flat washer chart (ISO 7089:2000)",
+    "url": "https://amesweb.info/Fasteners/Washers/Standard-Metric-Flat-Washer-Sizes-Dimensions-Chart.aspx"
+   }
+  ],
+  "reference": "ISO 7089 nominal dimensions."
+ }
+]

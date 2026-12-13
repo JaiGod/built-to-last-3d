@@ -1,0 +1,566 @@
+[
+ {
+  "slug": "iso4032-m2",
+  "name": "M2 hex nut",
+  "family": "Hex nuts",
+  "standard": "ISO 4032 / DIN 934",
+  "category": "Hardware",
+  "key": "M2×0.4 · 4 mm AF · 1.6 mm tall",
+  "keywords": "m2 nut hexagon iso 4032 din 934 stainless",
+  "summary": "Regular (style 1) hexagon nut, M2 coarse internal thread modelled as a true helix, 30° chamfers on both faces and 120° thread countersinks. A2 stainless steel.",
+  "specs": [
+   [
+    "Thread",
+    "M2 × 0.4"
+   ],
+   [
+    "Width across flats s",
+    "4 mm"
+   ],
+   [
+    "Width across corners",
+    "4.62 mm"
+   ],
+   [
+    "Height m",
+    "1.6 mm"
+   ],
+   [
+    "Wrench size",
+    "4 mm"
+   ]
+  ],
+  "tris": 2104,
+  "glb": "models/iso4032-m2.glb",
+  "thumb": "thumbs/iso4032-m2.jpg",
+  "orbit": "20deg 55deg auto",
+  "sources": [
+   {
+    "label": "Wermac — Metric hex nut dimensions (ISO 4032)",
+    "url": "https://wermac.org/bolts/dimensions_hex-nuts_across-flats-and-heights_din-iso.html"
+   },
+   {
+    "label": "fasten.it — DIN EN ISO 4032 dimension table",
+    "url": "https://fasten.it/norms/norm/din_en_iso_4032"
+   }
+  ],
+  "reference": "ISO 4032 nominal dimensions; thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "iso4032-m2_5",
+  "name": "M2.5 hex nut",
+  "family": "Hex nuts",
+  "standard": "ISO 4032 / DIN 934",
+  "category": "Hardware",
+  "key": "M2.5×0.45 · 5 mm AF · 2 mm tall",
+  "keywords": "m2.5 nut hexagon iso 4032 din 934 stainless",
+  "summary": "Regular (style 1) hexagon nut, M2.5 coarse internal thread modelled as a true helix, 30° chamfers on both faces and 120° thread countersinks. A2 stainless steel.",
+  "specs": [
+   [
+    "Thread",
+    "M2.5 × 0.45"
+   ],
+   [
+    "Width across flats s",
+    "5 mm"
+   ],
+   [
+    "Width across corners",
+    "5.77 mm"
+   ],
+   [
+    "Height m",
+    "2 mm"
+   ],
+   [
+    "Wrench size",
+    "5 mm"
+   ]
+  ],
+  "tris": 2280,
+  "glb": "models/iso4032-m2_5.glb",
+  "thumb": "thumbs/iso4032-m2_5.jpg",
+  "orbit": "20deg 55deg auto",
+  "sources": [
+   {
+    "label": "Wermac — Metric hex nut dimensions (ISO 4032)",
+    "url": "https://wermac.org/bolts/dimensions_hex-nuts_across-flats-and-heights_din-iso.html"
+   },
+   {
+    "label": "fasten.it — DIN EN ISO 4032 dimension table",
+    "url": "https://fasten.it/norms/norm/din_en_iso_4032"
+   }
+  ],
+  "reference": "ISO 4032 nominal dimensions; thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "iso4032-m3",
+  "name": "M3 hex nut",
+  "family": "Hex nuts",
+  "standard": "ISO 4032 / DIN 934",
+  "category": "Hardware",
+  "key": "M3×0.5 · 5.5 mm AF · 2.4 mm tall",
+  "keywords": "m3 nut hexagon iso 4032 din 934 stainless",
+  "summary": "Regular (style 1) hexagon nut, M3 coarse internal thread modelled as a true helix, 30° chamfers on both faces and 120° thread countersinks. A2 stainless steel.",
+  "specs": [
+   [
+    "Thread",
+    "M3 × 0.5"
+   ],
+   [
+    "Width across flats s",
+    "5.5 mm"
+   ],
+   [
+    "Width across corners",
+    "6.35 mm"
+   ],
+   [
+    "Height m",
+    "2.4 mm"
+   ],
+   [
+    "Wrench size",
+    "5.5 mm"
+   ]
+  ],
+  "tris": 2416,
+  "glb": "models/iso4032-m3.glb",
+  "thumb": "thumbs/iso4032-m3.jpg",
+  "orbit": "20deg 55deg auto",
+  "sources": [
+   {
+    "label": "Wermac — Metric hex nut dimensions (ISO 4032)",
+    "url": "https://wermac.org/bolts/dimensions_hex-nuts_across-flats-and-heights_din-iso.html"
+   },
+   {
+    "label": "fasten.it — DIN EN ISO 4032 dimension table",
+    "url": "https://fasten.it/norms/norm/din_en_iso_4032"
+   }
+  ],
+  "reference": "ISO 4032 nominal dimensions; thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "iso4032-m4",
+  "name": "M4 hex nut",
+  "family": "Hex nuts",
+  "standard": "ISO 4032 / DIN 934",
+  "category": "Hardware",
+  "key": "M4×0.7 · 7 mm AF · 3.2 mm tall",
+  "keywords": "m4 nut hexagon iso 4032 din 934 stainless",
+  "summary": "Regular (style 1) hexagon nut, M4 coarse internal thread modelled as a true helix, 30° chamfers on both faces and 120° thread countersinks. A2 stainless steel.",
+  "specs": [
+   [
+    "Thread",
+    "M4 × 0.7"
+   ],
+   [
+    "Width across flats s",
+    "7 mm"
+   ],
+   [
+    "Width across corners",
+    "8.08 mm"
+   ],
+   [
+    "Height m",
+    "3.2 mm"
+   ],
+   [
+    "Wrench size",
+    "7 mm"
+   ]
+  ],
+  "tris": 2328,
+  "glb": "models/iso4032-m4.glb",
+  "thumb": "thumbs/iso4032-m4.jpg",
+  "orbit": "20deg 55deg auto",
+  "sources": [
+   {
+    "label": "Wermac — Metric hex nut dimensions (ISO 4032)",
+    "url": "https://wermac.org/bolts/dimensions_hex-nuts_across-flats-and-heights_din-iso.html"
+   },
+   {
+    "label": "fasten.it — DIN EN ISO 4032 dimension table",
+    "url": "https://fasten.it/norms/norm/din_en_iso_4032"
+   }
+  ],
+  "reference": "ISO 4032 nominal dimensions; thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "iso4032-m5",
+  "name": "M5 hex nut",
+  "family": "Hex nuts",
+  "standard": "ISO 4032 / DIN 934",
+  "category": "Hardware",
+  "key": "M5×0.8 · 8 mm AF · 4.7 mm tall",
+  "keywords": "m5 nut hexagon iso 4032 din 934 stainless",
+  "summary": "Regular (style 1) hexagon nut, M5 coarse internal thread modelled as a true helix, 30° chamfers on both faces and 120° thread countersinks. A2 stainless steel.",
+  "specs": [
+   [
+    "Thread",
+    "M5 × 0.8"
+   ],
+   [
+    "Width across flats s",
+    "8 mm"
+   ],
+   [
+    "Width across corners",
+    "9.24 mm"
+   ],
+   [
+    "Height m",
+    "4.7 mm"
+   ],
+   [
+    "Wrench size",
+    "8 mm"
+   ]
+  ],
+  "tris": 2824,
+  "glb": "models/iso4032-m5.glb",
+  "thumb": "thumbs/iso4032-m5.jpg",
+  "orbit": "20deg 55deg auto",
+  "sources": [
+   {
+    "label": "Wermac — Metric hex nut dimensions (ISO 4032)",
+    "url": "https://wermac.org/bolts/dimensions_hex-nuts_across-flats-and-heights_din-iso.html"
+   },
+   {
+    "label": "fasten.it — DIN EN ISO 4032 dimension table",
+    "url": "https://fasten.it/norms/norm/din_en_iso_4032"
+   }
+  ],
+  "reference": "ISO 4032 nominal dimensions; thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "iso4032-m6",
+  "name": "M6 hex nut",
+  "family": "Hex nuts",
+  "standard": "ISO 4032 / DIN 934",
+  "category": "Hardware",
+  "key": "M6×1 · 10 mm AF · 5.2 mm tall",
+  "keywords": "m6 nut hexagon iso 4032 din 934 stainless",
+  "summary": "Regular (style 1) hexagon nut, M6 coarse internal thread modelled as a true helix, 30° chamfers on both faces and 120° thread countersinks. A2 stainless steel.",
+  "specs": [
+   [
+    "Thread",
+    "M6 × 1"
+   ],
+   [
+    "Width across flats s",
+    "10 mm"
+   ],
+   [
+    "Width across corners",
+    "11.55 mm"
+   ],
+   [
+    "Height m",
+    "5.2 mm"
+   ],
+   [
+    "Wrench size",
+    "10 mm"
+   ]
+  ],
+  "tris": 3856,
+  "glb": "models/iso4032-m6.glb",
+  "thumb": "thumbs/iso4032-m6.jpg",
+  "orbit": "20deg 55deg auto",
+  "sources": [
+   {
+    "label": "Wermac — Metric hex nut dimensions (ISO 4032)",
+    "url": "https://wermac.org/bolts/dimensions_hex-nuts_across-flats-and-heights_din-iso.html"
+   },
+   {
+    "label": "fasten.it — DIN EN ISO 4032 dimension table",
+    "url": "https://fasten.it/norms/norm/din_en_iso_4032"
+   }
+  ],
+  "reference": "ISO 4032 nominal dimensions; thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "iso4032-m8",
+  "name": "M8 hex nut",
+  "family": "Hex nuts",
+  "standard": "ISO 4032 / DIN 934",
+  "category": "Hardware",
+  "key": "M8×1.25 · 13 mm AF · 6.8 mm tall",
+  "keywords": "m8 nut hexagon iso 4032 din 934 stainless",
+  "summary": "Regular (style 1) hexagon nut, M8 coarse internal thread modelled as a true helix, 30° chamfers on both faces and 120° thread countersinks. A2 stainless steel.",
+  "specs": [
+   [
+    "Thread",
+    "M8 × 1.25"
+   ],
+   [
+    "Width across flats s",
+    "13 mm"
+   ],
+   [
+    "Width across corners",
+    "15.01 mm"
+   ],
+   [
+    "Height m",
+    "6.8 mm"
+   ],
+   [
+    "Wrench size",
+    "13 mm"
+   ]
+  ],
+  "tris": 3996,
+  "glb": "models/iso4032-m8.glb",
+  "thumb": "thumbs/iso4032-m8.jpg",
+  "orbit": "20deg 55deg auto",
+  "sources": [
+   {
+    "label": "Wermac — Metric hex nut dimensions (ISO 4032)",
+    "url": "https://wermac.org/bolts/dimensions_hex-nuts_across-flats-and-heights_din-iso.html"
+   },
+   {
+    "label": "fasten.it — DIN EN ISO 4032 dimension table",
+    "url": "https://fasten.it/norms/norm/din_en_iso_4032"
+   }
+  ],
+  "reference": "ISO 4032 nominal dimensions; thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "iso4032-m10",
+  "name": "M10 hex nut",
+  "family": "Hex nuts",
+  "standard": "ISO 4032 / DIN 934",
+  "category": "Hardware",
+  "key": "M10×1.5 · 16 mm AF · 8.4 mm tall",
+  "keywords": "m10 nut hexagon iso 4032 din 934 stainless",
+  "summary": "Regular (style 1) hexagon nut, M10 coarse internal thread modelled as a true helix, 30° chamfers on both faces and 120° thread countersinks. A2 stainless steel.",
+  "specs": [
+   [
+    "Thread",
+    "M10 × 1.5"
+   ],
+   [
+    "Width across flats s",
+    "16 mm"
+   ],
+   [
+    "Width across corners",
+    "18.48 mm"
+   ],
+   [
+    "Height m",
+    "8.4 mm"
+   ],
+   [
+    "Wrench size",
+    "16 mm"
+   ]
+  ],
+  "tris": 4088,
+  "glb": "models/iso4032-m10.glb",
+  "thumb": "thumbs/iso4032-m10.jpg",
+  "orbit": "20deg 55deg auto",
+  "sources": [
+   {
+    "label": "Wermac — Metric hex nut dimensions (ISO 4032)",
+    "url": "https://wermac.org/bolts/dimensions_hex-nuts_across-flats-and-heights_din-iso.html"
+   },
+   {
+    "label": "fasten.it — DIN EN ISO 4032 dimension table",
+    "url": "https://fasten.it/norms/norm/din_en_iso_4032"
+   }
+  ],
+  "reference": "ISO 4032 nominal dimensions; thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "iso4032-m12",
+  "name": "M12 hex nut",
+  "family": "Hex nuts",
+  "standard": "ISO 4032 / DIN 934",
+  "category": "Hardware",
+  "key": "M12×1.75 · 18 mm AF · 10.8 mm tall",
+  "keywords": "m12 nut hexagon iso 4032 din 934 stainless",
+  "summary": "Regular (style 1) hexagon nut, M12 coarse internal thread modelled as a true helix, 30° chamfers on both faces and 120° thread countersinks. A2 stainless steel.",
+  "specs": [
+   [
+    "Thread",
+    "M12 × 1.75"
+   ],
+   [
+    "Width across flats s",
+    "18 mm"
+   ],
+   [
+    "Width across corners",
+    "20.78 mm"
+   ],
+   [
+    "Height m",
+    "10.8 mm"
+   ],
+   [
+    "Wrench size",
+    "18 mm"
+   ]
+  ],
+  "tris": 4416,
+  "glb": "models/iso4032-m12.glb",
+  "thumb": "thumbs/iso4032-m12.jpg",
+  "orbit": "20deg 55deg auto",
+  "sources": [
+   {
+    "label": "Wermac — Metric hex nut dimensions (ISO 4032)",
+    "url": "https://wermac.org/bolts/dimensions_hex-nuts_across-flats-and-heights_din-iso.html"
+   },
+   {
+    "label": "fasten.it — DIN EN ISO 4032 dimension table",
+    "url": "https://fasten.it/norms/norm/din_en_iso_4032"
+   }
+  ],
+  "reference": "ISO 4032 nominal dimensions; thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "iso4032-m16",
+  "name": "M16 hex nut",
+  "family": "Hex nuts",
+  "standard": "ISO 4032 / DIN 934",
+  "category": "Hardware",
+  "key": "M16×2 · 24 mm AF · 14.8 mm tall",
+  "keywords": "m16 nut hexagon iso 4032 din 934 stainless",
+  "summary": "Regular (style 1) hexagon nut, M16 coarse internal thread modelled as a true helix, 30° chamfers on both faces and 120° thread countersinks. A2 stainless steel.",
+  "specs": [
+   [
+    "Thread",
+    "M16 × 2"
+   ],
+   [
+    "Width across flats s",
+    "24 mm"
+   ],
+   [
+    "Width across corners",
+    "27.71 mm"
+   ],
+   [
+    "Height m",
+    "14.8 mm"
+   ],
+   [
+    "Wrench size",
+    "24 mm"
+   ]
+  ],
+  "tris": 5124,
+  "glb": "models/iso4032-m16.glb",
+  "thumb": "thumbs/iso4032-m16.jpg",
+  "orbit": "20deg 55deg auto",
+  "sources": [
+   {
+    "label": "Wermac — Metric hex nut dimensions (ISO 4032)",
+    "url": "https://wermac.org/bolts/dimensions_hex-nuts_across-flats-and-heights_din-iso.html"
+   },
+   {
+    "label": "fasten.it — DIN EN ISO 4032 dimension table",
+    "url": "https://fasten.it/norms/norm/din_en_iso_4032"
+   }
+  ],
+  "reference": "ISO 4032 nominal dimensions; thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "iso4032-m20",
+  "name": "M20 hex nut",
+  "family": "Hex nuts",
+  "standard": "ISO 4032 / DIN 934",
+  "category": "Hardware",
+  "key": "M20×2.5 · 30 mm AF · 18 mm tall",
+  "keywords": "m20 nut hexagon iso 4032 din 934 stainless",
+  "summary": "Regular (style 1) hexagon nut, M20 coarse internal thread modelled as a true helix, 30° chamfers on both faces and 120° thread countersinks. A2 stainless steel.",
+  "specs": [
+   [
+    "Thread",
+    "M20 × 2.5"
+   ],
+   [
+    "Width across flats s",
+    "30 mm"
+   ],
+   [
+    "Width across corners",
+    "34.64 mm"
+   ],
+   [
+    "Height m",
+    "18 mm"
+   ],
+   [
+    "Wrench size",
+    "30 mm"
+   ]
+  ],
+  "tris": 5008,
+  "glb": "models/iso4032-m20.glb",
+  "thumb": "thumbs/iso4032-m20.jpg",
+  "orbit": "20deg 55deg auto",
+  "sources": [
+   {
+    "label": "Wermac — Metric hex nut dimensions (ISO 4032)",
+    "url": "https://wermac.org/bolts/dimensions_hex-nuts_across-flats-and-heights_din-iso.html"
+   },
+   {
+    "label": "fasten.it — DIN EN ISO 4032 dimension table",
+    "url": "https://fasten.it/norms/norm/din_en_iso_4032"
+   }
+  ],
+  "reference": "ISO 4032 nominal dimensions; thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "iso4032-m24",
+  "name": "M24 hex nut",
+  "family": "Hex nuts",
+  "standard": "ISO 4032 / DIN 934",
+  "category": "Hardware",
+  "key": "M24×3 · 36 mm AF · 21.5 mm tall",
+  "keywords": "m24 nut hexagon iso 4032 din 934 stainless",
+  "summary": "Regular (style 1) hexagon nut, M24 coarse internal thread modelled as a true helix, 30° chamfers on both faces and 120° thread countersinks. A2 stainless steel.",
+  "specs": [
+   [
+    "Thread",
+    "M24 × 3"
+   ],
+   [
+    "Width across flats s",
+    "36 mm"
+   ],
+   [
+    "Width across corners",
+    "41.57 mm"
+   ],
+   [
+    "Height m",
+    "21.5 mm"
+   ],
+   [
+    "Wrench size",
+    "36 mm"
+   ]
+  ],
+  "tris": 4988,
+  "glb": "models/iso4032-m24.glb",
+  "thumb": "thumbs/iso4032-m24.jpg",
+  "orbit": "20deg 55deg auto",
+  "sources": [
+   {
+    "label": "Wermac — Metric hex nut dimensions (ISO 4032)",
+    "url": "https://wermac.org/bolts/dimensions_hex-nuts_across-flats-and-heights_din-iso.html"
+   },
+   {
+    "label": "fasten.it — DIN EN ISO 4032 dimension table",
+    "url": "https://fasten.it/norms/norm/din_en_iso_4032"
+   }
+  ],
+  "reference": "ISO 4032 nominal dimensions; thread to ISO 68-1 basic profile."
+ }
+]
