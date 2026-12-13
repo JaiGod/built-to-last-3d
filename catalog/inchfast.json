@@ -1,0 +1,3872 @@
+[
+ {
+  "slug": "inchfast-hcs-1_4-20x1_2",
+  "name": "1/4-20 × 1/2 in hex cap screw (Grade 5)",
+  "family": "Hex cap screws (inch)",
+  "standard": "ASME B18.2.1 / SAE J429 Grade 5",
+  "category": "Hardware",
+  "key": "1/4-20 UNC · 1/2 in (12.7 mm) long · 7/16 in wrench",
+  "keywords": "1/4 1/4-20 hex bolt hex cap screw grade 5 zinc unc coarse inch sae 1/2 inch tap bolt",
+  "summary": "Finished hex cap screw, 1/4-20 UNC, 1/2 in long, threaded to within ~2 pitches of the head. 60° Unified helical thread with chamfered point, hex head with 30° top chamfer, washer face, and the three raised radial lines that mark Grade 5. Zinc-plated medium-carbon steel.",
+  "specs": [
+   [
+    "Thread",
+    "1/4-20 UNC (major Ø 0.25 in / 6.35 mm, pitch 1.270 mm)"
+   ],
+   [
+    "Length (under head)",
+    "1/2 in (12.70 mm)"
+   ],
+   [
+    "Width across flats F",
+    "7/16 in (11.11 mm)"
+   ],
+   [
+    "Width across corners G (min–max)",
+    "0.488–0.505 in (12.40–12.83 mm)"
+   ],
+   [
+    "Head height H",
+    "5/32 in (0.150–0.163 in / 3.81–4.14 mm)"
+   ],
+   [
+    "Thread length LT (L ≤ 6 in)",
+    "full (L ≤ LT)"
+   ],
+   [
+    "Washer face (modelled)",
+    "Ø ≈ F min 0.428 in (10.87 mm), 0.015 in (0.38 mm) thick"
+   ],
+   [
+    "Grade / finish",
+    "SAE J429 Grade 5, zinc plated; 3 radial head lines"
+   ],
+   [
+    "Origin",
+    "Underside of head (bearing face)"
+   ]
+  ],
+  "tris": 6942,
+  "glb": "models/inchfast-hcs-1_4-20x1_2.glb",
+  "thumb": "thumbs/inchfast-hcs-1_4-20x1_2.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "Tanner Bolt — Grade 5/8 hex cap screw dimensions (ASME B18.2.1: F, G, H, LT)",
+    "url": "https://cdn2.shopify.com/s/files/1/0056/7856/3437/files/CapScrewgr5-8.pdf"
+   },
+   {
+    "label": "Aspen Fasteners — 1/4-20 Grade 5 zinc hex cap screw (3 radial lines 120° apart, washer face)",
+    "url": "https://www.aspenfasteners.com/1-4-20-x-3-hex-head-cap-screws-bolts-unc-coarse-thread-grade-5-steel-zinc/"
+   },
+   {
+    "label": "Engineering ToolBox — Unified UNC/UNF thread sizes and pitches",
+    "url": "https://www.engineeringtoolbox.com/unified-screw-threads-unc-unf-d_1809.html"
+   }
+  ],
+  "reference": "ASME B18.2.1 hex cap screw table: F basic, G min (rounded corners), mean of H min/max, LT = 2D + 1/4 in; thread to Unified 60° basic profile (pitch 1/TPI). Washer-face size approximated (F min dia., 0.015 in)."
+ },
+ {
+  "slug": "inchfast-hcs-1_4-20x3_4",
+  "name": "1/4-20 × 3/4 in hex cap screw (Grade 5)",
+  "family": "Hex cap screws (inch)",
+  "standard": "ASME B18.2.1 / SAE J429 Grade 5",
+  "category": "Hardware",
+  "key": "1/4-20 UNC · 3/4 in (19.0 mm) long · 7/16 in wrench",
+  "keywords": "1/4 1/4-20 hex bolt hex cap screw grade 5 zinc unc coarse inch sae 3/4 inch tap bolt",
+  "summary": "Finished hex cap screw, 1/4-20 UNC, 3/4 in long, threaded to within ~2 pitches of the head. 60° Unified helical thread with chamfered point, hex head with 30° top chamfer, washer face, and the three raised radial lines that mark Grade 5. Zinc-plated medium-carbon steel.",
+  "specs": [
+   [
+    "Thread",
+    "1/4-20 UNC (major Ø 0.25 in / 6.35 mm, pitch 1.270 mm)"
+   ],
+   [
+    "Length (under head)",
+    "3/4 in (19.05 mm)"
+   ],
+   [
+    "Width across flats F",
+    "7/16 in (11.11 mm)"
+   ],
+   [
+    "Width across corners G (min–max)",
+    "0.488–0.505 in (12.40–12.83 mm)"
+   ],
+   [
+    "Head height H",
+    "5/32 in (0.150–0.163 in / 3.81–4.14 mm)"
+   ],
+   [
+    "Thread length LT (L ≤ 6 in)",
+    "full (L ≤ LT)"
+   ],
+   [
+    "Washer face (modelled)",
+    "Ø ≈ F min 0.428 in (10.87 mm), 0.015 in (0.38 mm) thick"
+   ],
+   [
+    "Grade / finish",
+    "SAE J429 Grade 5, zinc plated; 3 radial head lines"
+   ],
+   [
+    "Origin",
+    "Underside of head (bearing face)"
+   ]
+  ],
+  "tris": 9822,
+  "glb": "models/inchfast-hcs-1_4-20x3_4.glb",
+  "thumb": "thumbs/inchfast-hcs-1_4-20x3_4.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "Tanner Bolt — Grade 5/8 hex cap screw dimensions (ASME B18.2.1: F, G, H, LT)",
+    "url": "https://cdn2.shopify.com/s/files/1/0056/7856/3437/files/CapScrewgr5-8.pdf"
+   },
+   {
+    "label": "Aspen Fasteners — 1/4-20 Grade 5 zinc hex cap screw (3 radial lines 120° apart, washer face)",
+    "url": "https://www.aspenfasteners.com/1-4-20-x-3-hex-head-cap-screws-bolts-unc-coarse-thread-grade-5-steel-zinc/"
+   },
+   {
+    "label": "Engineering ToolBox — Unified UNC/UNF thread sizes and pitches",
+    "url": "https://www.engineeringtoolbox.com/unified-screw-threads-unc-unf-d_1809.html"
+   }
+  ],
+  "reference": "ASME B18.2.1 hex cap screw table: F basic, G min (rounded corners), mean of H min/max, LT = 2D + 1/4 in; thread to Unified 60° basic profile (pitch 1/TPI). Washer-face size approximated (F min dia., 0.015 in)."
+ },
+ {
+  "slug": "inchfast-hcs-1_4-20x1",
+  "name": "1/4-20 × 1 in hex cap screw (Grade 5)",
+  "family": "Hex cap screws (inch)",
+  "standard": "ASME B18.2.1 / SAE J429 Grade 5",
+  "category": "Hardware",
+  "key": "1/4-20 UNC · 1 in (25.4 mm) long · 7/16 in wrench",
+  "keywords": "1/4 1/4-20 hex bolt hex cap screw grade 5 zinc unc coarse inch sae 1 inch tap bolt",
+  "summary": "Finished hex cap screw, 1/4-20 UNC, 1 in long, partially threaded (0.75 in thread). 60° Unified helical thread with chamfered point, hex head with 30° top chamfer, washer face, and the three raised radial lines that mark Grade 5. Zinc-plated medium-carbon steel.",
+  "specs": [
+   [
+    "Thread",
+    "1/4-20 UNC (major Ø 0.25 in / 6.35 mm, pitch 1.270 mm)"
+   ],
+   [
+    "Length (under head)",
+    "1 in (25.40 mm)"
+   ],
+   [
+    "Width across flats F",
+    "7/16 in (11.11 mm)"
+   ],
+   [
+    "Width across corners G (min–max)",
+    "0.488–0.505 in (12.40–12.83 mm)"
+   ],
+   [
+    "Head height H",
+    "5/32 in (0.150–0.163 in / 3.81–4.14 mm)"
+   ],
+   [
+    "Thread length LT (L ≤ 6 in)",
+    "0.75 in (19.05 mm)"
+   ],
+   [
+    "Washer face (modelled)",
+    "Ø ≈ F min 0.428 in (10.87 mm), 0.015 in (0.38 mm) thick"
+   ],
+   [
+    "Grade / finish",
+    "SAE J429 Grade 5, zinc plated; 3 radial head lines"
+   ],
+   [
+    "Origin",
+    "Underside of head (bearing face)"
+   ]
+  ],
+  "tris": 12702,
+  "glb": "models/inchfast-hcs-1_4-20x1.glb",
+  "thumb": "thumbs/inchfast-hcs-1_4-20x1.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "Tanner Bolt — Grade 5/8 hex cap screw dimensions (ASME B18.2.1: F, G, H, LT)",
+    "url": "https://cdn2.shopify.com/s/files/1/0056/7856/3437/files/CapScrewgr5-8.pdf"
+   },
+   {
+    "label": "Aspen Fasteners — 1/4-20 Grade 5 zinc hex cap screw (3 radial lines 120° apart, washer face)",
+    "url": "https://www.aspenfasteners.com/1-4-20-x-3-hex-head-cap-screws-bolts-unc-coarse-thread-grade-5-steel-zinc/"
+   },
+   {
+    "label": "Engineering ToolBox — Unified UNC/UNF thread sizes and pitches",
+    "url": "https://www.engineeringtoolbox.com/unified-screw-threads-unc-unf-d_1809.html"
+   }
+  ],
+  "reference": "ASME B18.2.1 hex cap screw table: F basic, G min (rounded corners), mean of H min/max, LT = 2D + 1/4 in; thread to Unified 60° basic profile (pitch 1/TPI). Washer-face size approximated (F min dia., 0.015 in)."
+ },
+ {
+  "slug": "inchfast-hcs-1_4-20x1-1_2",
+  "name": "1/4-20 × 1-1/2 in hex cap screw (Grade 5)",
+  "family": "Hex cap screws (inch)",
+  "standard": "ASME B18.2.1 / SAE J429 Grade 5",
+  "category": "Hardware",
+  "key": "1/4-20 UNC · 1-1/2 in (38.1 mm) long · 7/16 in wrench",
+  "keywords": "1/4 1/4-20 hex bolt hex cap screw grade 5 zinc unc coarse inch sae 1-1/2 inch tap bolt",
+  "summary": "Finished hex cap screw, 1/4-20 UNC, 1-1/2 in long, partially threaded (0.75 in thread). 60° Unified helical thread with chamfered point, hex head with 30° top chamfer, washer face, and the three raised radial lines that mark Grade 5. Zinc-plated medium-carbon steel.",
+  "specs": [
+   [
+    "Thread",
+    "1/4-20 UNC (major Ø 0.25 in / 6.35 mm, pitch 1.270 mm)"
+   ],
+   [
+    "Length (under head)",
+    "1-1/2 in (38.10 mm)"
+   ],
+   [
+    "Width across flats F",
+    "7/16 in (11.11 mm)"
+   ],
+   [
+    "Width across corners G (min–max)",
+    "0.488–0.505 in (12.40–12.83 mm)"
+   ],
+   [
+    "Head height H",
+    "5/32 in (0.150–0.163 in / 3.81–4.14 mm)"
+   ],
+   [
+    "Thread length LT (L ≤ 6 in)",
+    "0.75 in (19.05 mm)"
+   ],
+   [
+    "Washer face (modelled)",
+    "Ø ≈ F min 0.428 in (10.87 mm), 0.015 in (0.38 mm) thick"
+   ],
+   [
+    "Grade / finish",
+    "SAE J429 Grade 5, zinc plated; 3 radial head lines"
+   ],
+   [
+    "Origin",
+    "Underside of head (bearing face)"
+   ]
+  ],
+  "tris": 18462,
+  "glb": "models/inchfast-hcs-1_4-20x1-1_2.glb",
+  "thumb": "thumbs/inchfast-hcs-1_4-20x1-1_2.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "Tanner Bolt — Grade 5/8 hex cap screw dimensions (ASME B18.2.1: F, G, H, LT)",
+    "url": "https://cdn2.shopify.com/s/files/1/0056/7856/3437/files/CapScrewgr5-8.pdf"
+   },
+   {
+    "label": "Aspen Fasteners — 1/4-20 Grade 5 zinc hex cap screw (3 radial lines 120° apart, washer face)",
+    "url": "https://www.aspenfasteners.com/1-4-20-x-3-hex-head-cap-screws-bolts-unc-coarse-thread-grade-5-steel-zinc/"
+   },
+   {
+    "label": "Engineering ToolBox — Unified UNC/UNF thread sizes and pitches",
+    "url": "https://www.engineeringtoolbox.com/unified-screw-threads-unc-unf-d_1809.html"
+   }
+  ],
+  "reference": "ASME B18.2.1 hex cap screw table: F basic, G min (rounded corners), mean of H min/max, LT = 2D + 1/4 in; thread to Unified 60° basic profile (pitch 1/TPI). Washer-face size approximated (F min dia., 0.015 in)."
+ },
+ {
+  "slug": "inchfast-hcs-1_4-20x2",
+  "name": "1/4-20 × 2 in hex cap screw (Grade 5)",
+  "family": "Hex cap screws (inch)",
+  "standard": "ASME B18.2.1 / SAE J429 Grade 5",
+  "category": "Hardware",
+  "key": "1/4-20 UNC · 2 in (50.8 mm) long · 7/16 in wrench",
+  "keywords": "1/4 1/4-20 hex bolt hex cap screw grade 5 zinc unc coarse inch sae 2 inch tap bolt",
+  "summary": "Finished hex cap screw, 1/4-20 UNC, 2 in long, partially threaded (0.75 in thread). 60° Unified helical thread with chamfered point, hex head with 30° top chamfer, washer face, and the three raised radial lines that mark Grade 5. Zinc-plated medium-carbon steel.",
+  "specs": [
+   [
+    "Thread",
+    "1/4-20 UNC (major Ø 0.25 in / 6.35 mm, pitch 1.270 mm)"
+   ],
+   [
+    "Length (under head)",
+    "2 in (50.80 mm)"
+   ],
+   [
+    "Width across flats F",
+    "7/16 in (11.11 mm)"
+   ],
+   [
+    "Width across corners G (min–max)",
+    "0.488–0.505 in (12.40–12.83 mm)"
+   ],
+   [
+    "Head height H",
+    "5/32 in (0.150–0.163 in / 3.81–4.14 mm)"
+   ],
+   [
+    "Thread length LT (L ≤ 6 in)",
+    "0.75 in (19.05 mm)"
+   ],
+   [
+    "Washer face (modelled)",
+    "Ø ≈ F min 0.428 in (10.87 mm), 0.015 in (0.38 mm) thick"
+   ],
+   [
+    "Grade / finish",
+    "SAE J429 Grade 5, zinc plated; 3 radial head lines"
+   ],
+   [
+    "Origin",
+    "Underside of head (bearing face)"
+   ]
+  ],
+  "tris": 24222,
+  "glb": "models/inchfast-hcs-1_4-20x2.glb",
+  "thumb": "thumbs/inchfast-hcs-1_4-20x2.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "Tanner Bolt — Grade 5/8 hex cap screw dimensions (ASME B18.2.1: F, G, H, LT)",
+    "url": "https://cdn2.shopify.com/s/files/1/0056/7856/3437/files/CapScrewgr5-8.pdf"
+   },
+   {
+    "label": "Aspen Fasteners — 1/4-20 Grade 5 zinc hex cap screw (3 radial lines 120° apart, washer face)",
+    "url": "https://www.aspenfasteners.com/1-4-20-x-3-hex-head-cap-screws-bolts-unc-coarse-thread-grade-5-steel-zinc/"
+   },
+   {
+    "label": "Engineering ToolBox — Unified UNC/UNF thread sizes and pitches",
+    "url": "https://www.engineeringtoolbox.com/unified-screw-threads-unc-unf-d_1809.html"
+   }
+  ],
+  "reference": "ASME B18.2.1 hex cap screw table: F basic, G min (rounded corners), mean of H min/max, LT = 2D + 1/4 in; thread to Unified 60° basic profile (pitch 1/TPI). Washer-face size approximated (F min dia., 0.015 in)."
+ },
+ {
+  "slug": "inchfast-hcs-5_16-18x1_2",
+  "name": "5/16-18 × 1/2 in hex cap screw (Grade 5)",
+  "family": "Hex cap screws (inch)",
+  "standard": "ASME B18.2.1 / SAE J429 Grade 5",
+  "category": "Hardware",
+  "key": "5/16-18 UNC · 1/2 in (12.7 mm) long · 1/2 in wrench",
+  "keywords": "5/16 5/16-18 hex bolt hex cap screw grade 5 zinc unc coarse inch sae 1/2 inch tap bolt",
+  "summary": "Finished hex cap screw, 5/16-18 UNC, 1/2 in long, threaded to within ~2 pitches of the head. 60° Unified helical thread with chamfered point, hex head with 30° top chamfer, washer face, and the three raised radial lines that mark Grade 5. Zinc-plated medium-carbon steel.",
+  "specs": [
+   [
+    "Thread",
+    "5/16-18 UNC (major Ø 0.3125 in / 7.94 mm, pitch 1.411 mm)"
+   ],
+   [
+    "Length (under head)",
+    "1/2 in (12.70 mm)"
+   ],
+   [
+    "Width across flats F",
+    "1/2 in (12.70 mm)"
+   ],
+   [
+    "Width across corners G (min–max)",
+    "0.557–0.577 in (14.15–14.66 mm)"
+   ],
+   [
+    "Head height H",
+    "13/64 in (0.195–0.211 in / 4.95–5.36 mm)"
+   ],
+   [
+    "Thread length LT (L ≤ 6 in)",
+    "full (L ≤ LT)"
+   ],
+   [
+    "Washer face (modelled)",
+    "Ø ≈ F min 0.489 in (12.42 mm), 0.015 in (0.38 mm) thick"
+   ],
+   [
+    "Grade / finish",
+    "SAE J429 Grade 5, zinc plated; 3 radial head lines"
+   ],
+   [
+    "Origin",
+    "Underside of head (bearing face)"
+   ]
+  ],
+  "tris": 6366,
+  "glb": "models/inchfast-hcs-5_16-18x1_2.glb",
+  "thumb": "thumbs/inchfast-hcs-5_16-18x1_2.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "Tanner Bolt — Grade 5/8 hex cap screw dimensions (ASME B18.2.1: F, G, H, LT)",
+    "url": "https://cdn2.shopify.com/s/files/1/0056/7856/3437/files/CapScrewgr5-8.pdf"
+   },
+   {
+    "label": "Aspen Fasteners — 1/4-20 Grade 5 zinc hex cap screw (3 radial lines 120° apart, washer face)",
+    "url": "https://www.aspenfasteners.com/1-4-20-x-3-hex-head-cap-screws-bolts-unc-coarse-thread-grade-5-steel-zinc/"
+   },
+   {
+    "label": "Engineering ToolBox — Unified UNC/UNF thread sizes and pitches",
+    "url": "https://www.engineeringtoolbox.com/unified-screw-threads-unc-unf-d_1809.html"
+   }
+  ],
+  "reference": "ASME B18.2.1 hex cap screw table: F basic, G min (rounded corners), mean of H min/max, LT = 2D + 1/4 in; thread to Unified 60° basic profile (pitch 1/TPI). Washer-face size approximated (F min dia., 0.015 in)."
+ },
+ {
+  "slug": "inchfast-hcs-5_16-18x3_4",
+  "name": "5/16-18 × 3/4 in hex cap screw (Grade 5)",
+  "family": "Hex cap screws (inch)",
+  "standard": "ASME B18.2.1 / SAE J429 Grade 5",
+  "category": "Hardware",
+  "key": "5/16-18 UNC · 3/4 in (19.0 mm) long · 1/2 in wrench",
+  "keywords": "5/16 5/16-18 hex bolt hex cap screw grade 5 zinc unc coarse inch sae 3/4 inch tap bolt",
+  "summary": "Finished hex cap screw, 5/16-18 UNC, 3/4 in long, threaded to within ~2 pitches of the head. 60° Unified helical thread with chamfered point, hex head with 30° top chamfer, washer face, and the three raised radial lines that mark Grade 5. Zinc-plated medium-carbon steel.",
+  "specs": [
+   [
+    "Thread",
+    "5/16-18 UNC (major Ø 0.3125 in / 7.94 mm, pitch 1.411 mm)"
+   ],
+   [
+    "Length (under head)",
+    "3/4 in (19.05 mm)"
+   ],
+   [
+    "Width across flats F",
+    "1/2 in (12.70 mm)"
+   ],
+   [
+    "Width across corners G (min–max)",
+    "0.557–0.577 in (14.15–14.66 mm)"
+   ],
+   [
+    "Head height H",
+    "13/64 in (0.195–0.211 in / 4.95–5.36 mm)"
+   ],
+   [
+    "Thread length LT (L ≤ 6 in)",
+    "full (L ≤ LT)"
+   ],
+   [
+    "Washer face (modelled)",
+    "Ø ≈ F min 0.489 in (12.42 mm), 0.015 in (0.38 mm) thick"
+   ],
+   [
+    "Grade / finish",
+    "SAE J429 Grade 5, zinc plated; 3 radial head lines"
+   ],
+   [
+    "Origin",
+    "Underside of head (bearing face)"
+   ]
+  ],
+  "tris": 8958,
+  "glb": "models/inchfast-hcs-5_16-18x3_4.glb",
+  "thumb": "thumbs/inchfast-hcs-5_16-18x3_4.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "Tanner Bolt — Grade 5/8 hex cap screw dimensions (ASME B18.2.1: F, G, H, LT)",
+    "url": "https://cdn2.shopify.com/s/files/1/0056/7856/3437/files/CapScrewgr5-8.pdf"
+   },
+   {
+    "label": "Aspen Fasteners — 1/4-20 Grade 5 zinc hex cap screw (3 radial lines 120° apart, washer face)",
+    "url": "https://www.aspenfasteners.com/1-4-20-x-3-hex-head-cap-screws-bolts-unc-coarse-thread-grade-5-steel-zinc/"
+   },
+   {
+    "label": "Engineering ToolBox — Unified UNC/UNF thread sizes and pitches",
+    "url": "https://www.engineeringtoolbox.com/unified-screw-threads-unc-unf-d_1809.html"
+   }
+  ],
+  "reference": "ASME B18.2.1 hex cap screw table: F basic, G min (rounded corners), mean of H min/max, LT = 2D + 1/4 in; thread to Unified 60° basic profile (pitch 1/TPI). Washer-face size approximated (F min dia., 0.015 in)."
+ },
+ {
+  "slug": "inchfast-hcs-5_16-18x1",
+  "name": "5/16-18 × 1 in hex cap screw (Grade 5)",
+  "family": "Hex cap screws (inch)",
+  "standard": "ASME B18.2.1 / SAE J429 Grade 5",
+  "category": "Hardware",
+  "key": "5/16-18 UNC · 1 in (25.4 mm) long · 1/2 in wrench",
+  "keywords": "5/16 5/16-18 hex bolt hex cap screw grade 5 zinc unc coarse inch sae 1 inch tap bolt",
+  "summary": "Finished hex cap screw, 5/16-18 UNC, 1 in long, partially threaded (0.875 in thread). 60° Unified helical thread with chamfered point, hex head with 30° top chamfer, washer face, and the three raised radial lines that mark Grade 5. Zinc-plated medium-carbon steel.",
+  "specs": [
+   [
+    "Thread",
+    "5/16-18 UNC (major Ø 0.3125 in / 7.94 mm, pitch 1.411 mm)"
+   ],
+   [
+    "Length (under head)",
+    "1 in (25.40 mm)"
+   ],
+   [
+    "Width across flats F",
+    "1/2 in (12.70 mm)"
+   ],
+   [
+    "Width across corners G (min–max)",
+    "0.557–0.577 in (14.15–14.66 mm)"
+   ],
+   [
+    "Head height H",
+    "13/64 in (0.195–0.211 in / 4.95–5.36 mm)"
+   ],
+   [
+    "Thread length LT (L ≤ 6 in)",
+    "0.875 in (22.22 mm)"
+   ],
+   [
+    "Washer face (modelled)",
+    "Ø ≈ F min 0.489 in (12.42 mm), 0.015 in (0.38 mm) thick"
+   ],
+   [
+    "Grade / finish",
+    "SAE J429 Grade 5, zinc plated; 3 radial head lines"
+   ],
+   [
+    "Origin",
+    "Underside of head (bearing face)"
+   ]
+  ],
+  "tris": 11550,
+  "glb": "models/inchfast-hcs-5_16-18x1.glb",
+  "thumb": "thumbs/inchfast-hcs-5_16-18x1.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "Tanner Bolt — Grade 5/8 hex cap screw dimensions (ASME B18.2.1: F, G, H, LT)",
+    "url": "https://cdn2.shopify.com/s/files/1/0056/7856/3437/files/CapScrewgr5-8.pdf"
+   },
+   {
+    "label": "Aspen Fasteners — 1/4-20 Grade 5 zinc hex cap screw (3 radial lines 120° apart, washer face)",
+    "url": "https://www.aspenfasteners.com/1-4-20-x-3-hex-head-cap-screws-bolts-unc-coarse-thread-grade-5-steel-zinc/"
+   },
+   {
+    "label": "Engineering ToolBox — Unified UNC/UNF thread sizes and pitches",
+    "url": "https://www.engineeringtoolbox.com/unified-screw-threads-unc-unf-d_1809.html"
+   }
+  ],
+  "reference": "ASME B18.2.1 hex cap screw table: F basic, G min (rounded corners), mean of H min/max, LT = 2D + 1/4 in; thread to Unified 60° basic profile (pitch 1/TPI). Washer-face size approximated (F min dia., 0.015 in)."
+ },
+ {
+  "slug": "inchfast-hcs-5_16-18x1-1_2",
+  "name": "5/16-18 × 1-1/2 in hex cap screw (Grade 5)",
+  "family": "Hex cap screws (inch)",
+  "standard": "ASME B18.2.1 / SAE J429 Grade 5",
+  "category": "Hardware",
+  "key": "5/16-18 UNC · 1-1/2 in (38.1 mm) long · 1/2 in wrench",
+  "keywords": "5/16 5/16-18 hex bolt hex cap screw grade 5 zinc unc coarse inch sae 1-1/2 inch tap bolt",
+  "summary": "Finished hex cap screw, 5/16-18 UNC, 1-1/2 in long, partially threaded (0.875 in thread). 60° Unified helical thread with chamfered point, hex head with 30° top chamfer, washer face, and the three raised radial lines that mark Grade 5. Zinc-plated medium-carbon steel.",
+  "specs": [
+   [
+    "Thread",
+    "5/16-18 UNC (major Ø 0.3125 in / 7.94 mm, pitch 1.411 mm)"
+   ],
+   [
+    "Length (under head)",
+    "1-1/2 in (38.10 mm)"
+   ],
+   [
+    "Width across flats F",
+    "1/2 in (12.70 mm)"
+   ],
+   [
+    "Width across corners G (min–max)",
+    "0.557–0.577 in (14.15–14.66 mm)"
+   ],
+   [
+    "Head height H",
+    "13/64 in (0.195–0.211 in / 4.95–5.36 mm)"
+   ],
+   [
+    "Thread length LT (L ≤ 6 in)",
+    "0.875 in (22.22 mm)"
+   ],
+   [
+    "Washer face (modelled)",
+    "Ø ≈ F min 0.489 in (12.42 mm), 0.015 in (0.38 mm) thick"
+   ],
+   [
+    "Grade / finish",
+    "SAE J429 Grade 5, zinc plated; 3 radial head lines"
+   ],
+   [
+    "Origin",
+    "Underside of head (bearing face)"
+   ]
+  ],
+  "tris": 16734,
+  "glb": "models/inchfast-hcs-5_16-18x1-1_2.glb",
+  "thumb": "thumbs/inchfast-hcs-5_16-18x1-1_2.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "Tanner Bolt — Grade 5/8 hex cap screw dimensions (ASME B18.2.1: F, G, H, LT)",
+    "url": "https://cdn2.shopify.com/s/files/1/0056/7856/3437/files/CapScrewgr5-8.pdf"
+   },
+   {
+    "label": "Aspen Fasteners — 1/4-20 Grade 5 zinc hex cap screw (3 radial lines 120° apart, washer face)",
+    "url": "https://www.aspenfasteners.com/1-4-20-x-3-hex-head-cap-screws-bolts-unc-coarse-thread-grade-5-steel-zinc/"
+   },
+   {
+    "label": "Engineering ToolBox — Unified UNC/UNF thread sizes and pitches",
+    "url": "https://www.engineeringtoolbox.com/unified-screw-threads-unc-unf-d_1809.html"
+   }
+  ],
+  "reference": "ASME B18.2.1 hex cap screw table: F basic, G min (rounded corners), mean of H min/max, LT = 2D + 1/4 in; thread to Unified 60° basic profile (pitch 1/TPI). Washer-face size approximated (F min dia., 0.015 in)."
+ },
+ {
+  "slug": "inchfast-hcs-5_16-18x2",
+  "name": "5/16-18 × 2 in hex cap screw (Grade 5)",
+  "family": "Hex cap screws (inch)",
+  "standard": "ASME B18.2.1 / SAE J429 Grade 5",
+  "category": "Hardware",
+  "key": "5/16-18 UNC · 2 in (50.8 mm) long · 1/2 in wrench",
+  "keywords": "5/16 5/16-18 hex bolt hex cap screw grade 5 zinc unc coarse inch sae 2 inch tap bolt",
+  "summary": "Finished hex cap screw, 5/16-18 UNC, 2 in long, partially threaded (0.875 in thread). 60° Unified helical thread with chamfered point, hex head with 30° top chamfer, washer face, and the three raised radial lines that mark Grade 5. Zinc-plated medium-carbon steel.",
+  "specs": [
+   [
+    "Thread",
+    "5/16-18 UNC (major Ø 0.3125 in / 7.94 mm, pitch 1.411 mm)"
+   ],
+   [
+    "Length (under head)",
+    "2 in (50.80 mm)"
+   ],
+   [
+    "Width across flats F",
+    "1/2 in (12.70 mm)"
+   ],
+   [
+    "Width across corners G (min–max)",
+    "0.557–0.577 in (14.15–14.66 mm)"
+   ],
+   [
+    "Head height H",
+    "13/64 in (0.195–0.211 in / 4.95–5.36 mm)"
+   ],
+   [
+    "Thread length LT (L ≤ 6 in)",
+    "0.875 in (22.22 mm)"
+   ],
+   [
+    "Washer face (modelled)",
+    "Ø ≈ F min 0.489 in (12.42 mm), 0.015 in (0.38 mm) thick"
+   ],
+   [
+    "Grade / finish",
+    "SAE J429 Grade 5, zinc plated; 3 radial head lines"
+   ],
+   [
+    "Origin",
+    "Underside of head (bearing face)"
+   ]
+  ],
+  "tris": 21918,
+  "glb": "models/inchfast-hcs-5_16-18x2.glb",
+  "thumb": "thumbs/inchfast-hcs-5_16-18x2.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "Tanner Bolt — Grade 5/8 hex cap screw dimensions (ASME B18.2.1: F, G, H, LT)",
+    "url": "https://cdn2.shopify.com/s/files/1/0056/7856/3437/files/CapScrewgr5-8.pdf"
+   },
+   {
+    "label": "Aspen Fasteners — 1/4-20 Grade 5 zinc hex cap screw (3 radial lines 120° apart, washer face)",
+    "url": "https://www.aspenfasteners.com/1-4-20-x-3-hex-head-cap-screws-bolts-unc-coarse-thread-grade-5-steel-zinc/"
+   },
+   {
+    "label": "Engineering ToolBox — Unified UNC/UNF thread sizes and pitches",
+    "url": "https://www.engineeringtoolbox.com/unified-screw-threads-unc-unf-d_1809.html"
+   }
+  ],
+  "reference": "ASME B18.2.1 hex cap screw table: F basic, G min (rounded corners), mean of H min/max, LT = 2D + 1/4 in; thread to Unified 60° basic profile (pitch 1/TPI). Washer-face size approximated (F min dia., 0.015 in)."
+ },
+ {
+  "slug": "inchfast-hcs-3_8-16x1_2",
+  "name": "3/8-16 × 1/2 in hex cap screw (Grade 5)",
+  "family": "Hex cap screws (inch)",
+  "standard": "ASME B18.2.1 / SAE J429 Grade 5",
+  "category": "Hardware",
+  "key": "3/8-16 UNC · 1/2 in (12.7 mm) long · 9/16 in wrench",
+  "keywords": "3/8 3/8-16 hex bolt hex cap screw grade 5 zinc unc coarse inch sae 1/2 inch tap bolt",
+  "summary": "Finished hex cap screw, 3/8-16 UNC, 1/2 in long, threaded to within ~2 pitches of the head. 60° Unified helical thread with chamfered point, hex head with 30° top chamfer, washer face, and the three raised radial lines that mark Grade 5. Zinc-plated medium-carbon steel.",
+  "specs": [
+   [
+    "Thread",
+    "3/8-16 UNC (major Ø 0.375 in / 9.52 mm, pitch 1.587 mm)"
+   ],
+   [
+    "Length (under head)",
+    "1/2 in (12.70 mm)"
+   ],
+   [
+    "Width across flats F",
+    "9/16 in (14.29 mm)"
+   ],
+   [
+    "Width across corners G (min–max)",
+    "0.628–0.650 in (15.95–16.51 mm)"
+   ],
+   [
+    "Head height H",
+    "15/64 in (0.226–0.243 in / 5.74–6.17 mm)"
+   ],
+   [
+    "Thread length LT (L ≤ 6 in)",
+    "full (L ≤ LT)"
+   ],
+   [
+    "Washer face (modelled)",
+    "Ø ≈ F min 0.551 in (14.00 mm), 0.015 in (0.38 mm) thick"
+   ],
+   [
+    "Grade / finish",
+    "SAE J429 Grade 5, zinc plated; 3 radial head lines"
+   ],
+   [
+    "Origin",
+    "Underside of head (bearing face)"
+   ]
+  ],
+  "tris": 5790,
+  "glb": "models/inchfast-hcs-3_8-16x1_2.glb",
+  "thumb": "thumbs/inchfast-hcs-3_8-16x1_2.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "Tanner Bolt — Grade 5/8 hex cap screw dimensions (ASME B18.2.1: F, G, H, LT)",
+    "url": "https://cdn2.shopify.com/s/files/1/0056/7856/3437/files/CapScrewgr5-8.pdf"
+   },
+   {
+    "label": "Aspen Fasteners — 1/4-20 Grade 5 zinc hex cap screw (3 radial lines 120° apart, washer face)",
+    "url": "https://www.aspenfasteners.com/1-4-20-x-3-hex-head-cap-screws-bolts-unc-coarse-thread-grade-5-steel-zinc/"
+   },
+   {
+    "label": "Engineering ToolBox — Unified UNC/UNF thread sizes and pitches",
+    "url": "https://www.engineeringtoolbox.com/unified-screw-threads-unc-unf-d_1809.html"
+   }
+  ],
+  "reference": "ASME B18.2.1 hex cap screw table: F basic, G min (rounded corners), mean of H min/max, LT = 2D + 1/4 in; thread to Unified 60° basic profile (pitch 1/TPI). Washer-face size approximated (F min dia., 0.015 in)."
+ },
+ {
+  "slug": "inchfast-hcs-3_8-16x3_4",
+  "name": "3/8-16 × 3/4 in hex cap screw (Grade 5)",
+  "family": "Hex cap screws (inch)",
+  "standard": "ASME B18.2.1 / SAE J429 Grade 5",
+  "category": "Hardware",
+  "key": "3/8-16 UNC · 3/4 in (19.0 mm) long · 9/16 in wrench",
+  "keywords": "3/8 3/8-16 hex bolt hex cap screw grade 5 zinc unc coarse inch sae 3/4 inch tap bolt",
+  "summary": "Finished hex cap screw, 3/8-16 UNC, 3/4 in long, threaded to within ~2 pitches of the head. 60° Unified helical thread with chamfered point, hex head with 30° top chamfer, washer face, and the three raised radial lines that mark Grade 5. Zinc-plated medium-carbon steel.",
+  "specs": [
+   [
+    "Thread",
+    "3/8-16 UNC (major Ø 0.375 in / 9.52 mm, pitch 1.587 mm)"
+   ],
+   [
+    "Length (under head)",
+    "3/4 in (19.05 mm)"
+   ],
+   [
+    "Width across flats F",
+    "9/16 in (14.29 mm)"
+   ],
+   [
+    "Width across corners G (min–max)",
+    "0.628–0.650 in (15.95–16.51 mm)"
+   ],
+   [
+    "Head height H",
+    "15/64 in (0.226–0.243 in / 5.74–6.17 mm)"
+   ],
+   [
+    "Thread length LT (L ≤ 6 in)",
+    "full (L ≤ LT)"
+   ],
+   [
+    "Washer face (modelled)",
+    "Ø ≈ F min 0.551 in (14.00 mm), 0.015 in (0.38 mm) thick"
+   ],
+   [
+    "Grade / finish",
+    "SAE J429 Grade 5, zinc plated; 3 radial head lines"
+   ],
+   [
+    "Origin",
+    "Underside of head (bearing face)"
+   ]
+  ],
+  "tris": 8094,
+  "glb": "models/inchfast-hcs-3_8-16x3_4.glb",
+  "thumb": "thumbs/inchfast-hcs-3_8-16x3_4.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "Tanner Bolt — Grade 5/8 hex cap screw dimensions (ASME B18.2.1: F, G, H, LT)",
+    "url": "https://cdn2.shopify.com/s/files/1/0056/7856/3437/files/CapScrewgr5-8.pdf"
+   },
+   {
+    "label": "Aspen Fasteners — 1/4-20 Grade 5 zinc hex cap screw (3 radial lines 120° apart, washer face)",
+    "url": "https://www.aspenfasteners.com/1-4-20-x-3-hex-head-cap-screws-bolts-unc-coarse-thread-grade-5-steel-zinc/"
+   },
+   {
+    "label": "Engineering ToolBox — Unified UNC/UNF thread sizes and pitches",
+    "url": "https://www.engineeringtoolbox.com/unified-screw-threads-unc-unf-d_1809.html"
+   }
+  ],
+  "reference": "ASME B18.2.1 hex cap screw table: F basic, G min (rounded corners), mean of H min/max, LT = 2D + 1/4 in; thread to Unified 60° basic profile (pitch 1/TPI). Washer-face size approximated (F min dia., 0.015 in)."
+ },
+ {
+  "slug": "inchfast-hcs-3_8-16x1",
+  "name": "3/8-16 × 1 in hex cap screw (Grade 5)",
+  "family": "Hex cap screws (inch)",
+  "standard": "ASME B18.2.1 / SAE J429 Grade 5",
+  "category": "Hardware",
+  "key": "3/8-16 UNC · 1 in (25.4 mm) long · 9/16 in wrench",
+  "keywords": "3/8 3/8-16 hex bolt hex cap screw grade 5 zinc unc coarse inch sae 1 inch tap bolt",
+  "summary": "Finished hex cap screw, 3/8-16 UNC, 1 in long, threaded to within ~2 pitches of the head. 60° Unified helical thread with chamfered point, hex head with 30° top chamfer, washer face, and the three raised radial lines that mark Grade 5. Zinc-plated medium-carbon steel.",
+  "specs": [
+   [
+    "Thread",
+    "3/8-16 UNC (major Ø 0.375 in / 9.52 mm, pitch 1.587 mm)"
+   ],
+   [
+    "Length (under head)",
+    "1 in (25.40 mm)"
+   ],
+   [
+    "Width across flats F",
+    "9/16 in (14.29 mm)"
+   ],
+   [
+    "Width across corners G (min–max)",
+    "0.628–0.650 in (15.95–16.51 mm)"
+   ],
+   [
+    "Head height H",
+    "15/64 in (0.226–0.243 in / 5.74–6.17 mm)"
+   ],
+   [
+    "Thread length LT (L ≤ 6 in)",
+    "full (L ≤ LT)"
+   ],
+   [
+    "Washer face (modelled)",
+    "Ø ≈ F min 0.551 in (14.00 mm), 0.015 in (0.38 mm) thick"
+   ],
+   [
+    "Grade / finish",
+    "SAE J429 Grade 5, zinc plated; 3 radial head lines"
+   ],
+   [
+    "Origin",
+    "Underside of head (bearing face)"
+   ]
+  ],
+  "tris": 10398,
+  "glb": "models/inchfast-hcs-3_8-16x1.glb",
+  "thumb": "thumbs/inchfast-hcs-3_8-16x1.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "Tanner Bolt — Grade 5/8 hex cap screw dimensions (ASME B18.2.1: F, G, H, LT)",
+    "url": "https://cdn2.shopify.com/s/files/1/0056/7856/3437/files/CapScrewgr5-8.pdf"
+   },
+   {
+    "label": "Aspen Fasteners — 1/4-20 Grade 5 zinc hex cap screw (3 radial lines 120° apart, washer face)",
+    "url": "https://www.aspenfasteners.com/1-4-20-x-3-hex-head-cap-screws-bolts-unc-coarse-thread-grade-5-steel-zinc/"
+   },
+   {
+    "label": "Engineering ToolBox — Unified UNC/UNF thread sizes and pitches",
+    "url": "https://www.engineeringtoolbox.com/unified-screw-threads-unc-unf-d_1809.html"
+   }
+  ],
+  "reference": "ASME B18.2.1 hex cap screw table: F basic, G min (rounded corners), mean of H min/max, LT = 2D + 1/4 in; thread to Unified 60° basic profile (pitch 1/TPI). Washer-face size approximated (F min dia., 0.015 in)."
+ },
+ {
+  "slug": "inchfast-hcs-3_8-16x1-1_2",
+  "name": "3/8-16 × 1-1/2 in hex cap screw (Grade 5)",
+  "family": "Hex cap screws (inch)",
+  "standard": "ASME B18.2.1 / SAE J429 Grade 5",
+  "category": "Hardware",
+  "key": "3/8-16 UNC · 1-1/2 in (38.1 mm) long · 9/16 in wrench",
+  "keywords": "3/8 3/8-16 hex bolt hex cap screw grade 5 zinc unc coarse inch sae 1-1/2 inch tap bolt",
+  "summary": "Finished hex cap screw, 3/8-16 UNC, 1-1/2 in long, partially threaded (1 in thread). 60° Unified helical thread with chamfered point, hex head with 30° top chamfer, washer face, and the three raised radial lines that mark Grade 5. Zinc-plated medium-carbon steel.",
+  "specs": [
+   [
+    "Thread",
+    "3/8-16 UNC (major Ø 0.375 in / 9.52 mm, pitch 1.587 mm)"
+   ],
+   [
+    "Length (under head)",
+    "1-1/2 in (38.10 mm)"
+   ],
+   [
+    "Width across flats F",
+    "9/16 in (14.29 mm)"
+   ],
+   [
+    "Width across corners G (min–max)",
+    "0.628–0.650 in (15.95–16.51 mm)"
+   ],
+   [
+    "Head height H",
+    "15/64 in (0.226–0.243 in / 5.74–6.17 mm)"
+   ],
+   [
+    "Thread length LT (L ≤ 6 in)",
+    "1 in (25.40 mm)"
+   ],
+   [
+    "Washer face (modelled)",
+    "Ø ≈ F min 0.551 in (14.00 mm), 0.015 in (0.38 mm) thick"
+   ],
+   [
+    "Grade / finish",
+    "SAE J429 Grade 5, zinc plated; 3 radial head lines"
+   ],
+   [
+    "Origin",
+    "Underside of head (bearing face)"
+   ]
+  ],
+  "tris": 15006,
+  "glb": "models/inchfast-hcs-3_8-16x1-1_2.glb",
+  "thumb": "thumbs/inchfast-hcs-3_8-16x1-1_2.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "Tanner Bolt — Grade 5/8 hex cap screw dimensions (ASME B18.2.1: F, G, H, LT)",
+    "url": "https://cdn2.shopify.com/s/files/1/0056/7856/3437/files/CapScrewgr5-8.pdf"
+   },
+   {
+    "label": "Aspen Fasteners — 1/4-20 Grade 5 zinc hex cap screw (3 radial lines 120° apart, washer face)",
+    "url": "https://www.aspenfasteners.com/1-4-20-x-3-hex-head-cap-screws-bolts-unc-coarse-thread-grade-5-steel-zinc/"
+   },
+   {
+    "label": "Engineering ToolBox — Unified UNC/UNF thread sizes and pitches",
+    "url": "https://www.engineeringtoolbox.com/unified-screw-threads-unc-unf-d_1809.html"
+   }
+  ],
+  "reference": "ASME B18.2.1 hex cap screw table: F basic, G min (rounded corners), mean of H min/max, LT = 2D + 1/4 in; thread to Unified 60° basic profile (pitch 1/TPI). Washer-face size approximated (F min dia., 0.015 in)."
+ },
+ {
+  "slug": "inchfast-hcs-3_8-16x2",
+  "name": "3/8-16 × 2 in hex cap screw (Grade 5)",
+  "family": "Hex cap screws (inch)",
+  "standard": "ASME B18.2.1 / SAE J429 Grade 5",
+  "category": "Hardware",
+  "key": "3/8-16 UNC · 2 in (50.8 mm) long · 9/16 in wrench",
+  "keywords": "3/8 3/8-16 hex bolt hex cap screw grade 5 zinc unc coarse inch sae 2 inch tap bolt",
+  "summary": "Finished hex cap screw, 3/8-16 UNC, 2 in long, partially threaded (1 in thread). 60° Unified helical thread with chamfered point, hex head with 30° top chamfer, washer face, and the three raised radial lines that mark Grade 5. Zinc-plated medium-carbon steel.",
+  "specs": [
+   [
+    "Thread",
+    "3/8-16 UNC (major Ø 0.375 in / 9.52 mm, pitch 1.587 mm)"
+   ],
+   [
+    "Length (under head)",
+    "2 in (50.80 mm)"
+   ],
+   [
+    "Width across flats F",
+    "9/16 in (14.29 mm)"
+   ],
+   [
+    "Width across corners G (min–max)",
+    "0.628–0.650 in (15.95–16.51 mm)"
+   ],
+   [
+    "Head height H",
+    "15/64 in (0.226–0.243 in / 5.74–6.17 mm)"
+   ],
+   [
+    "Thread length LT (L ≤ 6 in)",
+    "1 in (25.40 mm)"
+   ],
+   [
+    "Washer face (modelled)",
+    "Ø ≈ F min 0.551 in (14.00 mm), 0.015 in (0.38 mm) thick"
+   ],
+   [
+    "Grade / finish",
+    "SAE J429 Grade 5, zinc plated; 3 radial head lines"
+   ],
+   [
+    "Origin",
+    "Underside of head (bearing face)"
+   ]
+  ],
+  "tris": 19614,
+  "glb": "models/inchfast-hcs-3_8-16x2.glb",
+  "thumb": "thumbs/inchfast-hcs-3_8-16x2.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "Tanner Bolt — Grade 5/8 hex cap screw dimensions (ASME B18.2.1: F, G, H, LT)",
+    "url": "https://cdn2.shopify.com/s/files/1/0056/7856/3437/files/CapScrewgr5-8.pdf"
+   },
+   {
+    "label": "Aspen Fasteners — 1/4-20 Grade 5 zinc hex cap screw (3 radial lines 120° apart, washer face)",
+    "url": "https://www.aspenfasteners.com/1-4-20-x-3-hex-head-cap-screws-bolts-unc-coarse-thread-grade-5-steel-zinc/"
+   },
+   {
+    "label": "Engineering ToolBox — Unified UNC/UNF thread sizes and pitches",
+    "url": "https://www.engineeringtoolbox.com/unified-screw-threads-unc-unf-d_1809.html"
+   }
+  ],
+  "reference": "ASME B18.2.1 hex cap screw table: F basic, G min (rounded corners), mean of H min/max, LT = 2D + 1/4 in; thread to Unified 60° basic profile (pitch 1/TPI). Washer-face size approximated (F min dia., 0.015 in)."
+ },
+ {
+  "slug": "inchfast-hcs-1_2-13x1_2",
+  "name": "1/2-13 × 1/2 in hex cap screw (Grade 5)",
+  "family": "Hex cap screws (inch)",
+  "standard": "ASME B18.2.1 / SAE J429 Grade 5",
+  "category": "Hardware",
+  "key": "1/2-13 UNC · 1/2 in (12.7 mm) long · 3/4 in wrench",
+  "keywords": "1/2 1/2-13 hex bolt hex cap screw grade 5 zinc unc coarse inch sae 1/2 inch tap bolt",
+  "summary": "Finished hex cap screw, 1/2-13 UNC, 1/2 in long, threaded to within ~2 pitches of the head. 60° Unified helical thread with chamfered point, hex head with 30° top chamfer, washer face, and the three raised radial lines that mark Grade 5. Zinc-plated medium-carbon steel.",
+  "specs": [
+   [
+    "Thread",
+    "1/2-13 UNC (major Ø 0.5 in / 12.70 mm, pitch 1.954 mm)"
+   ],
+   [
+    "Length (under head)",
+    "1/2 in (12.70 mm)"
+   ],
+   [
+    "Width across flats F",
+    "3/4 in (19.05 mm)"
+   ],
+   [
+    "Width across corners G (min–max)",
+    "0.840–0.866 in (21.34–22.00 mm)"
+   ],
+   [
+    "Head height H",
+    "5/16 in (0.302–0.323 in / 7.67–8.20 mm)"
+   ],
+   [
+    "Thread length LT (L ≤ 6 in)",
+    "full (L ≤ LT)"
+   ],
+   [
+    "Washer face (modelled)",
+    "Ø ≈ F min 0.736 in (18.69 mm), 0.015 in (0.38 mm) thick"
+   ],
+   [
+    "Grade / finish",
+    "SAE J429 Grade 5, zinc plated; 3 radial head lines"
+   ],
+   [
+    "Origin",
+    "Underside of head (bearing face)"
+   ]
+  ],
+  "tris": 4926,
+  "glb": "models/inchfast-hcs-1_2-13x1_2.glb",
+  "thumb": "thumbs/inchfast-hcs-1_2-13x1_2.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "Tanner Bolt — Grade 5/8 hex cap screw dimensions (ASME B18.2.1: F, G, H, LT)",
+    "url": "https://cdn2.shopify.com/s/files/1/0056/7856/3437/files/CapScrewgr5-8.pdf"
+   },
+   {
+    "label": "Aspen Fasteners — 1/4-20 Grade 5 zinc hex cap screw (3 radial lines 120° apart, washer face)",
+    "url": "https://www.aspenfasteners.com/1-4-20-x-3-hex-head-cap-screws-bolts-unc-coarse-thread-grade-5-steel-zinc/"
+   },
+   {
+    "label": "Engineering ToolBox — Unified UNC/UNF thread sizes and pitches",
+    "url": "https://www.engineeringtoolbox.com/unified-screw-threads-unc-unf-d_1809.html"
+   }
+  ],
+  "reference": "ASME B18.2.1 hex cap screw table: F basic, G min (rounded corners), mean of H min/max, LT = 2D + 1/4 in; thread to Unified 60° basic profile (pitch 1/TPI). Washer-face size approximated (F min dia., 0.015 in)."
+ },
+ {
+  "slug": "inchfast-hcs-1_2-13x3_4",
+  "name": "1/2-13 × 3/4 in hex cap screw (Grade 5)",
+  "family": "Hex cap screws (inch)",
+  "standard": "ASME B18.2.1 / SAE J429 Grade 5",
+  "category": "Hardware",
+  "key": "1/2-13 UNC · 3/4 in (19.0 mm) long · 3/4 in wrench",
+  "keywords": "1/2 1/2-13 hex bolt hex cap screw grade 5 zinc unc coarse inch sae 3/4 inch tap bolt",
+  "summary": "Finished hex cap screw, 1/2-13 UNC, 3/4 in long, threaded to within ~2 pitches of the head. 60° Unified helical thread with chamfered point, hex head with 30° top chamfer, washer face, and the three raised radial lines that mark Grade 5. Zinc-plated medium-carbon steel.",
+  "specs": [
+   [
+    "Thread",
+    "1/2-13 UNC (major Ø 0.5 in / 12.70 mm, pitch 1.954 mm)"
+   ],
+   [
+    "Length (under head)",
+    "3/4 in (19.05 mm)"
+   ],
+   [
+    "Width across flats F",
+    "3/4 in (19.05 mm)"
+   ],
+   [
+    "Width across corners G (min–max)",
+    "0.840–0.866 in (21.34–22.00 mm)"
+   ],
+   [
+    "Head height H",
+    "5/16 in (0.302–0.323 in / 7.67–8.20 mm)"
+   ],
+   [
+    "Thread length LT (L ≤ 6 in)",
+    "full (L ≤ LT)"
+   ],
+   [
+    "Washer face (modelled)",
+    "Ø ≈ F min 0.736 in (18.69 mm), 0.015 in (0.38 mm) thick"
+   ],
+   [
+    "Grade / finish",
+    "SAE J429 Grade 5, zinc plated; 3 radial head lines"
+   ],
+   [
+    "Origin",
+    "Underside of head (bearing face)"
+   ]
+  ],
+  "tris": 6798,
+  "glb": "models/inchfast-hcs-1_2-13x3_4.glb",
+  "thumb": "thumbs/inchfast-hcs-1_2-13x3_4.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "Tanner Bolt — Grade 5/8 hex cap screw dimensions (ASME B18.2.1: F, G, H, LT)",
+    "url": "https://cdn2.shopify.com/s/files/1/0056/7856/3437/files/CapScrewgr5-8.pdf"
+   },
+   {
+    "label": "Aspen Fasteners — 1/4-20 Grade 5 zinc hex cap screw (3 radial lines 120° apart, washer face)",
+    "url": "https://www.aspenfasteners.com/1-4-20-x-3-hex-head-cap-screws-bolts-unc-coarse-thread-grade-5-steel-zinc/"
+   },
+   {
+    "label": "Engineering ToolBox — Unified UNC/UNF thread sizes and pitches",
+    "url": "https://www.engineeringtoolbox.com/unified-screw-threads-unc-unf-d_1809.html"
+   }
+  ],
+  "reference": "ASME B18.2.1 hex cap screw table: F basic, G min (rounded corners), mean of H min/max, LT = 2D + 1/4 in; thread to Unified 60° basic profile (pitch 1/TPI). Washer-face size approximated (F min dia., 0.015 in)."
+ },
+ {
+  "slug": "inchfast-hcs-1_2-13x1",
+  "name": "1/2-13 × 1 in hex cap screw (Grade 5)",
+  "family": "Hex cap screws (inch)",
+  "standard": "ASME B18.2.1 / SAE J429 Grade 5",
+  "category": "Hardware",
+  "key": "1/2-13 UNC · 1 in (25.4 mm) long · 3/4 in wrench",
+  "keywords": "1/2 1/2-13 hex bolt hex cap screw grade 5 zinc unc coarse inch sae 1 inch tap bolt",
+  "summary": "Finished hex cap screw, 1/2-13 UNC, 1 in long, threaded to within ~2 pitches of the head. 60° Unified helical thread with chamfered point, hex head with 30° top chamfer, washer face, and the three raised radial lines that mark Grade 5. Zinc-plated medium-carbon steel.",
+  "specs": [
+   [
+    "Thread",
+    "1/2-13 UNC (major Ø 0.5 in / 12.70 mm, pitch 1.954 mm)"
+   ],
+   [
+    "Length (under head)",
+    "1 in (25.40 mm)"
+   ],
+   [
+    "Width across flats F",
+    "3/4 in (19.05 mm)"
+   ],
+   [
+    "Width across corners G (min–max)",
+    "0.840–0.866 in (21.34–22.00 mm)"
+   ],
+   [
+    "Head height H",
+    "5/16 in (0.302–0.323 in / 7.67–8.20 mm)"
+   ],
+   [
+    "Thread length LT (L ≤ 6 in)",
+    "full (L ≤ LT)"
+   ],
+   [
+    "Washer face (modelled)",
+    "Ø ≈ F min 0.736 in (18.69 mm), 0.015 in (0.38 mm) thick"
+   ],
+   [
+    "Grade / finish",
+    "SAE J429 Grade 5, zinc plated; 3 radial head lines"
+   ],
+   [
+    "Origin",
+    "Underside of head (bearing face)"
+   ]
+  ],
+  "tris": 8670,
+  "glb": "models/inchfast-hcs-1_2-13x1.glb",
+  "thumb": "thumbs/inchfast-hcs-1_2-13x1.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "Tanner Bolt — Grade 5/8 hex cap screw dimensions (ASME B18.2.1: F, G, H, LT)",
+    "url": "https://cdn2.shopify.com/s/files/1/0056/7856/3437/files/CapScrewgr5-8.pdf"
+   },
+   {
+    "label": "Aspen Fasteners — 1/4-20 Grade 5 zinc hex cap screw (3 radial lines 120° apart, washer face)",
+    "url": "https://www.aspenfasteners.com/1-4-20-x-3-hex-head-cap-screws-bolts-unc-coarse-thread-grade-5-steel-zinc/"
+   },
+   {
+    "label": "Engineering ToolBox — Unified UNC/UNF thread sizes and pitches",
+    "url": "https://www.engineeringtoolbox.com/unified-screw-threads-unc-unf-d_1809.html"
+   }
+  ],
+  "reference": "ASME B18.2.1 hex cap screw table: F basic, G min (rounded corners), mean of H min/max, LT = 2D + 1/4 in; thread to Unified 60° basic profile (pitch 1/TPI). Washer-face size approximated (F min dia., 0.015 in)."
+ },
+ {
+  "slug": "inchfast-hcs-1_2-13x1-1_2",
+  "name": "1/2-13 × 1-1/2 in hex cap screw (Grade 5)",
+  "family": "Hex cap screws (inch)",
+  "standard": "ASME B18.2.1 / SAE J429 Grade 5",
+  "category": "Hardware",
+  "key": "1/2-13 UNC · 1-1/2 in (38.1 mm) long · 3/4 in wrench",
+  "keywords": "1/2 1/2-13 hex bolt hex cap screw grade 5 zinc unc coarse inch sae 1-1/2 inch tap bolt",
+  "summary": "Finished hex cap screw, 1/2-13 UNC, 1-1/2 in long, partially threaded (1.25 in thread). 60° Unified helical thread with chamfered point, hex head with 30° top chamfer, washer face, and the three raised radial lines that mark Grade 5. Zinc-plated medium-carbon steel.",
+  "specs": [
+   [
+    "Thread",
+    "1/2-13 UNC (major Ø 0.5 in / 12.70 mm, pitch 1.954 mm)"
+   ],
+   [
+    "Length (under head)",
+    "1-1/2 in (38.10 mm)"
+   ],
+   [
+    "Width across flats F",
+    "3/4 in (19.05 mm)"
+   ],
+   [
+    "Width across corners G (min–max)",
+    "0.840–0.866 in (21.34–22.00 mm)"
+   ],
+   [
+    "Head height H",
+    "5/16 in (0.302–0.323 in / 7.67–8.20 mm)"
+   ],
+   [
+    "Thread length LT (L ≤ 6 in)",
+    "1.25 in (31.75 mm)"
+   ],
+   [
+    "Washer face (modelled)",
+    "Ø ≈ F min 0.736 in (18.69 mm), 0.015 in (0.38 mm) thick"
+   ],
+   [
+    "Grade / finish",
+    "SAE J429 Grade 5, zinc plated; 3 radial head lines"
+   ],
+   [
+    "Origin",
+    "Underside of head (bearing face)"
+   ]
+  ],
+  "tris": 12414,
+  "glb": "models/inchfast-hcs-1_2-13x1-1_2.glb",
+  "thumb": "thumbs/inchfast-hcs-1_2-13x1-1_2.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "Tanner Bolt — Grade 5/8 hex cap screw dimensions (ASME B18.2.1: F, G, H, LT)",
+    "url": "https://cdn2.shopify.com/s/files/1/0056/7856/3437/files/CapScrewgr5-8.pdf"
+   },
+   {
+    "label": "Aspen Fasteners — 1/4-20 Grade 5 zinc hex cap screw (3 radial lines 120° apart, washer face)",
+    "url": "https://www.aspenfasteners.com/1-4-20-x-3-hex-head-cap-screws-bolts-unc-coarse-thread-grade-5-steel-zinc/"
+   },
+   {
+    "label": "Engineering ToolBox — Unified UNC/UNF thread sizes and pitches",
+    "url": "https://www.engineeringtoolbox.com/unified-screw-threads-unc-unf-d_1809.html"
+   }
+  ],
+  "reference": "ASME B18.2.1 hex cap screw table: F basic, G min (rounded corners), mean of H min/max, LT = 2D + 1/4 in; thread to Unified 60° basic profile (pitch 1/TPI). Washer-face size approximated (F min dia., 0.015 in)."
+ },
+ {
+  "slug": "inchfast-hcs-1_2-13x2",
+  "name": "1/2-13 × 2 in hex cap screw (Grade 5)",
+  "family": "Hex cap screws (inch)",
+  "standard": "ASME B18.2.1 / SAE J429 Grade 5",
+  "category": "Hardware",
+  "key": "1/2-13 UNC · 2 in (50.8 mm) long · 3/4 in wrench",
+  "keywords": "1/2 1/2-13 hex bolt hex cap screw grade 5 zinc unc coarse inch sae 2 inch tap bolt",
+  "summary": "Finished hex cap screw, 1/2-13 UNC, 2 in long, partially threaded (1.25 in thread). 60° Unified helical thread with chamfered point, hex head with 30° top chamfer, washer face, and the three raised radial lines that mark Grade 5. Zinc-plated medium-carbon steel.",
+  "specs": [
+   [
+    "Thread",
+    "1/2-13 UNC (major Ø 0.5 in / 12.70 mm, pitch 1.954 mm)"
+   ],
+   [
+    "Length (under head)",
+    "2 in (50.80 mm)"
+   ],
+   [
+    "Width across flats F",
+    "3/4 in (19.05 mm)"
+   ],
+   [
+    "Width across corners G (min–max)",
+    "0.840–0.866 in (21.34–22.00 mm)"
+   ],
+   [
+    "Head height H",
+    "5/16 in (0.302–0.323 in / 7.67–8.20 mm)"
+   ],
+   [
+    "Thread length LT (L ≤ 6 in)",
+    "1.25 in (31.75 mm)"
+   ],
+   [
+    "Washer face (modelled)",
+    "Ø ≈ F min 0.736 in (18.69 mm), 0.015 in (0.38 mm) thick"
+   ],
+   [
+    "Grade / finish",
+    "SAE J429 Grade 5, zinc plated; 3 radial head lines"
+   ],
+   [
+    "Origin",
+    "Underside of head (bearing face)"
+   ]
+  ],
+  "tris": 16158,
+  "glb": "models/inchfast-hcs-1_2-13x2.glb",
+  "thumb": "thumbs/inchfast-hcs-1_2-13x2.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "Tanner Bolt — Grade 5/8 hex cap screw dimensions (ASME B18.2.1: F, G, H, LT)",
+    "url": "https://cdn2.shopify.com/s/files/1/0056/7856/3437/files/CapScrewgr5-8.pdf"
+   },
+   {
+    "label": "Aspen Fasteners — 1/4-20 Grade 5 zinc hex cap screw (3 radial lines 120° apart, washer face)",
+    "url": "https://www.aspenfasteners.com/1-4-20-x-3-hex-head-cap-screws-bolts-unc-coarse-thread-grade-5-steel-zinc/"
+   },
+   {
+    "label": "Engineering ToolBox — Unified UNC/UNF thread sizes and pitches",
+    "url": "https://www.engineeringtoolbox.com/unified-screw-threads-unc-unf-d_1809.html"
+   }
+  ],
+  "reference": "ASME B18.2.1 hex cap screw table: F basic, G min (rounded corners), mean of H min/max, LT = 2D + 1/4 in; thread to Unified 60° basic profile (pitch 1/TPI). Washer-face size approximated (F min dia., 0.015 in)."
+ },
+ {
+  "slug": "inchfast-shcs-4-40x1_4",
+  "name": "#4-40 × 1/4 in socket head cap screw",
+  "family": "Socket head cap screws (inch)",
+  "standard": "ASME B18.3 / ASTM A574",
+  "category": "Hardware",
+  "key": "#4-40 UNC · 1/4 in (6.35 mm) long · 3/32 in hex key",
+  "keywords": "#4 #4-40 allen bolt socket head cap screw shcs black oxide alloy inch unc 1/4 inch",
+  "summary": "Hexagon socket head cap screw, #4-40 UNC, 1/4 in long, fully threaded. True 60° Unified helical thread, chamfered head edges, drill-point socket bottom; plain (unknurled) head, which the standard allows. Black-oxide alloy steel.",
+  "specs": [
+   [
+    "Thread",
+    "#4-40 UNC (major Ø 0.112 in / 2.84 mm, pitch 0.635 mm)"
+   ],
+   [
+    "Length (under head)",
+    "1/4 in (6.35 mm)"
+   ],
+   [
+    "Head diameter A (max)",
+    "0.183 in (4.65 mm)"
+   ],
+   [
+    "Head height H (max)",
+    "0.112 in (2.84 mm)"
+   ],
+   [
+    "Hex socket J",
+    "3/32 in (2.38 mm)"
+   ],
+   [
+    "Key engagement T (min)",
+    "0.051 in (1.30 mm)"
+   ],
+   [
+    "Thread length LT",
+    "full (L ≤ LT)"
+   ],
+   [
+    "Material",
+    "Alloy steel (ASTM A574), black oxide"
+   ],
+   [
+    "Origin",
+    "Underside of head (bearing face)"
+   ]
+  ],
+  "tris": 4694,
+  "glb": "models/inchfast-shcs-4-40x1_4.glb",
+  "thumb": "thumbs/inchfast-shcs-4-40x1_4.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "Tanner Bolt — Alloy socket head cap screw dimensions (ASME B18.3: A, H, J, T, LT)",
+    "url": "https://cdn2.shopify.com/s/files/1/0056/7856/3437/files/Socketscapalloy.pdf"
+   },
+   {
+    "label": "AMES — Socket head cap screw notes (plain or knurled head, full-thread rule)",
+    "url": "https://amesweb.info/Fasteners/Screws/Socket-Head-Cap-Screw-Dimensions.aspx"
+   },
+   {
+    "label": "Engineering ToolBox — Unified UNC/UNF thread sizes and pitches",
+    "url": "https://www.engineeringtoolbox.com/unified-screw-threads-unc-unf-d_1809.html"
+   }
+  ],
+  "reference": "ASME B18.3 inch SHCS table: A max, H max, J, T min, LT (fully threaded when L ≤ LT); thread to Unified 60° basic profile."
+ },
+ {
+  "slug": "inchfast-shcs-4-40x3_8",
+  "name": "#4-40 × 3/8 in socket head cap screw",
+  "family": "Socket head cap screws (inch)",
+  "standard": "ASME B18.3 / ASTM A574",
+  "category": "Hardware",
+  "key": "#4-40 UNC · 3/8 in (9.52 mm) long · 3/32 in hex key",
+  "keywords": "#4 #4-40 allen bolt socket head cap screw shcs black oxide alloy inch unc 3/8 inch",
+  "summary": "Hexagon socket head cap screw, #4-40 UNC, 3/8 in long, fully threaded. True 60° Unified helical thread, chamfered head edges, drill-point socket bottom; plain (unknurled) head, which the standard allows. Black-oxide alloy steel.",
+  "specs": [
+   [
+    "Thread",
+    "#4-40 UNC (major Ø 0.112 in / 2.84 mm, pitch 0.635 mm)"
+   ],
+   [
+    "Length (under head)",
+    "3/8 in (9.52 mm)"
+   ],
+   [
+    "Head diameter A (max)",
+    "0.183 in (4.65 mm)"
+   ],
+   [
+    "Head height H (max)",
+    "0.112 in (2.84 mm)"
+   ],
+   [
+    "Hex socket J",
+    "3/32 in (2.38 mm)"
+   ],
+   [
+    "Key engagement T (min)",
+    "0.051 in (1.30 mm)"
+   ],
+   [
+    "Thread length LT",
+    "full (L ≤ LT)"
+   ],
+   [
+    "Material",
+    "Alloy steel (ASTM A574), black oxide"
+   ],
+   [
+    "Origin",
+    "Underside of head (bearing face)"
+   ]
+  ],
+  "tris": 6614,
+  "glb": "models/inchfast-shcs-4-40x3_8.glb",
+  "thumb": "thumbs/inchfast-shcs-4-40x3_8.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "Tanner Bolt — Alloy socket head cap screw dimensions (ASME B18.3: A, H, J, T, LT)",
+    "url": "https://cdn2.shopify.com/s/files/1/0056/7856/3437/files/Socketscapalloy.pdf"
+   },
+   {
+    "label": "AMES — Socket head cap screw notes (plain or knurled head, full-thread rule)",
+    "url": "https://amesweb.info/Fasteners/Screws/Socket-Head-Cap-Screw-Dimensions.aspx"
+   },
+   {
+    "label": "Engineering ToolBox — Unified UNC/UNF thread sizes and pitches",
+    "url": "https://www.engineeringtoolbox.com/unified-screw-threads-unc-unf-d_1809.html"
+   }
+  ],
+  "reference": "ASME B18.3 inch SHCS table: A max, H max, J, T min, LT (fully threaded when L ≤ LT); thread to Unified 60° basic profile."
+ },
+ {
+  "slug": "inchfast-shcs-4-40x1_2",
+  "name": "#4-40 × 1/2 in socket head cap screw",
+  "family": "Socket head cap screws (inch)",
+  "standard": "ASME B18.3 / ASTM A574",
+  "category": "Hardware",
+  "key": "#4-40 UNC · 1/2 in (12.70 mm) long · 3/32 in hex key",
+  "keywords": "#4 #4-40 allen bolt socket head cap screw shcs black oxide alloy inch unc 1/2 inch",
+  "summary": "Hexagon socket head cap screw, #4-40 UNC, 1/2 in long, fully threaded. True 60° Unified helical thread, chamfered head edges, drill-point socket bottom; plain (unknurled) head, which the standard allows. Black-oxide alloy steel.",
+  "specs": [
+   [
+    "Thread",
+    "#4-40 UNC (major Ø 0.112 in / 2.84 mm, pitch 0.635 mm)"
+   ],
+   [
+    "Length (under head)",
+    "1/2 in (12.70 mm)"
+   ],
+   [
+    "Head diameter A (max)",
+    "0.183 in (4.65 mm)"
+   ],
+   [
+    "Head height H (max)",
+    "0.112 in (2.84 mm)"
+   ],
+   [
+    "Hex socket J",
+    "3/32 in (2.38 mm)"
+   ],
+   [
+    "Key engagement T (min)",
+    "0.051 in (1.30 mm)"
+   ],
+   [
+    "Thread length LT",
+    "full (L ≤ LT)"
+   ],
+   [
+    "Material",
+    "Alloy steel (ASTM A574), black oxide"
+   ],
+   [
+    "Origin",
+    "Underside of head (bearing face)"
+   ]
+  ],
+  "tris": 8534,
+  "glb": "models/inchfast-shcs-4-40x1_2.glb",
+  "thumb": "thumbs/inchfast-shcs-4-40x1_2.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "Tanner Bolt — Alloy socket head cap screw dimensions (ASME B18.3: A, H, J, T, LT)",
+    "url": "https://cdn2.shopify.com/s/files/1/0056/7856/3437/files/Socketscapalloy.pdf"
+   },
+   {
+    "label": "AMES — Socket head cap screw notes (plain or knurled head, full-thread rule)",
+    "url": "https://amesweb.info/Fasteners/Screws/Socket-Head-Cap-Screw-Dimensions.aspx"
+   },
+   {
+    "label": "Engineering ToolBox — Unified UNC/UNF thread sizes and pitches",
+    "url": "https://www.engineeringtoolbox.com/unified-screw-threads-unc-unf-d_1809.html"
+   }
+  ],
+  "reference": "ASME B18.3 inch SHCS table: A max, H max, J, T min, LT (fully threaded when L ≤ LT); thread to Unified 60° basic profile."
+ },
+ {
+  "slug": "inchfast-shcs-4-40x3_4",
+  "name": "#4-40 × 3/4 in socket head cap screw",
+  "family": "Socket head cap screws (inch)",
+  "standard": "ASME B18.3 / ASTM A574",
+  "category": "Hardware",
+  "key": "#4-40 UNC · 3/4 in (19.05 mm) long · 3/32 in hex key",
+  "keywords": "#4 #4-40 allen bolt socket head cap screw shcs black oxide alloy inch unc 3/4 inch",
+  "summary": "Hexagon socket head cap screw, #4-40 UNC, 3/4 in long, fully threaded. True 60° Unified helical thread, chamfered head edges, drill-point socket bottom; plain (unknurled) head, which the standard allows. Black-oxide alloy steel.",
+  "specs": [
+   [
+    "Thread",
+    "#4-40 UNC (major Ø 0.112 in / 2.84 mm, pitch 0.635 mm)"
+   ],
+   [
+    "Length (under head)",
+    "3/4 in (19.05 mm)"
+   ],
+   [
+    "Head diameter A (max)",
+    "0.183 in (4.65 mm)"
+   ],
+   [
+    "Head height H (max)",
+    "0.112 in (2.84 mm)"
+   ],
+   [
+    "Hex socket J",
+    "3/32 in (2.38 mm)"
+   ],
+   [
+    "Key engagement T (min)",
+    "0.051 in (1.30 mm)"
+   ],
+   [
+    "Thread length LT",
+    "full (L ≤ LT)"
+   ],
+   [
+    "Material",
+    "Alloy steel (ASTM A574), black oxide"
+   ],
+   [
+    "Origin",
+    "Underside of head (bearing face)"
+   ]
+  ],
+  "tris": 12374,
+  "glb": "models/inchfast-shcs-4-40x3_4.glb",
+  "thumb": "thumbs/inchfast-shcs-4-40x3_4.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "Tanner Bolt — Alloy socket head cap screw dimensions (ASME B18.3: A, H, J, T, LT)",
+    "url": "https://cdn2.shopify.com/s/files/1/0056/7856/3437/files/Socketscapalloy.pdf"
+   },
+   {
+    "label": "AMES — Socket head cap screw notes (plain or knurled head, full-thread rule)",
+    "url": "https://amesweb.info/Fasteners/Screws/Socket-Head-Cap-Screw-Dimensions.aspx"
+   },
+   {
+    "label": "Engineering ToolBox — Unified UNC/UNF thread sizes and pitches",
+    "url": "https://www.engineeringtoolbox.com/unified-screw-threads-unc-unf-d_1809.html"
+   }
+  ],
+  "reference": "ASME B18.3 inch SHCS table: A max, H max, J, T min, LT (fully threaded when L ≤ LT); thread to Unified 60° basic profile."
+ },
+ {
+  "slug": "inchfast-shcs-4-40x1",
+  "name": "#4-40 × 1 in socket head cap screw",
+  "family": "Socket head cap screws (inch)",
+  "standard": "ASME B18.3 / ASTM A574",
+  "category": "Hardware",
+  "key": "#4-40 UNC · 1 in (25.40 mm) long · 3/32 in hex key",
+  "keywords": "#4 #4-40 allen bolt socket head cap screw shcs black oxide alloy inch unc 1 inch",
+  "summary": "Hexagon socket head cap screw, #4-40 UNC, 1 in long, partially threaded (0.75 in thread). True 60° Unified helical thread, chamfered head edges, drill-point socket bottom; plain (unknurled) head, which the standard allows. Black-oxide alloy steel.",
+  "specs": [
+   [
+    "Thread",
+    "#4-40 UNC (major Ø 0.112 in / 2.84 mm, pitch 0.635 mm)"
+   ],
+   [
+    "Length (under head)",
+    "1 in (25.40 mm)"
+   ],
+   [
+    "Head diameter A (max)",
+    "0.183 in (4.65 mm)"
+   ],
+   [
+    "Head height H (max)",
+    "0.112 in (2.84 mm)"
+   ],
+   [
+    "Hex socket J",
+    "3/32 in (2.38 mm)"
+   ],
+   [
+    "Key engagement T (min)",
+    "0.051 in (1.30 mm)"
+   ],
+   [
+    "Thread length LT",
+    "0.75 in (19.05 mm)"
+   ],
+   [
+    "Material",
+    "Alloy steel (ASTM A574), black oxide"
+   ],
+   [
+    "Origin",
+    "Underside of head (bearing face)"
+   ]
+  ],
+  "tris": 16214,
+  "glb": "models/inchfast-shcs-4-40x1.glb",
+  "thumb": "thumbs/inchfast-shcs-4-40x1.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "Tanner Bolt — Alloy socket head cap screw dimensions (ASME B18.3: A, H, J, T, LT)",
+    "url": "https://cdn2.shopify.com/s/files/1/0056/7856/3437/files/Socketscapalloy.pdf"
+   },
+   {
+    "label": "AMES — Socket head cap screw notes (plain or knurled head, full-thread rule)",
+    "url": "https://amesweb.info/Fasteners/Screws/Socket-Head-Cap-Screw-Dimensions.aspx"
+   },
+   {
+    "label": "Engineering ToolBox — Unified UNC/UNF thread sizes and pitches",
+    "url": "https://www.engineeringtoolbox.com/unified-screw-threads-unc-unf-d_1809.html"
+   }
+  ],
+  "reference": "ASME B18.3 inch SHCS table: A max, H max, J, T min, LT (fully threaded when L ≤ LT); thread to Unified 60° basic profile."
+ },
+ {
+  "slug": "inchfast-shcs-6-32x1_4",
+  "name": "#6-32 × 1/4 in socket head cap screw",
+  "family": "Socket head cap screws (inch)",
+  "standard": "ASME B18.3 / ASTM A574",
+  "category": "Hardware",
+  "key": "#6-32 UNC · 1/4 in (6.35 mm) long · 7/64 in hex key",
+  "keywords": "#6 #6-32 allen bolt socket head cap screw shcs black oxide alloy inch unc 1/4 inch",
+  "summary": "Hexagon socket head cap screw, #6-32 UNC, 1/4 in long, fully threaded. True 60° Unified helical thread, chamfered head edges, drill-point socket bottom; plain (unknurled) head, which the standard allows. Black-oxide alloy steel.",
+  "specs": [
+   [
+    "Thread",
+    "#6-32 UNC (major Ø 0.138 in / 3.51 mm, pitch 0.794 mm)"
+   ],
+   [
+    "Length (under head)",
+    "1/4 in (6.35 mm)"
+   ],
+   [
+    "Head diameter A (max)",
+    "0.226 in (5.74 mm)"
+   ],
+   [
+    "Head height H (max)",
+    "0.138 in (3.51 mm)"
+   ],
+   [
+    "Hex socket J",
+    "7/64 in (2.78 mm)"
+   ],
+   [
+    "Key engagement T (min)",
+    "0.064 in (1.63 mm)"
+   ],
+   [
+    "Thread length LT",
+    "full (L ≤ LT)"
+   ],
+   [
+    "Material",
+    "Alloy steel (ASTM A574), black oxide"
+   ],
+   [
+    "Origin",
+    "Underside of head (bearing face)"
+   ]
+  ],
+  "tris": 3926,
+  "glb": "models/inchfast-shcs-6-32x1_4.glb",
+  "thumb": "thumbs/inchfast-shcs-6-32x1_4.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "Tanner Bolt — Alloy socket head cap screw dimensions (ASME B18.3: A, H, J, T, LT)",
+    "url": "https://cdn2.shopify.com/s/files/1/0056/7856/3437/files/Socketscapalloy.pdf"
+   },
+   {
+    "label": "AMES — Socket head cap screw notes (plain or knurled head, full-thread rule)",
+    "url": "https://amesweb.info/Fasteners/Screws/Socket-Head-Cap-Screw-Dimensions.aspx"
+   },
+   {
+    "label": "Engineering ToolBox — Unified UNC/UNF thread sizes and pitches",
+    "url": "https://www.engineeringtoolbox.com/unified-screw-threads-unc-unf-d_1809.html"
+   }
+  ],
+  "reference": "ASME B18.3 inch SHCS table: A max, H max, J, T min, LT (fully threaded when L ≤ LT); thread to Unified 60° basic profile."
+ },
+ {
+  "slug": "inchfast-shcs-6-32x3_8",
+  "name": "#6-32 × 3/8 in socket head cap screw",
+  "family": "Socket head cap screws (inch)",
+  "standard": "ASME B18.3 / ASTM A574",
+  "category": "Hardware",
+  "key": "#6-32 UNC · 3/8 in (9.52 mm) long · 7/64 in hex key",
+  "keywords": "#6 #6-32 allen bolt socket head cap screw shcs black oxide alloy inch unc 3/8 inch",
+  "summary": "Hexagon socket head cap screw, #6-32 UNC, 3/8 in long, fully threaded. True 60° Unified helical thread, chamfered head edges, drill-point socket bottom; plain (unknurled) head, which the standard allows. Black-oxide alloy steel.",
+  "specs": [
+   [
+    "Thread",
+    "#6-32 UNC (major Ø 0.138 in / 3.51 mm, pitch 0.794 mm)"
+   ],
+   [
+    "Length (under head)",
+    "3/8 in (9.52 mm)"
+   ],
+   [
+    "Head diameter A (max)",
+    "0.226 in (5.74 mm)"
+   ],
+   [
+    "Head height H (max)",
+    "0.138 in (3.51 mm)"
+   ],
+   [
+    "Hex socket J",
+    "7/64 in (2.78 mm)"
+   ],
+   [
+    "Key engagement T (min)",
+    "0.064 in (1.63 mm)"
+   ],
+   [
+    "Thread length LT",
+    "full (L ≤ LT)"
+   ],
+   [
+    "Material",
+    "Alloy steel (ASTM A574), black oxide"
+   ],
+   [
+    "Origin",
+    "Underside of head (bearing face)"
+   ]
+  ],
+  "tris": 5462,
+  "glb": "models/inchfast-shcs-6-32x3_8.glb",
+  "thumb": "thumbs/inchfast-shcs-6-32x3_8.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "Tanner Bolt — Alloy socket head cap screw dimensions (ASME B18.3: A, H, J, T, LT)",
+    "url": "https://cdn2.shopify.com/s/files/1/0056/7856/3437/files/Socketscapalloy.pdf"
+   },
+   {
+    "label": "AMES — Socket head cap screw notes (plain or knurled head, full-thread rule)",
+    "url": "https://amesweb.info/Fasteners/Screws/Socket-Head-Cap-Screw-Dimensions.aspx"
+   },
+   {
+    "label": "Engineering ToolBox — Unified UNC/UNF thread sizes and pitches",
+    "url": "https://www.engineeringtoolbox.com/unified-screw-threads-unc-unf-d_1809.html"
+   }
+  ],
+  "reference": "ASME B18.3 inch SHCS table: A max, H max, J, T min, LT (fully threaded when L ≤ LT); thread to Unified 60° basic profile."
+ },
+ {
+  "slug": "inchfast-shcs-6-32x1_2",
+  "name": "#6-32 × 1/2 in socket head cap screw",
+  "family": "Socket head cap screws (inch)",
+  "standard": "ASME B18.3 / ASTM A574",
+  "category": "Hardware",
+  "key": "#6-32 UNC · 1/2 in (12.70 mm) long · 7/64 in hex key",
+  "keywords": "#6 #6-32 allen bolt socket head cap screw shcs black oxide alloy inch unc 1/2 inch",
+  "summary": "Hexagon socket head cap screw, #6-32 UNC, 1/2 in long, fully threaded. True 60° Unified helical thread, chamfered head edges, drill-point socket bottom; plain (unknurled) head, which the standard allows. Black-oxide alloy steel.",
+  "specs": [
+   [
+    "Thread",
+    "#6-32 UNC (major Ø 0.138 in / 3.51 mm, pitch 0.794 mm)"
+   ],
+   [
+    "Length (under head)",
+    "1/2 in (12.70 mm)"
+   ],
+   [
+    "Head diameter A (max)",
+    "0.226 in (5.74 mm)"
+   ],
+   [
+    "Head height H (max)",
+    "0.138 in (3.51 mm)"
+   ],
+   [
+    "Hex socket J",
+    "7/64 in (2.78 mm)"
+   ],
+   [
+    "Key engagement T (min)",
+    "0.064 in (1.63 mm)"
+   ],
+   [
+    "Thread length LT",
+    "full (L ≤ LT)"
+   ],
+   [
+    "Material",
+    "Alloy steel (ASTM A574), black oxide"
+   ],
+   [
+    "Origin",
+    "Underside of head (bearing face)"
+   ]
+  ],
+  "tris": 6998,
+  "glb": "models/inchfast-shcs-6-32x1_2.glb",
+  "thumb": "thumbs/inchfast-shcs-6-32x1_2.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "Tanner Bolt — Alloy socket head cap screw dimensions (ASME B18.3: A, H, J, T, LT)",
+    "url": "https://cdn2.shopify.com/s/files/1/0056/7856/3437/files/Socketscapalloy.pdf"
+   },
+   {
+    "label": "AMES — Socket head cap screw notes (plain or knurled head, full-thread rule)",
+    "url": "https://amesweb.info/Fasteners/Screws/Socket-Head-Cap-Screw-Dimensions.aspx"
+   },
+   {
+    "label": "Engineering ToolBox — Unified UNC/UNF thread sizes and pitches",
+    "url": "https://www.engineeringtoolbox.com/unified-screw-threads-unc-unf-d_1809.html"
+   }
+  ],
+  "reference": "ASME B18.3 inch SHCS table: A max, H max, J, T min, LT (fully threaded when L ≤ LT); thread to Unified 60° basic profile."
+ },
+ {
+  "slug": "inchfast-shcs-6-32x3_4",
+  "name": "#6-32 × 3/4 in socket head cap screw",
+  "family": "Socket head cap screws (inch)",
+  "standard": "ASME B18.3 / ASTM A574",
+  "category": "Hardware",
+  "key": "#6-32 UNC · 3/4 in (19.05 mm) long · 7/64 in hex key",
+  "keywords": "#6 #6-32 allen bolt socket head cap screw shcs black oxide alloy inch unc 3/4 inch",
+  "summary": "Hexagon socket head cap screw, #6-32 UNC, 3/4 in long, fully threaded. True 60° Unified helical thread, chamfered head edges, drill-point socket bottom; plain (unknurled) head, which the standard allows. Black-oxide alloy steel.",
+  "specs": [
+   [
+    "Thread",
+    "#6-32 UNC (major Ø 0.138 in / 3.51 mm, pitch 0.794 mm)"
+   ],
+   [
+    "Length (under head)",
+    "3/4 in (19.05 mm)"
+   ],
+   [
+    "Head diameter A (max)",
+    "0.226 in (5.74 mm)"
+   ],
+   [
+    "Head height H (max)",
+    "0.138 in (3.51 mm)"
+   ],
+   [
+    "Hex socket J",
+    "7/64 in (2.78 mm)"
+   ],
+   [
+    "Key engagement T (min)",
+    "0.064 in (1.63 mm)"
+   ],
+   [
+    "Thread length LT",
+    "full (L ≤ LT)"
+   ],
+   [
+    "Material",
+    "Alloy steel (ASTM A574), black oxide"
+   ],
+   [
+    "Origin",
+    "Underside of head (bearing face)"
+   ]
+  ],
+  "tris": 10070,
+  "glb": "models/inchfast-shcs-6-32x3_4.glb",
+  "thumb": "thumbs/inchfast-shcs-6-32x3_4.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "Tanner Bolt — Alloy socket head cap screw dimensions (ASME B18.3: A, H, J, T, LT)",
+    "url": "https://cdn2.shopify.com/s/files/1/0056/7856/3437/files/Socketscapalloy.pdf"
+   },
+   {
+    "label": "AMES — Socket head cap screw notes (plain or knurled head, full-thread rule)",
+    "url": "https://amesweb.info/Fasteners/Screws/Socket-Head-Cap-Screw-Dimensions.aspx"
+   },
+   {
+    "label": "Engineering ToolBox — Unified UNC/UNF thread sizes and pitches",
+    "url": "https://www.engineeringtoolbox.com/unified-screw-threads-unc-unf-d_1809.html"
+   }
+  ],
+  "reference": "ASME B18.3 inch SHCS table: A max, H max, J, T min, LT (fully threaded when L ≤ LT); thread to Unified 60° basic profile."
+ },
+ {
+  "slug": "inchfast-shcs-6-32x1",
+  "name": "#6-32 × 1 in socket head cap screw",
+  "family": "Socket head cap screws (inch)",
+  "standard": "ASME B18.3 / ASTM A574",
+  "category": "Hardware",
+  "key": "#6-32 UNC · 1 in (25.40 mm) long · 7/64 in hex key",
+  "keywords": "#6 #6-32 allen bolt socket head cap screw shcs black oxide alloy inch unc 1 inch",
+  "summary": "Hexagon socket head cap screw, #6-32 UNC, 1 in long, partially threaded (0.75 in thread). True 60° Unified helical thread, chamfered head edges, drill-point socket bottom; plain (unknurled) head, which the standard allows. Black-oxide alloy steel.",
+  "specs": [
+   [
+    "Thread",
+    "#6-32 UNC (major Ø 0.138 in / 3.51 mm, pitch 0.794 mm)"
+   ],
+   [
+    "Length (under head)",
+    "1 in (25.40 mm)"
+   ],
+   [
+    "Head diameter A (max)",
+    "0.226 in (5.74 mm)"
+   ],
+   [
+    "Head height H (max)",
+    "0.138 in (3.51 mm)"
+   ],
+   [
+    "Hex socket J",
+    "7/64 in (2.78 mm)"
+   ],
+   [
+    "Key engagement T (min)",
+    "0.064 in (1.63 mm)"
+   ],
+   [
+    "Thread length LT",
+    "0.75 in (19.05 mm)"
+   ],
+   [
+    "Material",
+    "Alloy steel (ASTM A574), black oxide"
+   ],
+   [
+    "Origin",
+    "Underside of head (bearing face)"
+   ]
+  ],
+  "tris": 13142,
+  "glb": "models/inchfast-shcs-6-32x1.glb",
+  "thumb": "thumbs/inchfast-shcs-6-32x1.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "Tanner Bolt — Alloy socket head cap screw dimensions (ASME B18.3: A, H, J, T, LT)",
+    "url": "https://cdn2.shopify.com/s/files/1/0056/7856/3437/files/Socketscapalloy.pdf"
+   },
+   {
+    "label": "AMES — Socket head cap screw notes (plain or knurled head, full-thread rule)",
+    "url": "https://amesweb.info/Fasteners/Screws/Socket-Head-Cap-Screw-Dimensions.aspx"
+   },
+   {
+    "label": "Engineering ToolBox — Unified UNC/UNF thread sizes and pitches",
+    "url": "https://www.engineeringtoolbox.com/unified-screw-threads-unc-unf-d_1809.html"
+   }
+  ],
+  "reference": "ASME B18.3 inch SHCS table: A max, H max, J, T min, LT (fully threaded when L ≤ LT); thread to Unified 60° basic profile."
+ },
+ {
+  "slug": "inchfast-shcs-8-32x1_4",
+  "name": "#8-32 × 1/4 in socket head cap screw",
+  "family": "Socket head cap screws (inch)",
+  "standard": "ASME B18.3 / ASTM A574",
+  "category": "Hardware",
+  "key": "#8-32 UNC · 1/4 in (6.35 mm) long · 9/64 in hex key",
+  "keywords": "#8 #8-32 allen bolt socket head cap screw shcs black oxide alloy inch unc 1/4 inch",
+  "summary": "Hexagon socket head cap screw, #8-32 UNC, 1/4 in long, fully threaded. True 60° Unified helical thread, chamfered head edges, drill-point socket bottom; plain (unknurled) head, which the standard allows. Black-oxide alloy steel.",
+  "specs": [
+   [
+    "Thread",
+    "#8-32 UNC (major Ø 0.164 in / 4.17 mm, pitch 0.794 mm)"
+   ],
+   [
+    "Length (under head)",
+    "1/4 in (6.35 mm)"
+   ],
+   [
+    "Head diameter A (max)",
+    "0.27 in (6.86 mm)"
+   ],
+   [
+    "Head height H (max)",
+    "0.164 in (4.17 mm)"
+   ],
+   [
+    "Hex socket J",
+    "9/64 in (3.57 mm)"
+   ],
+   [
+    "Key engagement T (min)",
+    "0.077 in (1.96 mm)"
+   ],
+   [
+    "Thread length LT",
+    "full (L ≤ LT)"
+   ],
+   [
+    "Material",
+    "Alloy steel (ASTM A574), black oxide"
+   ],
+   [
+    "Origin",
+    "Underside of head (bearing face)"
+   ]
+  ],
+  "tris": 3926,
+  "glb": "models/inchfast-shcs-8-32x1_4.glb",
+  "thumb": "thumbs/inchfast-shcs-8-32x1_4.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "Tanner Bolt — Alloy socket head cap screw dimensions (ASME B18.3: A, H, J, T, LT)",
+    "url": "https://cdn2.shopify.com/s/files/1/0056/7856/3437/files/Socketscapalloy.pdf"
+   },
+   {
+    "label": "AMES — Socket head cap screw notes (plain or knurled head, full-thread rule)",
+    "url": "https://amesweb.info/Fasteners/Screws/Socket-Head-Cap-Screw-Dimensions.aspx"
+   },
+   {
+    "label": "Engineering ToolBox — Unified UNC/UNF thread sizes and pitches",
+    "url": "https://www.engineeringtoolbox.com/unified-screw-threads-unc-unf-d_1809.html"
+   }
+  ],
+  "reference": "ASME B18.3 inch SHCS table: A max, H max, J, T min, LT (fully threaded when L ≤ LT); thread to Unified 60° basic profile."
+ },
+ {
+  "slug": "inchfast-shcs-8-32x3_8",
+  "name": "#8-32 × 3/8 in socket head cap screw",
+  "family": "Socket head cap screws (inch)",
+  "standard": "ASME B18.3 / ASTM A574",
+  "category": "Hardware",
+  "key": "#8-32 UNC · 3/8 in (9.52 mm) long · 9/64 in hex key",
+  "keywords": "#8 #8-32 allen bolt socket head cap screw shcs black oxide alloy inch unc 3/8 inch",
+  "summary": "Hexagon socket head cap screw, #8-32 UNC, 3/8 in long, fully threaded. True 60° Unified helical thread, chamfered head edges, drill-point socket bottom; plain (unknurled) head, which the standard allows. Black-oxide alloy steel.",
+  "specs": [
+   [
+    "Thread",
+    "#8-32 UNC (major Ø 0.164 in / 4.17 mm, pitch 0.794 mm)"
+   ],
+   [
+    "Length (under head)",
+    "3/8 in (9.52 mm)"
+   ],
+   [
+    "Head diameter A (max)",
+    "0.27 in (6.86 mm)"
+   ],
+   [
+    "Head height H (max)",
+    "0.164 in (4.17 mm)"
+   ],
+   [
+    "Hex socket J",
+    "9/64 in (3.57 mm)"
+   ],
+   [
+    "Key engagement T (min)",
+    "0.077 in (1.96 mm)"
+   ],
+   [
+    "Thread length LT",
+    "full (L ≤ LT)"
+   ],
+   [
+    "Material",
+    "Alloy steel (ASTM A574), black oxide"
+   ],
+   [
+    "Origin",
+    "Underside of head (bearing face)"
+   ]
+  ],
+  "tris": 5462,
+  "glb": "models/inchfast-shcs-8-32x3_8.glb",
+  "thumb": "thumbs/inchfast-shcs-8-32x3_8.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "Tanner Bolt — Alloy socket head cap screw dimensions (ASME B18.3: A, H, J, T, LT)",
+    "url": "https://cdn2.shopify.com/s/files/1/0056/7856/3437/files/Socketscapalloy.pdf"
+   },
+   {
+    "label": "AMES — Socket head cap screw notes (plain or knurled head, full-thread rule)",
+    "url": "https://amesweb.info/Fasteners/Screws/Socket-Head-Cap-Screw-Dimensions.aspx"
+   },
+   {
+    "label": "Engineering ToolBox — Unified UNC/UNF thread sizes and pitches",
+    "url": "https://www.engineeringtoolbox.com/unified-screw-threads-unc-unf-d_1809.html"
+   }
+  ],
+  "reference": "ASME B18.3 inch SHCS table: A max, H max, J, T min, LT (fully threaded when L ≤ LT); thread to Unified 60° basic profile."
+ },
+ {
+  "slug": "inchfast-shcs-8-32x1_2",
+  "name": "#8-32 × 1/2 in socket head cap screw",
+  "family": "Socket head cap screws (inch)",
+  "standard": "ASME B18.3 / ASTM A574",
+  "category": "Hardware",
+  "key": "#8-32 UNC · 1/2 in (12.70 mm) long · 9/64 in hex key",
+  "keywords": "#8 #8-32 allen bolt socket head cap screw shcs black oxide alloy inch unc 1/2 inch",
+  "summary": "Hexagon socket head cap screw, #8-32 UNC, 1/2 in long, fully threaded. True 60° Unified helical thread, chamfered head edges, drill-point socket bottom; plain (unknurled) head, which the standard allows. Black-oxide alloy steel.",
+  "specs": [
+   [
+    "Thread",
+    "#8-32 UNC (major Ø 0.164 in / 4.17 mm, pitch 0.794 mm)"
+   ],
+   [
+    "Length (under head)",
+    "1/2 in (12.70 mm)"
+   ],
+   [
+    "Head diameter A (max)",
+    "0.27 in (6.86 mm)"
+   ],
+   [
+    "Head height H (max)",
+    "0.164 in (4.17 mm)"
+   ],
+   [
+    "Hex socket J",
+    "9/64 in (3.57 mm)"
+   ],
+   [
+    "Key engagement T (min)",
+    "0.077 in (1.96 mm)"
+   ],
+   [
+    "Thread length LT",
+    "full (L ≤ LT)"
+   ],
+   [
+    "Material",
+    "Alloy steel (ASTM A574), black oxide"
+   ],
+   [
+    "Origin",
+    "Underside of head (bearing face)"
+   ]
+  ],
+  "tris": 6998,
+  "glb": "models/inchfast-shcs-8-32x1_2.glb",
+  "thumb": "thumbs/inchfast-shcs-8-32x1_2.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "Tanner Bolt — Alloy socket head cap screw dimensions (ASME B18.3: A, H, J, T, LT)",
+    "url": "https://cdn2.shopify.com/s/files/1/0056/7856/3437/files/Socketscapalloy.pdf"
+   },
+   {
+    "label": "AMES — Socket head cap screw notes (plain or knurled head, full-thread rule)",
+    "url": "https://amesweb.info/Fasteners/Screws/Socket-Head-Cap-Screw-Dimensions.aspx"
+   },
+   {
+    "label": "Engineering ToolBox — Unified UNC/UNF thread sizes and pitches",
+    "url": "https://www.engineeringtoolbox.com/unified-screw-threads-unc-unf-d_1809.html"
+   }
+  ],
+  "reference": "ASME B18.3 inch SHCS table: A max, H max, J, T min, LT (fully threaded when L ≤ LT); thread to Unified 60° basic profile."
+ },
+ {
+  "slug": "inchfast-shcs-8-32x3_4",
+  "name": "#8-32 × 3/4 in socket head cap screw",
+  "family": "Socket head cap screws (inch)",
+  "standard": "ASME B18.3 / ASTM A574",
+  "category": "Hardware",
+  "key": "#8-32 UNC · 3/4 in (19.05 mm) long · 9/64 in hex key",
+  "keywords": "#8 #8-32 allen bolt socket head cap screw shcs black oxide alloy inch unc 3/4 inch",
+  "summary": "Hexagon socket head cap screw, #8-32 UNC, 3/4 in long, fully threaded. True 60° Unified helical thread, chamfered head edges, drill-point socket bottom; plain (unknurled) head, which the standard allows. Black-oxide alloy steel.",
+  "specs": [
+   [
+    "Thread",
+    "#8-32 UNC (major Ø 0.164 in / 4.17 mm, pitch 0.794 mm)"
+   ],
+   [
+    "Length (under head)",
+    "3/4 in (19.05 mm)"
+   ],
+   [
+    "Head diameter A (max)",
+    "0.27 in (6.86 mm)"
+   ],
+   [
+    "Head height H (max)",
+    "0.164 in (4.17 mm)"
+   ],
+   [
+    "Hex socket J",
+    "9/64 in (3.57 mm)"
+   ],
+   [
+    "Key engagement T (min)",
+    "0.077 in (1.96 mm)"
+   ],
+   [
+    "Thread length LT",
+    "full (L ≤ LT)"
+   ],
+   [
+    "Material",
+    "Alloy steel (ASTM A574), black oxide"
+   ],
+   [
+    "Origin",
+    "Underside of head (bearing face)"
+   ]
+  ],
+  "tris": 10070,
+  "glb": "models/inchfast-shcs-8-32x3_4.glb",
+  "thumb": "thumbs/inchfast-shcs-8-32x3_4.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "Tanner Bolt — Alloy socket head cap screw dimensions (ASME B18.3: A, H, J, T, LT)",
+    "url": "https://cdn2.shopify.com/s/files/1/0056/7856/3437/files/Socketscapalloy.pdf"
+   },
+   {
+    "label": "AMES — Socket head cap screw notes (plain or knurled head, full-thread rule)",
+    "url": "https://amesweb.info/Fasteners/Screws/Socket-Head-Cap-Screw-Dimensions.aspx"
+   },
+   {
+    "label": "Engineering ToolBox — Unified UNC/UNF thread sizes and pitches",
+    "url": "https://www.engineeringtoolbox.com/unified-screw-threads-unc-unf-d_1809.html"
+   }
+  ],
+  "reference": "ASME B18.3 inch SHCS table: A max, H max, J, T min, LT (fully threaded when L ≤ LT); thread to Unified 60° basic profile."
+ },
+ {
+  "slug": "inchfast-shcs-8-32x1",
+  "name": "#8-32 × 1 in socket head cap screw",
+  "family": "Socket head cap screws (inch)",
+  "standard": "ASME B18.3 / ASTM A574",
+  "category": "Hardware",
+  "key": "#8-32 UNC · 1 in (25.40 mm) long · 9/64 in hex key",
+  "keywords": "#8 #8-32 allen bolt socket head cap screw shcs black oxide alloy inch unc 1 inch",
+  "summary": "Hexagon socket head cap screw, #8-32 UNC, 1 in long, partially threaded (0.875 in thread). True 60° Unified helical thread, chamfered head edges, drill-point socket bottom; plain (unknurled) head, which the standard allows. Black-oxide alloy steel.",
+  "specs": [
+   [
+    "Thread",
+    "#8-32 UNC (major Ø 0.164 in / 4.17 mm, pitch 0.794 mm)"
+   ],
+   [
+    "Length (under head)",
+    "1 in (25.40 mm)"
+   ],
+   [
+    "Head diameter A (max)",
+    "0.27 in (6.86 mm)"
+   ],
+   [
+    "Head height H (max)",
+    "0.164 in (4.17 mm)"
+   ],
+   [
+    "Hex socket J",
+    "9/64 in (3.57 mm)"
+   ],
+   [
+    "Key engagement T (min)",
+    "0.077 in (1.96 mm)"
+   ],
+   [
+    "Thread length LT",
+    "0.875 in (22.22 mm)"
+   ],
+   [
+    "Material",
+    "Alloy steel (ASTM A574), black oxide"
+   ],
+   [
+    "Origin",
+    "Underside of head (bearing face)"
+   ]
+  ],
+  "tris": 13142,
+  "glb": "models/inchfast-shcs-8-32x1.glb",
+  "thumb": "thumbs/inchfast-shcs-8-32x1.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "Tanner Bolt — Alloy socket head cap screw dimensions (ASME B18.3: A, H, J, T, LT)",
+    "url": "https://cdn2.shopify.com/s/files/1/0056/7856/3437/files/Socketscapalloy.pdf"
+   },
+   {
+    "label": "AMES — Socket head cap screw notes (plain or knurled head, full-thread rule)",
+    "url": "https://amesweb.info/Fasteners/Screws/Socket-Head-Cap-Screw-Dimensions.aspx"
+   },
+   {
+    "label": "Engineering ToolBox — Unified UNC/UNF thread sizes and pitches",
+    "url": "https://www.engineeringtoolbox.com/unified-screw-threads-unc-unf-d_1809.html"
+   }
+  ],
+  "reference": "ASME B18.3 inch SHCS table: A max, H max, J, T min, LT (fully threaded when L ≤ LT); thread to Unified 60° basic profile."
+ },
+ {
+  "slug": "inchfast-shcs-10-24x1_4",
+  "name": "#10-24 × 1/4 in socket head cap screw",
+  "family": "Socket head cap screws (inch)",
+  "standard": "ASME B18.3 / ASTM A574",
+  "category": "Hardware",
+  "key": "#10-24 UNC · 1/4 in (6.35 mm) long · 5/32 in hex key",
+  "keywords": "#10 #10-24 allen bolt socket head cap screw shcs black oxide alloy inch unc 1/4 inch",
+  "summary": "Hexagon socket head cap screw, #10-24 UNC, 1/4 in long, fully threaded. True 60° Unified helical thread, chamfered head edges, drill-point socket bottom; plain (unknurled) head, which the standard allows. Black-oxide alloy steel.",
+  "specs": [
+   [
+    "Thread",
+    "#10-24 UNC (major Ø 0.19 in / 4.83 mm, pitch 1.058 mm)"
+   ],
+   [
+    "Length (under head)",
+    "1/4 in (6.35 mm)"
+   ],
+   [
+    "Head diameter A (max)",
+    "0.312 in (7.92 mm)"
+   ],
+   [
+    "Head height H (max)",
+    "0.19 in (4.83 mm)"
+   ],
+   [
+    "Hex socket J",
+    "5/32 in (3.97 mm)"
+   ],
+   [
+    "Key engagement T (min)",
+    "0.09 in (2.29 mm)"
+   ],
+   [
+    "Thread length LT",
+    "full (L ≤ LT)"
+   ],
+   [
+    "Material",
+    "Alloy steel (ASTM A574), black oxide"
+   ],
+   [
+    "Origin",
+    "Underside of head (bearing face)"
+   ]
+  ],
+  "tris": 3158,
+  "glb": "models/inchfast-shcs-10-24x1_4.glb",
+  "thumb": "thumbs/inchfast-shcs-10-24x1_4.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "Tanner Bolt — Alloy socket head cap screw dimensions (ASME B18.3: A, H, J, T, LT)",
+    "url": "https://cdn2.shopify.com/s/files/1/0056/7856/3437/files/Socketscapalloy.pdf"
+   },
+   {
+    "label": "AMES — Socket head cap screw notes (plain or knurled head, full-thread rule)",
+    "url": "https://amesweb.info/Fasteners/Screws/Socket-Head-Cap-Screw-Dimensions.aspx"
+   },
+   {
+    "label": "Engineering ToolBox — Unified UNC/UNF thread sizes and pitches",
+    "url": "https://www.engineeringtoolbox.com/unified-screw-threads-unc-unf-d_1809.html"
+   }
+  ],
+  "reference": "ASME B18.3 inch SHCS table: A max, H max, J, T min, LT (fully threaded when L ≤ LT); thread to Unified 60° basic profile."
+ },
+ {
+  "slug": "inchfast-shcs-10-24x3_8",
+  "name": "#10-24 × 3/8 in socket head cap screw",
+  "family": "Socket head cap screws (inch)",
+  "standard": "ASME B18.3 / ASTM A574",
+  "category": "Hardware",
+  "key": "#10-24 UNC · 3/8 in (9.52 mm) long · 5/32 in hex key",
+  "keywords": "#10 #10-24 allen bolt socket head cap screw shcs black oxide alloy inch unc 3/8 inch",
+  "summary": "Hexagon socket head cap screw, #10-24 UNC, 3/8 in long, fully threaded. True 60° Unified helical thread, chamfered head edges, drill-point socket bottom; plain (unknurled) head, which the standard allows. Black-oxide alloy steel.",
+  "specs": [
+   [
+    "Thread",
+    "#10-24 UNC (major Ø 0.19 in / 4.83 mm, pitch 1.058 mm)"
+   ],
+   [
+    "Length (under head)",
+    "3/8 in (9.52 mm)"
+   ],
+   [
+    "Head diameter A (max)",
+    "0.312 in (7.92 mm)"
+   ],
+   [
+    "Head height H (max)",
+    "0.19 in (4.83 mm)"
+   ],
+   [
+    "Hex socket J",
+    "5/32 in (3.97 mm)"
+   ],
+   [
+    "Key engagement T (min)",
+    "0.09 in (2.29 mm)"
+   ],
+   [
+    "Thread length LT",
+    "full (L ≤ LT)"
+   ],
+   [
+    "Material",
+    "Alloy steel (ASTM A574), black oxide"
+   ],
+   [
+    "Origin",
+    "Underside of head (bearing face)"
+   ]
+  ],
+  "tris": 4310,
+  "glb": "models/inchfast-shcs-10-24x3_8.glb",
+  "thumb": "thumbs/inchfast-shcs-10-24x3_8.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "Tanner Bolt — Alloy socket head cap screw dimensions (ASME B18.3: A, H, J, T, LT)",
+    "url": "https://cdn2.shopify.com/s/files/1/0056/7856/3437/files/Socketscapalloy.pdf"
+   },
+   {
+    "label": "AMES — Socket head cap screw notes (plain or knurled head, full-thread rule)",
+    "url": "https://amesweb.info/Fasteners/Screws/Socket-Head-Cap-Screw-Dimensions.aspx"
+   },
+   {
+    "label": "Engineering ToolBox — Unified UNC/UNF thread sizes and pitches",
+    "url": "https://www.engineeringtoolbox.com/unified-screw-threads-unc-unf-d_1809.html"
+   }
+  ],
+  "reference": "ASME B18.3 inch SHCS table: A max, H max, J, T min, LT (fully threaded when L ≤ LT); thread to Unified 60° basic profile."
+ },
+ {
+  "slug": "inchfast-shcs-10-24x1_2",
+  "name": "#10-24 × 1/2 in socket head cap screw",
+  "family": "Socket head cap screws (inch)",
+  "standard": "ASME B18.3 / ASTM A574",
+  "category": "Hardware",
+  "key": "#10-24 UNC · 1/2 in (12.70 mm) long · 5/32 in hex key",
+  "keywords": "#10 #10-24 allen bolt socket head cap screw shcs black oxide alloy inch unc 1/2 inch",
+  "summary": "Hexagon socket head cap screw, #10-24 UNC, 1/2 in long, fully threaded. True 60° Unified helical thread, chamfered head edges, drill-point socket bottom; plain (unknurled) head, which the standard allows. Black-oxide alloy steel.",
+  "specs": [
+   [
+    "Thread",
+    "#10-24 UNC (major Ø 0.19 in / 4.83 mm, pitch 1.058 mm)"
+   ],
+   [
+    "Length (under head)",
+    "1/2 in (12.70 mm)"
+   ],
+   [
+    "Head diameter A (max)",
+    "0.312 in (7.92 mm)"
+   ],
+   [
+    "Head height H (max)",
+    "0.19 in (4.83 mm)"
+   ],
+   [
+    "Hex socket J",
+    "5/32 in (3.97 mm)"
+   ],
+   [
+    "Key engagement T (min)",
+    "0.09 in (2.29 mm)"
+   ],
+   [
+    "Thread length LT",
+    "full (L ≤ LT)"
+   ],
+   [
+    "Material",
+    "Alloy steel (ASTM A574), black oxide"
+   ],
+   [
+    "Origin",
+    "Underside of head (bearing face)"
+   ]
+  ],
+  "tris": 5462,
+  "glb": "models/inchfast-shcs-10-24x1_2.glb",
+  "thumb": "thumbs/inchfast-shcs-10-24x1_2.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "Tanner Bolt — Alloy socket head cap screw dimensions (ASME B18.3: A, H, J, T, LT)",
+    "url": "https://cdn2.shopify.com/s/files/1/0056/7856/3437/files/Socketscapalloy.pdf"
+   },
+   {
+    "label": "AMES — Socket head cap screw notes (plain or knurled head, full-thread rule)",
+    "url": "https://amesweb.info/Fasteners/Screws/Socket-Head-Cap-Screw-Dimensions.aspx"
+   },
+   {
+    "label": "Engineering ToolBox — Unified UNC/UNF thread sizes and pitches",
+    "url": "https://www.engineeringtoolbox.com/unified-screw-threads-unc-unf-d_1809.html"
+   }
+  ],
+  "reference": "ASME B18.3 inch SHCS table: A max, H max, J, T min, LT (fully threaded when L ≤ LT); thread to Unified 60° basic profile."
+ },
+ {
+  "slug": "inchfast-shcs-10-24x3_4",
+  "name": "#10-24 × 3/4 in socket head cap screw",
+  "family": "Socket head cap screws (inch)",
+  "standard": "ASME B18.3 / ASTM A574",
+  "category": "Hardware",
+  "key": "#10-24 UNC · 3/4 in (19.05 mm) long · 5/32 in hex key",
+  "keywords": "#10 #10-24 allen bolt socket head cap screw shcs black oxide alloy inch unc 3/4 inch",
+  "summary": "Hexagon socket head cap screw, #10-24 UNC, 3/4 in long, fully threaded. True 60° Unified helical thread, chamfered head edges, drill-point socket bottom; plain (unknurled) head, which the standard allows. Black-oxide alloy steel.",
+  "specs": [
+   [
+    "Thread",
+    "#10-24 UNC (major Ø 0.19 in / 4.83 mm, pitch 1.058 mm)"
+   ],
+   [
+    "Length (under head)",
+    "3/4 in (19.05 mm)"
+   ],
+   [
+    "Head diameter A (max)",
+    "0.312 in (7.92 mm)"
+   ],
+   [
+    "Head height H (max)",
+    "0.19 in (4.83 mm)"
+   ],
+   [
+    "Hex socket J",
+    "5/32 in (3.97 mm)"
+   ],
+   [
+    "Key engagement T (min)",
+    "0.09 in (2.29 mm)"
+   ],
+   [
+    "Thread length LT",
+    "full (L ≤ LT)"
+   ],
+   [
+    "Material",
+    "Alloy steel (ASTM A574), black oxide"
+   ],
+   [
+    "Origin",
+    "Underside of head (bearing face)"
+   ]
+  ],
+  "tris": 7766,
+  "glb": "models/inchfast-shcs-10-24x3_4.glb",
+  "thumb": "thumbs/inchfast-shcs-10-24x3_4.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "Tanner Bolt — Alloy socket head cap screw dimensions (ASME B18.3: A, H, J, T, LT)",
+    "url": "https://cdn2.shopify.com/s/files/1/0056/7856/3437/files/Socketscapalloy.pdf"
+   },
+   {
+    "label": "AMES — Socket head cap screw notes (plain or knurled head, full-thread rule)",
+    "url": "https://amesweb.info/Fasteners/Screws/Socket-Head-Cap-Screw-Dimensions.aspx"
+   },
+   {
+    "label": "Engineering ToolBox — Unified UNC/UNF thread sizes and pitches",
+    "url": "https://www.engineeringtoolbox.com/unified-screw-threads-unc-unf-d_1809.html"
+   }
+  ],
+  "reference": "ASME B18.3 inch SHCS table: A max, H max, J, T min, LT (fully threaded when L ≤ LT); thread to Unified 60° basic profile."
+ },
+ {
+  "slug": "inchfast-shcs-10-24x1",
+  "name": "#10-24 × 1 in socket head cap screw",
+  "family": "Socket head cap screws (inch)",
+  "standard": "ASME B18.3 / ASTM A574",
+  "category": "Hardware",
+  "key": "#10-24 UNC · 1 in (25.40 mm) long · 5/32 in hex key",
+  "keywords": "#10 #10-24 allen bolt socket head cap screw shcs black oxide alloy inch unc 1 inch",
+  "summary": "Hexagon socket head cap screw, #10-24 UNC, 1 in long, partially threaded (0.875 in thread). True 60° Unified helical thread, chamfered head edges, drill-point socket bottom; plain (unknurled) head, which the standard allows. Black-oxide alloy steel.",
+  "specs": [
+   [
+    "Thread",
+    "#10-24 UNC (major Ø 0.19 in / 4.83 mm, pitch 1.058 mm)"
+   ],
+   [
+    "Length (under head)",
+    "1 in (25.40 mm)"
+   ],
+   [
+    "Head diameter A (max)",
+    "0.312 in (7.92 mm)"
+   ],
+   [
+    "Head height H (max)",
+    "0.19 in (4.83 mm)"
+   ],
+   [
+    "Hex socket J",
+    "5/32 in (3.97 mm)"
+   ],
+   [
+    "Key engagement T (min)",
+    "0.09 in (2.29 mm)"
+   ],
+   [
+    "Thread length LT",
+    "0.875 in (22.22 mm)"
+   ],
+   [
+    "Material",
+    "Alloy steel (ASTM A574), black oxide"
+   ],
+   [
+    "Origin",
+    "Underside of head (bearing face)"
+   ]
+  ],
+  "tris": 10070,
+  "glb": "models/inchfast-shcs-10-24x1.glb",
+  "thumb": "thumbs/inchfast-shcs-10-24x1.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "Tanner Bolt — Alloy socket head cap screw dimensions (ASME B18.3: A, H, J, T, LT)",
+    "url": "https://cdn2.shopify.com/s/files/1/0056/7856/3437/files/Socketscapalloy.pdf"
+   },
+   {
+    "label": "AMES — Socket head cap screw notes (plain or knurled head, full-thread rule)",
+    "url": "https://amesweb.info/Fasteners/Screws/Socket-Head-Cap-Screw-Dimensions.aspx"
+   },
+   {
+    "label": "Engineering ToolBox — Unified UNC/UNF thread sizes and pitches",
+    "url": "https://www.engineeringtoolbox.com/unified-screw-threads-unc-unf-d_1809.html"
+   }
+  ],
+  "reference": "ASME B18.3 inch SHCS table: A max, H max, J, T min, LT (fully threaded when L ≤ LT); thread to Unified 60° basic profile."
+ },
+ {
+  "slug": "inchfast-shcs-1_4-20x1_4",
+  "name": "1/4-20 × 1/4 in socket head cap screw",
+  "family": "Socket head cap screws (inch)",
+  "standard": "ASME B18.3 / ASTM A574",
+  "category": "Hardware",
+  "key": "1/4-20 UNC · 1/4 in (6.35 mm) long · 3/16 in hex key",
+  "keywords": "1/4 1/4-20 allen bolt socket head cap screw shcs black oxide alloy inch unc 1/4 inch",
+  "summary": "Hexagon socket head cap screw, 1/4-20 UNC, 1/4 in long, fully threaded. True 60° Unified helical thread, chamfered head edges, drill-point socket bottom; plain (unknurled) head, which the standard allows. Black-oxide alloy steel.",
+  "specs": [
+   [
+    "Thread",
+    "1/4-20 UNC (major Ø 0.25 in / 6.35 mm, pitch 1.270 mm)"
+   ],
+   [
+    "Length (under head)",
+    "1/4 in (6.35 mm)"
+   ],
+   [
+    "Head diameter A (max)",
+    "0.375 in (9.52 mm)"
+   ],
+   [
+    "Head height H (max)",
+    "0.25 in (6.35 mm)"
+   ],
+   [
+    "Hex socket J",
+    "3/16 in (4.76 mm)"
+   ],
+   [
+    "Key engagement T (min)",
+    "0.12 in (3.05 mm)"
+   ],
+   [
+    "Thread length LT",
+    "full (L ≤ LT)"
+   ],
+   [
+    "Material",
+    "Alloy steel (ASTM A574), black oxide"
+   ],
+   [
+    "Origin",
+    "Underside of head (bearing face)"
+   ]
+  ],
+  "tris": 4170,
+  "glb": "models/inchfast-shcs-1_4-20x1_4.glb",
+  "thumb": "thumbs/inchfast-shcs-1_4-20x1_4.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "Tanner Bolt — Alloy socket head cap screw dimensions (ASME B18.3: A, H, J, T, LT)",
+    "url": "https://cdn2.shopify.com/s/files/1/0056/7856/3437/files/Socketscapalloy.pdf"
+   },
+   {
+    "label": "AMES — Socket head cap screw notes (plain or knurled head, full-thread rule)",
+    "url": "https://amesweb.info/Fasteners/Screws/Socket-Head-Cap-Screw-Dimensions.aspx"
+   },
+   {
+    "label": "Engineering ToolBox — Unified UNC/UNF thread sizes and pitches",
+    "url": "https://www.engineeringtoolbox.com/unified-screw-threads-unc-unf-d_1809.html"
+   }
+  ],
+  "reference": "ASME B18.3 inch SHCS table: A max, H max, J, T min, LT (fully threaded when L ≤ LT); thread to Unified 60° basic profile."
+ },
+ {
+  "slug": "inchfast-shcs-1_4-20x3_8",
+  "name": "1/4-20 × 3/8 in socket head cap screw",
+  "family": "Socket head cap screws (inch)",
+  "standard": "ASME B18.3 / ASTM A574",
+  "category": "Hardware",
+  "key": "1/4-20 UNC · 3/8 in (9.52 mm) long · 3/16 in hex key",
+  "keywords": "1/4 1/4-20 allen bolt socket head cap screw shcs black oxide alloy inch unc 3/8 inch",
+  "summary": "Hexagon socket head cap screw, 1/4-20 UNC, 3/8 in long, fully threaded. True 60° Unified helical thread, chamfered head edges, drill-point socket bottom; plain (unknurled) head, which the standard allows. Black-oxide alloy steel.",
+  "specs": [
+   [
+    "Thread",
+    "1/4-20 UNC (major Ø 0.25 in / 6.35 mm, pitch 1.270 mm)"
+   ],
+   [
+    "Length (under head)",
+    "3/8 in (9.52 mm)"
+   ],
+   [
+    "Head diameter A (max)",
+    "0.375 in (9.52 mm)"
+   ],
+   [
+    "Head height H (max)",
+    "0.25 in (6.35 mm)"
+   ],
+   [
+    "Hex socket J",
+    "3/16 in (4.76 mm)"
+   ],
+   [
+    "Key engagement T (min)",
+    "0.12 in (3.05 mm)"
+   ],
+   [
+    "Thread length LT",
+    "full (L ≤ LT)"
+   ],
+   [
+    "Material",
+    "Alloy steel (ASTM A574), black oxide"
+   ],
+   [
+    "Origin",
+    "Underside of head (bearing face)"
+   ]
+  ],
+  "tris": 5610,
+  "glb": "models/inchfast-shcs-1_4-20x3_8.glb",
+  "thumb": "thumbs/inchfast-shcs-1_4-20x3_8.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "Tanner Bolt — Alloy socket head cap screw dimensions (ASME B18.3: A, H, J, T, LT)",
+    "url": "https://cdn2.shopify.com/s/files/1/0056/7856/3437/files/Socketscapalloy.pdf"
+   },
+   {
+    "label": "AMES — Socket head cap screw notes (plain or knurled head, full-thread rule)",
+    "url": "https://amesweb.info/Fasteners/Screws/Socket-Head-Cap-Screw-Dimensions.aspx"
+   },
+   {
+    "label": "Engineering ToolBox — Unified UNC/UNF thread sizes and pitches",
+    "url": "https://www.engineeringtoolbox.com/unified-screw-threads-unc-unf-d_1809.html"
+   }
+  ],
+  "reference": "ASME B18.3 inch SHCS table: A max, H max, J, T min, LT (fully threaded when L ≤ LT); thread to Unified 60° basic profile."
+ },
+ {
+  "slug": "inchfast-shcs-1_4-20x1_2",
+  "name": "1/4-20 × 1/2 in socket head cap screw",
+  "family": "Socket head cap screws (inch)",
+  "standard": "ASME B18.3 / ASTM A574",
+  "category": "Hardware",
+  "key": "1/4-20 UNC · 1/2 in (12.70 mm) long · 3/16 in hex key",
+  "keywords": "1/4 1/4-20 allen bolt socket head cap screw shcs black oxide alloy inch unc 1/2 inch",
+  "summary": "Hexagon socket head cap screw, 1/4-20 UNC, 1/2 in long, fully threaded. True 60° Unified helical thread, chamfered head edges, drill-point socket bottom; plain (unknurled) head, which the standard allows. Black-oxide alloy steel.",
+  "specs": [
+   [
+    "Thread",
+    "1/4-20 UNC (major Ø 0.25 in / 6.35 mm, pitch 1.270 mm)"
+   ],
+   [
+    "Length (under head)",
+    "1/2 in (12.70 mm)"
+   ],
+   [
+    "Head diameter A (max)",
+    "0.375 in (9.52 mm)"
+   ],
+   [
+    "Head height H (max)",
+    "0.25 in (6.35 mm)"
+   ],
+   [
+    "Hex socket J",
+    "3/16 in (4.76 mm)"
+   ],
+   [
+    "Key engagement T (min)",
+    "0.12 in (3.05 mm)"
+   ],
+   [
+    "Thread length LT",
+    "full (L ≤ LT)"
+   ],
+   [
+    "Material",
+    "Alloy steel (ASTM A574), black oxide"
+   ],
+   [
+    "Origin",
+    "Underside of head (bearing face)"
+   ]
+  ],
+  "tris": 7050,
+  "glb": "models/inchfast-shcs-1_4-20x1_2.glb",
+  "thumb": "thumbs/inchfast-shcs-1_4-20x1_2.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "Tanner Bolt — Alloy socket head cap screw dimensions (ASME B18.3: A, H, J, T, LT)",
+    "url": "https://cdn2.shopify.com/s/files/1/0056/7856/3437/files/Socketscapalloy.pdf"
+   },
+   {
+    "label": "AMES — Socket head cap screw notes (plain or knurled head, full-thread rule)",
+    "url": "https://amesweb.info/Fasteners/Screws/Socket-Head-Cap-Screw-Dimensions.aspx"
+   },
+   {
+    "label": "Engineering ToolBox — Unified UNC/UNF thread sizes and pitches",
+    "url": "https://www.engineeringtoolbox.com/unified-screw-threads-unc-unf-d_1809.html"
+   }
+  ],
+  "reference": "ASME B18.3 inch SHCS table: A max, H max, J, T min, LT (fully threaded when L ≤ LT); thread to Unified 60° basic profile."
+ },
+ {
+  "slug": "inchfast-shcs-1_4-20x3_4",
+  "name": "1/4-20 × 3/4 in socket head cap screw",
+  "family": "Socket head cap screws (inch)",
+  "standard": "ASME B18.3 / ASTM A574",
+  "category": "Hardware",
+  "key": "1/4-20 UNC · 3/4 in (19.05 mm) long · 3/16 in hex key",
+  "keywords": "1/4 1/4-20 allen bolt socket head cap screw shcs black oxide alloy inch unc 3/4 inch",
+  "summary": "Hexagon socket head cap screw, 1/4-20 UNC, 3/4 in long, fully threaded. True 60° Unified helical thread, chamfered head edges, drill-point socket bottom; plain (unknurled) head, which the standard allows. Black-oxide alloy steel.",
+  "specs": [
+   [
+    "Thread",
+    "1/4-20 UNC (major Ø 0.25 in / 6.35 mm, pitch 1.270 mm)"
+   ],
+   [
+    "Length (under head)",
+    "3/4 in (19.05 mm)"
+   ],
+   [
+    "Head diameter A (max)",
+    "0.375 in (9.52 mm)"
+   ],
+   [
+    "Head height H (max)",
+    "0.25 in (6.35 mm)"
+   ],
+   [
+    "Hex socket J",
+    "3/16 in (4.76 mm)"
+   ],
+   [
+    "Key engagement T (min)",
+    "0.12 in (3.05 mm)"
+   ],
+   [
+    "Thread length LT",
+    "full (L ≤ LT)"
+   ],
+   [
+    "Material",
+    "Alloy steel (ASTM A574), black oxide"
+   ],
+   [
+    "Origin",
+    "Underside of head (bearing face)"
+   ]
+  ],
+  "tris": 9930,
+  "glb": "models/inchfast-shcs-1_4-20x3_4.glb",
+  "thumb": "thumbs/inchfast-shcs-1_4-20x3_4.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "Tanner Bolt — Alloy socket head cap screw dimensions (ASME B18.3: A, H, J, T, LT)",
+    "url": "https://cdn2.shopify.com/s/files/1/0056/7856/3437/files/Socketscapalloy.pdf"
+   },
+   {
+    "label": "AMES — Socket head cap screw notes (plain or knurled head, full-thread rule)",
+    "url": "https://amesweb.info/Fasteners/Screws/Socket-Head-Cap-Screw-Dimensions.aspx"
+   },
+   {
+    "label": "Engineering ToolBox — Unified UNC/UNF thread sizes and pitches",
+    "url": "https://www.engineeringtoolbox.com/unified-screw-threads-unc-unf-d_1809.html"
+   }
+  ],
+  "reference": "ASME B18.3 inch SHCS table: A max, H max, J, T min, LT (fully threaded when L ≤ LT); thread to Unified 60° basic profile."
+ },
+ {
+  "slug": "inchfast-shcs-1_4-20x1",
+  "name": "1/4-20 × 1 in socket head cap screw",
+  "family": "Socket head cap screws (inch)",
+  "standard": "ASME B18.3 / ASTM A574",
+  "category": "Hardware",
+  "key": "1/4-20 UNC · 1 in (25.40 mm) long · 3/16 in hex key",
+  "keywords": "1/4 1/4-20 allen bolt socket head cap screw shcs black oxide alloy inch unc 1 inch",
+  "summary": "Hexagon socket head cap screw, 1/4-20 UNC, 1 in long, fully threaded. True 60° Unified helical thread, chamfered head edges, drill-point socket bottom; plain (unknurled) head, which the standard allows. Black-oxide alloy steel.",
+  "specs": [
+   [
+    "Thread",
+    "1/4-20 UNC (major Ø 0.25 in / 6.35 mm, pitch 1.270 mm)"
+   ],
+   [
+    "Length (under head)",
+    "1 in (25.40 mm)"
+   ],
+   [
+    "Head diameter A (max)",
+    "0.375 in (9.52 mm)"
+   ],
+   [
+    "Head height H (max)",
+    "0.25 in (6.35 mm)"
+   ],
+   [
+    "Hex socket J",
+    "3/16 in (4.76 mm)"
+   ],
+   [
+    "Key engagement T (min)",
+    "0.12 in (3.05 mm)"
+   ],
+   [
+    "Thread length LT",
+    "full (L ≤ LT)"
+   ],
+   [
+    "Material",
+    "Alloy steel (ASTM A574), black oxide"
+   ],
+   [
+    "Origin",
+    "Underside of head (bearing face)"
+   ]
+  ],
+  "tris": 12810,
+  "glb": "models/inchfast-shcs-1_4-20x1.glb",
+  "thumb": "thumbs/inchfast-shcs-1_4-20x1.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "Tanner Bolt — Alloy socket head cap screw dimensions (ASME B18.3: A, H, J, T, LT)",
+    "url": "https://cdn2.shopify.com/s/files/1/0056/7856/3437/files/Socketscapalloy.pdf"
+   },
+   {
+    "label": "AMES — Socket head cap screw notes (plain or knurled head, full-thread rule)",
+    "url": "https://amesweb.info/Fasteners/Screws/Socket-Head-Cap-Screw-Dimensions.aspx"
+   },
+   {
+    "label": "Engineering ToolBox — Unified UNC/UNF thread sizes and pitches",
+    "url": "https://www.engineeringtoolbox.com/unified-screw-threads-unc-unf-d_1809.html"
+   }
+  ],
+  "reference": "ASME B18.3 inch SHCS table: A max, H max, J, T min, LT (fully threaded when L ≤ LT); thread to Unified 60° basic profile."
+ },
+ {
+  "slug": "inchfast-nut-4-40",
+  "name": "#4-40 hex machine screw nut",
+  "family": "Hex nuts (inch)",
+  "standard": "ASME B18.6.3",
+  "category": "Hardware",
+  "key": "#4-40 UNC · 1/4 in AF · 3/32 in thick",
+  "keywords": "#4 #4-40 hex nut inch unc zinc machine screw nut",
+  "summary": "Hexagon machine screw nut, #4-40 UNC internal thread modelled as a true helix, 30° chamfers on both faces and countersunk thread entries. Zinc-plated steel.",
+  "specs": [
+   [
+    "Thread",
+    "#4-40 UNC (major Ø 0.112 in / 2.84 mm, pitch 0.635 mm)"
+   ],
+   [
+    "Width across flats F",
+    "1/4 in (6.35 mm)"
+   ],
+   [
+    "Width across corners G (max)",
+    "0.354 in (8.99 mm)"
+   ],
+   [
+    "Thickness H",
+    "3/32 in (2.38 mm)"
+   ],
+   [
+    "Wrench size",
+    "1/4 in"
+   ],
+   [
+    "Standard",
+    "ASME B18.6.3"
+   ]
+  ],
+  "tris": 2008,
+  "glb": "models/inchfast-nut-4-40.glb",
+  "thumb": "thumbs/inchfast-nut-4-40.jpg",
+  "orbit": "20deg 55deg auto",
+  "sources": [
+   {
+    "label": "Engineers Edge — Hexagon machine screw nuts (ANSI B18.6.3)",
+    "url": "https://www.engineersedge.com/hardware/hexagon_machine_screw_nuts_14062.htm"
+   },
+   {
+    "label": "Engineering ToolBox — Unified UNC/UNF thread sizes and pitches",
+    "url": "https://www.engineeringtoolbox.com/unified-screw-threads-unc-unf-d_1809.html"
+   }
+  ],
+  "reference": "ASME B18.6.3 basic F and H, corners clipped at G max; thread to Unified 60° basic profile. Sizes below 1/4 in are machine screw nuts (B18.6.3), as B18.2.2 starts at 1/4 in."
+ },
+ {
+  "slug": "inchfast-nut-6-32",
+  "name": "#6-32 hex machine screw nut",
+  "family": "Hex nuts (inch)",
+  "standard": "ASME B18.6.3",
+  "category": "Hardware",
+  "key": "#6-32 UNC · 5/16 in AF · 7/64 in thick",
+  "keywords": "#6 #6-32 hex nut inch unc zinc machine screw nut",
+  "summary": "Hexagon machine screw nut, #6-32 UNC internal thread modelled as a true helix, 30° chamfers on both faces and countersunk thread entries. Zinc-plated steel.",
+  "specs": [
+   [
+    "Thread",
+    "#6-32 UNC (major Ø 0.138 in / 3.51 mm, pitch 0.794 mm)"
+   ],
+   [
+    "Width across flats F",
+    "5/16 in (7.94 mm)"
+   ],
+   [
+    "Width across corners G (max)",
+    "0.442 in (11.23 mm)"
+   ],
+   [
+    "Thickness H",
+    "7/64 in (2.78 mm)"
+   ],
+   [
+    "Wrench size",
+    "5/16 in"
+   ],
+   [
+    "Standard",
+    "ASME B18.6.3"
+   ]
+  ],
+  "tris": 1912,
+  "glb": "models/inchfast-nut-6-32.glb",
+  "thumb": "thumbs/inchfast-nut-6-32.jpg",
+  "orbit": "20deg 55deg auto",
+  "sources": [
+   {
+    "label": "Engineers Edge — Hexagon machine screw nuts (ANSI B18.6.3)",
+    "url": "https://www.engineersedge.com/hardware/hexagon_machine_screw_nuts_14062.htm"
+   },
+   {
+    "label": "Engineering ToolBox — Unified UNC/UNF thread sizes and pitches",
+    "url": "https://www.engineeringtoolbox.com/unified-screw-threads-unc-unf-d_1809.html"
+   }
+  ],
+  "reference": "ASME B18.6.3 basic F and H, corners clipped at G max; thread to Unified 60° basic profile. Sizes below 1/4 in are machine screw nuts (B18.6.3), as B18.2.2 starts at 1/4 in."
+ },
+ {
+  "slug": "inchfast-nut-8-32",
+  "name": "#8-32 hex machine screw nut",
+  "family": "Hex nuts (inch)",
+  "standard": "ASME B18.6.3",
+  "category": "Hardware",
+  "key": "#8-32 UNC · 11/32 in AF · 1/8 in thick",
+  "keywords": "#8 #8-32 hex nut inch unc zinc machine screw nut",
+  "summary": "Hexagon machine screw nut, #8-32 UNC internal thread modelled as a true helix, 30° chamfers on both faces and countersunk thread entries. Zinc-plated steel.",
+  "specs": [
+   [
+    "Thread",
+    "#8-32 UNC (major Ø 0.164 in / 4.17 mm, pitch 0.794 mm)"
+   ],
+   [
+    "Width across flats F",
+    "11/32 in (8.73 mm)"
+   ],
+   [
+    "Width across corners G (max)",
+    "0.486 in (12.34 mm)"
+   ],
+   [
+    "Thickness H",
+    "1/8 in (3.17 mm)"
+   ],
+   [
+    "Wrench size",
+    "11/32 in"
+   ],
+   [
+    "Standard",
+    "ASME B18.6.3"
+   ]
+  ],
+  "tris": 2104,
+  "glb": "models/inchfast-nut-8-32.glb",
+  "thumb": "thumbs/inchfast-nut-8-32.jpg",
+  "orbit": "20deg 55deg auto",
+  "sources": [
+   {
+    "label": "Engineers Edge — Hexagon machine screw nuts (ANSI B18.6.3)",
+    "url": "https://www.engineersedge.com/hardware/hexagon_machine_screw_nuts_14062.htm"
+   },
+   {
+    "label": "Engineering ToolBox — Unified UNC/UNF thread sizes and pitches",
+    "url": "https://www.engineeringtoolbox.com/unified-screw-threads-unc-unf-d_1809.html"
+   }
+  ],
+  "reference": "ASME B18.6.3 basic F and H, corners clipped at G max; thread to Unified 60° basic profile. Sizes below 1/4 in are machine screw nuts (B18.6.3), as B18.2.2 starts at 1/4 in."
+ },
+ {
+  "slug": "inchfast-nut-10-24",
+  "name": "#10-24 hex machine screw nut",
+  "family": "Hex nuts (inch)",
+  "standard": "ASME B18.6.3",
+  "category": "Hardware",
+  "key": "#10-24 UNC · 3/8 in AF · 1/8 in thick",
+  "keywords": "#10 #10-24 hex nut inch unc zinc machine screw nut",
+  "summary": "Hexagon machine screw nut, #10-24 UNC internal thread modelled as a true helix, 30° chamfers on both faces and countersunk thread entries. Zinc-plated steel.",
+  "specs": [
+   [
+    "Thread",
+    "#10-24 UNC (major Ø 0.19 in / 4.83 mm, pitch 1.058 mm)"
+   ],
+   [
+    "Width across flats F",
+    "3/8 in (9.52 mm)"
+   ],
+   [
+    "Width across corners G (max)",
+    "0.53 in (13.46 mm)"
+   ],
+   [
+    "Thickness H",
+    "1/8 in (3.17 mm)"
+   ],
+   [
+    "Wrench size",
+    "3/8 in"
+   ],
+   [
+    "Standard",
+    "ASME B18.6.3"
+   ]
+  ],
+  "tris": 1720,
+  "glb": "models/inchfast-nut-10-24.glb",
+  "thumb": "thumbs/inchfast-nut-10-24.jpg",
+  "orbit": "20deg 55deg auto",
+  "sources": [
+   {
+    "label": "Engineers Edge — Hexagon machine screw nuts (ANSI B18.6.3)",
+    "url": "https://www.engineersedge.com/hardware/hexagon_machine_screw_nuts_14062.htm"
+   },
+   {
+    "label": "Engineering ToolBox — Unified UNC/UNF thread sizes and pitches",
+    "url": "https://www.engineeringtoolbox.com/unified-screw-threads-unc-unf-d_1809.html"
+   }
+  ],
+  "reference": "ASME B18.6.3 basic F and H, corners clipped at G max; thread to Unified 60° basic profile. Sizes below 1/4 in are machine screw nuts (B18.6.3), as B18.2.2 starts at 1/4 in."
+ },
+ {
+  "slug": "inchfast-nut-1_4-20",
+  "name": "1/4-20 finished hex nut",
+  "family": "Hex nuts (inch)",
+  "standard": "ASME B18.2.2",
+  "category": "Hardware",
+  "key": "1/4-20 UNC · 7/16 in AF · 7/32 in thick",
+  "keywords": "1/4 1/4-20 hex nut inch unc zinc finished hex nut grade 5",
+  "summary": "Finished hex nut, 1/4-20 UNC internal thread modelled as a true helix, 30° chamfers on both faces and countersunk thread entries. Zinc-plated steel.",
+  "specs": [
+   [
+    "Thread",
+    "1/4-20 UNC (major Ø 0.25 in / 6.35 mm, pitch 1.270 mm)"
+   ],
+   [
+    "Width across flats F",
+    "7/16 in (11.11 mm)"
+   ],
+   [
+    "Width across corners G (max)",
+    "0.505 in (12.83 mm)"
+   ],
+   [
+    "Thickness H",
+    "7/32 in (5.56 mm)"
+   ],
+   [
+    "Wrench size",
+    "7/16 in"
+   ],
+   [
+    "Standard",
+    "ASME B18.2.2"
+   ]
+  ],
+  "tris": 3380,
+  "glb": "models/inchfast-nut-1_4-20.glb",
+  "thumb": "thumbs/inchfast-nut-1_4-20.jpg",
+  "orbit": "20deg 55deg auto",
+  "sources": [
+   {
+    "label": "Tanner Bolt — Finished hex nut dimensions (ASME B18.2.2)",
+    "url": "https://cdn2.shopify.com/s/files/1/0056/7856/3437/files/Nutsfingr2galvss.pdf"
+   },
+   {
+    "label": "AFT Fasteners — Finished hex nut dimensions",
+    "url": "https://www.aftfasteners.com/finished-hex-nuts-dimensions-technical-information/"
+   },
+   {
+    "label": "Engineering ToolBox — Unified UNC/UNF thread sizes and pitches",
+    "url": "https://www.engineeringtoolbox.com/unified-screw-threads-unc-unf-d_1809.html"
+   }
+  ],
+  "reference": "ASME B18.2.2 basic F and H, corners clipped at G max; thread to Unified 60° basic profile."
+ },
+ {
+  "slug": "inchfast-nut-5_16-18",
+  "name": "5/16-18 finished hex nut",
+  "family": "Hex nuts (inch)",
+  "standard": "ASME B18.2.2",
+  "category": "Hardware",
+  "key": "5/16-18 UNC · 1/2 in AF · 17/64 in thick",
+  "keywords": "5/16 5/16-18 hex nut inch unc zinc finished hex nut grade 5",
+  "summary": "Finished hex nut, 5/16-18 UNC internal thread modelled as a true helix, 30° chamfers on both faces and countersunk thread entries. Zinc-plated steel.",
+  "specs": [
+   [
+    "Thread",
+    "5/16-18 UNC (major Ø 0.3125 in / 7.94 mm, pitch 1.411 mm)"
+   ],
+   [
+    "Width across flats F",
+    "1/2 in (12.70 mm)"
+   ],
+   [
+    "Width across corners G (max)",
+    "0.577 in (14.66 mm)"
+   ],
+   [
+    "Thickness H",
+    "17/64 in (6.75 mm)"
+   ],
+   [
+    "Wrench size",
+    "1/2 in"
+   ],
+   [
+    "Standard",
+    "ASME B18.2.2"
+   ]
+  ],
+  "tris": 3616,
+  "glb": "models/inchfast-nut-5_16-18.glb",
+  "thumb": "thumbs/inchfast-nut-5_16-18.jpg",
+  "orbit": "20deg 55deg auto",
+  "sources": [
+   {
+    "label": "Tanner Bolt — Finished hex nut dimensions (ASME B18.2.2)",
+    "url": "https://cdn2.shopify.com/s/files/1/0056/7856/3437/files/Nutsfingr2galvss.pdf"
+   },
+   {
+    "label": "AFT Fasteners — Finished hex nut dimensions",
+    "url": "https://www.aftfasteners.com/finished-hex-nuts-dimensions-technical-information/"
+   },
+   {
+    "label": "Engineering ToolBox — Unified UNC/UNF thread sizes and pitches",
+    "url": "https://www.engineeringtoolbox.com/unified-screw-threads-unc-unf-d_1809.html"
+   }
+  ],
+  "reference": "ASME B18.2.2 basic F and H, corners clipped at G max; thread to Unified 60° basic profile."
+ },
+ {
+  "slug": "inchfast-nut-3_8-16",
+  "name": "3/8-16 finished hex nut",
+  "family": "Hex nuts (inch)",
+  "standard": "ASME B18.2.2",
+  "category": "Hardware",
+  "key": "3/8-16 UNC · 9/16 in AF · 21/64 in thick",
+  "keywords": "3/8 3/8-16 hex nut inch unc zinc finished hex nut grade 5",
+  "summary": "Finished hex nut, 3/8-16 UNC internal thread modelled as a true helix, 30° chamfers on both faces and countersunk thread entries. Zinc-plated steel.",
+  "specs": [
+   [
+    "Thread",
+    "3/8-16 UNC (major Ø 0.375 in / 9.52 mm, pitch 1.587 mm)"
+   ],
+   [
+    "Width across flats F",
+    "9/16 in (14.29 mm)"
+   ],
+   [
+    "Width across corners G (max)",
+    "0.65 in (16.51 mm)"
+   ],
+   [
+    "Thickness H",
+    "21/64 in (8.33 mm)"
+   ],
+   [
+    "Wrench size",
+    "9/16 in"
+   ],
+   [
+    "Standard",
+    "ASME B18.2.2"
+   ]
+  ],
+  "tris": 3884,
+  "glb": "models/inchfast-nut-3_8-16.glb",
+  "thumb": "thumbs/inchfast-nut-3_8-16.jpg",
+  "orbit": "20deg 55deg auto",
+  "sources": [
+   {
+    "label": "Tanner Bolt — Finished hex nut dimensions (ASME B18.2.2)",
+    "url": "https://cdn2.shopify.com/s/files/1/0056/7856/3437/files/Nutsfingr2galvss.pdf"
+   },
+   {
+    "label": "AFT Fasteners — Finished hex nut dimensions",
+    "url": "https://www.aftfasteners.com/finished-hex-nuts-dimensions-technical-information/"
+   },
+   {
+    "label": "Engineering ToolBox — Unified UNC/UNF thread sizes and pitches",
+    "url": "https://www.engineeringtoolbox.com/unified-screw-threads-unc-unf-d_1809.html"
+   }
+  ],
+  "reference": "ASME B18.2.2 basic F and H, corners clipped at G max; thread to Unified 60° basic profile."
+ },
+ {
+  "slug": "inchfast-nut-7_16-14",
+  "name": "7/16-14 finished hex nut",
+  "family": "Hex nuts (inch)",
+  "standard": "ASME B18.2.2",
+  "category": "Hardware",
+  "key": "7/16-14 UNC · 11/16 in AF · 3/8 in thick",
+  "keywords": "7/16 7/16-14 hex nut inch unc zinc finished hex nut grade 5",
+  "summary": "Finished hex nut, 7/16-14 UNC internal thread modelled as a true helix, 30° chamfers on both faces and countersunk thread entries. Zinc-plated steel.",
+  "specs": [
+   [
+    "Thread",
+    "7/16-14 UNC (major Ø 0.4375 in / 11.11 mm, pitch 1.814 mm)"
+   ],
+   [
+    "Width across flats F",
+    "11/16 in (17.46 mm)"
+   ],
+   [
+    "Width across corners G (max)",
+    "0.794 in (20.17 mm)"
+   ],
+   [
+    "Thickness H",
+    "3/8 in (9.52 mm)"
+   ],
+   [
+    "Wrench size",
+    "11/16 in"
+   ],
+   [
+    "Standard",
+    "ASME B18.2.2"
+   ]
+  ],
+  "tris": 3884,
+  "glb": "models/inchfast-nut-7_16-14.glb",
+  "thumb": "thumbs/inchfast-nut-7_16-14.jpg",
+  "orbit": "20deg 55deg auto",
+  "sources": [
+   {
+    "label": "Tanner Bolt — Finished hex nut dimensions (ASME B18.2.2)",
+    "url": "https://cdn2.shopify.com/s/files/1/0056/7856/3437/files/Nutsfingr2galvss.pdf"
+   },
+   {
+    "label": "AFT Fasteners — Finished hex nut dimensions",
+    "url": "https://www.aftfasteners.com/finished-hex-nuts-dimensions-technical-information/"
+   },
+   {
+    "label": "Engineering ToolBox — Unified UNC/UNF thread sizes and pitches",
+    "url": "https://www.engineeringtoolbox.com/unified-screw-threads-unc-unf-d_1809.html"
+   }
+  ],
+  "reference": "ASME B18.2.2 basic F and H, corners clipped at G max; thread to Unified 60° basic profile."
+ },
+ {
+  "slug": "inchfast-nut-1_2-13",
+  "name": "1/2-13 finished hex nut",
+  "family": "Hex nuts (inch)",
+  "standard": "ASME B18.2.2",
+  "category": "Hardware",
+  "key": "1/2-13 UNC · 3/4 in AF · 7/16 in thick",
+  "keywords": "1/2 1/2-13 hex nut inch unc zinc finished hex nut grade 5",
+  "summary": "Finished hex nut, 1/2-13 UNC internal thread modelled as a true helix, 30° chamfers on both faces and countersunk thread entries. Zinc-plated steel.",
+  "specs": [
+   [
+    "Thread",
+    "1/2-13 UNC (major Ø 0.5 in / 12.70 mm, pitch 1.954 mm)"
+   ],
+   [
+    "Width across flats F",
+    "3/4 in (19.05 mm)"
+   ],
+   [
+    "Width across corners G (max)",
+    "0.866 in (22.00 mm)"
+   ],
+   [
+    "Thickness H",
+    "7/16 in (11.11 mm)"
+   ],
+   [
+    "Wrench size",
+    "3/4 in"
+   ],
+   [
+    "Standard",
+    "ASME B18.2.2"
+   ]
+  ],
+  "tris": 4136,
+  "glb": "models/inchfast-nut-1_2-13.glb",
+  "thumb": "thumbs/inchfast-nut-1_2-13.jpg",
+  "orbit": "20deg 55deg auto",
+  "sources": [
+   {
+    "label": "Tanner Bolt — Finished hex nut dimensions (ASME B18.2.2)",
+    "url": "https://cdn2.shopify.com/s/files/1/0056/7856/3437/files/Nutsfingr2galvss.pdf"
+   },
+   {
+    "label": "AFT Fasteners — Finished hex nut dimensions",
+    "url": "https://www.aftfasteners.com/finished-hex-nuts-dimensions-technical-information/"
+   },
+   {
+    "label": "Engineering ToolBox — Unified UNC/UNF thread sizes and pitches",
+    "url": "https://www.engineeringtoolbox.com/unified-screw-threads-unc-unf-d_1809.html"
+   }
+  ],
+  "reference": "ASME B18.2.2 basic F and H, corners clipped at G max; thread to Unified 60° basic profile."
+ },
+ {
+  "slug": "inchfast-washer-sae-1_4",
+  "name": "1/4 in SAE flat washer",
+  "family": "Flat washers (inch)",
+  "standard": "ASME B18.21.1 Type A (SAE)",
+  "category": "Hardware",
+  "key": "ID 9/32 · OD 5/8 · 1/16 in thick",
+  "keywords": "1/4 inch flat washer sae narrow zinc type a plain washer",
+  "summary": "Plain flat washer, SAE (narrow) pattern, for 1/4 in bolts. Stamped edge rounding on the die side. Zinc-plated steel.",
+  "specs": [
+   [
+    "Bolt size",
+    "1/4 in (6.35 mm)"
+   ],
+   [
+    "Inside diameter",
+    "9/32 in (7.14 mm)"
+   ],
+   [
+    "Outside diameter",
+    "5/8 in (15.88 mm)"
+   ],
+   [
+    "Thickness (nominal)",
+    "1/16 (16 ga) = 0.0625 in (1.59 mm)"
+   ],
+   [
+    "Pattern",
+    "SAE (narrow) pattern"
+   ]
+  ],
+  "tris": 1344,
+  "glb": "models/inchfast-washer-sae-1_4.glb",
+  "thumb": "thumbs/inchfast-washer-sae-1_4.jpg",
+  "orbit": "20deg 50deg auto",
+  "sources": [
+   {
+    "label": "Tanner Bolt — SAE flat washers (ASME B18.21.1-2009)",
+    "url": "https://www.tannerbolt.com/media/akeneo_connector/WashersSAE.pdf"
+   },
+   {
+    "label": "engineering.com — SAE and USS washer size chart",
+    "url": "https://www.engineering.com/washer-sizes-chart-of-sae-and-uss-dimensions/"
+   }
+  ],
+  "reference": "ASME B18.21.1 Type A plain washer nominal ID, OD and gauge thickness."
+ },
+ {
+  "slug": "inchfast-washer-sae-5_16",
+  "name": "5/16 in SAE flat washer",
+  "family": "Flat washers (inch)",
+  "standard": "ASME B18.21.1 Type A (SAE)",
+  "category": "Hardware",
+  "key": "ID 11/32 · OD 11/16 · 1/16 in thick",
+  "keywords": "5/16 inch flat washer sae narrow zinc type a plain washer",
+  "summary": "Plain flat washer, SAE (narrow) pattern, for 5/16 in bolts. Stamped edge rounding on the die side. Zinc-plated steel.",
+  "specs": [
+   [
+    "Bolt size",
+    "5/16 in (7.94 mm)"
+   ],
+   [
+    "Inside diameter",
+    "11/32 in (8.73 mm)"
+   ],
+   [
+    "Outside diameter",
+    "11/16 in (17.46 mm)"
+   ],
+   [
+    "Thickness (nominal)",
+    "1/16 (16 ga) = 0.0625 in (1.59 mm)"
+   ],
+   [
+    "Pattern",
+    "SAE (narrow) pattern"
+   ]
+  ],
+  "tris": 1344,
+  "glb": "models/inchfast-washer-sae-5_16.glb",
+  "thumb": "thumbs/inchfast-washer-sae-5_16.jpg",
+  "orbit": "20deg 50deg auto",
+  "sources": [
+   {
+    "label": "Tanner Bolt — SAE flat washers (ASME B18.21.1-2009)",
+    "url": "https://www.tannerbolt.com/media/akeneo_connector/WashersSAE.pdf"
+   },
+   {
+    "label": "engineering.com — SAE and USS washer size chart",
+    "url": "https://www.engineering.com/washer-sizes-chart-of-sae-and-uss-dimensions/"
+   }
+  ],
+  "reference": "ASME B18.21.1 Type A plain washer nominal ID, OD and gauge thickness."
+ },
+ {
+  "slug": "inchfast-washer-sae-3_8",
+  "name": "3/8 in SAE flat washer",
+  "family": "Flat washers (inch)",
+  "standard": "ASME B18.21.1 Type A (SAE)",
+  "category": "Hardware",
+  "key": "ID 13/32 · OD 13/16 · 1/16 in thick",
+  "keywords": "3/8 inch flat washer sae narrow zinc type a plain washer",
+  "summary": "Plain flat washer, SAE (narrow) pattern, for 3/8 in bolts. Stamped edge rounding on the die side. Zinc-plated steel.",
+  "specs": [
+   [
+    "Bolt size",
+    "3/8 in (9.52 mm)"
+   ],
+   [
+    "Inside diameter",
+    "13/32 in (10.32 mm)"
+   ],
+   [
+    "Outside diameter",
+    "13/16 in (20.64 mm)"
+   ],
+   [
+    "Thickness (nominal)",
+    "1/16 (16 ga) = 0.0625 in (1.59 mm)"
+   ],
+   [
+    "Pattern",
+    "SAE (narrow) pattern"
+   ]
+  ],
+  "tris": 1344,
+  "glb": "models/inchfast-washer-sae-3_8.glb",
+  "thumb": "thumbs/inchfast-washer-sae-3_8.jpg",
+  "orbit": "20deg 50deg auto",
+  "sources": [
+   {
+    "label": "Tanner Bolt — SAE flat washers (ASME B18.21.1-2009)",
+    "url": "https://www.tannerbolt.com/media/akeneo_connector/WashersSAE.pdf"
+   },
+   {
+    "label": "engineering.com — SAE and USS washer size chart",
+    "url": "https://www.engineering.com/washer-sizes-chart-of-sae-and-uss-dimensions/"
+   }
+  ],
+  "reference": "ASME B18.21.1 Type A plain washer nominal ID, OD and gauge thickness."
+ },
+ {
+  "slug": "inchfast-washer-sae-1_2",
+  "name": "1/2 in SAE flat washer",
+  "family": "Flat washers (inch)",
+  "standard": "ASME B18.21.1 Type A (SAE)",
+  "category": "Hardware",
+  "key": "ID 17/32 · OD 1-1/16 · 3/32 in thick",
+  "keywords": "1/2 inch flat washer sae narrow zinc type a plain washer",
+  "summary": "Plain flat washer, SAE (narrow) pattern, for 1/2 in bolts. Stamped edge rounding on the die side. Zinc-plated steel.",
+  "specs": [
+   [
+    "Bolt size",
+    "1/2 in (12.70 mm)"
+   ],
+   [
+    "Inside diameter",
+    "17/32 in (13.49 mm)"
+   ],
+   [
+    "Outside diameter",
+    "1-1/16 in (26.99 mm)"
+   ],
+   [
+    "Thickness (nominal)",
+    "3/32 (13 ga) = 0.0938 in (2.38 mm)"
+   ],
+   [
+    "Pattern",
+    "SAE (narrow) pattern"
+   ]
+  ],
+  "tris": 1344,
+  "glb": "models/inchfast-washer-sae-1_2.glb",
+  "thumb": "thumbs/inchfast-washer-sae-1_2.jpg",
+  "orbit": "20deg 50deg auto",
+  "sources": [
+   {
+    "label": "Tanner Bolt — SAE flat washers (ASME B18.21.1-2009)",
+    "url": "https://www.tannerbolt.com/media/akeneo_connector/WashersSAE.pdf"
+   },
+   {
+    "label": "engineering.com — SAE and USS washer size chart",
+    "url": "https://www.engineering.com/washer-sizes-chart-of-sae-and-uss-dimensions/"
+   }
+  ],
+  "reference": "ASME B18.21.1 Type A plain washer nominal ID, OD and gauge thickness."
+ },
+ {
+  "slug": "inchfast-washer-uss-1_4",
+  "name": "1/4 in USS flat washer",
+  "family": "Flat washers (inch)",
+  "standard": "ASME B18.21.1 Type A (USS)",
+  "category": "Hardware",
+  "key": "ID 5/16 · OD 3/4 · 1/16 in thick",
+  "keywords": "1/4 inch flat washer uss wide zinc type a plain washer",
+  "summary": "Plain flat washer, USS (wide) pattern, for 1/4 in bolts. Stamped edge rounding on the die side. Zinc-plated steel.",
+  "specs": [
+   [
+    "Bolt size",
+    "1/4 in (6.35 mm)"
+   ],
+   [
+    "Inside diameter",
+    "5/16 in (7.94 mm)"
+   ],
+   [
+    "Outside diameter",
+    "3/4 in (19.05 mm)"
+   ],
+   [
+    "Thickness (nominal)",
+    "1/16 (16 ga) = 0.0625 in (1.59 mm)"
+   ],
+   [
+    "Pattern",
+    "USS (wide) pattern"
+   ]
+  ],
+  "tris": 1344,
+  "glb": "models/inchfast-washer-uss-1_4.glb",
+  "thumb": "thumbs/inchfast-washer-uss-1_4.jpg",
+  "orbit": "20deg 50deg auto",
+  "sources": [
+   {
+    "label": "Tanner Bolt — USS flat washers (ASME B18.21.1-2009)",
+    "url": "https://cdn2.shopify.com/s/files/1/0056/7856/3437/files/WashersUSS.pdf"
+   },
+   {
+    "label": "engineering.com — SAE and USS washer size chart",
+    "url": "https://www.engineering.com/washer-sizes-chart-of-sae-and-uss-dimensions/"
+   }
+  ],
+  "reference": "ASME B18.21.1 Type A plain washer nominal ID, OD and gauge thickness."
+ },
+ {
+  "slug": "inchfast-washer-uss-5_16",
+  "name": "5/16 in USS flat washer",
+  "family": "Flat washers (inch)",
+  "standard": "ASME B18.21.1 Type A (USS)",
+  "category": "Hardware",
+  "key": "ID 3/8 · OD 7/8 · 5/64 in thick",
+  "keywords": "5/16 inch flat washer uss wide zinc type a plain washer",
+  "summary": "Plain flat washer, USS (wide) pattern, for 5/16 in bolts. Stamped edge rounding on the die side. Zinc-plated steel.",
+  "specs": [
+   [
+    "Bolt size",
+    "5/16 in (7.94 mm)"
+   ],
+   [
+    "Inside diameter",
+    "3/8 in (9.52 mm)"
+   ],
+   [
+    "Outside diameter",
+    "7/8 in (22.22 mm)"
+   ],
+   [
+    "Thickness (nominal)",
+    "5/64 (14 ga) = 0.0781 in (1.98 mm)"
+   ],
+   [
+    "Pattern",
+    "USS (wide) pattern"
+   ]
+  ],
+  "tris": 1344,
+  "glb": "models/inchfast-washer-uss-5_16.glb",
+  "thumb": "thumbs/inchfast-washer-uss-5_16.jpg",
+  "orbit": "20deg 50deg auto",
+  "sources": [
+   {
+    "label": "Tanner Bolt — USS flat washers (ASME B18.21.1-2009)",
+    "url": "https://cdn2.shopify.com/s/files/1/0056/7856/3437/files/WashersUSS.pdf"
+   },
+   {
+    "label": "engineering.com — SAE and USS washer size chart",
+    "url": "https://www.engineering.com/washer-sizes-chart-of-sae-and-uss-dimensions/"
+   }
+  ],
+  "reference": "ASME B18.21.1 Type A plain washer nominal ID, OD and gauge thickness."
+ },
+ {
+  "slug": "inchfast-washer-uss-3_8",
+  "name": "3/8 in USS flat washer",
+  "family": "Flat washers (inch)",
+  "standard": "ASME B18.21.1 Type A (USS)",
+  "category": "Hardware",
+  "key": "ID 7/16 · OD 1 · 5/64 in thick",
+  "keywords": "3/8 inch flat washer uss wide zinc type a plain washer",
+  "summary": "Plain flat washer, USS (wide) pattern, for 3/8 in bolts. Stamped edge rounding on the die side. Zinc-plated steel.",
+  "specs": [
+   [
+    "Bolt size",
+    "3/8 in (9.52 mm)"
+   ],
+   [
+    "Inside diameter",
+    "7/16 in (11.11 mm)"
+   ],
+   [
+    "Outside diameter",
+    "1 in (25.40 mm)"
+   ],
+   [
+    "Thickness (nominal)",
+    "5/64 (14 ga) = 0.0781 in (1.98 mm)"
+   ],
+   [
+    "Pattern",
+    "USS (wide) pattern"
+   ]
+  ],
+  "tris": 1344,
+  "glb": "models/inchfast-washer-uss-3_8.glb",
+  "thumb": "thumbs/inchfast-washer-uss-3_8.jpg",
+  "orbit": "20deg 50deg auto",
+  "sources": [
+   {
+    "label": "Tanner Bolt — USS flat washers (ASME B18.21.1-2009)",
+    "url": "https://cdn2.shopify.com/s/files/1/0056/7856/3437/files/WashersUSS.pdf"
+   },
+   {
+    "label": "engineering.com — SAE and USS washer size chart",
+    "url": "https://www.engineering.com/washer-sizes-chart-of-sae-and-uss-dimensions/"
+   }
+  ],
+  "reference": "ASME B18.21.1 Type A plain washer nominal ID, OD and gauge thickness."
+ },
+ {
+  "slug": "inchfast-washer-uss-1_2",
+  "name": "1/2 in USS flat washer",
+  "family": "Flat washers (inch)",
+  "standard": "ASME B18.21.1 Type A (USS)",
+  "category": "Hardware",
+  "key": "ID 9/16 · OD 1-3/8 · 7/64 in thick",
+  "keywords": "1/2 inch flat washer uss wide zinc type a plain washer",
+  "summary": "Plain flat washer, USS (wide) pattern, for 1/2 in bolts. Stamped edge rounding on the die side. Zinc-plated steel.",
+  "specs": [
+   [
+    "Bolt size",
+    "1/2 in (12.70 mm)"
+   ],
+   [
+    "Inside diameter",
+    "9/16 in (14.29 mm)"
+   ],
+   [
+    "Outside diameter",
+    "1-3/8 in (34.92 mm)"
+   ],
+   [
+    "Thickness (nominal)",
+    "7/64 (12 ga) = 0.1094 in (2.78 mm)"
+   ],
+   [
+    "Pattern",
+    "USS (wide) pattern"
+   ]
+  ],
+  "tris": 1344,
+  "glb": "models/inchfast-washer-uss-1_2.glb",
+  "thumb": "thumbs/inchfast-washer-uss-1_2.jpg",
+  "orbit": "20deg 50deg auto",
+  "sources": [
+   {
+    "label": "Tanner Bolt — USS flat washers (ASME B18.21.1-2009)",
+    "url": "https://cdn2.shopify.com/s/files/1/0056/7856/3437/files/WashersUSS.pdf"
+   },
+   {
+    "label": "engineering.com — SAE and USS washer size chart",
+    "url": "https://www.engineering.com/washer-sizes-chart-of-sae-and-uss-dimensions/"
+   }
+  ],
+  "reference": "ASME B18.21.1 Type A plain washer nominal ID, OD and gauge thickness."
+ }
+]
