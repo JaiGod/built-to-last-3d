@@ -1,0 +1,4540 @@
+[
+ {
+  "slug": "smallhw-din127b-m3",
+  "name": "M3 split spring lock washer",
+  "family": "Split lock washers",
+  "standard": "DIN 127 form B",
+  "category": "Hardware",
+  "key": "Ø3.25 / Ø5.85 · 1.3 × 0.8 mm section",
+  "keywords": "m3 spring washer split lock washer helical din 127 b grower washer",
+  "summary": "Helical split spring lock washer for M3, square (flat) ends. Rectangular 1.3 × 0.8 mm section wound as one turn whose ends are offset axially to the free height, with the real narrow split. Zinc-plated spring steel.",
+  "specs": [
+   [
+    "Bolt size",
+    "M3"
+   ],
+   [
+    "Inner diameter d1",
+    "3.1–3.4 mm"
+   ],
+   [
+    "Outer diameter d2 (max)",
+    "6.2 mm"
+   ],
+   [
+    "Section width b",
+    "1.3 mm"
+   ],
+   [
+    "Thickness s",
+    "0.8 mm"
+   ],
+   [
+    "Free height h",
+    "1.6–1.9 mm"
+   ],
+   [
+    "Material",
+    "Spring steel, zinc plated"
+   ]
+  ],
+  "tris": 1548,
+  "glb": "models/smallhw-din127b-m3.glb",
+  "thumb": "thumbs/smallhw-din127b-m3.jpg",
+  "orbit": "20deg 50deg auto",
+  "sources": [
+   {
+    "label": "fasten.it — DIN 127 spring lock washer dimension table (form B)",
+    "url": "https://fasten.it/norms/norm/din_127"
+   },
+   {
+    "label": "Westfield Fasteners — DIN 127 B spring washer table",
+    "url": "https://www.westfieldfasteners.co.uk/Standards/Washer-SprgRec-M.html"
+   }
+  ],
+  "reference": "DIN 127 (10/1987) form B table; modelled d1 = mean of d1 min/max, d2 = d1 + 2b, free height = mean of h min/max."
+ },
+ {
+  "slug": "smallhw-din127b-m4",
+  "name": "M4 split spring lock washer",
+  "family": "Split lock washers",
+  "standard": "DIN 127 form B",
+  "category": "Hardware",
+  "key": "Ø4.25 / Ø7.25 · 1.5 × 0.9 mm section",
+  "keywords": "m4 spring washer split lock washer helical din 127 b grower washer",
+  "summary": "Helical split spring lock washer for M4, square (flat) ends. Rectangular 1.5 × 0.9 mm section wound as one turn whose ends are offset axially to the free height, with the real narrow split. Zinc-plated spring steel.",
+  "specs": [
+   [
+    "Bolt size",
+    "M4"
+   ],
+   [
+    "Inner diameter d1",
+    "4.1–4.4 mm"
+   ],
+   [
+    "Outer diameter d2 (max)",
+    "7.6 mm"
+   ],
+   [
+    "Section width b",
+    "1.5 mm"
+   ],
+   [
+    "Thickness s",
+    "0.9 mm"
+   ],
+   [
+    "Free height h",
+    "1.8–2.1 mm"
+   ],
+   [
+    "Material",
+    "Spring steel, zinc plated"
+   ]
+  ],
+  "tris": 1548,
+  "glb": "models/smallhw-din127b-m4.glb",
+  "thumb": "thumbs/smallhw-din127b-m4.jpg",
+  "orbit": "20deg 50deg auto",
+  "sources": [
+   {
+    "label": "fasten.it — DIN 127 spring lock washer dimension table (form B)",
+    "url": "https://fasten.it/norms/norm/din_127"
+   },
+   {
+    "label": "Westfield Fasteners — DIN 127 B spring washer table",
+    "url": "https://www.westfieldfasteners.co.uk/Standards/Washer-SprgRec-M.html"
+   }
+  ],
+  "reference": "DIN 127 (10/1987) form B table; modelled d1 = mean of d1 min/max, d2 = d1 + 2b, free height = mean of h min/max."
+ },
+ {
+  "slug": "smallhw-din127b-m5",
+  "name": "M5 split spring lock washer",
+  "family": "Split lock washers",
+  "standard": "DIN 127 form B",
+  "category": "Hardware",
+  "key": "Ø5.25 / Ø8.85 · 1.8 × 1.2 mm section",
+  "keywords": "m5 spring washer split lock washer helical din 127 b grower washer",
+  "summary": "Helical split spring lock washer for M5, square (flat) ends. Rectangular 1.8 × 1.2 mm section wound as one turn whose ends are offset axially to the free height, with the real narrow split. Zinc-plated spring steel.",
+  "specs": [
+   [
+    "Bolt size",
+    "M5"
+   ],
+   [
+    "Inner diameter d1",
+    "5.1–5.4 mm"
+   ],
+   [
+    "Outer diameter d2 (max)",
+    "9.2 mm"
+   ],
+   [
+    "Section width b",
+    "1.8 mm"
+   ],
+   [
+    "Thickness s",
+    "1.2 mm"
+   ],
+   [
+    "Free height h",
+    "2.4–2.8 mm"
+   ],
+   [
+    "Material",
+    "Spring steel, zinc plated"
+   ]
+  ],
+  "tris": 1548,
+  "glb": "models/smallhw-din127b-m5.glb",
+  "thumb": "thumbs/smallhw-din127b-m5.jpg",
+  "orbit": "20deg 50deg auto",
+  "sources": [
+   {
+    "label": "fasten.it — DIN 127 spring lock washer dimension table (form B)",
+    "url": "https://fasten.it/norms/norm/din_127"
+   },
+   {
+    "label": "Westfield Fasteners — DIN 127 B spring washer table",
+    "url": "https://www.westfieldfasteners.co.uk/Standards/Washer-SprgRec-M.html"
+   }
+  ],
+  "reference": "DIN 127 (10/1987) form B table; modelled d1 = mean of d1 min/max, d2 = d1 + 2b, free height = mean of h min/max."
+ },
+ {
+  "slug": "smallhw-din127b-m6",
+  "name": "M6 split spring lock washer",
+  "family": "Split lock washers",
+  "standard": "DIN 127 form B",
+  "category": "Hardware",
+  "key": "Ø6.3 / Ø11.3 · 2.5 × 1.6 mm section",
+  "keywords": "m6 spring washer split lock washer helical din 127 b grower washer",
+  "summary": "Helical split spring lock washer for M6, square (flat) ends. Rectangular 2.5 × 1.6 mm section wound as one turn whose ends are offset axially to the free height, with the real narrow split. Zinc-plated spring steel.",
+  "specs": [
+   [
+    "Bolt size",
+    "M6"
+   ],
+   [
+    "Inner diameter d1",
+    "6.1–6.5 mm"
+   ],
+   [
+    "Outer diameter d2 (max)",
+    "11.8 mm"
+   ],
+   [
+    "Section width b",
+    "2.5 mm"
+   ],
+   [
+    "Thickness s",
+    "1.6 mm"
+   ],
+   [
+    "Free height h",
+    "3.2–3.8 mm"
+   ],
+   [
+    "Material",
+    "Spring steel, zinc plated"
+   ]
+  ],
+  "tris": 1548,
+  "glb": "models/smallhw-din127b-m6.glb",
+  "thumb": "thumbs/smallhw-din127b-m6.jpg",
+  "orbit": "20deg 50deg auto",
+  "sources": [
+   {
+    "label": "fasten.it — DIN 127 spring lock washer dimension table (form B)",
+    "url": "https://fasten.it/norms/norm/din_127"
+   },
+   {
+    "label": "Westfield Fasteners — DIN 127 B spring washer table",
+    "url": "https://www.westfieldfasteners.co.uk/Standards/Washer-SprgRec-M.html"
+   }
+  ],
+  "reference": "DIN 127 (10/1987) form B table; modelled d1 = mean of d1 min/max, d2 = d1 + 2b, free height = mean of h min/max."
+ },
+ {
+  "slug": "smallhw-din127b-m8",
+  "name": "M8 split spring lock washer",
+  "family": "Split lock washers",
+  "standard": "DIN 127 form B",
+  "category": "Hardware",
+  "key": "Ø8.3 / Ø14.3 · 3 × 2 mm section",
+  "keywords": "m8 spring washer split lock washer helical din 127 b grower washer",
+  "summary": "Helical split spring lock washer for M8, square (flat) ends. Rectangular 3 × 2 mm section wound as one turn whose ends are offset axially to the free height, with the real narrow split. Zinc-plated spring steel.",
+  "specs": [
+   [
+    "Bolt size",
+    "M8"
+   ],
+   [
+    "Inner diameter d1",
+    "8.1–8.5 mm"
+   ],
+   [
+    "Outer diameter d2 (max)",
+    "14.8 mm"
+   ],
+   [
+    "Section width b",
+    "3 mm"
+   ],
+   [
+    "Thickness s",
+    "2 mm"
+   ],
+   [
+    "Free height h",
+    "4–4.7 mm"
+   ],
+   [
+    "Material",
+    "Spring steel, zinc plated"
+   ]
+  ],
+  "tris": 1548,
+  "glb": "models/smallhw-din127b-m8.glb",
+  "thumb": "thumbs/smallhw-din127b-m8.jpg",
+  "orbit": "20deg 50deg auto",
+  "sources": [
+   {
+    "label": "fasten.it — DIN 127 spring lock washer dimension table (form B)",
+    "url": "https://fasten.it/norms/norm/din_127"
+   },
+   {
+    "label": "Westfield Fasteners — DIN 127 B spring washer table",
+    "url": "https://www.westfieldfasteners.co.uk/Standards/Washer-SprgRec-M.html"
+   }
+  ],
+  "reference": "DIN 127 (10/1987) form B table; modelled d1 = mean of d1 min/max, d2 = d1 + 2b, free height = mean of h min/max."
+ },
+ {
+  "slug": "smallhw-din127b-m10",
+  "name": "M10 split spring lock washer",
+  "family": "Split lock washers",
+  "standard": "DIN 127 form B",
+  "category": "Hardware",
+  "key": "Ø10.45 / Ø17.45 · 3.5 × 2.2 mm section",
+  "keywords": "m10 spring washer split lock washer helical din 127 b grower washer",
+  "summary": "Helical split spring lock washer for M10, square (flat) ends. Rectangular 3.5 × 2.2 mm section wound as one turn whose ends are offset axially to the free height, with the real narrow split. Zinc-plated spring steel.",
+  "specs": [
+   [
+    "Bolt size",
+    "M10"
+   ],
+   [
+    "Inner diameter d1",
+    "10.2–10.7 mm"
+   ],
+   [
+    "Outer diameter d2 (max)",
+    "18.1 mm"
+   ],
+   [
+    "Section width b",
+    "3.5 mm"
+   ],
+   [
+    "Thickness s",
+    "2.2 mm"
+   ],
+   [
+    "Free height h",
+    "4.4–5.2 mm"
+   ],
+   [
+    "Material",
+    "Spring steel, zinc plated"
+   ]
+  ],
+  "tris": 1740,
+  "glb": "models/smallhw-din127b-m10.glb",
+  "thumb": "thumbs/smallhw-din127b-m10.jpg",
+  "orbit": "20deg 50deg auto",
+  "sources": [
+   {
+    "label": "fasten.it — DIN 127 spring lock washer dimension table (form B)",
+    "url": "https://fasten.it/norms/norm/din_127"
+   },
+   {
+    "label": "Westfield Fasteners — DIN 127 B spring washer table",
+    "url": "https://www.westfieldfasteners.co.uk/Standards/Washer-SprgRec-M.html"
+   }
+  ],
+  "reference": "DIN 127 (10/1987) form B table; modelled d1 = mean of d1 min/max, d2 = d1 + 2b, free height = mean of h min/max."
+ },
+ {
+  "slug": "smallhw-din127b-m12",
+  "name": "M12 split spring lock washer",
+  "family": "Split lock washers",
+  "standard": "DIN 127 form B",
+  "category": "Hardware",
+  "key": "Ø12.45 / Ø20.45 · 4 × 2.5 mm section",
+  "keywords": "m12 spring washer split lock washer helical din 127 b grower washer",
+  "summary": "Helical split spring lock washer for M12, square (flat) ends. Rectangular 4 × 2.5 mm section wound as one turn whose ends are offset axially to the free height, with the real narrow split. Zinc-plated spring steel.",
+  "specs": [
+   [
+    "Bolt size",
+    "M12"
+   ],
+   [
+    "Inner diameter d1",
+    "12.2–12.7 mm"
+   ],
+   [
+    "Outer diameter d2 (max)",
+    "21.1 mm"
+   ],
+   [
+    "Section width b",
+    "4 mm"
+   ],
+   [
+    "Thickness s",
+    "2.5 mm"
+   ],
+   [
+    "Free height h",
+    "5–5.9 mm"
+   ],
+   [
+    "Material",
+    "Spring steel, zinc plated"
+   ]
+  ],
+  "tris": 1932,
+  "glb": "models/smallhw-din127b-m12.glb",
+  "thumb": "thumbs/smallhw-din127b-m12.jpg",
+  "orbit": "20deg 50deg auto",
+  "sources": [
+   {
+    "label": "fasten.it — DIN 127 spring lock washer dimension table (form B)",
+    "url": "https://fasten.it/norms/norm/din_127"
+   },
+   {
+    "label": "Westfield Fasteners — DIN 127 B spring washer table",
+    "url": "https://www.westfieldfasteners.co.uk/Standards/Washer-SprgRec-M.html"
+   }
+  ],
+  "reference": "DIN 127 (10/1987) form B table; modelled d1 = mean of d1 min/max, d2 = d1 + 2b, free height = mean of h min/max."
+ },
+ {
+  "slug": "smallhw-din127b-m14",
+  "name": "M14 split spring lock washer",
+  "family": "Split lock washers",
+  "standard": "DIN 127 form B",
+  "category": "Hardware",
+  "key": "Ø14.45 / Ø23.45 · 4.5 × 3 mm section",
+  "keywords": "m14 spring washer split lock washer helical din 127 b grower washer",
+  "summary": "Helical split spring lock washer for M14, square (flat) ends. Rectangular 4.5 × 3 mm section wound as one turn whose ends are offset axially to the free height, with the real narrow split. Zinc-plated spring steel.",
+  "specs": [
+   [
+    "Bolt size",
+    "M14"
+   ],
+   [
+    "Inner diameter d1",
+    "14.2–14.7 mm"
+   ],
+   [
+    "Outer diameter d2 (max)",
+    "24.1 mm"
+   ],
+   [
+    "Section width b",
+    "4.5 mm"
+   ],
+   [
+    "Thickness s",
+    "3 mm"
+   ],
+   [
+    "Free height h",
+    "6–7.1 mm"
+   ],
+   [
+    "Material",
+    "Spring steel, zinc plated"
+   ]
+  ],
+  "tris": 2124,
+  "glb": "models/smallhw-din127b-m14.glb",
+  "thumb": "thumbs/smallhw-din127b-m14.jpg",
+  "orbit": "20deg 50deg auto",
+  "sources": [
+   {
+    "label": "fasten.it — DIN 127 spring lock washer dimension table (form B)",
+    "url": "https://fasten.it/norms/norm/din_127"
+   },
+   {
+    "label": "Westfield Fasteners — DIN 127 B spring washer table",
+    "url": "https://www.westfieldfasteners.co.uk/Standards/Washer-SprgRec-M.html"
+   }
+  ],
+  "reference": "DIN 127 (10/1987) form B table; modelled d1 = mean of d1 min/max, d2 = d1 + 2b, free height = mean of h min/max."
+ },
+ {
+  "slug": "smallhw-din127b-m16",
+  "name": "M16 split spring lock washer",
+  "family": "Split lock washers",
+  "standard": "DIN 127 form B",
+  "category": "Hardware",
+  "key": "Ø16.6 / Ø26.6 · 5 × 3.5 mm section",
+  "keywords": "m16 spring washer split lock washer helical din 127 b grower washer",
+  "summary": "Helical split spring lock washer for M16, square (flat) ends. Rectangular 5 × 3.5 mm section wound as one turn whose ends are offset axially to the free height, with the real narrow split. Zinc-plated spring steel.",
+  "specs": [
+   [
+    "Bolt size",
+    "M16"
+   ],
+   [
+    "Inner diameter d1",
+    "16.2–17 mm"
+   ],
+   [
+    "Outer diameter d2 (max)",
+    "27.4 mm"
+   ],
+   [
+    "Section width b",
+    "5 mm"
+   ],
+   [
+    "Thickness s",
+    "3.5 mm"
+   ],
+   [
+    "Free height h",
+    "7–8.3 mm"
+   ],
+   [
+    "Material",
+    "Spring steel, zinc plated"
+   ]
+  ],
+  "tris": 2316,
+  "glb": "models/smallhw-din127b-m16.glb",
+  "thumb": "thumbs/smallhw-din127b-m16.jpg",
+  "orbit": "20deg 50deg auto",
+  "sources": [
+   {
+    "label": "fasten.it — DIN 127 spring lock washer dimension table (form B)",
+    "url": "https://fasten.it/norms/norm/din_127"
+   },
+   {
+    "label": "Westfield Fasteners — DIN 127 B spring washer table",
+    "url": "https://www.westfieldfasteners.co.uk/Standards/Washer-SprgRec-M.html"
+   }
+  ],
+  "reference": "DIN 127 (10/1987) form B table; modelled d1 = mean of d1 min/max, d2 = d1 + 2b, free height = mean of h min/max."
+ },
+ {
+  "slug": "smallhw-din127b-m18",
+  "name": "M18 split spring lock washer",
+  "family": "Split lock washers",
+  "standard": "DIN 127 form B",
+  "category": "Hardware",
+  "key": "Ø18.6 / Ø28.6 · 5 × 3.5 mm section",
+  "keywords": "m18 spring washer split lock washer helical din 127 b grower washer",
+  "summary": "Helical split spring lock washer for M18, square (flat) ends. Rectangular 5 × 3.5 mm section wound as one turn whose ends are offset axially to the free height, with the real narrow split. Zinc-plated spring steel.",
+  "specs": [
+   [
+    "Bolt size",
+    "M18"
+   ],
+   [
+    "Inner diameter d1",
+    "18.2–19 mm"
+   ],
+   [
+    "Outer diameter d2 (max)",
+    "29.4 mm"
+   ],
+   [
+    "Section width b",
+    "5 mm"
+   ],
+   [
+    "Thickness s",
+    "3.5 mm"
+   ],
+   [
+    "Free height h",
+    "7–8.3 mm"
+   ],
+   [
+    "Material",
+    "Spring steel, zinc plated"
+   ]
+  ],
+  "tris": 2508,
+  "glb": "models/smallhw-din127b-m18.glb",
+  "thumb": "thumbs/smallhw-din127b-m18.jpg",
+  "orbit": "20deg 50deg auto",
+  "sources": [
+   {
+    "label": "fasten.it — DIN 127 spring lock washer dimension table (form B)",
+    "url": "https://fasten.it/norms/norm/din_127"
+   },
+   {
+    "label": "Westfield Fasteners — DIN 127 B spring washer table",
+    "url": "https://www.westfieldfasteners.co.uk/Standards/Washer-SprgRec-M.html"
+   }
+  ],
+  "reference": "DIN 127 (10/1987) form B table; modelled d1 = mean of d1 min/max, d2 = d1 + 2b, free height = mean of h min/max."
+ },
+ {
+  "slug": "smallhw-din127b-m20",
+  "name": "M20 split spring lock washer",
+  "family": "Split lock washers",
+  "standard": "DIN 127 form B",
+  "category": "Hardware",
+  "key": "Ø20.7 / Ø32.7 · 6 × 4 mm section",
+  "keywords": "m20 spring washer split lock washer helical din 127 b grower washer",
+  "summary": "Helical split spring lock washer for M20, square (flat) ends. Rectangular 6 × 4 mm section wound as one turn whose ends are offset axially to the free height, with the real narrow split. Zinc-plated spring steel.",
+  "specs": [
+   [
+    "Bolt size",
+    "M20"
+   ],
+   [
+    "Inner diameter d1",
+    "20.2–21.2 mm"
+   ],
+   [
+    "Outer diameter d2 (max)",
+    "33.6 mm"
+   ],
+   [
+    "Section width b",
+    "6 mm"
+   ],
+   [
+    "Thickness s",
+    "4 mm"
+   ],
+   [
+    "Free height h",
+    "8–9.4 mm"
+   ],
+   [
+    "Material",
+    "Spring steel, zinc plated"
+   ]
+  ],
+  "tris": 2700,
+  "glb": "models/smallhw-din127b-m20.glb",
+  "thumb": "thumbs/smallhw-din127b-m20.jpg",
+  "orbit": "20deg 50deg auto",
+  "sources": [
+   {
+    "label": "fasten.it — DIN 127 spring lock washer dimension table (form B)",
+    "url": "https://fasten.it/norms/norm/din_127"
+   },
+   {
+    "label": "Westfield Fasteners — DIN 127 B spring washer table",
+    "url": "https://www.westfieldfasteners.co.uk/Standards/Washer-SprgRec-M.html"
+   }
+  ],
+  "reference": "DIN 127 (10/1987) form B table; modelled d1 = mean of d1 min/max, d2 = d1 + 2b, free height = mean of h min/max."
+ },
+ {
+  "slug": "smallhw-din127b-m22",
+  "name": "M22 split spring lock washer",
+  "family": "Split lock washers",
+  "standard": "DIN 127 form B",
+  "category": "Hardware",
+  "key": "Ø23 / Ø35 · 6 × 4 mm section",
+  "keywords": "m22 spring washer split lock washer helical din 127 b grower washer",
+  "summary": "Helical split spring lock washer for M22, square (flat) ends. Rectangular 6 × 4 mm section wound as one turn whose ends are offset axially to the free height, with the real narrow split. Zinc-plated spring steel.",
+  "specs": [
+   [
+    "Bolt size",
+    "M22"
+   ],
+   [
+    "Inner diameter d1",
+    "22.5–23.5 mm"
+   ],
+   [
+    "Outer diameter d2 (max)",
+    "35.9 mm"
+   ],
+   [
+    "Section width b",
+    "6 mm"
+   ],
+   [
+    "Thickness s",
+    "4 mm"
+   ],
+   [
+    "Free height h",
+    "8–9.4 mm"
+   ],
+   [
+    "Material",
+    "Spring steel, zinc plated"
+   ]
+  ],
+  "tris": 2892,
+  "glb": "models/smallhw-din127b-m22.glb",
+  "thumb": "thumbs/smallhw-din127b-m22.jpg",
+  "orbit": "20deg 50deg auto",
+  "sources": [
+   {
+    "label": "fasten.it — DIN 127 spring lock washer dimension table (form B)",
+    "url": "https://fasten.it/norms/norm/din_127"
+   },
+   {
+    "label": "Westfield Fasteners — DIN 127 B spring washer table",
+    "url": "https://www.westfieldfasteners.co.uk/Standards/Washer-SprgRec-M.html"
+   }
+  ],
+  "reference": "DIN 127 (10/1987) form B table; modelled d1 = mean of d1 min/max, d2 = d1 + 2b, free height = mean of h min/max."
+ },
+ {
+  "slug": "smallhw-din127b-m24",
+  "name": "M24 split spring lock washer",
+  "family": "Split lock washers",
+  "standard": "DIN 127 form B",
+  "category": "Hardware",
+  "key": "Ø25 / Ø39 · 7 × 5 mm section",
+  "keywords": "m24 spring washer split lock washer helical din 127 b grower washer",
+  "summary": "Helical split spring lock washer for M24, square (flat) ends. Rectangular 7 × 5 mm section wound as one turn whose ends are offset axially to the free height, with the real narrow split. Zinc-plated spring steel.",
+  "specs": [
+   [
+    "Bolt size",
+    "M24"
+   ],
+   [
+    "Inner diameter d1",
+    "24.5–25.5 mm"
+   ],
+   [
+    "Outer diameter d2 (max)",
+    "40 mm"
+   ],
+   [
+    "Section width b",
+    "7 mm"
+   ],
+   [
+    "Thickness s",
+    "5 mm"
+   ],
+   [
+    "Free height h",
+    "10–11.8 mm"
+   ],
+   [
+    "Material",
+    "Spring steel, zinc plated"
+   ]
+  ],
+  "tris": 3084,
+  "glb": "models/smallhw-din127b-m24.glb",
+  "thumb": "thumbs/smallhw-din127b-m24.jpg",
+  "orbit": "20deg 50deg auto",
+  "sources": [
+   {
+    "label": "fasten.it — DIN 127 spring lock washer dimension table (form B)",
+    "url": "https://fasten.it/norms/norm/din_127"
+   },
+   {
+    "label": "Westfield Fasteners — DIN 127 B spring washer table",
+    "url": "https://www.westfieldfasteners.co.uk/Standards/Washer-SprgRec-M.html"
+   }
+  ],
+  "reference": "DIN 127 (10/1987) form B table; modelled d1 = mean of d1 min/max, d2 = d1 + 2b, free height = mean of h min/max."
+ },
+ {
+  "slug": "smallhw-iso7093-m3",
+  "name": "M3 large (fender) washer",
+  "family": "Large washers",
+  "standard": "ISO 7093-1 / DIN 9021",
+  "category": "Hardware",
+  "key": "Ø3.2 / Ø9 × 0.8 mm",
+  "keywords": "m3 large washer fender washer penny washer iso 7093 din 9021 wide",
+  "summary": "Plain washer, large series (outer diameter about 3 × d), for M3. Stamped with a rolled edge on the die side. Zinc-plated steel, 200 HV grade A.",
+  "specs": [
+   [
+    "Bolt size",
+    "M3"
+   ],
+   [
+    "Inner diameter d1",
+    "3.2 mm"
+   ],
+   [
+    "Outer diameter d2",
+    "9 mm"
+   ],
+   [
+    "Thickness h",
+    "0.8 mm"
+   ],
+   [
+    "Material",
+    "Steel, zinc plated"
+   ]
+  ],
+  "tris": 1792,
+  "glb": "models/smallhw-iso7093-m3.glb",
+  "thumb": "thumbs/smallhw-iso7093-m3.jpg",
+  "orbit": "20deg 50deg auto",
+  "sources": [
+   {
+    "label": "fasten.it — DIN EN ISO 7093-1 large washer dimension table",
+    "url": "https://fasten.it/norms/norm/din_en_iso_7093-1"
+   },
+   {
+    "label": "ISO 7093-1:2000 sample pages (iTeh)",
+    "url": "https://cdn.standards.iteh.ai/samples/13677/a0dc4c7265a048bcb627747f4d7cadf2/ISO-7093-1-2000.pdf"
+   }
+  ],
+  "reference": "ISO 7093-1:2000 nominal dimensions (product grade A)."
+ },
+ {
+  "slug": "smallhw-iso7093-m4",
+  "name": "M4 large (fender) washer",
+  "family": "Large washers",
+  "standard": "ISO 7093-1 / DIN 9021",
+  "category": "Hardware",
+  "key": "Ø4.3 / Ø12 × 1 mm",
+  "keywords": "m4 large washer fender washer penny washer iso 7093 din 9021 wide",
+  "summary": "Plain washer, large series (outer diameter about 3 × d), for M4. Stamped with a rolled edge on the die side. Zinc-plated steel, 200 HV grade A.",
+  "specs": [
+   [
+    "Bolt size",
+    "M4"
+   ],
+   [
+    "Inner diameter d1",
+    "4.3 mm"
+   ],
+   [
+    "Outer diameter d2",
+    "12 mm"
+   ],
+   [
+    "Thickness h",
+    "1 mm"
+   ],
+   [
+    "Material",
+    "Steel, zinc plated"
+   ]
+  ],
+  "tris": 1792,
+  "glb": "models/smallhw-iso7093-m4.glb",
+  "thumb": "thumbs/smallhw-iso7093-m4.jpg",
+  "orbit": "20deg 50deg auto",
+  "sources": [
+   {
+    "label": "fasten.it — DIN EN ISO 7093-1 large washer dimension table",
+    "url": "https://fasten.it/norms/norm/din_en_iso_7093-1"
+   },
+   {
+    "label": "ISO 7093-1:2000 sample pages (iTeh)",
+    "url": "https://cdn.standards.iteh.ai/samples/13677/a0dc4c7265a048bcb627747f4d7cadf2/ISO-7093-1-2000.pdf"
+   }
+  ],
+  "reference": "ISO 7093-1:2000 nominal dimensions (product grade A)."
+ },
+ {
+  "slug": "smallhw-iso7093-m5",
+  "name": "M5 large (fender) washer",
+  "family": "Large washers",
+  "standard": "ISO 7093-1 / DIN 9021",
+  "category": "Hardware",
+  "key": "Ø5.3 / Ø15 × 1 mm",
+  "keywords": "m5 large washer fender washer penny washer iso 7093 din 9021 wide",
+  "summary": "Plain washer, large series (outer diameter about 3 × d), for M5. Stamped with a rolled edge on the die side. Zinc-plated steel, 200 HV grade A.",
+  "specs": [
+   [
+    "Bolt size",
+    "M5"
+   ],
+   [
+    "Inner diameter d1",
+    "5.3 mm"
+   ],
+   [
+    "Outer diameter d2",
+    "15 mm"
+   ],
+   [
+    "Thickness h",
+    "1 mm"
+   ],
+   [
+    "Material",
+    "Steel, zinc plated"
+   ]
+  ],
+  "tris": 1792,
+  "glb": "models/smallhw-iso7093-m5.glb",
+  "thumb": "thumbs/smallhw-iso7093-m5.jpg",
+  "orbit": "20deg 50deg auto",
+  "sources": [
+   {
+    "label": "fasten.it — DIN EN ISO 7093-1 large washer dimension table",
+    "url": "https://fasten.it/norms/norm/din_en_iso_7093-1"
+   },
+   {
+    "label": "ISO 7093-1:2000 sample pages (iTeh)",
+    "url": "https://cdn.standards.iteh.ai/samples/13677/a0dc4c7265a048bcb627747f4d7cadf2/ISO-7093-1-2000.pdf"
+   }
+  ],
+  "reference": "ISO 7093-1:2000 nominal dimensions (product grade A)."
+ },
+ {
+  "slug": "smallhw-iso7093-m6",
+  "name": "M6 large (fender) washer",
+  "family": "Large washers",
+  "standard": "ISO 7093-1 / DIN 9021",
+  "category": "Hardware",
+  "key": "Ø6.4 / Ø18 × 1.6 mm",
+  "keywords": "m6 large washer fender washer penny washer iso 7093 din 9021 wide",
+  "summary": "Plain washer, large series (outer diameter about 3 × d), for M6. Stamped with a rolled edge on the die side. Zinc-plated steel, 200 HV grade A.",
+  "specs": [
+   [
+    "Bolt size",
+    "M6"
+   ],
+   [
+    "Inner diameter d1",
+    "6.4 mm"
+   ],
+   [
+    "Outer diameter d2",
+    "18 mm"
+   ],
+   [
+    "Thickness h",
+    "1.6 mm"
+   ],
+   [
+    "Material",
+    "Steel, zinc plated"
+   ]
+  ],
+  "tris": 1792,
+  "glb": "models/smallhw-iso7093-m6.glb",
+  "thumb": "thumbs/smallhw-iso7093-m6.jpg",
+  "orbit": "20deg 50deg auto",
+  "sources": [
+   {
+    "label": "fasten.it — DIN EN ISO 7093-1 large washer dimension table",
+    "url": "https://fasten.it/norms/norm/din_en_iso_7093-1"
+   },
+   {
+    "label": "ISO 7093-1:2000 sample pages (iTeh)",
+    "url": "https://cdn.standards.iteh.ai/samples/13677/a0dc4c7265a048bcb627747f4d7cadf2/ISO-7093-1-2000.pdf"
+   }
+  ],
+  "reference": "ISO 7093-1:2000 nominal dimensions (product grade A)."
+ },
+ {
+  "slug": "smallhw-iso7093-m8",
+  "name": "M8 large (fender) washer",
+  "family": "Large washers",
+  "standard": "ISO 7093-1 / DIN 9021",
+  "category": "Hardware",
+  "key": "Ø8.4 / Ø24 × 2 mm",
+  "keywords": "m8 large washer fender washer penny washer iso 7093 din 9021 wide",
+  "summary": "Plain washer, large series (outer diameter about 3 × d), for M8. Stamped with a rolled edge on the die side. Zinc-plated steel, 200 HV grade A.",
+  "specs": [
+   [
+    "Bolt size",
+    "M8"
+   ],
+   [
+    "Inner diameter d1",
+    "8.4 mm"
+   ],
+   [
+    "Outer diameter d2",
+    "24 mm"
+   ],
+   [
+    "Thickness h",
+    "2 mm"
+   ],
+   [
+    "Material",
+    "Steel, zinc plated"
+   ]
+  ],
+  "tris": 1792,
+  "glb": "models/smallhw-iso7093-m8.glb",
+  "thumb": "thumbs/smallhw-iso7093-m8.jpg",
+  "orbit": "20deg 50deg auto",
+  "sources": [
+   {
+    "label": "fasten.it — DIN EN ISO 7093-1 large washer dimension table",
+    "url": "https://fasten.it/norms/norm/din_en_iso_7093-1"
+   },
+   {
+    "label": "ISO 7093-1:2000 sample pages (iTeh)",
+    "url": "https://cdn.standards.iteh.ai/samples/13677/a0dc4c7265a048bcb627747f4d7cadf2/ISO-7093-1-2000.pdf"
+   }
+  ],
+  "reference": "ISO 7093-1:2000 nominal dimensions (product grade A)."
+ },
+ {
+  "slug": "smallhw-iso7093-m10",
+  "name": "M10 large (fender) washer",
+  "family": "Large washers",
+  "standard": "ISO 7093-1 / DIN 9021",
+  "category": "Hardware",
+  "key": "Ø10.5 / Ø30 × 2.5 mm",
+  "keywords": "m10 large washer fender washer penny washer iso 7093 din 9021 wide",
+  "summary": "Plain washer, large series (outer diameter about 3 × d), for M10. Stamped with a rolled edge on the die side. Zinc-plated steel, 200 HV grade A.",
+  "specs": [
+   [
+    "Bolt size",
+    "M10"
+   ],
+   [
+    "Inner diameter d1",
+    "10.5 mm"
+   ],
+   [
+    "Outer diameter d2",
+    "30 mm"
+   ],
+   [
+    "Thickness h",
+    "2.5 mm"
+   ],
+   [
+    "Material",
+    "Steel, zinc plated"
+   ]
+  ],
+  "tris": 1792,
+  "glb": "models/smallhw-iso7093-m10.glb",
+  "thumb": "thumbs/smallhw-iso7093-m10.jpg",
+  "orbit": "20deg 50deg auto",
+  "sources": [
+   {
+    "label": "fasten.it — DIN EN ISO 7093-1 large washer dimension table",
+    "url": "https://fasten.it/norms/norm/din_en_iso_7093-1"
+   },
+   {
+    "label": "ISO 7093-1:2000 sample pages (iTeh)",
+    "url": "https://cdn.standards.iteh.ai/samples/13677/a0dc4c7265a048bcb627747f4d7cadf2/ISO-7093-1-2000.pdf"
+   }
+  ],
+  "reference": "ISO 7093-1:2000 nominal dimensions (product grade A)."
+ },
+ {
+  "slug": "smallhw-iso7093-m12",
+  "name": "M12 large (fender) washer",
+  "family": "Large washers",
+  "standard": "ISO 7093-1 / DIN 9021",
+  "category": "Hardware",
+  "key": "Ø13 / Ø37 × 3 mm",
+  "keywords": "m12 large washer fender washer penny washer iso 7093 din 9021 wide",
+  "summary": "Plain washer, large series (outer diameter about 3 × d), for M12. Stamped with a rolled edge on the die side. Zinc-plated steel, 200 HV grade A.",
+  "specs": [
+   [
+    "Bolt size",
+    "M12"
+   ],
+   [
+    "Inner diameter d1",
+    "13 mm"
+   ],
+   [
+    "Outer diameter d2",
+    "37 mm"
+   ],
+   [
+    "Thickness h",
+    "3 mm"
+   ],
+   [
+    "Material",
+    "Steel, zinc plated"
+   ]
+  ],
+  "tris": 1792,
+  "glb": "models/smallhw-iso7093-m12.glb",
+  "thumb": "thumbs/smallhw-iso7093-m12.jpg",
+  "orbit": "20deg 50deg auto",
+  "sources": [
+   {
+    "label": "fasten.it — DIN EN ISO 7093-1 large washer dimension table",
+    "url": "https://fasten.it/norms/norm/din_en_iso_7093-1"
+   },
+   {
+    "label": "ISO 7093-1:2000 sample pages (iTeh)",
+    "url": "https://cdn.standards.iteh.ai/samples/13677/a0dc4c7265a048bcb627747f4d7cadf2/ISO-7093-1-2000.pdf"
+   }
+  ],
+  "reference": "ISO 7093-1:2000 nominal dimensions (product grade A)."
+ },
+ {
+  "slug": "smallhw-iso7093-m14",
+  "name": "M14 large (fender) washer",
+  "family": "Large washers",
+  "standard": "ISO 7093-1 / DIN 9021",
+  "category": "Hardware",
+  "key": "Ø15 / Ø44 × 3 mm",
+  "keywords": "m14 large washer fender washer penny washer iso 7093 din 9021 wide",
+  "summary": "Plain washer, large series (outer diameter about 3 × d), for M14. Stamped with a rolled edge on the die side. Zinc-plated steel, 200 HV grade A.",
+  "specs": [
+   [
+    "Bolt size",
+    "M14"
+   ],
+   [
+    "Inner diameter d1",
+    "15 mm"
+   ],
+   [
+    "Outer diameter d2",
+    "44 mm"
+   ],
+   [
+    "Thickness h",
+    "3 mm"
+   ],
+   [
+    "Material",
+    "Steel, zinc plated"
+   ]
+  ],
+  "tris": 1792,
+  "glb": "models/smallhw-iso7093-m14.glb",
+  "thumb": "thumbs/smallhw-iso7093-m14.jpg",
+  "orbit": "20deg 50deg auto",
+  "sources": [
+   {
+    "label": "fasten.it — DIN EN ISO 7093-1 large washer dimension table",
+    "url": "https://fasten.it/norms/norm/din_en_iso_7093-1"
+   },
+   {
+    "label": "ISO 7093-1:2000 sample pages (iTeh)",
+    "url": "https://cdn.standards.iteh.ai/samples/13677/a0dc4c7265a048bcb627747f4d7cadf2/ISO-7093-1-2000.pdf"
+   }
+  ],
+  "reference": "ISO 7093-1:2000 nominal dimensions (product grade A)."
+ },
+ {
+  "slug": "smallhw-iso7093-m16",
+  "name": "M16 large (fender) washer",
+  "family": "Large washers",
+  "standard": "ISO 7093-1 / DIN 9021",
+  "category": "Hardware",
+  "key": "Ø17 / Ø50 × 3 mm",
+  "keywords": "m16 large washer fender washer penny washer iso 7093 din 9021 wide",
+  "summary": "Plain washer, large series (outer diameter about 3 × d), for M16. Stamped with a rolled edge on the die side. Zinc-plated steel, 200 HV grade A.",
+  "specs": [
+   [
+    "Bolt size",
+    "M16"
+   ],
+   [
+    "Inner diameter d1",
+    "17 mm"
+   ],
+   [
+    "Outer diameter d2",
+    "50 mm"
+   ],
+   [
+    "Thickness h",
+    "3 mm"
+   ],
+   [
+    "Material",
+    "Steel, zinc plated"
+   ]
+  ],
+  "tris": 1792,
+  "glb": "models/smallhw-iso7093-m16.glb",
+  "thumb": "thumbs/smallhw-iso7093-m16.jpg",
+  "orbit": "20deg 50deg auto",
+  "sources": [
+   {
+    "label": "fasten.it — DIN EN ISO 7093-1 large washer dimension table",
+    "url": "https://fasten.it/norms/norm/din_en_iso_7093-1"
+   },
+   {
+    "label": "ISO 7093-1:2000 sample pages (iTeh)",
+    "url": "https://cdn.standards.iteh.ai/samples/13677/a0dc4c7265a048bcb627747f4d7cadf2/ISO-7093-1-2000.pdf"
+   }
+  ],
+  "reference": "ISO 7093-1:2000 nominal dimensions (product grade A)."
+ },
+ {
+  "slug": "smallhw-iso7093-m18",
+  "name": "M18 large (fender) washer",
+  "family": "Large washers",
+  "standard": "ISO 7093-1 / DIN 9021",
+  "category": "Hardware",
+  "key": "Ø19 / Ø56 × 4 mm",
+  "keywords": "m18 large washer fender washer penny washer iso 7093 din 9021 wide",
+  "summary": "Plain washer, large series (outer diameter about 3 × d), for M18. Stamped with a rolled edge on the die side. Zinc-plated steel, 200 HV grade A.",
+  "specs": [
+   [
+    "Bolt size",
+    "M18"
+   ],
+   [
+    "Inner diameter d1",
+    "19 mm"
+   ],
+   [
+    "Outer diameter d2",
+    "56 mm"
+   ],
+   [
+    "Thickness h",
+    "4 mm"
+   ],
+   [
+    "Material",
+    "Steel, zinc plated"
+   ]
+  ],
+  "tris": 1792,
+  "glb": "models/smallhw-iso7093-m18.glb",
+  "thumb": "thumbs/smallhw-iso7093-m18.jpg",
+  "orbit": "20deg 50deg auto",
+  "sources": [
+   {
+    "label": "fasten.it — DIN EN ISO 7093-1 large washer dimension table",
+    "url": "https://fasten.it/norms/norm/din_en_iso_7093-1"
+   },
+   {
+    "label": "ISO 7093-1:2000 sample pages (iTeh)",
+    "url": "https://cdn.standards.iteh.ai/samples/13677/a0dc4c7265a048bcb627747f4d7cadf2/ISO-7093-1-2000.pdf"
+   }
+  ],
+  "reference": "ISO 7093-1:2000 nominal dimensions (product grade A)."
+ },
+ {
+  "slug": "smallhw-iso7093-m20",
+  "name": "M20 large (fender) washer",
+  "family": "Large washers",
+  "standard": "ISO 7093-1 / DIN 9021",
+  "category": "Hardware",
+  "key": "Ø21 / Ø60 × 4 mm",
+  "keywords": "m20 large washer fender washer penny washer iso 7093 din 9021 wide",
+  "summary": "Plain washer, large series (outer diameter about 3 × d), for M20. Stamped with a rolled edge on the die side. Zinc-plated steel, 200 HV grade A.",
+  "specs": [
+   [
+    "Bolt size",
+    "M20"
+   ],
+   [
+    "Inner diameter d1",
+    "21 mm"
+   ],
+   [
+    "Outer diameter d2",
+    "60 mm"
+   ],
+   [
+    "Thickness h",
+    "4 mm"
+   ],
+   [
+    "Material",
+    "Steel, zinc plated"
+   ]
+  ],
+  "tris": 1792,
+  "glb": "models/smallhw-iso7093-m20.glb",
+  "thumb": "thumbs/smallhw-iso7093-m20.jpg",
+  "orbit": "20deg 50deg auto",
+  "sources": [
+   {
+    "label": "fasten.it — DIN EN ISO 7093-1 large washer dimension table",
+    "url": "https://fasten.it/norms/norm/din_en_iso_7093-1"
+   },
+   {
+    "label": "ISO 7093-1:2000 sample pages (iTeh)",
+    "url": "https://cdn.standards.iteh.ai/samples/13677/a0dc4c7265a048bcb627747f4d7cadf2/ISO-7093-1-2000.pdf"
+   }
+  ],
+  "reference": "ISO 7093-1:2000 nominal dimensions (product grade A)."
+ },
+ {
+  "slug": "smallhw-iso8734-2x6",
+  "name": "Ø2 × 6 mm dowel pin",
+  "family": "Dowel pins",
+  "standard": "ISO 8734 (DIN 6325)",
+  "category": "Hardware",
+  "key": "Ø2 m6 · 6 mm long · c 0.35 mm",
+  "keywords": "dowel pin 2mm 2x6 parallel pin hardened ground iso 8734 din 6325 locating pin",
+  "summary": "Hardened and ground parallel (dowel) pin, Ø2 mm m6, 6 mm long. One end has the c × 15° lead-in chamfer, the other end is crowned. Bright hardened steel.",
+  "specs": [
+   [
+    "Diameter d",
+    "2 mm (m6)"
+   ],
+   [
+    "Length l",
+    "6 mm"
+   ],
+   [
+    "Chamfer c",
+    "0.35 mm × 15°"
+   ],
+   [
+    "Other end",
+    "Crowned (radius ≈ d)"
+   ],
+   [
+    "Material",
+    "Hardened steel, bright, 550–650 HV"
+   ]
+  ],
+  "tris": 1344,
+  "glb": "models/smallhw-iso8734-2x6.glb",
+  "thumb": "thumbs/smallhw-iso8734-2x6.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "ISO 8734:1997 sample pages, Table 1 (iTeh)",
+    "url": "https://cdn.standards.iteh.ai/samples/20002/ba95529de6a64437ac7454e14dbd2ef6/ISO-8734-1997.pdf"
+   },
+   {
+    "label": "fasten.it — DIN EN ISO 8734 dimension table",
+    "url": "https://fasten.it/norms/norm/din_en_iso_8734"
+   },
+   {
+    "label": "Miniature Bearings Australia — dowel pin data (chamfer c × 15°)",
+    "url": "https://minibearings.com.au/products/1-5x10-chamfered-end-dowel-dp0150103041/data?view=data"
+   }
+  ],
+  "reference": "ISO 8734:1997 Table 1 (d, c, nominal lengths); crown radius taken ≈ d as an approximation."
+ },
+ {
+  "slug": "smallhw-iso8734-2x10",
+  "name": "Ø2 × 10 mm dowel pin",
+  "family": "Dowel pins",
+  "standard": "ISO 8734 (DIN 6325)",
+  "category": "Hardware",
+  "key": "Ø2 m6 · 10 mm long · c 0.35 mm",
+  "keywords": "dowel pin 2mm 2x10 parallel pin hardened ground iso 8734 din 6325 locating pin",
+  "summary": "Hardened and ground parallel (dowel) pin, Ø2 mm m6, 10 mm long. One end has the c × 15° lead-in chamfer, the other end is crowned. Bright hardened steel.",
+  "specs": [
+   [
+    "Diameter d",
+    "2 mm (m6)"
+   ],
+   [
+    "Length l",
+    "10 mm"
+   ],
+   [
+    "Chamfer c",
+    "0.35 mm × 15°"
+   ],
+   [
+    "Other end",
+    "Crowned (radius ≈ d)"
+   ],
+   [
+    "Material",
+    "Hardened steel, bright, 550–650 HV"
+   ]
+  ],
+  "tris": 1344,
+  "glb": "models/smallhw-iso8734-2x10.glb",
+  "thumb": "thumbs/smallhw-iso8734-2x10.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "ISO 8734:1997 sample pages, Table 1 (iTeh)",
+    "url": "https://cdn.standards.iteh.ai/samples/20002/ba95529de6a64437ac7454e14dbd2ef6/ISO-8734-1997.pdf"
+   },
+   {
+    "label": "fasten.it — DIN EN ISO 8734 dimension table",
+    "url": "https://fasten.it/norms/norm/din_en_iso_8734"
+   },
+   {
+    "label": "Miniature Bearings Australia — dowel pin data (chamfer c × 15°)",
+    "url": "https://minibearings.com.au/products/1-5x10-chamfered-end-dowel-dp0150103041/data?view=data"
+   }
+  ],
+  "reference": "ISO 8734:1997 Table 1 (d, c, nominal lengths); crown radius taken ≈ d as an approximation."
+ },
+ {
+  "slug": "smallhw-iso8734-2x16",
+  "name": "Ø2 × 16 mm dowel pin",
+  "family": "Dowel pins",
+  "standard": "ISO 8734 (DIN 6325)",
+  "category": "Hardware",
+  "key": "Ø2 m6 · 16 mm long · c 0.35 mm",
+  "keywords": "dowel pin 2mm 2x16 parallel pin hardened ground iso 8734 din 6325 locating pin",
+  "summary": "Hardened and ground parallel (dowel) pin, Ø2 mm m6, 16 mm long. One end has the c × 15° lead-in chamfer, the other end is crowned. Bright hardened steel.",
+  "specs": [
+   [
+    "Diameter d",
+    "2 mm (m6)"
+   ],
+   [
+    "Length l",
+    "16 mm"
+   ],
+   [
+    "Chamfer c",
+    "0.35 mm × 15°"
+   ],
+   [
+    "Other end",
+    "Crowned (radius ≈ d)"
+   ],
+   [
+    "Material",
+    "Hardened steel, bright, 550–650 HV"
+   ]
+  ],
+  "tris": 1344,
+  "glb": "models/smallhw-iso8734-2x16.glb",
+  "thumb": "thumbs/smallhw-iso8734-2x16.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "ISO 8734:1997 sample pages, Table 1 (iTeh)",
+    "url": "https://cdn.standards.iteh.ai/samples/20002/ba95529de6a64437ac7454e14dbd2ef6/ISO-8734-1997.pdf"
+   },
+   {
+    "label": "fasten.it — DIN EN ISO 8734 dimension table",
+    "url": "https://fasten.it/norms/norm/din_en_iso_8734"
+   },
+   {
+    "label": "Miniature Bearings Australia — dowel pin data (chamfer c × 15°)",
+    "url": "https://minibearings.com.au/products/1-5x10-chamfered-end-dowel-dp0150103041/data?view=data"
+   }
+  ],
+  "reference": "ISO 8734:1997 Table 1 (d, c, nominal lengths); crown radius taken ≈ d as an approximation."
+ },
+ {
+  "slug": "smallhw-iso8734-3x8",
+  "name": "Ø3 × 8 mm dowel pin",
+  "family": "Dowel pins",
+  "standard": "ISO 8734 (DIN 6325)",
+  "category": "Hardware",
+  "key": "Ø3 m6 · 8 mm long · c 0.5 mm",
+  "keywords": "dowel pin 3mm 3x8 parallel pin hardened ground iso 8734 din 6325 locating pin",
+  "summary": "Hardened and ground parallel (dowel) pin, Ø3 mm m6, 8 mm long. One end has the c × 15° lead-in chamfer, the other end is crowned. Bright hardened steel.",
+  "specs": [
+   [
+    "Diameter d",
+    "3 mm (m6)"
+   ],
+   [
+    "Length l",
+    "8 mm"
+   ],
+   [
+    "Chamfer c",
+    "0.5 mm × 15°"
+   ],
+   [
+    "Other end",
+    "Crowned (radius ≈ d)"
+   ],
+   [
+    "Material",
+    "Hardened steel, bright, 550–650 HV"
+   ]
+  ],
+  "tris": 1344,
+  "glb": "models/smallhw-iso8734-3x8.glb",
+  "thumb": "thumbs/smallhw-iso8734-3x8.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "ISO 8734:1997 sample pages, Table 1 (iTeh)",
+    "url": "https://cdn.standards.iteh.ai/samples/20002/ba95529de6a64437ac7454e14dbd2ef6/ISO-8734-1997.pdf"
+   },
+   {
+    "label": "fasten.it — DIN EN ISO 8734 dimension table",
+    "url": "https://fasten.it/norms/norm/din_en_iso_8734"
+   },
+   {
+    "label": "Miniature Bearings Australia — dowel pin data (chamfer c × 15°)",
+    "url": "https://minibearings.com.au/products/1-5x10-chamfered-end-dowel-dp0150103041/data?view=data"
+   }
+  ],
+  "reference": "ISO 8734:1997 Table 1 (d, c, nominal lengths); crown radius taken ≈ d as an approximation."
+ },
+ {
+  "slug": "smallhw-iso8734-3x12",
+  "name": "Ø3 × 12 mm dowel pin",
+  "family": "Dowel pins",
+  "standard": "ISO 8734 (DIN 6325)",
+  "category": "Hardware",
+  "key": "Ø3 m6 · 12 mm long · c 0.5 mm",
+  "keywords": "dowel pin 3mm 3x12 parallel pin hardened ground iso 8734 din 6325 locating pin",
+  "summary": "Hardened and ground parallel (dowel) pin, Ø3 mm m6, 12 mm long. One end has the c × 15° lead-in chamfer, the other end is crowned. Bright hardened steel.",
+  "specs": [
+   [
+    "Diameter d",
+    "3 mm (m6)"
+   ],
+   [
+    "Length l",
+    "12 mm"
+   ],
+   [
+    "Chamfer c",
+    "0.5 mm × 15°"
+   ],
+   [
+    "Other end",
+    "Crowned (radius ≈ d)"
+   ],
+   [
+    "Material",
+    "Hardened steel, bright, 550–650 HV"
+   ]
+  ],
+  "tris": 1344,
+  "glb": "models/smallhw-iso8734-3x12.glb",
+  "thumb": "thumbs/smallhw-iso8734-3x12.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "ISO 8734:1997 sample pages, Table 1 (iTeh)",
+    "url": "https://cdn.standards.iteh.ai/samples/20002/ba95529de6a64437ac7454e14dbd2ef6/ISO-8734-1997.pdf"
+   },
+   {
+    "label": "fasten.it — DIN EN ISO 8734 dimension table",
+    "url": "https://fasten.it/norms/norm/din_en_iso_8734"
+   },
+   {
+    "label": "Miniature Bearings Australia — dowel pin data (chamfer c × 15°)",
+    "url": "https://minibearings.com.au/products/1-5x10-chamfered-end-dowel-dp0150103041/data?view=data"
+   }
+  ],
+  "reference": "ISO 8734:1997 Table 1 (d, c, nominal lengths); crown radius taken ≈ d as an approximation."
+ },
+ {
+  "slug": "smallhw-iso8734-3x20",
+  "name": "Ø3 × 20 mm dowel pin",
+  "family": "Dowel pins",
+  "standard": "ISO 8734 (DIN 6325)",
+  "category": "Hardware",
+  "key": "Ø3 m6 · 20 mm long · c 0.5 mm",
+  "keywords": "dowel pin 3mm 3x20 parallel pin hardened ground iso 8734 din 6325 locating pin",
+  "summary": "Hardened and ground parallel (dowel) pin, Ø3 mm m6, 20 mm long. One end has the c × 15° lead-in chamfer, the other end is crowned. Bright hardened steel.",
+  "specs": [
+   [
+    "Diameter d",
+    "3 mm (m6)"
+   ],
+   [
+    "Length l",
+    "20 mm"
+   ],
+   [
+    "Chamfer c",
+    "0.5 mm × 15°"
+   ],
+   [
+    "Other end",
+    "Crowned (radius ≈ d)"
+   ],
+   [
+    "Material",
+    "Hardened steel, bright, 550–650 HV"
+   ]
+  ],
+  "tris": 1344,
+  "glb": "models/smallhw-iso8734-3x20.glb",
+  "thumb": "thumbs/smallhw-iso8734-3x20.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "ISO 8734:1997 sample pages, Table 1 (iTeh)",
+    "url": "https://cdn.standards.iteh.ai/samples/20002/ba95529de6a64437ac7454e14dbd2ef6/ISO-8734-1997.pdf"
+   },
+   {
+    "label": "fasten.it — DIN EN ISO 8734 dimension table",
+    "url": "https://fasten.it/norms/norm/din_en_iso_8734"
+   },
+   {
+    "label": "Miniature Bearings Australia — dowel pin data (chamfer c × 15°)",
+    "url": "https://minibearings.com.au/products/1-5x10-chamfered-end-dowel-dp0150103041/data?view=data"
+   }
+  ],
+  "reference": "ISO 8734:1997 Table 1 (d, c, nominal lengths); crown radius taken ≈ d as an approximation."
+ },
+ {
+  "slug": "smallhw-iso8734-3x30",
+  "name": "Ø3 × 30 mm dowel pin",
+  "family": "Dowel pins",
+  "standard": "ISO 8734 (DIN 6325)",
+  "category": "Hardware",
+  "key": "Ø3 m6 · 30 mm long · c 0.5 mm",
+  "keywords": "dowel pin 3mm 3x30 parallel pin hardened ground iso 8734 din 6325 locating pin",
+  "summary": "Hardened and ground parallel (dowel) pin, Ø3 mm m6, 30 mm long. One end has the c × 15° lead-in chamfer, the other end is crowned. Bright hardened steel.",
+  "specs": [
+   [
+    "Diameter d",
+    "3 mm (m6)"
+   ],
+   [
+    "Length l",
+    "30 mm"
+   ],
+   [
+    "Chamfer c",
+    "0.5 mm × 15°"
+   ],
+   [
+    "Other end",
+    "Crowned (radius ≈ d)"
+   ],
+   [
+    "Material",
+    "Hardened steel, bright, 550–650 HV"
+   ]
+  ],
+  "tris": 1344,
+  "glb": "models/smallhw-iso8734-3x30.glb",
+  "thumb": "thumbs/smallhw-iso8734-3x30.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "ISO 8734:1997 sample pages, Table 1 (iTeh)",
+    "url": "https://cdn.standards.iteh.ai/samples/20002/ba95529de6a64437ac7454e14dbd2ef6/ISO-8734-1997.pdf"
+   },
+   {
+    "label": "fasten.it — DIN EN ISO 8734 dimension table",
+    "url": "https://fasten.it/norms/norm/din_en_iso_8734"
+   },
+   {
+    "label": "Miniature Bearings Australia — dowel pin data (chamfer c × 15°)",
+    "url": "https://minibearings.com.au/products/1-5x10-chamfered-end-dowel-dp0150103041/data?view=data"
+   }
+  ],
+  "reference": "ISO 8734:1997 Table 1 (d, c, nominal lengths); crown radius taken ≈ d as an approximation."
+ },
+ {
+  "slug": "smallhw-iso8734-4x10",
+  "name": "Ø4 × 10 mm dowel pin",
+  "family": "Dowel pins",
+  "standard": "ISO 8734 (DIN 6325)",
+  "category": "Hardware",
+  "key": "Ø4 m6 · 10 mm long · c 0.63 mm",
+  "keywords": "dowel pin 4mm 4x10 parallel pin hardened ground iso 8734 din 6325 locating pin",
+  "summary": "Hardened and ground parallel (dowel) pin, Ø4 mm m6, 10 mm long. One end has the c × 15° lead-in chamfer, the other end is crowned. Bright hardened steel.",
+  "specs": [
+   [
+    "Diameter d",
+    "4 mm (m6)"
+   ],
+   [
+    "Length l",
+    "10 mm"
+   ],
+   [
+    "Chamfer c",
+    "0.63 mm × 15°"
+   ],
+   [
+    "Other end",
+    "Crowned (radius ≈ d)"
+   ],
+   [
+    "Material",
+    "Hardened steel, bright, 550–650 HV"
+   ]
+  ],
+  "tris": 1344,
+  "glb": "models/smallhw-iso8734-4x10.glb",
+  "thumb": "thumbs/smallhw-iso8734-4x10.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "ISO 8734:1997 sample pages, Table 1 (iTeh)",
+    "url": "https://cdn.standards.iteh.ai/samples/20002/ba95529de6a64437ac7454e14dbd2ef6/ISO-8734-1997.pdf"
+   },
+   {
+    "label": "fasten.it — DIN EN ISO 8734 dimension table",
+    "url": "https://fasten.it/norms/norm/din_en_iso_8734"
+   },
+   {
+    "label": "Miniature Bearings Australia — dowel pin data (chamfer c × 15°)",
+    "url": "https://minibearings.com.au/products/1-5x10-chamfered-end-dowel-dp0150103041/data?view=data"
+   }
+  ],
+  "reference": "ISO 8734:1997 Table 1 (d, c, nominal lengths); crown radius taken ≈ d as an approximation."
+ },
+ {
+  "slug": "smallhw-iso8734-4x16",
+  "name": "Ø4 × 16 mm dowel pin",
+  "family": "Dowel pins",
+  "standard": "ISO 8734 (DIN 6325)",
+  "category": "Hardware",
+  "key": "Ø4 m6 · 16 mm long · c 0.63 mm",
+  "keywords": "dowel pin 4mm 4x16 parallel pin hardened ground iso 8734 din 6325 locating pin",
+  "summary": "Hardened and ground parallel (dowel) pin, Ø4 mm m6, 16 mm long. One end has the c × 15° lead-in chamfer, the other end is crowned. Bright hardened steel.",
+  "specs": [
+   [
+    "Diameter d",
+    "4 mm (m6)"
+   ],
+   [
+    "Length l",
+    "16 mm"
+   ],
+   [
+    "Chamfer c",
+    "0.63 mm × 15°"
+   ],
+   [
+    "Other end",
+    "Crowned (radius ≈ d)"
+   ],
+   [
+    "Material",
+    "Hardened steel, bright, 550–650 HV"
+   ]
+  ],
+  "tris": 1344,
+  "glb": "models/smallhw-iso8734-4x16.glb",
+  "thumb": "thumbs/smallhw-iso8734-4x16.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "ISO 8734:1997 sample pages, Table 1 (iTeh)",
+    "url": "https://cdn.standards.iteh.ai/samples/20002/ba95529de6a64437ac7454e14dbd2ef6/ISO-8734-1997.pdf"
+   },
+   {
+    "label": "fasten.it — DIN EN ISO 8734 dimension table",
+    "url": "https://fasten.it/norms/norm/din_en_iso_8734"
+   },
+   {
+    "label": "Miniature Bearings Australia — dowel pin data (chamfer c × 15°)",
+    "url": "https://minibearings.com.au/products/1-5x10-chamfered-end-dowel-dp0150103041/data?view=data"
+   }
+  ],
+  "reference": "ISO 8734:1997 Table 1 (d, c, nominal lengths); crown radius taken ≈ d as an approximation."
+ },
+ {
+  "slug": "smallhw-iso8734-4x20",
+  "name": "Ø4 × 20 mm dowel pin",
+  "family": "Dowel pins",
+  "standard": "ISO 8734 (DIN 6325)",
+  "category": "Hardware",
+  "key": "Ø4 m6 · 20 mm long · c 0.63 mm",
+  "keywords": "dowel pin 4mm 4x20 parallel pin hardened ground iso 8734 din 6325 locating pin",
+  "summary": "Hardened and ground parallel (dowel) pin, Ø4 mm m6, 20 mm long. One end has the c × 15° lead-in chamfer, the other end is crowned. Bright hardened steel.",
+  "specs": [
+   [
+    "Diameter d",
+    "4 mm (m6)"
+   ],
+   [
+    "Length l",
+    "20 mm"
+   ],
+   [
+    "Chamfer c",
+    "0.63 mm × 15°"
+   ],
+   [
+    "Other end",
+    "Crowned (radius ≈ d)"
+   ],
+   [
+    "Material",
+    "Hardened steel, bright, 550–650 HV"
+   ]
+  ],
+  "tris": 1344,
+  "glb": "models/smallhw-iso8734-4x20.glb",
+  "thumb": "thumbs/smallhw-iso8734-4x20.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "ISO 8734:1997 sample pages, Table 1 (iTeh)",
+    "url": "https://cdn.standards.iteh.ai/samples/20002/ba95529de6a64437ac7454e14dbd2ef6/ISO-8734-1997.pdf"
+   },
+   {
+    "label": "fasten.it — DIN EN ISO 8734 dimension table",
+    "url": "https://fasten.it/norms/norm/din_en_iso_8734"
+   },
+   {
+    "label": "Miniature Bearings Australia — dowel pin data (chamfer c × 15°)",
+    "url": "https://minibearings.com.au/products/1-5x10-chamfered-end-dowel-dp0150103041/data?view=data"
+   }
+  ],
+  "reference": "ISO 8734:1997 Table 1 (d, c, nominal lengths); crown radius taken ≈ d as an approximation."
+ },
+ {
+  "slug": "smallhw-iso8734-4x30",
+  "name": "Ø4 × 30 mm dowel pin",
+  "family": "Dowel pins",
+  "standard": "ISO 8734 (DIN 6325)",
+  "category": "Hardware",
+  "key": "Ø4 m6 · 30 mm long · c 0.63 mm",
+  "keywords": "dowel pin 4mm 4x30 parallel pin hardened ground iso 8734 din 6325 locating pin",
+  "summary": "Hardened and ground parallel (dowel) pin, Ø4 mm m6, 30 mm long. One end has the c × 15° lead-in chamfer, the other end is crowned. Bright hardened steel.",
+  "specs": [
+   [
+    "Diameter d",
+    "4 mm (m6)"
+   ],
+   [
+    "Length l",
+    "30 mm"
+   ],
+   [
+    "Chamfer c",
+    "0.63 mm × 15°"
+   ],
+   [
+    "Other end",
+    "Crowned (radius ≈ d)"
+   ],
+   [
+    "Material",
+    "Hardened steel, bright, 550–650 HV"
+   ]
+  ],
+  "tris": 1344,
+  "glb": "models/smallhw-iso8734-4x30.glb",
+  "thumb": "thumbs/smallhw-iso8734-4x30.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "ISO 8734:1997 sample pages, Table 1 (iTeh)",
+    "url": "https://cdn.standards.iteh.ai/samples/20002/ba95529de6a64437ac7454e14dbd2ef6/ISO-8734-1997.pdf"
+   },
+   {
+    "label": "fasten.it — DIN EN ISO 8734 dimension table",
+    "url": "https://fasten.it/norms/norm/din_en_iso_8734"
+   },
+   {
+    "label": "Miniature Bearings Australia — dowel pin data (chamfer c × 15°)",
+    "url": "https://minibearings.com.au/products/1-5x10-chamfered-end-dowel-dp0150103041/data?view=data"
+   }
+  ],
+  "reference": "ISO 8734:1997 Table 1 (d, c, nominal lengths); crown radius taken ≈ d as an approximation."
+ },
+ {
+  "slug": "smallhw-iso8734-5x12",
+  "name": "Ø5 × 12 mm dowel pin",
+  "family": "Dowel pins",
+  "standard": "ISO 8734 (DIN 6325)",
+  "category": "Hardware",
+  "key": "Ø5 m6 · 12 mm long · c 0.8 mm",
+  "keywords": "dowel pin 5mm 5x12 parallel pin hardened ground iso 8734 din 6325 locating pin",
+  "summary": "Hardened and ground parallel (dowel) pin, Ø5 mm m6, 12 mm long. One end has the c × 15° lead-in chamfer, the other end is crowned. Bright hardened steel.",
+  "specs": [
+   [
+    "Diameter d",
+    "5 mm (m6)"
+   ],
+   [
+    "Length l",
+    "12 mm"
+   ],
+   [
+    "Chamfer c",
+    "0.8 mm × 15°"
+   ],
+   [
+    "Other end",
+    "Crowned (radius ≈ d)"
+   ],
+   [
+    "Material",
+    "Hardened steel, bright, 550–650 HV"
+   ]
+  ],
+  "tris": 1792,
+  "glb": "models/smallhw-iso8734-5x12.glb",
+  "thumb": "thumbs/smallhw-iso8734-5x12.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "ISO 8734:1997 sample pages, Table 1 (iTeh)",
+    "url": "https://cdn.standards.iteh.ai/samples/20002/ba95529de6a64437ac7454e14dbd2ef6/ISO-8734-1997.pdf"
+   },
+   {
+    "label": "fasten.it — DIN EN ISO 8734 dimension table",
+    "url": "https://fasten.it/norms/norm/din_en_iso_8734"
+   },
+   {
+    "label": "Miniature Bearings Australia — dowel pin data (chamfer c × 15°)",
+    "url": "https://minibearings.com.au/products/1-5x10-chamfered-end-dowel-dp0150103041/data?view=data"
+   }
+  ],
+  "reference": "ISO 8734:1997 Table 1 (d, c, nominal lengths); crown radius taken ≈ d as an approximation."
+ },
+ {
+  "slug": "smallhw-iso8734-5x20",
+  "name": "Ø5 × 20 mm dowel pin",
+  "family": "Dowel pins",
+  "standard": "ISO 8734 (DIN 6325)",
+  "category": "Hardware",
+  "key": "Ø5 m6 · 20 mm long · c 0.8 mm",
+  "keywords": "dowel pin 5mm 5x20 parallel pin hardened ground iso 8734 din 6325 locating pin",
+  "summary": "Hardened and ground parallel (dowel) pin, Ø5 mm m6, 20 mm long. One end has the c × 15° lead-in chamfer, the other end is crowned. Bright hardened steel.",
+  "specs": [
+   [
+    "Diameter d",
+    "5 mm (m6)"
+   ],
+   [
+    "Length l",
+    "20 mm"
+   ],
+   [
+    "Chamfer c",
+    "0.8 mm × 15°"
+   ],
+   [
+    "Other end",
+    "Crowned (radius ≈ d)"
+   ],
+   [
+    "Material",
+    "Hardened steel, bright, 550–650 HV"
+   ]
+  ],
+  "tris": 1792,
+  "glb": "models/smallhw-iso8734-5x20.glb",
+  "thumb": "thumbs/smallhw-iso8734-5x20.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "ISO 8734:1997 sample pages, Table 1 (iTeh)",
+    "url": "https://cdn.standards.iteh.ai/samples/20002/ba95529de6a64437ac7454e14dbd2ef6/ISO-8734-1997.pdf"
+   },
+   {
+    "label": "fasten.it — DIN EN ISO 8734 dimension table",
+    "url": "https://fasten.it/norms/norm/din_en_iso_8734"
+   },
+   {
+    "label": "Miniature Bearings Australia — dowel pin data (chamfer c × 15°)",
+    "url": "https://minibearings.com.au/products/1-5x10-chamfered-end-dowel-dp0150103041/data?view=data"
+   }
+  ],
+  "reference": "ISO 8734:1997 Table 1 (d, c, nominal lengths); crown radius taken ≈ d as an approximation."
+ },
+ {
+  "slug": "smallhw-iso8734-5x30",
+  "name": "Ø5 × 30 mm dowel pin",
+  "family": "Dowel pins",
+  "standard": "ISO 8734 (DIN 6325)",
+  "category": "Hardware",
+  "key": "Ø5 m6 · 30 mm long · c 0.8 mm",
+  "keywords": "dowel pin 5mm 5x30 parallel pin hardened ground iso 8734 din 6325 locating pin",
+  "summary": "Hardened and ground parallel (dowel) pin, Ø5 mm m6, 30 mm long. One end has the c × 15° lead-in chamfer, the other end is crowned. Bright hardened steel.",
+  "specs": [
+   [
+    "Diameter d",
+    "5 mm (m6)"
+   ],
+   [
+    "Length l",
+    "30 mm"
+   ],
+   [
+    "Chamfer c",
+    "0.8 mm × 15°"
+   ],
+   [
+    "Other end",
+    "Crowned (radius ≈ d)"
+   ],
+   [
+    "Material",
+    "Hardened steel, bright, 550–650 HV"
+   ]
+  ],
+  "tris": 1792,
+  "glb": "models/smallhw-iso8734-5x30.glb",
+  "thumb": "thumbs/smallhw-iso8734-5x30.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "ISO 8734:1997 sample pages, Table 1 (iTeh)",
+    "url": "https://cdn.standards.iteh.ai/samples/20002/ba95529de6a64437ac7454e14dbd2ef6/ISO-8734-1997.pdf"
+   },
+   {
+    "label": "fasten.it — DIN EN ISO 8734 dimension table",
+    "url": "https://fasten.it/norms/norm/din_en_iso_8734"
+   },
+   {
+    "label": "Miniature Bearings Australia — dowel pin data (chamfer c × 15°)",
+    "url": "https://minibearings.com.au/products/1-5x10-chamfered-end-dowel-dp0150103041/data?view=data"
+   }
+  ],
+  "reference": "ISO 8734:1997 Table 1 (d, c, nominal lengths); crown radius taken ≈ d as an approximation."
+ },
+ {
+  "slug": "smallhw-iso8734-5x40",
+  "name": "Ø5 × 40 mm dowel pin",
+  "family": "Dowel pins",
+  "standard": "ISO 8734 (DIN 6325)",
+  "category": "Hardware",
+  "key": "Ø5 m6 · 40 mm long · c 0.8 mm",
+  "keywords": "dowel pin 5mm 5x40 parallel pin hardened ground iso 8734 din 6325 locating pin",
+  "summary": "Hardened and ground parallel (dowel) pin, Ø5 mm m6, 40 mm long. One end has the c × 15° lead-in chamfer, the other end is crowned. Bright hardened steel.",
+  "specs": [
+   [
+    "Diameter d",
+    "5 mm (m6)"
+   ],
+   [
+    "Length l",
+    "40 mm"
+   ],
+   [
+    "Chamfer c",
+    "0.8 mm × 15°"
+   ],
+   [
+    "Other end",
+    "Crowned (radius ≈ d)"
+   ],
+   [
+    "Material",
+    "Hardened steel, bright, 550–650 HV"
+   ]
+  ],
+  "tris": 1792,
+  "glb": "models/smallhw-iso8734-5x40.glb",
+  "thumb": "thumbs/smallhw-iso8734-5x40.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "ISO 8734:1997 sample pages, Table 1 (iTeh)",
+    "url": "https://cdn.standards.iteh.ai/samples/20002/ba95529de6a64437ac7454e14dbd2ef6/ISO-8734-1997.pdf"
+   },
+   {
+    "label": "fasten.it — DIN EN ISO 8734 dimension table",
+    "url": "https://fasten.it/norms/norm/din_en_iso_8734"
+   },
+   {
+    "label": "Miniature Bearings Australia — dowel pin data (chamfer c × 15°)",
+    "url": "https://minibearings.com.au/products/1-5x10-chamfered-end-dowel-dp0150103041/data?view=data"
+   }
+  ],
+  "reference": "ISO 8734:1997 Table 1 (d, c, nominal lengths); crown radius taken ≈ d as an approximation."
+ },
+ {
+  "slug": "smallhw-iso8734-6x16",
+  "name": "Ø6 × 16 mm dowel pin",
+  "family": "Dowel pins",
+  "standard": "ISO 8734 (DIN 6325)",
+  "category": "Hardware",
+  "key": "Ø6 m6 · 16 mm long · c 1.2 mm",
+  "keywords": "dowel pin 6mm 6x16 parallel pin hardened ground iso 8734 din 6325 locating pin",
+  "summary": "Hardened and ground parallel (dowel) pin, Ø6 mm m6, 16 mm long. One end has the c × 15° lead-in chamfer, the other end is crowned. Bright hardened steel.",
+  "specs": [
+   [
+    "Diameter d",
+    "6 mm (m6)"
+   ],
+   [
+    "Length l",
+    "16 mm"
+   ],
+   [
+    "Chamfer c",
+    "1.2 mm × 15°"
+   ],
+   [
+    "Other end",
+    "Crowned (radius ≈ d)"
+   ],
+   [
+    "Material",
+    "Hardened steel, bright, 550–650 HV"
+   ]
+  ],
+  "tris": 1792,
+  "glb": "models/smallhw-iso8734-6x16.glb",
+  "thumb": "thumbs/smallhw-iso8734-6x16.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "ISO 8734:1997 sample pages, Table 1 (iTeh)",
+    "url": "https://cdn.standards.iteh.ai/samples/20002/ba95529de6a64437ac7454e14dbd2ef6/ISO-8734-1997.pdf"
+   },
+   {
+    "label": "fasten.it — DIN EN ISO 8734 dimension table",
+    "url": "https://fasten.it/norms/norm/din_en_iso_8734"
+   },
+   {
+    "label": "Miniature Bearings Australia — dowel pin data (chamfer c × 15°)",
+    "url": "https://minibearings.com.au/products/1-5x10-chamfered-end-dowel-dp0150103041/data?view=data"
+   }
+  ],
+  "reference": "ISO 8734:1997 Table 1 (d, c, nominal lengths); crown radius taken ≈ d as an approximation."
+ },
+ {
+  "slug": "smallhw-iso8734-6x20",
+  "name": "Ø6 × 20 mm dowel pin",
+  "family": "Dowel pins",
+  "standard": "ISO 8734 (DIN 6325)",
+  "category": "Hardware",
+  "key": "Ø6 m6 · 20 mm long · c 1.2 mm",
+  "keywords": "dowel pin 6mm 6x20 parallel pin hardened ground iso 8734 din 6325 locating pin",
+  "summary": "Hardened and ground parallel (dowel) pin, Ø6 mm m6, 20 mm long. One end has the c × 15° lead-in chamfer, the other end is crowned. Bright hardened steel.",
+  "specs": [
+   [
+    "Diameter d",
+    "6 mm (m6)"
+   ],
+   [
+    "Length l",
+    "20 mm"
+   ],
+   [
+    "Chamfer c",
+    "1.2 mm × 15°"
+   ],
+   [
+    "Other end",
+    "Crowned (radius ≈ d)"
+   ],
+   [
+    "Material",
+    "Hardened steel, bright, 550–650 HV"
+   ]
+  ],
+  "tris": 1792,
+  "glb": "models/smallhw-iso8734-6x20.glb",
+  "thumb": "thumbs/smallhw-iso8734-6x20.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "ISO 8734:1997 sample pages, Table 1 (iTeh)",
+    "url": "https://cdn.standards.iteh.ai/samples/20002/ba95529de6a64437ac7454e14dbd2ef6/ISO-8734-1997.pdf"
+   },
+   {
+    "label": "fasten.it — DIN EN ISO 8734 dimension table",
+    "url": "https://fasten.it/norms/norm/din_en_iso_8734"
+   },
+   {
+    "label": "Miniature Bearings Australia — dowel pin data (chamfer c × 15°)",
+    "url": "https://minibearings.com.au/products/1-5x10-chamfered-end-dowel-dp0150103041/data?view=data"
+   }
+  ],
+  "reference": "ISO 8734:1997 Table 1 (d, c, nominal lengths); crown radius taken ≈ d as an approximation."
+ },
+ {
+  "slug": "smallhw-iso8734-6x30",
+  "name": "Ø6 × 30 mm dowel pin",
+  "family": "Dowel pins",
+  "standard": "ISO 8734 (DIN 6325)",
+  "category": "Hardware",
+  "key": "Ø6 m6 · 30 mm long · c 1.2 mm",
+  "keywords": "dowel pin 6mm 6x30 parallel pin hardened ground iso 8734 din 6325 locating pin",
+  "summary": "Hardened and ground parallel (dowel) pin, Ø6 mm m6, 30 mm long. One end has the c × 15° lead-in chamfer, the other end is crowned. Bright hardened steel.",
+  "specs": [
+   [
+    "Diameter d",
+    "6 mm (m6)"
+   ],
+   [
+    "Length l",
+    "30 mm"
+   ],
+   [
+    "Chamfer c",
+    "1.2 mm × 15°"
+   ],
+   [
+    "Other end",
+    "Crowned (radius ≈ d)"
+   ],
+   [
+    "Material",
+    "Hardened steel, bright, 550–650 HV"
+   ]
+  ],
+  "tris": 1792,
+  "glb": "models/smallhw-iso8734-6x30.glb",
+  "thumb": "thumbs/smallhw-iso8734-6x30.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "ISO 8734:1997 sample pages, Table 1 (iTeh)",
+    "url": "https://cdn.standards.iteh.ai/samples/20002/ba95529de6a64437ac7454e14dbd2ef6/ISO-8734-1997.pdf"
+   },
+   {
+    "label": "fasten.it — DIN EN ISO 8734 dimension table",
+    "url": "https://fasten.it/norms/norm/din_en_iso_8734"
+   },
+   {
+    "label": "Miniature Bearings Australia — dowel pin data (chamfer c × 15°)",
+    "url": "https://minibearings.com.au/products/1-5x10-chamfered-end-dowel-dp0150103041/data?view=data"
+   }
+  ],
+  "reference": "ISO 8734:1997 Table 1 (d, c, nominal lengths); crown radius taken ≈ d as an approximation."
+ },
+ {
+  "slug": "smallhw-iso8734-6x40",
+  "name": "Ø6 × 40 mm dowel pin",
+  "family": "Dowel pins",
+  "standard": "ISO 8734 (DIN 6325)",
+  "category": "Hardware",
+  "key": "Ø6 m6 · 40 mm long · c 1.2 mm",
+  "keywords": "dowel pin 6mm 6x40 parallel pin hardened ground iso 8734 din 6325 locating pin",
+  "summary": "Hardened and ground parallel (dowel) pin, Ø6 mm m6, 40 mm long. One end has the c × 15° lead-in chamfer, the other end is crowned. Bright hardened steel.",
+  "specs": [
+   [
+    "Diameter d",
+    "6 mm (m6)"
+   ],
+   [
+    "Length l",
+    "40 mm"
+   ],
+   [
+    "Chamfer c",
+    "1.2 mm × 15°"
+   ],
+   [
+    "Other end",
+    "Crowned (radius ≈ d)"
+   ],
+   [
+    "Material",
+    "Hardened steel, bright, 550–650 HV"
+   ]
+  ],
+  "tris": 1792,
+  "glb": "models/smallhw-iso8734-6x40.glb",
+  "thumb": "thumbs/smallhw-iso8734-6x40.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "ISO 8734:1997 sample pages, Table 1 (iTeh)",
+    "url": "https://cdn.standards.iteh.ai/samples/20002/ba95529de6a64437ac7454e14dbd2ef6/ISO-8734-1997.pdf"
+   },
+   {
+    "label": "fasten.it — DIN EN ISO 8734 dimension table",
+    "url": "https://fasten.it/norms/norm/din_en_iso_8734"
+   },
+   {
+    "label": "Miniature Bearings Australia — dowel pin data (chamfer c × 15°)",
+    "url": "https://minibearings.com.au/products/1-5x10-chamfered-end-dowel-dp0150103041/data?view=data"
+   }
+  ],
+  "reference": "ISO 8734:1997 Table 1 (d, c, nominal lengths); crown radius taken ≈ d as an approximation."
+ },
+ {
+  "slug": "smallhw-iso8734-8x20",
+  "name": "Ø8 × 20 mm dowel pin",
+  "family": "Dowel pins",
+  "standard": "ISO 8734 (DIN 6325)",
+  "category": "Hardware",
+  "key": "Ø8 m6 · 20 mm long · c 1.6 mm",
+  "keywords": "dowel pin 8mm 8x20 parallel pin hardened ground iso 8734 din 6325 locating pin",
+  "summary": "Hardened and ground parallel (dowel) pin, Ø8 mm m6, 20 mm long. One end has the c × 15° lead-in chamfer, the other end is crowned. Bright hardened steel.",
+  "specs": [
+   [
+    "Diameter d",
+    "8 mm (m6)"
+   ],
+   [
+    "Length l",
+    "20 mm"
+   ],
+   [
+    "Chamfer c",
+    "1.6 mm × 15°"
+   ],
+   [
+    "Other end",
+    "Crowned (radius ≈ d)"
+   ],
+   [
+    "Material",
+    "Hardened steel, bright, 550–650 HV"
+   ]
+  ],
+  "tris": 1792,
+  "glb": "models/smallhw-iso8734-8x20.glb",
+  "thumb": "thumbs/smallhw-iso8734-8x20.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "ISO 8734:1997 sample pages, Table 1 (iTeh)",
+    "url": "https://cdn.standards.iteh.ai/samples/20002/ba95529de6a64437ac7454e14dbd2ef6/ISO-8734-1997.pdf"
+   },
+   {
+    "label": "fasten.it — DIN EN ISO 8734 dimension table",
+    "url": "https://fasten.it/norms/norm/din_en_iso_8734"
+   },
+   {
+    "label": "Miniature Bearings Australia — dowel pin data (chamfer c × 15°)",
+    "url": "https://minibearings.com.au/products/1-5x10-chamfered-end-dowel-dp0150103041/data?view=data"
+   }
+  ],
+  "reference": "ISO 8734:1997 Table 1 (d, c, nominal lengths); crown radius taken ≈ d as an approximation."
+ },
+ {
+  "slug": "smallhw-iso8734-8x30",
+  "name": "Ø8 × 30 mm dowel pin",
+  "family": "Dowel pins",
+  "standard": "ISO 8734 (DIN 6325)",
+  "category": "Hardware",
+  "key": "Ø8 m6 · 30 mm long · c 1.6 mm",
+  "keywords": "dowel pin 8mm 8x30 parallel pin hardened ground iso 8734 din 6325 locating pin",
+  "summary": "Hardened and ground parallel (dowel) pin, Ø8 mm m6, 30 mm long. One end has the c × 15° lead-in chamfer, the other end is crowned. Bright hardened steel.",
+  "specs": [
+   [
+    "Diameter d",
+    "8 mm (m6)"
+   ],
+   [
+    "Length l",
+    "30 mm"
+   ],
+   [
+    "Chamfer c",
+    "1.6 mm × 15°"
+   ],
+   [
+    "Other end",
+    "Crowned (radius ≈ d)"
+   ],
+   [
+    "Material",
+    "Hardened steel, bright, 550–650 HV"
+   ]
+  ],
+  "tris": 1792,
+  "glb": "models/smallhw-iso8734-8x30.glb",
+  "thumb": "thumbs/smallhw-iso8734-8x30.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "ISO 8734:1997 sample pages, Table 1 (iTeh)",
+    "url": "https://cdn.standards.iteh.ai/samples/20002/ba95529de6a64437ac7454e14dbd2ef6/ISO-8734-1997.pdf"
+   },
+   {
+    "label": "fasten.it — DIN EN ISO 8734 dimension table",
+    "url": "https://fasten.it/norms/norm/din_en_iso_8734"
+   },
+   {
+    "label": "Miniature Bearings Australia — dowel pin data (chamfer c × 15°)",
+    "url": "https://minibearings.com.au/products/1-5x10-chamfered-end-dowel-dp0150103041/data?view=data"
+   }
+  ],
+  "reference": "ISO 8734:1997 Table 1 (d, c, nominal lengths); crown radius taken ≈ d as an approximation."
+ },
+ {
+  "slug": "smallhw-iso8734-8x40",
+  "name": "Ø8 × 40 mm dowel pin",
+  "family": "Dowel pins",
+  "standard": "ISO 8734 (DIN 6325)",
+  "category": "Hardware",
+  "key": "Ø8 m6 · 40 mm long · c 1.6 mm",
+  "keywords": "dowel pin 8mm 8x40 parallel pin hardened ground iso 8734 din 6325 locating pin",
+  "summary": "Hardened and ground parallel (dowel) pin, Ø8 mm m6, 40 mm long. One end has the c × 15° lead-in chamfer, the other end is crowned. Bright hardened steel.",
+  "specs": [
+   [
+    "Diameter d",
+    "8 mm (m6)"
+   ],
+   [
+    "Length l",
+    "40 mm"
+   ],
+   [
+    "Chamfer c",
+    "1.6 mm × 15°"
+   ],
+   [
+    "Other end",
+    "Crowned (radius ≈ d)"
+   ],
+   [
+    "Material",
+    "Hardened steel, bright, 550–650 HV"
+   ]
+  ],
+  "tris": 1792,
+  "glb": "models/smallhw-iso8734-8x40.glb",
+  "thumb": "thumbs/smallhw-iso8734-8x40.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "ISO 8734:1997 sample pages, Table 1 (iTeh)",
+    "url": "https://cdn.standards.iteh.ai/samples/20002/ba95529de6a64437ac7454e14dbd2ef6/ISO-8734-1997.pdf"
+   },
+   {
+    "label": "fasten.it — DIN EN ISO 8734 dimension table",
+    "url": "https://fasten.it/norms/norm/din_en_iso_8734"
+   },
+   {
+    "label": "Miniature Bearings Australia — dowel pin data (chamfer c × 15°)",
+    "url": "https://minibearings.com.au/products/1-5x10-chamfered-end-dowel-dp0150103041/data?view=data"
+   }
+  ],
+  "reference": "ISO 8734:1997 Table 1 (d, c, nominal lengths); crown radius taken ≈ d as an approximation."
+ },
+ {
+  "slug": "smallhw-iso8734-8x60",
+  "name": "Ø8 × 60 mm dowel pin",
+  "family": "Dowel pins",
+  "standard": "ISO 8734 (DIN 6325)",
+  "category": "Hardware",
+  "key": "Ø8 m6 · 60 mm long · c 1.6 mm",
+  "keywords": "dowel pin 8mm 8x60 parallel pin hardened ground iso 8734 din 6325 locating pin",
+  "summary": "Hardened and ground parallel (dowel) pin, Ø8 mm m6, 60 mm long. One end has the c × 15° lead-in chamfer, the other end is crowned. Bright hardened steel.",
+  "specs": [
+   [
+    "Diameter d",
+    "8 mm (m6)"
+   ],
+   [
+    "Length l",
+    "60 mm"
+   ],
+   [
+    "Chamfer c",
+    "1.6 mm × 15°"
+   ],
+   [
+    "Other end",
+    "Crowned (radius ≈ d)"
+   ],
+   [
+    "Material",
+    "Hardened steel, bright, 550–650 HV"
+   ]
+  ],
+  "tris": 1792,
+  "glb": "models/smallhw-iso8734-8x60.glb",
+  "thumb": "thumbs/smallhw-iso8734-8x60.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "ISO 8734:1997 sample pages, Table 1 (iTeh)",
+    "url": "https://cdn.standards.iteh.ai/samples/20002/ba95529de6a64437ac7454e14dbd2ef6/ISO-8734-1997.pdf"
+   },
+   {
+    "label": "fasten.it — DIN EN ISO 8734 dimension table",
+    "url": "https://fasten.it/norms/norm/din_en_iso_8734"
+   },
+   {
+    "label": "Miniature Bearings Australia — dowel pin data (chamfer c × 15°)",
+    "url": "https://minibearings.com.au/products/1-5x10-chamfered-end-dowel-dp0150103041/data?view=data"
+   }
+  ],
+  "reference": "ISO 8734:1997 Table 1 (d, c, nominal lengths); crown radius taken ≈ d as an approximation."
+ },
+ {
+  "slug": "smallhw-iso8734-10x30",
+  "name": "Ø10 × 30 mm dowel pin",
+  "family": "Dowel pins",
+  "standard": "ISO 8734 (DIN 6325)",
+  "category": "Hardware",
+  "key": "Ø10 m6 · 30 mm long · c 2 mm",
+  "keywords": "dowel pin 10mm 10x30 parallel pin hardened ground iso 8734 din 6325 locating pin",
+  "summary": "Hardened and ground parallel (dowel) pin, Ø10 mm m6, 30 mm long. One end has the c × 15° lead-in chamfer, the other end is crowned. Bright hardened steel.",
+  "specs": [
+   [
+    "Diameter d",
+    "10 mm (m6)"
+   ],
+   [
+    "Length l",
+    "30 mm"
+   ],
+   [
+    "Chamfer c",
+    "2 mm × 15°"
+   ],
+   [
+    "Other end",
+    "Crowned (radius ≈ d)"
+   ],
+   [
+    "Material",
+    "Hardened steel, bright, 550–650 HV"
+   ]
+  ],
+  "tris": 1792,
+  "glb": "models/smallhw-iso8734-10x30.glb",
+  "thumb": "thumbs/smallhw-iso8734-10x30.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "ISO 8734:1997 sample pages, Table 1 (iTeh)",
+    "url": "https://cdn.standards.iteh.ai/samples/20002/ba95529de6a64437ac7454e14dbd2ef6/ISO-8734-1997.pdf"
+   },
+   {
+    "label": "fasten.it — DIN EN ISO 8734 dimension table",
+    "url": "https://fasten.it/norms/norm/din_en_iso_8734"
+   },
+   {
+    "label": "Miniature Bearings Australia — dowel pin data (chamfer c × 15°)",
+    "url": "https://minibearings.com.au/products/1-5x10-chamfered-end-dowel-dp0150103041/data?view=data"
+   }
+  ],
+  "reference": "ISO 8734:1997 Table 1 (d, c, nominal lengths); crown radius taken ≈ d as an approximation."
+ },
+ {
+  "slug": "smallhw-iso8734-10x50",
+  "name": "Ø10 × 50 mm dowel pin",
+  "family": "Dowel pins",
+  "standard": "ISO 8734 (DIN 6325)",
+  "category": "Hardware",
+  "key": "Ø10 m6 · 50 mm long · c 2 mm",
+  "keywords": "dowel pin 10mm 10x50 parallel pin hardened ground iso 8734 din 6325 locating pin",
+  "summary": "Hardened and ground parallel (dowel) pin, Ø10 mm m6, 50 mm long. One end has the c × 15° lead-in chamfer, the other end is crowned. Bright hardened steel.",
+  "specs": [
+   [
+    "Diameter d",
+    "10 mm (m6)"
+   ],
+   [
+    "Length l",
+    "50 mm"
+   ],
+   [
+    "Chamfer c",
+    "2 mm × 15°"
+   ],
+   [
+    "Other end",
+    "Crowned (radius ≈ d)"
+   ],
+   [
+    "Material",
+    "Hardened steel, bright, 550–650 HV"
+   ]
+  ],
+  "tris": 1792,
+  "glb": "models/smallhw-iso8734-10x50.glb",
+  "thumb": "thumbs/smallhw-iso8734-10x50.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "ISO 8734:1997 sample pages, Table 1 (iTeh)",
+    "url": "https://cdn.standards.iteh.ai/samples/20002/ba95529de6a64437ac7454e14dbd2ef6/ISO-8734-1997.pdf"
+   },
+   {
+    "label": "fasten.it — DIN EN ISO 8734 dimension table",
+    "url": "https://fasten.it/norms/norm/din_en_iso_8734"
+   },
+   {
+    "label": "Miniature Bearings Australia — dowel pin data (chamfer c × 15°)",
+    "url": "https://minibearings.com.au/products/1-5x10-chamfered-end-dowel-dp0150103041/data?view=data"
+   }
+  ],
+  "reference": "ISO 8734:1997 Table 1 (d, c, nominal lengths); crown radius taken ≈ d as an approximation."
+ },
+ {
+  "slug": "smallhw-iso8734-10x80",
+  "name": "Ø10 × 80 mm dowel pin",
+  "family": "Dowel pins",
+  "standard": "ISO 8734 (DIN 6325)",
+  "category": "Hardware",
+  "key": "Ø10 m6 · 80 mm long · c 2 mm",
+  "keywords": "dowel pin 10mm 10x80 parallel pin hardened ground iso 8734 din 6325 locating pin",
+  "summary": "Hardened and ground parallel (dowel) pin, Ø10 mm m6, 80 mm long. One end has the c × 15° lead-in chamfer, the other end is crowned. Bright hardened steel.",
+  "specs": [
+   [
+    "Diameter d",
+    "10 mm (m6)"
+   ],
+   [
+    "Length l",
+    "80 mm"
+   ],
+   [
+    "Chamfer c",
+    "2 mm × 15°"
+   ],
+   [
+    "Other end",
+    "Crowned (radius ≈ d)"
+   ],
+   [
+    "Material",
+    "Hardened steel, bright, 550–650 HV"
+   ]
+  ],
+  "tris": 1792,
+  "glb": "models/smallhw-iso8734-10x80.glb",
+  "thumb": "thumbs/smallhw-iso8734-10x80.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "ISO 8734:1997 sample pages, Table 1 (iTeh)",
+    "url": "https://cdn.standards.iteh.ai/samples/20002/ba95529de6a64437ac7454e14dbd2ef6/ISO-8734-1997.pdf"
+   },
+   {
+    "label": "fasten.it — DIN EN ISO 8734 dimension table",
+    "url": "https://fasten.it/norms/norm/din_en_iso_8734"
+   },
+   {
+    "label": "Miniature Bearings Australia — dowel pin data (chamfer c × 15°)",
+    "url": "https://minibearings.com.au/products/1-5x10-chamfered-end-dowel-dp0150103041/data?view=data"
+   }
+  ],
+  "reference": "ISO 8734:1997 Table 1 (d, c, nominal lengths); crown radius taken ≈ d as an approximation."
+ },
+ {
+  "slug": "smallhw-iso4026-m3x4",
+  "name": "M3 × 4 set screw, flat point",
+  "family": "Set screws (flat point)",
+  "standard": "ISO 4026 / DIN 913",
+  "category": "Hardware",
+  "key": "M3×0.5 · L 4 mm · 1.5 mm hex key · flat point Ø2 mm",
+  "keywords": "m3 grub screw set screw flat point hex socket iso 4026 / din 913 4mm",
+  "summary": "Hexagon socket set screw (grub screw), M3 coarse thread, 4 mm long, flat point Ø2 mm. Full-length true ISO 68-1 helical thread, 45° chamfers, drill-point socket bottom. Black-oxide alloy steel, 45H.",
+  "specs": [
+   [
+    "Thread",
+    "M3 × 0.5 (coarse)"
+   ],
+   [
+    "Length l",
+    "4 mm"
+   ],
+   [
+    "Hex socket s",
+    "1.5 mm"
+   ],
+   [
+    "Socket depth t (min)",
+    "2 mm"
+   ],
+   [
+    "Point",
+    "flat point Ø2 mm"
+   ],
+   [
+    "Origin",
+    "Socket end face"
+   ],
+   [
+    "Material",
+    "Alloy steel 45H, black oxide"
+   ]
+  ],
+  "tris": 3542,
+  "glb": "models/smallhw-iso4026-m3x4.glb",
+  "thumb": "thumbs/smallhw-iso4026-m3x4.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "fasten.it — DIN EN ISO 4026 flat point set screw table",
+    "url": "https://fasten.it/norms/norm/din_en_iso_4026"
+   },
+   {
+    "label": "Westfield Fasteners — ISO 4026 flat point grub screw table",
+    "url": "https://westfieldfasteners.co.uk/Standards/ScrewBolt-GrubFlat-M.pdf"
+   }
+  ],
+  "reference": "ISO 4026 table (P, dp max, s, e min, t min); the shorter t min used for l ≤ 1.25·d; thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "smallhw-iso4026-m3x6",
+  "name": "M3 × 6 set screw, flat point",
+  "family": "Set screws (flat point)",
+  "standard": "ISO 4026 / DIN 913",
+  "category": "Hardware",
+  "key": "M3×0.5 · L 6 mm · 1.5 mm hex key · flat point Ø2 mm",
+  "keywords": "m3 grub screw set screw flat point hex socket iso 4026 / din 913 6mm",
+  "summary": "Hexagon socket set screw (grub screw), M3 coarse thread, 6 mm long, flat point Ø2 mm. Full-length true ISO 68-1 helical thread, 45° chamfers, drill-point socket bottom. Black-oxide alloy steel, 45H.",
+  "specs": [
+   [
+    "Thread",
+    "M3 × 0.5 (coarse)"
+   ],
+   [
+    "Length l",
+    "6 mm"
+   ],
+   [
+    "Hex socket s",
+    "1.5 mm"
+   ],
+   [
+    "Socket depth t (min)",
+    "2 mm"
+   ],
+   [
+    "Point",
+    "flat point Ø2 mm"
+   ],
+   [
+    "Origin",
+    "Socket end face"
+   ],
+   [
+    "Material",
+    "Alloy steel 45H, black oxide"
+   ]
+  ],
+  "tris": 5078,
+  "glb": "models/smallhw-iso4026-m3x6.glb",
+  "thumb": "thumbs/smallhw-iso4026-m3x6.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "fasten.it — DIN EN ISO 4026 flat point set screw table",
+    "url": "https://fasten.it/norms/norm/din_en_iso_4026"
+   },
+   {
+    "label": "Westfield Fasteners — ISO 4026 flat point grub screw table",
+    "url": "https://westfieldfasteners.co.uk/Standards/ScrewBolt-GrubFlat-M.pdf"
+   }
+  ],
+  "reference": "ISO 4026 table (P, dp max, s, e min, t min); the shorter t min used for l ≤ 1.25·d; thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "smallhw-iso4026-m3x10",
+  "name": "M3 × 10 set screw, flat point",
+  "family": "Set screws (flat point)",
+  "standard": "ISO 4026 / DIN 913",
+  "category": "Hardware",
+  "key": "M3×0.5 · L 10 mm · 1.5 mm hex key · flat point Ø2 mm",
+  "keywords": "m3 grub screw set screw flat point hex socket iso 4026 / din 913 10mm",
+  "summary": "Hexagon socket set screw (grub screw), M3 coarse thread, 10 mm long, flat point Ø2 mm. Full-length true ISO 68-1 helical thread, 45° chamfers, drill-point socket bottom. Black-oxide alloy steel, 45H.",
+  "specs": [
+   [
+    "Thread",
+    "M3 × 0.5 (coarse)"
+   ],
+   [
+    "Length l",
+    "10 mm"
+   ],
+   [
+    "Hex socket s",
+    "1.5 mm"
+   ],
+   [
+    "Socket depth t (min)",
+    "2 mm"
+   ],
+   [
+    "Point",
+    "flat point Ø2 mm"
+   ],
+   [
+    "Origin",
+    "Socket end face"
+   ],
+   [
+    "Material",
+    "Alloy steel 45H, black oxide"
+   ]
+  ],
+  "tris": 8150,
+  "glb": "models/smallhw-iso4026-m3x10.glb",
+  "thumb": "thumbs/smallhw-iso4026-m3x10.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "fasten.it — DIN EN ISO 4026 flat point set screw table",
+    "url": "https://fasten.it/norms/norm/din_en_iso_4026"
+   },
+   {
+    "label": "Westfield Fasteners — ISO 4026 flat point grub screw table",
+    "url": "https://westfieldfasteners.co.uk/Standards/ScrewBolt-GrubFlat-M.pdf"
+   }
+  ],
+  "reference": "ISO 4026 table (P, dp max, s, e min, t min); the shorter t min used for l ≤ 1.25·d; thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "smallhw-iso4026-m4x5",
+  "name": "M4 × 5 set screw, flat point",
+  "family": "Set screws (flat point)",
+  "standard": "ISO 4026 / DIN 913",
+  "category": "Hardware",
+  "key": "M4×0.7 · L 5 mm · 2 mm hex key · flat point Ø2.5 mm",
+  "keywords": "m4 grub screw set screw flat point hex socket iso 4026 / din 913 5mm",
+  "summary": "Hexagon socket set screw (grub screw), M4 coarse thread, 5 mm long, flat point Ø2.5 mm. Full-length true ISO 68-1 helical thread, 45° chamfers, drill-point socket bottom. Black-oxide alloy steel, 45H.",
+  "specs": [
+   [
+    "Thread",
+    "M4 × 0.7 (coarse)"
+   ],
+   [
+    "Length l",
+    "5 mm"
+   ],
+   [
+    "Hex socket s",
+    "2 mm"
+   ],
+   [
+    "Socket depth t (min)",
+    "1.5 mm"
+   ],
+   [
+    "Point",
+    "flat point Ø2.5 mm"
+   ],
+   [
+    "Origin",
+    "Socket end face"
+   ],
+   [
+    "Material",
+    "Alloy steel 45H, black oxide"
+   ]
+  ],
+  "tris": 3214,
+  "glb": "models/smallhw-iso4026-m4x5.glb",
+  "thumb": "thumbs/smallhw-iso4026-m4x5.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "fasten.it — DIN EN ISO 4026 flat point set screw table",
+    "url": "https://fasten.it/norms/norm/din_en_iso_4026"
+   },
+   {
+    "label": "Westfield Fasteners — ISO 4026 flat point grub screw table",
+    "url": "https://westfieldfasteners.co.uk/Standards/ScrewBolt-GrubFlat-M.pdf"
+   }
+  ],
+  "reference": "ISO 4026 table (P, dp max, s, e min, t min); the shorter t min used for l ≤ 1.25·d; thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "smallhw-iso4026-m4x8",
+  "name": "M4 × 8 set screw, flat point",
+  "family": "Set screws (flat point)",
+  "standard": "ISO 4026 / DIN 913",
+  "category": "Hardware",
+  "key": "M4×0.7 · L 8 mm · 2 mm hex key · flat point Ø2.5 mm",
+  "keywords": "m4 grub screw set screw flat point hex socket iso 4026 / din 913 8mm",
+  "summary": "Hexagon socket set screw (grub screw), M4 coarse thread, 8 mm long, flat point Ø2.5 mm. Full-length true ISO 68-1 helical thread, 45° chamfers, drill-point socket bottom. Black-oxide alloy steel, 45H.",
+  "specs": [
+   [
+    "Thread",
+    "M4 × 0.7 (coarse)"
+   ],
+   [
+    "Length l",
+    "8 mm"
+   ],
+   [
+    "Hex socket s",
+    "2 mm"
+   ],
+   [
+    "Socket depth t (min)",
+    "2.5 mm"
+   ],
+   [
+    "Point",
+    "flat point Ø2.5 mm"
+   ],
+   [
+    "Origin",
+    "Socket end face"
+   ],
+   [
+    "Material",
+    "Alloy steel 45H, black oxide"
+   ]
+  ],
+  "tris": 4862,
+  "glb": "models/smallhw-iso4026-m4x8.glb",
+  "thumb": "thumbs/smallhw-iso4026-m4x8.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "fasten.it — DIN EN ISO 4026 flat point set screw table",
+    "url": "https://fasten.it/norms/norm/din_en_iso_4026"
+   },
+   {
+    "label": "Westfield Fasteners — ISO 4026 flat point grub screw table",
+    "url": "https://westfieldfasteners.co.uk/Standards/ScrewBolt-GrubFlat-M.pdf"
+   }
+  ],
+  "reference": "ISO 4026 table (P, dp max, s, e min, t min); the shorter t min used for l ≤ 1.25·d; thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "smallhw-iso4026-m4x12",
+  "name": "M4 × 12 set screw, flat point",
+  "family": "Set screws (flat point)",
+  "standard": "ISO 4026 / DIN 913",
+  "category": "Hardware",
+  "key": "M4×0.7 · L 12 mm · 2 mm hex key · flat point Ø2.5 mm",
+  "keywords": "m4 grub screw set screw flat point hex socket iso 4026 / din 913 12mm",
+  "summary": "Hexagon socket set screw (grub screw), M4 coarse thread, 12 mm long, flat point Ø2.5 mm. Full-length true ISO 68-1 helical thread, 45° chamfers, drill-point socket bottom. Black-oxide alloy steel, 45H.",
+  "specs": [
+   [
+    "Thread",
+    "M4 × 0.7 (coarse)"
+   ],
+   [
+    "Length l",
+    "12 mm"
+   ],
+   [
+    "Hex socket s",
+    "2 mm"
+   ],
+   [
+    "Socket depth t (min)",
+    "2.5 mm"
+   ],
+   [
+    "Point",
+    "flat point Ø2.5 mm"
+   ],
+   [
+    "Origin",
+    "Socket end face"
+   ],
+   [
+    "Material",
+    "Alloy steel 45H, black oxide"
+   ]
+  ],
+  "tris": 7054,
+  "glb": "models/smallhw-iso4026-m4x12.glb",
+  "thumb": "thumbs/smallhw-iso4026-m4x12.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "fasten.it — DIN EN ISO 4026 flat point set screw table",
+    "url": "https://fasten.it/norms/norm/din_en_iso_4026"
+   },
+   {
+    "label": "Westfield Fasteners — ISO 4026 flat point grub screw table",
+    "url": "https://westfieldfasteners.co.uk/Standards/ScrewBolt-GrubFlat-M.pdf"
+   }
+  ],
+  "reference": "ISO 4026 table (P, dp max, s, e min, t min); the shorter t min used for l ≤ 1.25·d; thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "smallhw-iso4026-m5x6",
+  "name": "M5 × 6 set screw, flat point",
+  "family": "Set screws (flat point)",
+  "standard": "ISO 4026 / DIN 913",
+  "category": "Hardware",
+  "key": "M5×0.8 · L 6 mm · 2.5 mm hex key · flat point Ø3.5 mm",
+  "keywords": "m5 grub screw set screw flat point hex socket iso 4026 / din 913 6mm",
+  "summary": "Hexagon socket set screw (grub screw), M5 coarse thread, 6 mm long, flat point Ø3.5 mm. Full-length true ISO 68-1 helical thread, 45° chamfers, drill-point socket bottom. Black-oxide alloy steel, 45H.",
+  "specs": [
+   [
+    "Thread",
+    "M5 × 0.8 (coarse)"
+   ],
+   [
+    "Length l",
+    "6 mm"
+   ],
+   [
+    "Hex socket s",
+    "2.5 mm"
+   ],
+   [
+    "Socket depth t (min)",
+    "2 mm"
+   ],
+   [
+    "Point",
+    "flat point Ø3.5 mm"
+   ],
+   [
+    "Origin",
+    "Socket end face"
+   ],
+   [
+    "Material",
+    "Alloy steel 45H, black oxide"
+   ]
+  ],
+  "tris": 3350,
+  "glb": "models/smallhw-iso4026-m5x6.glb",
+  "thumb": "thumbs/smallhw-iso4026-m5x6.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "fasten.it — DIN EN ISO 4026 flat point set screw table",
+    "url": "https://fasten.it/norms/norm/din_en_iso_4026"
+   },
+   {
+    "label": "Westfield Fasteners — ISO 4026 flat point grub screw table",
+    "url": "https://westfieldfasteners.co.uk/Standards/ScrewBolt-GrubFlat-M.pdf"
+   }
+  ],
+  "reference": "ISO 4026 table (P, dp max, s, e min, t min); the shorter t min used for l ≤ 1.25·d; thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "smallhw-iso4026-m5x10",
+  "name": "M5 × 10 set screw, flat point",
+  "family": "Set screws (flat point)",
+  "standard": "ISO 4026 / DIN 913",
+  "category": "Hardware",
+  "key": "M5×0.8 · L 10 mm · 2.5 mm hex key · flat point Ø3.5 mm",
+  "keywords": "m5 grub screw set screw flat point hex socket iso 4026 / din 913 10mm",
+  "summary": "Hexagon socket set screw (grub screw), M5 coarse thread, 10 mm long, flat point Ø3.5 mm. Full-length true ISO 68-1 helical thread, 45° chamfers, drill-point socket bottom. Black-oxide alloy steel, 45H.",
+  "specs": [
+   [
+    "Thread",
+    "M5 × 0.8 (coarse)"
+   ],
+   [
+    "Length l",
+    "10 mm"
+   ],
+   [
+    "Hex socket s",
+    "2.5 mm"
+   ],
+   [
+    "Socket depth t (min)",
+    "3 mm"
+   ],
+   [
+    "Point",
+    "flat point Ø3.5 mm"
+   ],
+   [
+    "Origin",
+    "Socket end face"
+   ],
+   [
+    "Material",
+    "Alloy steel 45H, black oxide"
+   ]
+  ],
+  "tris": 5270,
+  "glb": "models/smallhw-iso4026-m5x10.glb",
+  "thumb": "thumbs/smallhw-iso4026-m5x10.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "fasten.it — DIN EN ISO 4026 flat point set screw table",
+    "url": "https://fasten.it/norms/norm/din_en_iso_4026"
+   },
+   {
+    "label": "Westfield Fasteners — ISO 4026 flat point grub screw table",
+    "url": "https://westfieldfasteners.co.uk/Standards/ScrewBolt-GrubFlat-M.pdf"
+   }
+  ],
+  "reference": "ISO 4026 table (P, dp max, s, e min, t min); the shorter t min used for l ≤ 1.25·d; thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "smallhw-iso4026-m5x16",
+  "name": "M5 × 16 set screw, flat point",
+  "family": "Set screws (flat point)",
+  "standard": "ISO 4026 / DIN 913",
+  "category": "Hardware",
+  "key": "M5×0.8 · L 16 mm · 2.5 mm hex key · flat point Ø3.5 mm",
+  "keywords": "m5 grub screw set screw flat point hex socket iso 4026 / din 913 16mm",
+  "summary": "Hexagon socket set screw (grub screw), M5 coarse thread, 16 mm long, flat point Ø3.5 mm. Full-length true ISO 68-1 helical thread, 45° chamfers, drill-point socket bottom. Black-oxide alloy steel, 45H.",
+  "specs": [
+   [
+    "Thread",
+    "M5 × 0.8 (coarse)"
+   ],
+   [
+    "Length l",
+    "16 mm"
+   ],
+   [
+    "Hex socket s",
+    "2.5 mm"
+   ],
+   [
+    "Socket depth t (min)",
+    "3 mm"
+   ],
+   [
+    "Point",
+    "flat point Ø3.5 mm"
+   ],
+   [
+    "Origin",
+    "Socket end face"
+   ],
+   [
+    "Material",
+    "Alloy steel 45H, black oxide"
+   ]
+  ],
+  "tris": 8150,
+  "glb": "models/smallhw-iso4026-m5x16.glb",
+  "thumb": "thumbs/smallhw-iso4026-m5x16.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "fasten.it — DIN EN ISO 4026 flat point set screw table",
+    "url": "https://fasten.it/norms/norm/din_en_iso_4026"
+   },
+   {
+    "label": "Westfield Fasteners — ISO 4026 flat point grub screw table",
+    "url": "https://westfieldfasteners.co.uk/Standards/ScrewBolt-GrubFlat-M.pdf"
+   }
+  ],
+  "reference": "ISO 4026 table (P, dp max, s, e min, t min); the shorter t min used for l ≤ 1.25·d; thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "smallhw-iso4026-m6x8",
+  "name": "M6 × 8 set screw, flat point",
+  "family": "Set screws (flat point)",
+  "standard": "ISO 4026 / DIN 913",
+  "category": "Hardware",
+  "key": "M6×1 · L 8 mm · 3 mm hex key · flat point Ø4 mm",
+  "keywords": "m6 grub screw set screw flat point hex socket iso 4026 / din 913 8mm",
+  "summary": "Hexagon socket set screw (grub screw), M6 coarse thread, 8 mm long, flat point Ø4 mm. Full-length true ISO 68-1 helical thread, 45° chamfers, drill-point socket bottom. Black-oxide alloy steel, 45H.",
+  "specs": [
+   [
+    "Thread",
+    "M6 × 1 (coarse)"
+   ],
+   [
+    "Length l",
+    "8 mm"
+   ],
+   [
+    "Hex socket s",
+    "3 mm"
+   ],
+   [
+    "Socket depth t (min)",
+    "3.5 mm"
+   ],
+   [
+    "Point",
+    "flat point Ø4 mm"
+   ],
+   [
+    "Origin",
+    "Socket end face"
+   ],
+   [
+    "Material",
+    "Alloy steel 45H, black oxide"
+   ]
+  ],
+  "tris": 5322,
+  "glb": "models/smallhw-iso4026-m6x8.glb",
+  "thumb": "thumbs/smallhw-iso4026-m6x8.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "fasten.it — DIN EN ISO 4026 flat point set screw table",
+    "url": "https://fasten.it/norms/norm/din_en_iso_4026"
+   },
+   {
+    "label": "Westfield Fasteners — ISO 4026 flat point grub screw table",
+    "url": "https://westfieldfasteners.co.uk/Standards/ScrewBolt-GrubFlat-M.pdf"
+   }
+  ],
+  "reference": "ISO 4026 table (P, dp max, s, e min, t min); the shorter t min used for l ≤ 1.25·d; thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "smallhw-iso4026-m6x12",
+  "name": "M6 × 12 set screw, flat point",
+  "family": "Set screws (flat point)",
+  "standard": "ISO 4026 / DIN 913",
+  "category": "Hardware",
+  "key": "M6×1 · L 12 mm · 3 mm hex key · flat point Ø4 mm",
+  "keywords": "m6 grub screw set screw flat point hex socket iso 4026 / din 913 12mm",
+  "summary": "Hexagon socket set screw (grub screw), M6 coarse thread, 12 mm long, flat point Ø4 mm. Full-length true ISO 68-1 helical thread, 45° chamfers, drill-point socket bottom. Black-oxide alloy steel, 45H.",
+  "specs": [
+   [
+    "Thread",
+    "M6 × 1 (coarse)"
+   ],
+   [
+    "Length l",
+    "12 mm"
+   ],
+   [
+    "Hex socket s",
+    "3 mm"
+   ],
+   [
+    "Socket depth t (min)",
+    "3.5 mm"
+   ],
+   [
+    "Point",
+    "flat point Ø4 mm"
+   ],
+   [
+    "Origin",
+    "Socket end face"
+   ],
+   [
+    "Material",
+    "Alloy steel 45H, black oxide"
+   ]
+  ],
+  "tris": 7626,
+  "glb": "models/smallhw-iso4026-m6x12.glb",
+  "thumb": "thumbs/smallhw-iso4026-m6x12.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "fasten.it — DIN EN ISO 4026 flat point set screw table",
+    "url": "https://fasten.it/norms/norm/din_en_iso_4026"
+   },
+   {
+    "label": "Westfield Fasteners — ISO 4026 flat point grub screw table",
+    "url": "https://westfieldfasteners.co.uk/Standards/ScrewBolt-GrubFlat-M.pdf"
+   }
+  ],
+  "reference": "ISO 4026 table (P, dp max, s, e min, t min); the shorter t min used for l ≤ 1.25·d; thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "smallhw-iso4026-m6x20",
+  "name": "M6 × 20 set screw, flat point",
+  "family": "Set screws (flat point)",
+  "standard": "ISO 4026 / DIN 913",
+  "category": "Hardware",
+  "key": "M6×1 · L 20 mm · 3 mm hex key · flat point Ø4 mm",
+  "keywords": "m6 grub screw set screw flat point hex socket iso 4026 / din 913 20mm",
+  "summary": "Hexagon socket set screw (grub screw), M6 coarse thread, 20 mm long, flat point Ø4 mm. Full-length true ISO 68-1 helical thread, 45° chamfers, drill-point socket bottom. Black-oxide alloy steel, 45H.",
+  "specs": [
+   [
+    "Thread",
+    "M6 × 1 (coarse)"
+   ],
+   [
+    "Length l",
+    "20 mm"
+   ],
+   [
+    "Hex socket s",
+    "3 mm"
+   ],
+   [
+    "Socket depth t (min)",
+    "3.5 mm"
+   ],
+   [
+    "Point",
+    "flat point Ø4 mm"
+   ],
+   [
+    "Origin",
+    "Socket end face"
+   ],
+   [
+    "Material",
+    "Alloy steel 45H, black oxide"
+   ]
+  ],
+  "tris": 12234,
+  "glb": "models/smallhw-iso4026-m6x20.glb",
+  "thumb": "thumbs/smallhw-iso4026-m6x20.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "fasten.it — DIN EN ISO 4026 flat point set screw table",
+    "url": "https://fasten.it/norms/norm/din_en_iso_4026"
+   },
+   {
+    "label": "Westfield Fasteners — ISO 4026 flat point grub screw table",
+    "url": "https://westfieldfasteners.co.uk/Standards/ScrewBolt-GrubFlat-M.pdf"
+   }
+  ],
+  "reference": "ISO 4026 table (P, dp max, s, e min, t min); the shorter t min used for l ≤ 1.25·d; thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "smallhw-iso4026-m8x10",
+  "name": "M8 × 10 set screw, flat point",
+  "family": "Set screws (flat point)",
+  "standard": "ISO 4026 / DIN 913",
+  "category": "Hardware",
+  "key": "M8×1.25 · L 10 mm · 4 mm hex key · flat point Ø5.5 mm",
+  "keywords": "m8 grub screw set screw flat point hex socket iso 4026 / din 913 10mm",
+  "summary": "Hexagon socket set screw (grub screw), M8 coarse thread, 10 mm long, flat point Ø5.5 mm. Full-length true ISO 68-1 helical thread, 45° chamfers, drill-point socket bottom. Black-oxide alloy steel, 45H.",
+  "specs": [
+   [
+    "Thread",
+    "M8 × 1.25 (coarse)"
+   ],
+   [
+    "Length l",
+    "10 mm"
+   ],
+   [
+    "Hex socket s",
+    "4 mm"
+   ],
+   [
+    "Socket depth t (min)",
+    "3 mm"
+   ],
+   [
+    "Point",
+    "flat point Ø5.5 mm"
+   ],
+   [
+    "Origin",
+    "Socket end face"
+   ],
+   [
+    "Material",
+    "Alloy steel 45H, black oxide"
+   ]
+  ],
+  "tris": 5322,
+  "glb": "models/smallhw-iso4026-m8x10.glb",
+  "thumb": "thumbs/smallhw-iso4026-m8x10.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "fasten.it — DIN EN ISO 4026 flat point set screw table",
+    "url": "https://fasten.it/norms/norm/din_en_iso_4026"
+   },
+   {
+    "label": "Westfield Fasteners — ISO 4026 flat point grub screw table",
+    "url": "https://westfieldfasteners.co.uk/Standards/ScrewBolt-GrubFlat-M.pdf"
+   }
+  ],
+  "reference": "ISO 4026 table (P, dp max, s, e min, t min); the shorter t min used for l ≤ 1.25·d; thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "smallhw-iso4026-m8x16",
+  "name": "M8 × 16 set screw, flat point",
+  "family": "Set screws (flat point)",
+  "standard": "ISO 4026 / DIN 913",
+  "category": "Hardware",
+  "key": "M8×1.25 · L 16 mm · 4 mm hex key · flat point Ø5.5 mm",
+  "keywords": "m8 grub screw set screw flat point hex socket iso 4026 / din 913 16mm",
+  "summary": "Hexagon socket set screw (grub screw), M8 coarse thread, 16 mm long, flat point Ø5.5 mm. Full-length true ISO 68-1 helical thread, 45° chamfers, drill-point socket bottom. Black-oxide alloy steel, 45H.",
+  "specs": [
+   [
+    "Thread",
+    "M8 × 1.25 (coarse)"
+   ],
+   [
+    "Length l",
+    "16 mm"
+   ],
+   [
+    "Hex socket s",
+    "4 mm"
+   ],
+   [
+    "Socket depth t (min)",
+    "5 mm"
+   ],
+   [
+    "Point",
+    "flat point Ø5.5 mm"
+   ],
+   [
+    "Origin",
+    "Socket end face"
+   ],
+   [
+    "Material",
+    "Alloy steel 45H, black oxide"
+   ]
+  ],
+  "tris": 8090,
+  "glb": "models/smallhw-iso4026-m8x16.glb",
+  "thumb": "thumbs/smallhw-iso4026-m8x16.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "fasten.it — DIN EN ISO 4026 flat point set screw table",
+    "url": "https://fasten.it/norms/norm/din_en_iso_4026"
+   },
+   {
+    "label": "Westfield Fasteners — ISO 4026 flat point grub screw table",
+    "url": "https://westfieldfasteners.co.uk/Standards/ScrewBolt-GrubFlat-M.pdf"
+   }
+  ],
+  "reference": "ISO 4026 table (P, dp max, s, e min, t min); the shorter t min used for l ≤ 1.25·d; thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "smallhw-iso4026-m8x25",
+  "name": "M8 × 25 set screw, flat point",
+  "family": "Set screws (flat point)",
+  "standard": "ISO 4026 / DIN 913",
+  "category": "Hardware",
+  "key": "M8×1.25 · L 25 mm · 4 mm hex key · flat point Ø5.5 mm",
+  "keywords": "m8 grub screw set screw flat point hex socket iso 4026 / din 913 25mm",
+  "summary": "Hexagon socket set screw (grub screw), M8 coarse thread, 25 mm long, flat point Ø5.5 mm. Full-length true ISO 68-1 helical thread, 45° chamfers, drill-point socket bottom. Black-oxide alloy steel, 45H.",
+  "specs": [
+   [
+    "Thread",
+    "M8 × 1.25 (coarse)"
+   ],
+   [
+    "Length l",
+    "25 mm"
+   ],
+   [
+    "Hex socket s",
+    "4 mm"
+   ],
+   [
+    "Socket depth t (min)",
+    "5 mm"
+   ],
+   [
+    "Point",
+    "flat point Ø5.5 mm"
+   ],
+   [
+    "Origin",
+    "Socket end face"
+   ],
+   [
+    "Material",
+    "Alloy steel 45H, black oxide"
+   ]
+  ],
+  "tris": 12234,
+  "glb": "models/smallhw-iso4026-m8x25.glb",
+  "thumb": "thumbs/smallhw-iso4026-m8x25.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "fasten.it — DIN EN ISO 4026 flat point set screw table",
+    "url": "https://fasten.it/norms/norm/din_en_iso_4026"
+   },
+   {
+    "label": "Westfield Fasteners — ISO 4026 flat point grub screw table",
+    "url": "https://westfieldfasteners.co.uk/Standards/ScrewBolt-GrubFlat-M.pdf"
+   }
+  ],
+  "reference": "ISO 4026 table (P, dp max, s, e min, t min); the shorter t min used for l ≤ 1.25·d; thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "smallhw-iso4026-m10x12",
+  "name": "M10 × 12 set screw, flat point",
+  "family": "Set screws (flat point)",
+  "standard": "ISO 4026 / DIN 913",
+  "category": "Hardware",
+  "key": "M10×1.5 · L 12 mm · 5 mm hex key · flat point Ø7 mm",
+  "keywords": "m10 grub screw set screw flat point hex socket iso 4026 / din 913 12mm",
+  "summary": "Hexagon socket set screw (grub screw), M10 coarse thread, 12 mm long, flat point Ø7 mm. Full-length true ISO 68-1 helical thread, 45° chamfers, drill-point socket bottom. Black-oxide alloy steel, 45H.",
+  "specs": [
+   [
+    "Thread",
+    "M10 × 1.5 (coarse)"
+   ],
+   [
+    "Length l",
+    "12 mm"
+   ],
+   [
+    "Hex socket s",
+    "5 mm"
+   ],
+   [
+    "Socket depth t (min)",
+    "4 mm"
+   ],
+   [
+    "Point",
+    "flat point Ø7 mm"
+   ],
+   [
+    "Origin",
+    "Socket end face"
+   ],
+   [
+    "Material",
+    "Alloy steel 45H, black oxide"
+   ]
+  ],
+  "tris": 5322,
+  "glb": "models/smallhw-iso4026-m10x12.glb",
+  "thumb": "thumbs/smallhw-iso4026-m10x12.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "fasten.it — DIN EN ISO 4026 flat point set screw table",
+    "url": "https://fasten.it/norms/norm/din_en_iso_4026"
+   },
+   {
+    "label": "Westfield Fasteners — ISO 4026 flat point grub screw table",
+    "url": "https://westfieldfasteners.co.uk/Standards/ScrewBolt-GrubFlat-M.pdf"
+   }
+  ],
+  "reference": "ISO 4026 table (P, dp max, s, e min, t min); the shorter t min used for l ≤ 1.25·d; thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "smallhw-iso4026-m10x20",
+  "name": "M10 × 20 set screw, flat point",
+  "family": "Set screws (flat point)",
+  "standard": "ISO 4026 / DIN 913",
+  "category": "Hardware",
+  "key": "M10×1.5 · L 20 mm · 5 mm hex key · flat point Ø7 mm",
+  "keywords": "m10 grub screw set screw flat point hex socket iso 4026 / din 913 20mm",
+  "summary": "Hexagon socket set screw (grub screw), M10 coarse thread, 20 mm long, flat point Ø7 mm. Full-length true ISO 68-1 helical thread, 45° chamfers, drill-point socket bottom. Black-oxide alloy steel, 45H.",
+  "specs": [
+   [
+    "Thread",
+    "M10 × 1.5 (coarse)"
+   ],
+   [
+    "Length l",
+    "20 mm"
+   ],
+   [
+    "Hex socket s",
+    "5 mm"
+   ],
+   [
+    "Socket depth t (min)",
+    "6 mm"
+   ],
+   [
+    "Point",
+    "flat point Ø7 mm"
+   ],
+   [
+    "Origin",
+    "Socket end face"
+   ],
+   [
+    "Material",
+    "Alloy steel 45H, black oxide"
+   ]
+  ],
+  "tris": 8394,
+  "glb": "models/smallhw-iso4026-m10x20.glb",
+  "thumb": "thumbs/smallhw-iso4026-m10x20.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "fasten.it — DIN EN ISO 4026 flat point set screw table",
+    "url": "https://fasten.it/norms/norm/din_en_iso_4026"
+   },
+   {
+    "label": "Westfield Fasteners — ISO 4026 flat point grub screw table",
+    "url": "https://westfieldfasteners.co.uk/Standards/ScrewBolt-GrubFlat-M.pdf"
+   }
+  ],
+  "reference": "ISO 4026 table (P, dp max, s, e min, t min); the shorter t min used for l ≤ 1.25·d; thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "smallhw-iso4026-m10x30",
+  "name": "M10 × 30 set screw, flat point",
+  "family": "Set screws (flat point)",
+  "standard": "ISO 4026 / DIN 913",
+  "category": "Hardware",
+  "key": "M10×1.5 · L 30 mm · 5 mm hex key · flat point Ø7 mm",
+  "keywords": "m10 grub screw set screw flat point hex socket iso 4026 / din 913 30mm",
+  "summary": "Hexagon socket set screw (grub screw), M10 coarse thread, 30 mm long, flat point Ø7 mm. Full-length true ISO 68-1 helical thread, 45° chamfers, drill-point socket bottom. Black-oxide alloy steel, 45H.",
+  "specs": [
+   [
+    "Thread",
+    "M10 × 1.5 (coarse)"
+   ],
+   [
+    "Length l",
+    "30 mm"
+   ],
+   [
+    "Hex socket s",
+    "5 mm"
+   ],
+   [
+    "Socket depth t (min)",
+    "6 mm"
+   ],
+   [
+    "Point",
+    "flat point Ø7 mm"
+   ],
+   [
+    "Origin",
+    "Socket end face"
+   ],
+   [
+    "Material",
+    "Alloy steel 45H, black oxide"
+   ]
+  ],
+  "tris": 12234,
+  "glb": "models/smallhw-iso4026-m10x30.glb",
+  "thumb": "thumbs/smallhw-iso4026-m10x30.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "fasten.it — DIN EN ISO 4026 flat point set screw table",
+    "url": "https://fasten.it/norms/norm/din_en_iso_4026"
+   },
+   {
+    "label": "Westfield Fasteners — ISO 4026 flat point grub screw table",
+    "url": "https://westfieldfasteners.co.uk/Standards/ScrewBolt-GrubFlat-M.pdf"
+   }
+  ],
+  "reference": "ISO 4026 table (P, dp max, s, e min, t min); the shorter t min used for l ≤ 1.25·d; thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "smallhw-iso4029-m3x4",
+  "name": "M3 × 4 set screw, cup point",
+  "family": "Set screws (cup point)",
+  "standard": "ISO 4029 / DIN 916",
+  "category": "Hardware",
+  "key": "M3×0.5 · L 4 mm · 1.5 mm hex key · cup point Ø1.4 mm",
+  "keywords": "m3 grub screw set screw cup point hex socket iso 4029 / din 916 4mm",
+  "summary": "Hexagon socket set screw (grub screw), M3 coarse thread, 4 mm long, cup point Ø1.4 mm. Full-length true ISO 68-1 helical thread, 45° chamfers, drill-point socket bottom. Black-oxide alloy steel, 45H.",
+  "specs": [
+   [
+    "Thread",
+    "M3 × 0.5 (coarse)"
+   ],
+   [
+    "Length l",
+    "4 mm"
+   ],
+   [
+    "Hex socket s",
+    "1.5 mm"
+   ],
+   [
+    "Socket depth t (min)",
+    "2 mm"
+   ],
+   [
+    "Point",
+    "cup point Ø1.4 mm"
+   ],
+   [
+    "Origin",
+    "Socket end face"
+   ],
+   [
+    "Material",
+    "Alloy steel 45H, black oxide"
+   ]
+  ],
+  "tris": 3640,
+  "glb": "models/smallhw-iso4029-m3x4.glb",
+  "thumb": "thumbs/smallhw-iso4029-m3x4.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "fasten.it — DIN EN ISO 4029 cup point set screw table",
+    "url": "https://fasten.it/norms/norm/din_en_iso_4029"
+   },
+   {
+    "label": "Westfield Fasteners — ISO 4026 grub screw table (shared socket s, e, t)",
+    "url": "https://westfieldfasteners.co.uk/Standards/ScrewBolt-GrubFlat-M.pdf"
+   }
+  ],
+  "reference": "ISO 4029 table (P, dz max, s, e min, t min); the shorter t min used for l ≤ 1.25·d; thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "smallhw-iso4029-m3x6",
+  "name": "M3 × 6 set screw, cup point",
+  "family": "Set screws (cup point)",
+  "standard": "ISO 4029 / DIN 916",
+  "category": "Hardware",
+  "key": "M3×0.5 · L 6 mm · 1.5 mm hex key · cup point Ø1.4 mm",
+  "keywords": "m3 grub screw set screw cup point hex socket iso 4029 / din 916 6mm",
+  "summary": "Hexagon socket set screw (grub screw), M3 coarse thread, 6 mm long, cup point Ø1.4 mm. Full-length true ISO 68-1 helical thread, 45° chamfers, drill-point socket bottom. Black-oxide alloy steel, 45H.",
+  "specs": [
+   [
+    "Thread",
+    "M3 × 0.5 (coarse)"
+   ],
+   [
+    "Length l",
+    "6 mm"
+   ],
+   [
+    "Hex socket s",
+    "1.5 mm"
+   ],
+   [
+    "Socket depth t (min)",
+    "2 mm"
+   ],
+   [
+    "Point",
+    "cup point Ø1.4 mm"
+   ],
+   [
+    "Origin",
+    "Socket end face"
+   ],
+   [
+    "Material",
+    "Alloy steel 45H, black oxide"
+   ]
+  ],
+  "tris": 5176,
+  "glb": "models/smallhw-iso4029-m3x6.glb",
+  "thumb": "thumbs/smallhw-iso4029-m3x6.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "fasten.it — DIN EN ISO 4029 cup point set screw table",
+    "url": "https://fasten.it/norms/norm/din_en_iso_4029"
+   },
+   {
+    "label": "Westfield Fasteners — ISO 4026 grub screw table (shared socket s, e, t)",
+    "url": "https://westfieldfasteners.co.uk/Standards/ScrewBolt-GrubFlat-M.pdf"
+   }
+  ],
+  "reference": "ISO 4029 table (P, dz max, s, e min, t min); the shorter t min used for l ≤ 1.25·d; thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "smallhw-iso4029-m3x10",
+  "name": "M3 × 10 set screw, cup point",
+  "family": "Set screws (cup point)",
+  "standard": "ISO 4029 / DIN 916",
+  "category": "Hardware",
+  "key": "M3×0.5 · L 10 mm · 1.5 mm hex key · cup point Ø1.4 mm",
+  "keywords": "m3 grub screw set screw cup point hex socket iso 4029 / din 916 10mm",
+  "summary": "Hexagon socket set screw (grub screw), M3 coarse thread, 10 mm long, cup point Ø1.4 mm. Full-length true ISO 68-1 helical thread, 45° chamfers, drill-point socket bottom. Black-oxide alloy steel, 45H.",
+  "specs": [
+   [
+    "Thread",
+    "M3 × 0.5 (coarse)"
+   ],
+   [
+    "Length l",
+    "10 mm"
+   ],
+   [
+    "Hex socket s",
+    "1.5 mm"
+   ],
+   [
+    "Socket depth t (min)",
+    "2 mm"
+   ],
+   [
+    "Point",
+    "cup point Ø1.4 mm"
+   ],
+   [
+    "Origin",
+    "Socket end face"
+   ],
+   [
+    "Material",
+    "Alloy steel 45H, black oxide"
+   ]
+  ],
+  "tris": 8248,
+  "glb": "models/smallhw-iso4029-m3x10.glb",
+  "thumb": "thumbs/smallhw-iso4029-m3x10.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "fasten.it — DIN EN ISO 4029 cup point set screw table",
+    "url": "https://fasten.it/norms/norm/din_en_iso_4029"
+   },
+   {
+    "label": "Westfield Fasteners — ISO 4026 grub screw table (shared socket s, e, t)",
+    "url": "https://westfieldfasteners.co.uk/Standards/ScrewBolt-GrubFlat-M.pdf"
+   }
+  ],
+  "reference": "ISO 4029 table (P, dz max, s, e min, t min); the shorter t min used for l ≤ 1.25·d; thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "smallhw-iso4029-m4x5",
+  "name": "M4 × 5 set screw, cup point",
+  "family": "Set screws (cup point)",
+  "standard": "ISO 4029 / DIN 916",
+  "category": "Hardware",
+  "key": "M4×0.7 · L 5 mm · 2 mm hex key · cup point Ø2 mm",
+  "keywords": "m4 grub screw set screw cup point hex socket iso 4029 / din 916 5mm",
+  "summary": "Hexagon socket set screw (grub screw), M4 coarse thread, 5 mm long, cup point Ø2 mm. Full-length true ISO 68-1 helical thread, 45° chamfers, drill-point socket bottom. Black-oxide alloy steel, 45H.",
+  "specs": [
+   [
+    "Thread",
+    "M4 × 0.7 (coarse)"
+   ],
+   [
+    "Length l",
+    "5 mm"
+   ],
+   [
+    "Hex socket s",
+    "2 mm"
+   ],
+   [
+    "Socket depth t (min)",
+    "1.5 mm"
+   ],
+   [
+    "Point",
+    "cup point Ø2 mm"
+   ],
+   [
+    "Origin",
+    "Socket end face"
+   ],
+   [
+    "Material",
+    "Alloy steel 45H, black oxide"
+   ]
+  ],
+  "tris": 3312,
+  "glb": "models/smallhw-iso4029-m4x5.glb",
+  "thumb": "thumbs/smallhw-iso4029-m4x5.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "fasten.it — DIN EN ISO 4029 cup point set screw table",
+    "url": "https://fasten.it/norms/norm/din_en_iso_4029"
+   },
+   {
+    "label": "Westfield Fasteners — ISO 4026 grub screw table (shared socket s, e, t)",
+    "url": "https://westfieldfasteners.co.uk/Standards/ScrewBolt-GrubFlat-M.pdf"
+   }
+  ],
+  "reference": "ISO 4029 table (P, dz max, s, e min, t min); the shorter t min used for l ≤ 1.25·d; thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "smallhw-iso4029-m4x8",
+  "name": "M4 × 8 set screw, cup point",
+  "family": "Set screws (cup point)",
+  "standard": "ISO 4029 / DIN 916",
+  "category": "Hardware",
+  "key": "M4×0.7 · L 8 mm · 2 mm hex key · cup point Ø2 mm",
+  "keywords": "m4 grub screw set screw cup point hex socket iso 4029 / din 916 8mm",
+  "summary": "Hexagon socket set screw (grub screw), M4 coarse thread, 8 mm long, cup point Ø2 mm. Full-length true ISO 68-1 helical thread, 45° chamfers, drill-point socket bottom. Black-oxide alloy steel, 45H.",
+  "specs": [
+   [
+    "Thread",
+    "M4 × 0.7 (coarse)"
+   ],
+   [
+    "Length l",
+    "8 mm"
+   ],
+   [
+    "Hex socket s",
+    "2 mm"
+   ],
+   [
+    "Socket depth t (min)",
+    "2.5 mm"
+   ],
+   [
+    "Point",
+    "cup point Ø2 mm"
+   ],
+   [
+    "Origin",
+    "Socket end face"
+   ],
+   [
+    "Material",
+    "Alloy steel 45H, black oxide"
+   ]
+  ],
+  "tris": 4960,
+  "glb": "models/smallhw-iso4029-m4x8.glb",
+  "thumb": "thumbs/smallhw-iso4029-m4x8.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "fasten.it — DIN EN ISO 4029 cup point set screw table",
+    "url": "https://fasten.it/norms/norm/din_en_iso_4029"
+   },
+   {
+    "label": "Westfield Fasteners — ISO 4026 grub screw table (shared socket s, e, t)",
+    "url": "https://westfieldfasteners.co.uk/Standards/ScrewBolt-GrubFlat-M.pdf"
+   }
+  ],
+  "reference": "ISO 4029 table (P, dz max, s, e min, t min); the shorter t min used for l ≤ 1.25·d; thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "smallhw-iso4029-m4x12",
+  "name": "M4 × 12 set screw, cup point",
+  "family": "Set screws (cup point)",
+  "standard": "ISO 4029 / DIN 916",
+  "category": "Hardware",
+  "key": "M4×0.7 · L 12 mm · 2 mm hex key · cup point Ø2 mm",
+  "keywords": "m4 grub screw set screw cup point hex socket iso 4029 / din 916 12mm",
+  "summary": "Hexagon socket set screw (grub screw), M4 coarse thread, 12 mm long, cup point Ø2 mm. Full-length true ISO 68-1 helical thread, 45° chamfers, drill-point socket bottom. Black-oxide alloy steel, 45H.",
+  "specs": [
+   [
+    "Thread",
+    "M4 × 0.7 (coarse)"
+   ],
+   [
+    "Length l",
+    "12 mm"
+   ],
+   [
+    "Hex socket s",
+    "2 mm"
+   ],
+   [
+    "Socket depth t (min)",
+    "2.5 mm"
+   ],
+   [
+    "Point",
+    "cup point Ø2 mm"
+   ],
+   [
+    "Origin",
+    "Socket end face"
+   ],
+   [
+    "Material",
+    "Alloy steel 45H, black oxide"
+   ]
+  ],
+  "tris": 7152,
+  "glb": "models/smallhw-iso4029-m4x12.glb",
+  "thumb": "thumbs/smallhw-iso4029-m4x12.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "fasten.it — DIN EN ISO 4029 cup point set screw table",
+    "url": "https://fasten.it/norms/norm/din_en_iso_4029"
+   },
+   {
+    "label": "Westfield Fasteners — ISO 4026 grub screw table (shared socket s, e, t)",
+    "url": "https://westfieldfasteners.co.uk/Standards/ScrewBolt-GrubFlat-M.pdf"
+   }
+  ],
+  "reference": "ISO 4029 table (P, dz max, s, e min, t min); the shorter t min used for l ≤ 1.25·d; thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "smallhw-iso4029-m5x6",
+  "name": "M5 × 6 set screw, cup point",
+  "family": "Set screws (cup point)",
+  "standard": "ISO 4029 / DIN 916",
+  "category": "Hardware",
+  "key": "M5×0.8 · L 6 mm · 2.5 mm hex key · cup point Ø2.5 mm",
+  "keywords": "m5 grub screw set screw cup point hex socket iso 4029 / din 916 6mm",
+  "summary": "Hexagon socket set screw (grub screw), M5 coarse thread, 6 mm long, cup point Ø2.5 mm. Full-length true ISO 68-1 helical thread, 45° chamfers, drill-point socket bottom. Black-oxide alloy steel, 45H.",
+  "specs": [
+   [
+    "Thread",
+    "M5 × 0.8 (coarse)"
+   ],
+   [
+    "Length l",
+    "6 mm"
+   ],
+   [
+    "Hex socket s",
+    "2.5 mm"
+   ],
+   [
+    "Socket depth t (min)",
+    "2 mm"
+   ],
+   [
+    "Point",
+    "cup point Ø2.5 mm"
+   ],
+   [
+    "Origin",
+    "Socket end face"
+   ],
+   [
+    "Material",
+    "Alloy steel 45H, black oxide"
+   ]
+  ],
+  "tris": 3448,
+  "glb": "models/smallhw-iso4029-m5x6.glb",
+  "thumb": "thumbs/smallhw-iso4029-m5x6.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "fasten.it — DIN EN ISO 4029 cup point set screw table",
+    "url": "https://fasten.it/norms/norm/din_en_iso_4029"
+   },
+   {
+    "label": "Westfield Fasteners — ISO 4026 grub screw table (shared socket s, e, t)",
+    "url": "https://westfieldfasteners.co.uk/Standards/ScrewBolt-GrubFlat-M.pdf"
+   }
+  ],
+  "reference": "ISO 4029 table (P, dz max, s, e min, t min); the shorter t min used for l ≤ 1.25·d; thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "smallhw-iso4029-m5x10",
+  "name": "M5 × 10 set screw, cup point",
+  "family": "Set screws (cup point)",
+  "standard": "ISO 4029 / DIN 916",
+  "category": "Hardware",
+  "key": "M5×0.8 · L 10 mm · 2.5 mm hex key · cup point Ø2.5 mm",
+  "keywords": "m5 grub screw set screw cup point hex socket iso 4029 / din 916 10mm",
+  "summary": "Hexagon socket set screw (grub screw), M5 coarse thread, 10 mm long, cup point Ø2.5 mm. Full-length true ISO 68-1 helical thread, 45° chamfers, drill-point socket bottom. Black-oxide alloy steel, 45H.",
+  "specs": [
+   [
+    "Thread",
+    "M5 × 0.8 (coarse)"
+   ],
+   [
+    "Length l",
+    "10 mm"
+   ],
+   [
+    "Hex socket s",
+    "2.5 mm"
+   ],
+   [
+    "Socket depth t (min)",
+    "3 mm"
+   ],
+   [
+    "Point",
+    "cup point Ø2.5 mm"
+   ],
+   [
+    "Origin",
+    "Socket end face"
+   ],
+   [
+    "Material",
+    "Alloy steel 45H, black oxide"
+   ]
+  ],
+  "tris": 5368,
+  "glb": "models/smallhw-iso4029-m5x10.glb",
+  "thumb": "thumbs/smallhw-iso4029-m5x10.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "fasten.it — DIN EN ISO 4029 cup point set screw table",
+    "url": "https://fasten.it/norms/norm/din_en_iso_4029"
+   },
+   {
+    "label": "Westfield Fasteners — ISO 4026 grub screw table (shared socket s, e, t)",
+    "url": "https://westfieldfasteners.co.uk/Standards/ScrewBolt-GrubFlat-M.pdf"
+   }
+  ],
+  "reference": "ISO 4029 table (P, dz max, s, e min, t min); the shorter t min used for l ≤ 1.25·d; thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "smallhw-iso4029-m5x16",
+  "name": "M5 × 16 set screw, cup point",
+  "family": "Set screws (cup point)",
+  "standard": "ISO 4029 / DIN 916",
+  "category": "Hardware",
+  "key": "M5×0.8 · L 16 mm · 2.5 mm hex key · cup point Ø2.5 mm",
+  "keywords": "m5 grub screw set screw cup point hex socket iso 4029 / din 916 16mm",
+  "summary": "Hexagon socket set screw (grub screw), M5 coarse thread, 16 mm long, cup point Ø2.5 mm. Full-length true ISO 68-1 helical thread, 45° chamfers, drill-point socket bottom. Black-oxide alloy steel, 45H.",
+  "specs": [
+   [
+    "Thread",
+    "M5 × 0.8 (coarse)"
+   ],
+   [
+    "Length l",
+    "16 mm"
+   ],
+   [
+    "Hex socket s",
+    "2.5 mm"
+   ],
+   [
+    "Socket depth t (min)",
+    "3 mm"
+   ],
+   [
+    "Point",
+    "cup point Ø2.5 mm"
+   ],
+   [
+    "Origin",
+    "Socket end face"
+   ],
+   [
+    "Material",
+    "Alloy steel 45H, black oxide"
+   ]
+  ],
+  "tris": 8248,
+  "glb": "models/smallhw-iso4029-m5x16.glb",
+  "thumb": "thumbs/smallhw-iso4029-m5x16.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "fasten.it — DIN EN ISO 4029 cup point set screw table",
+    "url": "https://fasten.it/norms/norm/din_en_iso_4029"
+   },
+   {
+    "label": "Westfield Fasteners — ISO 4026 grub screw table (shared socket s, e, t)",
+    "url": "https://westfieldfasteners.co.uk/Standards/ScrewBolt-GrubFlat-M.pdf"
+   }
+  ],
+  "reference": "ISO 4029 table (P, dz max, s, e min, t min); the shorter t min used for l ≤ 1.25·d; thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "smallhw-iso4029-m6x8",
+  "name": "M6 × 8 set screw, cup point",
+  "family": "Set screws (cup point)",
+  "standard": "ISO 4029 / DIN 916",
+  "category": "Hardware",
+  "key": "M6×1 · L 8 mm · 3 mm hex key · cup point Ø3 mm",
+  "keywords": "m6 grub screw set screw cup point hex socket iso 4029 / din 916 8mm",
+  "summary": "Hexagon socket set screw (grub screw), M6 coarse thread, 8 mm long, cup point Ø3 mm. Full-length true ISO 68-1 helical thread, 45° chamfers, drill-point socket bottom. Black-oxide alloy steel, 45H.",
+  "specs": [
+   [
+    "Thread",
+    "M6 × 1 (coarse)"
+   ],
+   [
+    "Length l",
+    "8 mm"
+   ],
+   [
+    "Hex socket s",
+    "3 mm"
+   ],
+   [
+    "Socket depth t (min)",
+    "3.5 mm"
+   ],
+   [
+    "Point",
+    "cup point Ø3 mm"
+   ],
+   [
+    "Origin",
+    "Socket end face"
+   ],
+   [
+    "Material",
+    "Alloy steel 45H, black oxide"
+   ]
+  ],
+  "tris": 5468,
+  "glb": "models/smallhw-iso4029-m6x8.glb",
+  "thumb": "thumbs/smallhw-iso4029-m6x8.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "fasten.it — DIN EN ISO 4029 cup point set screw table",
+    "url": "https://fasten.it/norms/norm/din_en_iso_4029"
+   },
+   {
+    "label": "Westfield Fasteners — ISO 4026 grub screw table (shared socket s, e, t)",
+    "url": "https://westfieldfasteners.co.uk/Standards/ScrewBolt-GrubFlat-M.pdf"
+   }
+  ],
+  "reference": "ISO 4029 table (P, dz max, s, e min, t min); the shorter t min used for l ≤ 1.25·d; thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "smallhw-iso4029-m6x12",
+  "name": "M6 × 12 set screw, cup point",
+  "family": "Set screws (cup point)",
+  "standard": "ISO 4029 / DIN 916",
+  "category": "Hardware",
+  "key": "M6×1 · L 12 mm · 3 mm hex key · cup point Ø3 mm",
+  "keywords": "m6 grub screw set screw cup point hex socket iso 4029 / din 916 12mm",
+  "summary": "Hexagon socket set screw (grub screw), M6 coarse thread, 12 mm long, cup point Ø3 mm. Full-length true ISO 68-1 helical thread, 45° chamfers, drill-point socket bottom. Black-oxide alloy steel, 45H.",
+  "specs": [
+   [
+    "Thread",
+    "M6 × 1 (coarse)"
+   ],
+   [
+    "Length l",
+    "12 mm"
+   ],
+   [
+    "Hex socket s",
+    "3 mm"
+   ],
+   [
+    "Socket depth t (min)",
+    "3.5 mm"
+   ],
+   [
+    "Point",
+    "cup point Ø3 mm"
+   ],
+   [
+    "Origin",
+    "Socket end face"
+   ],
+   [
+    "Material",
+    "Alloy steel 45H, black oxide"
+   ]
+  ],
+  "tris": 7772,
+  "glb": "models/smallhw-iso4029-m6x12.glb",
+  "thumb": "thumbs/smallhw-iso4029-m6x12.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "fasten.it — DIN EN ISO 4029 cup point set screw table",
+    "url": "https://fasten.it/norms/norm/din_en_iso_4029"
+   },
+   {
+    "label": "Westfield Fasteners — ISO 4026 grub screw table (shared socket s, e, t)",
+    "url": "https://westfieldfasteners.co.uk/Standards/ScrewBolt-GrubFlat-M.pdf"
+   }
+  ],
+  "reference": "ISO 4029 table (P, dz max, s, e min, t min); the shorter t min used for l ≤ 1.25·d; thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "smallhw-iso4029-m6x20",
+  "name": "M6 × 20 set screw, cup point",
+  "family": "Set screws (cup point)",
+  "standard": "ISO 4029 / DIN 916",
+  "category": "Hardware",
+  "key": "M6×1 · L 20 mm · 3 mm hex key · cup point Ø3 mm",
+  "keywords": "m6 grub screw set screw cup point hex socket iso 4029 / din 916 20mm",
+  "summary": "Hexagon socket set screw (grub screw), M6 coarse thread, 20 mm long, cup point Ø3 mm. Full-length true ISO 68-1 helical thread, 45° chamfers, drill-point socket bottom. Black-oxide alloy steel, 45H.",
+  "specs": [
+   [
+    "Thread",
+    "M6 × 1 (coarse)"
+   ],
+   [
+    "Length l",
+    "20 mm"
+   ],
+   [
+    "Hex socket s",
+    "3 mm"
+   ],
+   [
+    "Socket depth t (min)",
+    "3.5 mm"
+   ],
+   [
+    "Point",
+    "cup point Ø3 mm"
+   ],
+   [
+    "Origin",
+    "Socket end face"
+   ],
+   [
+    "Material",
+    "Alloy steel 45H, black oxide"
+   ]
+  ],
+  "tris": 12380,
+  "glb": "models/smallhw-iso4029-m6x20.glb",
+  "thumb": "thumbs/smallhw-iso4029-m6x20.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "fasten.it — DIN EN ISO 4029 cup point set screw table",
+    "url": "https://fasten.it/norms/norm/din_en_iso_4029"
+   },
+   {
+    "label": "Westfield Fasteners — ISO 4026 grub screw table (shared socket s, e, t)",
+    "url": "https://westfieldfasteners.co.uk/Standards/ScrewBolt-GrubFlat-M.pdf"
+   }
+  ],
+  "reference": "ISO 4029 table (P, dz max, s, e min, t min); the shorter t min used for l ≤ 1.25·d; thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "smallhw-iso4029-m8x10",
+  "name": "M8 × 10 set screw, cup point",
+  "family": "Set screws (cup point)",
+  "standard": "ISO 4029 / DIN 916",
+  "category": "Hardware",
+  "key": "M8×1.25 · L 10 mm · 4 mm hex key · cup point Ø5 mm",
+  "keywords": "m8 grub screw set screw cup point hex socket iso 4029 / din 916 10mm",
+  "summary": "Hexagon socket set screw (grub screw), M8 coarse thread, 10 mm long, cup point Ø5 mm. Full-length true ISO 68-1 helical thread, 45° chamfers, drill-point socket bottom. Black-oxide alloy steel, 45H.",
+  "specs": [
+   [
+    "Thread",
+    "M8 × 1.25 (coarse)"
+   ],
+   [
+    "Length l",
+    "10 mm"
+   ],
+   [
+    "Hex socket s",
+    "4 mm"
+   ],
+   [
+    "Socket depth t (min)",
+    "3 mm"
+   ],
+   [
+    "Point",
+    "cup point Ø5 mm"
+   ],
+   [
+    "Origin",
+    "Socket end face"
+   ],
+   [
+    "Material",
+    "Alloy steel 45H, black oxide"
+   ]
+  ],
+  "tris": 5468,
+  "glb": "models/smallhw-iso4029-m8x10.glb",
+  "thumb": "thumbs/smallhw-iso4029-m8x10.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "fasten.it — DIN EN ISO 4029 cup point set screw table",
+    "url": "https://fasten.it/norms/norm/din_en_iso_4029"
+   },
+   {
+    "label": "Westfield Fasteners — ISO 4026 grub screw table (shared socket s, e, t)",
+    "url": "https://westfieldfasteners.co.uk/Standards/ScrewBolt-GrubFlat-M.pdf"
+   }
+  ],
+  "reference": "ISO 4029 table (P, dz max, s, e min, t min); the shorter t min used for l ≤ 1.25·d; thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "smallhw-iso4029-m8x16",
+  "name": "M8 × 16 set screw, cup point",
+  "family": "Set screws (cup point)",
+  "standard": "ISO 4029 / DIN 916",
+  "category": "Hardware",
+  "key": "M8×1.25 · L 16 mm · 4 mm hex key · cup point Ø5 mm",
+  "keywords": "m8 grub screw set screw cup point hex socket iso 4029 / din 916 16mm",
+  "summary": "Hexagon socket set screw (grub screw), M8 coarse thread, 16 mm long, cup point Ø5 mm. Full-length true ISO 68-1 helical thread, 45° chamfers, drill-point socket bottom. Black-oxide alloy steel, 45H.",
+  "specs": [
+   [
+    "Thread",
+    "M8 × 1.25 (coarse)"
+   ],
+   [
+    "Length l",
+    "16 mm"
+   ],
+   [
+    "Hex socket s",
+    "4 mm"
+   ],
+   [
+    "Socket depth t (min)",
+    "5 mm"
+   ],
+   [
+    "Point",
+    "cup point Ø5 mm"
+   ],
+   [
+    "Origin",
+    "Socket end face"
+   ],
+   [
+    "Material",
+    "Alloy steel 45H, black oxide"
+   ]
+  ],
+  "tris": 8236,
+  "glb": "models/smallhw-iso4029-m8x16.glb",
+  "thumb": "thumbs/smallhw-iso4029-m8x16.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "fasten.it — DIN EN ISO 4029 cup point set screw table",
+    "url": "https://fasten.it/norms/norm/din_en_iso_4029"
+   },
+   {
+    "label": "Westfield Fasteners — ISO 4026 grub screw table (shared socket s, e, t)",
+    "url": "https://westfieldfasteners.co.uk/Standards/ScrewBolt-GrubFlat-M.pdf"
+   }
+  ],
+  "reference": "ISO 4029 table (P, dz max, s, e min, t min); the shorter t min used for l ≤ 1.25·d; thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "smallhw-iso4029-m8x25",
+  "name": "M8 × 25 set screw, cup point",
+  "family": "Set screws (cup point)",
+  "standard": "ISO 4029 / DIN 916",
+  "category": "Hardware",
+  "key": "M8×1.25 · L 25 mm · 4 mm hex key · cup point Ø5 mm",
+  "keywords": "m8 grub screw set screw cup point hex socket iso 4029 / din 916 25mm",
+  "summary": "Hexagon socket set screw (grub screw), M8 coarse thread, 25 mm long, cup point Ø5 mm. Full-length true ISO 68-1 helical thread, 45° chamfers, drill-point socket bottom. Black-oxide alloy steel, 45H.",
+  "specs": [
+   [
+    "Thread",
+    "M8 × 1.25 (coarse)"
+   ],
+   [
+    "Length l",
+    "25 mm"
+   ],
+   [
+    "Hex socket s",
+    "4 mm"
+   ],
+   [
+    "Socket depth t (min)",
+    "5 mm"
+   ],
+   [
+    "Point",
+    "cup point Ø5 mm"
+   ],
+   [
+    "Origin",
+    "Socket end face"
+   ],
+   [
+    "Material",
+    "Alloy steel 45H, black oxide"
+   ]
+  ],
+  "tris": 12380,
+  "glb": "models/smallhw-iso4029-m8x25.glb",
+  "thumb": "thumbs/smallhw-iso4029-m8x25.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "fasten.it — DIN EN ISO 4029 cup point set screw table",
+    "url": "https://fasten.it/norms/norm/din_en_iso_4029"
+   },
+   {
+    "label": "Westfield Fasteners — ISO 4026 grub screw table (shared socket s, e, t)",
+    "url": "https://westfieldfasteners.co.uk/Standards/ScrewBolt-GrubFlat-M.pdf"
+   }
+  ],
+  "reference": "ISO 4029 table (P, dz max, s, e min, t min); the shorter t min used for l ≤ 1.25·d; thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "smallhw-iso4029-m10x12",
+  "name": "M10 × 12 set screw, cup point",
+  "family": "Set screws (cup point)",
+  "standard": "ISO 4029 / DIN 916",
+  "category": "Hardware",
+  "key": "M10×1.5 · L 12 mm · 5 mm hex key · cup point Ø6 mm",
+  "keywords": "m10 grub screw set screw cup point hex socket iso 4029 / din 916 12mm",
+  "summary": "Hexagon socket set screw (grub screw), M10 coarse thread, 12 mm long, cup point Ø6 mm. Full-length true ISO 68-1 helical thread, 45° chamfers, drill-point socket bottom. Black-oxide alloy steel, 45H.",
+  "specs": [
+   [
+    "Thread",
+    "M10 × 1.5 (coarse)"
+   ],
+   [
+    "Length l",
+    "12 mm"
+   ],
+   [
+    "Hex socket s",
+    "5 mm"
+   ],
+   [
+    "Socket depth t (min)",
+    "4 mm"
+   ],
+   [
+    "Point",
+    "cup point Ø6 mm"
+   ],
+   [
+    "Origin",
+    "Socket end face"
+   ],
+   [
+    "Material",
+    "Alloy steel 45H, black oxide"
+   ]
+  ],
+  "tris": 5468,
+  "glb": "models/smallhw-iso4029-m10x12.glb",
+  "thumb": "thumbs/smallhw-iso4029-m10x12.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "fasten.it — DIN EN ISO 4029 cup point set screw table",
+    "url": "https://fasten.it/norms/norm/din_en_iso_4029"
+   },
+   {
+    "label": "Westfield Fasteners — ISO 4026 grub screw table (shared socket s, e, t)",
+    "url": "https://westfieldfasteners.co.uk/Standards/ScrewBolt-GrubFlat-M.pdf"
+   }
+  ],
+  "reference": "ISO 4029 table (P, dz max, s, e min, t min); the shorter t min used for l ≤ 1.25·d; thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "smallhw-iso4029-m10x20",
+  "name": "M10 × 20 set screw, cup point",
+  "family": "Set screws (cup point)",
+  "standard": "ISO 4029 / DIN 916",
+  "category": "Hardware",
+  "key": "M10×1.5 · L 20 mm · 5 mm hex key · cup point Ø6 mm",
+  "keywords": "m10 grub screw set screw cup point hex socket iso 4029 / din 916 20mm",
+  "summary": "Hexagon socket set screw (grub screw), M10 coarse thread, 20 mm long, cup point Ø6 mm. Full-length true ISO 68-1 helical thread, 45° chamfers, drill-point socket bottom. Black-oxide alloy steel, 45H.",
+  "specs": [
+   [
+    "Thread",
+    "M10 × 1.5 (coarse)"
+   ],
+   [
+    "Length l",
+    "20 mm"
+   ],
+   [
+    "Hex socket s",
+    "5 mm"
+   ],
+   [
+    "Socket depth t (min)",
+    "6 mm"
+   ],
+   [
+    "Point",
+    "cup point Ø6 mm"
+   ],
+   [
+    "Origin",
+    "Socket end face"
+   ],
+   [
+    "Material",
+    "Alloy steel 45H, black oxide"
+   ]
+  ],
+  "tris": 8540,
+  "glb": "models/smallhw-iso4029-m10x20.glb",
+  "thumb": "thumbs/smallhw-iso4029-m10x20.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "fasten.it — DIN EN ISO 4029 cup point set screw table",
+    "url": "https://fasten.it/norms/norm/din_en_iso_4029"
+   },
+   {
+    "label": "Westfield Fasteners — ISO 4026 grub screw table (shared socket s, e, t)",
+    "url": "https://westfieldfasteners.co.uk/Standards/ScrewBolt-GrubFlat-M.pdf"
+   }
+  ],
+  "reference": "ISO 4029 table (P, dz max, s, e min, t min); the shorter t min used for l ≤ 1.25·d; thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "smallhw-iso4029-m10x30",
+  "name": "M10 × 30 set screw, cup point",
+  "family": "Set screws (cup point)",
+  "standard": "ISO 4029 / DIN 916",
+  "category": "Hardware",
+  "key": "M10×1.5 · L 30 mm · 5 mm hex key · cup point Ø6 mm",
+  "keywords": "m10 grub screw set screw cup point hex socket iso 4029 / din 916 30mm",
+  "summary": "Hexagon socket set screw (grub screw), M10 coarse thread, 30 mm long, cup point Ø6 mm. Full-length true ISO 68-1 helical thread, 45° chamfers, drill-point socket bottom. Black-oxide alloy steel, 45H.",
+  "specs": [
+   [
+    "Thread",
+    "M10 × 1.5 (coarse)"
+   ],
+   [
+    "Length l",
+    "30 mm"
+   ],
+   [
+    "Hex socket s",
+    "5 mm"
+   ],
+   [
+    "Socket depth t (min)",
+    "6 mm"
+   ],
+   [
+    "Point",
+    "cup point Ø6 mm"
+   ],
+   [
+    "Origin",
+    "Socket end face"
+   ],
+   [
+    "Material",
+    "Alloy steel 45H, black oxide"
+   ]
+  ],
+  "tris": 12380,
+  "glb": "models/smallhw-iso4029-m10x30.glb",
+  "thumb": "thumbs/smallhw-iso4029-m10x30.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "fasten.it — DIN EN ISO 4029 cup point set screw table",
+    "url": "https://fasten.it/norms/norm/din_en_iso_4029"
+   },
+   {
+    "label": "Westfield Fasteners — ISO 4026 grub screw table (shared socket s, e, t)",
+    "url": "https://westfieldfasteners.co.uk/Standards/ScrewBolt-GrubFlat-M.pdf"
+   }
+  ],
+  "reference": "ISO 4029 table (P, dz max, s, e min, t min); the shorter t min used for l ≤ 1.25·d; thread to ISO 68-1 basic profile."
+ }
+]
