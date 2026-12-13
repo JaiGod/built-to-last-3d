@@ -1,0 +1,921 @@
+[
+ {
+  "slug": "lamps-a19-e26",
+  "name": "A19 LED lamp, E26 base",
+  "family": "LED replacement lamps & lampholder",
+  "standard": "ANSI C78.20 / C79.1 outline · ANSI C81.61 E26 base",
+  "category": "Electrical",
+  "key": "A19 · Ø60.3 mm · MOL 112.7 mm · E26",
+  "keywords": "a19 standard household bulb e26 medium base led 60w equivalent",
+  "summary": "LED A19 replacement lamp with an E26 medium screw base: true 7 TPI rounded Edison thread on a nickel-plated shell, black glass insulator and soldered centre contact, white polycarbonate heat-sink housing and frosted diffuser dome.",
+  "specs": [
+   [
+    "Designation",
+    "A19"
+   ],
+   [
+    "Max diameter",
+    "60.3 mm (2.38 in)"
+   ],
+   [
+    "MOL (max overall length)",
+    "112.7 mm (4.44 in)"
+   ],
+   [
+    "Base",
+    "E26 medium screw (E26/24), 7 TPI (3.63 mm pitch), rounded thread, Ø26.2 mm major"
+   ],
+   [
+    "Modelled size",
+    "Ø60.3 × 112.7 mm"
+   ],
+   [
+    "Origin",
+    "Base contact end at z=0, lamp axis +Z"
+   ]
+  ],
+  "tris": 26112,
+  "glb": "models/lamps-a19-e26.glb",
+  "thumb": "thumbs/lamps-a19-e26.jpg",
+  "orbit": "20deg 75deg auto",
+  "sources": [
+   {
+    "label": "ANSI C78.20-2003 lamp outlines (A15 C78.20-204, A19 C78.20-211, A21 C78.20-216)",
+    "url": "https://law.resource.org/pub/us/cfr/ibr/inc/ansi/ansi.nema.c78.20.2003.pdf"
+   },
+   {
+    "label": "Lightopedia - lamp size reference (designation = diameter in 1/8 in)",
+    "url": "https://www.lightopedia.com/lamp-size-reference"
+   },
+   {
+    "label": "Engineers Edge - lamp base / socket screw thread table (ANSI)",
+    "url": "https://ns2.engineersedge.com/hardware/light_lamp_socket_threads_table__15841.htm"
+   }
+  ],
+  "reference": "Bulb designation = max diameter in eighths of an inch (ANSI C79.1); MOL from the cited ANSI C78.20 outline or spec sheet; Edison thread from the ANSI lamp-base thread table."
+ },
+ {
+  "slug": "lamps-a21-e26",
+  "name": "A21 LED lamp, E26 base",
+  "family": "LED replacement lamps & lampholder",
+  "standard": "ANSI C78.20 / C79.1 outline · ANSI C81.61 E26 base",
+  "category": "Electrical",
+  "key": "A21 · Ø66.7 mm · MOL 134.9 mm · E26",
+  "keywords": "a21 large household bulb e26 led 100w equivalent",
+  "summary": "LED A21 replacement lamp with an E26 medium screw base: true 7 TPI rounded Edison thread on a nickel-plated shell, black glass insulator and soldered centre contact, white polycarbonate heat-sink housing and frosted diffuser dome.",
+  "specs": [
+   [
+    "Designation",
+    "A21"
+   ],
+   [
+    "Max diameter",
+    "66.7 mm (2.62 in)"
+   ],
+   [
+    "MOL (max overall length)",
+    "134.9 mm (5.31 in)"
+   ],
+   [
+    "Base",
+    "E26 medium screw (E26/24), 7 TPI (3.63 mm pitch), rounded thread, Ø26.2 mm major"
+   ],
+   [
+    "Modelled size",
+    "Ø66.7 × 134.9 mm"
+   ],
+   [
+    "Origin",
+    "Base contact end at z=0, lamp axis +Z"
+   ]
+  ],
+  "tris": 26112,
+  "glb": "models/lamps-a21-e26.glb",
+  "thumb": "thumbs/lamps-a21-e26.jpg",
+  "orbit": "20deg 75deg auto",
+  "sources": [
+   {
+    "label": "ANSI C78.20-2003 lamp outlines (A15 C78.20-204, A19 C78.20-211, A21 C78.20-216)",
+    "url": "https://law.resource.org/pub/us/cfr/ibr/inc/ansi/ansi.nema.c78.20.2003.pdf"
+   },
+   {
+    "label": "Lightopedia - lamp size reference (designation = diameter in 1/8 in)",
+    "url": "https://www.lightopedia.com/lamp-size-reference"
+   },
+   {
+    "label": "Engineers Edge - lamp base / socket screw thread table (ANSI)",
+    "url": "https://ns2.engineersedge.com/hardware/light_lamp_socket_threads_table__15841.htm"
+   }
+  ],
+  "reference": "Bulb designation = max diameter in eighths of an inch (ANSI C79.1); MOL from the cited ANSI C78.20 outline or spec sheet; Edison thread from the ANSI lamp-base thread table."
+ },
+ {
+  "slug": "lamps-a15-e26",
+  "name": "A15 LED lamp, E26 base",
+  "family": "LED replacement lamps & lampholder",
+  "standard": "ANSI C78.20 / C79.1 outline · ANSI C81.61 E26 base",
+  "category": "Electrical",
+  "key": "A15 · Ø47.6 mm · MOL 88.9 mm · E26",
+  "keywords": "a15 appliance fridge fan bulb e26 led",
+  "summary": "LED A15 replacement lamp with an E26 medium screw base: true 7 TPI rounded Edison thread on a nickel-plated shell, black glass insulator and soldered centre contact, white polycarbonate heat-sink housing and frosted diffuser dome.",
+  "specs": [
+   [
+    "Designation",
+    "A15"
+   ],
+   [
+    "Max diameter",
+    "47.6 mm (1.88 in)"
+   ],
+   [
+    "MOL (max overall length)",
+    "88.9 mm (3.50 in)"
+   ],
+   [
+    "Base",
+    "E26 medium screw (E26/24), 7 TPI (3.63 mm pitch), rounded thread, Ø26.2 mm major"
+   ],
+   [
+    "Modelled size",
+    "Ø47.6 × 88.9 mm"
+   ],
+   [
+    "Origin",
+    "Base contact end at z=0, lamp axis +Z"
+   ]
+  ],
+  "tris": 26112,
+  "glb": "models/lamps-a15-e26.glb",
+  "thumb": "thumbs/lamps-a15-e26.jpg",
+  "orbit": "20deg 75deg auto",
+  "sources": [
+   {
+    "label": "ANSI C78.20-2003 lamp outlines (A15 C78.20-204, A19 C78.20-211, A21 C78.20-216)",
+    "url": "https://law.resource.org/pub/us/cfr/ibr/inc/ansi/ansi.nema.c78.20.2003.pdf"
+   },
+   {
+    "label": "Lightopedia - lamp size reference (designation = diameter in 1/8 in)",
+    "url": "https://www.lightopedia.com/lamp-size-reference"
+   },
+   {
+    "label": "Engineers Edge - lamp base / socket screw thread table (ANSI)",
+    "url": "https://ns2.engineersedge.com/hardware/light_lamp_socket_threads_table__15841.htm"
+   }
+  ],
+  "reference": "Bulb designation = max diameter in eighths of an inch (ANSI C79.1); MOL from the cited ANSI C78.20 outline or spec sheet; Edison thread from the ANSI lamp-base thread table."
+ },
+ {
+  "slug": "lamps-g25-e26",
+  "name": "G25 LED globe lamp, E26 base",
+  "family": "LED replacement lamps & lampholder",
+  "standard": "ANSI C78.20 / C79.1 outline · ANSI C81.61 E26 base",
+  "category": "Electrical",
+  "key": "G25 · Ø79.4 mm · MOL 114.3 mm · E26",
+  "keywords": "g25 globe vanity bathroom bulb e26 led",
+  "summary": "LED G25 replacement lamp with an E26 medium screw base: true 7 TPI rounded Edison thread on a nickel-plated shell, black glass insulator and soldered centre contact, white polycarbonate heat-sink housing and frosted diffuser dome.",
+  "specs": [
+   [
+    "Designation",
+    "G25"
+   ],
+   [
+    "Max diameter",
+    "79.4 mm (3.12 in)"
+   ],
+   [
+    "MOL (max overall length)",
+    "114.3 mm (4.50 in)"
+   ],
+   [
+    "Base",
+    "E26 medium screw (E26/24), 7 TPI (3.63 mm pitch), rounded thread, Ø26.2 mm major"
+   ],
+   [
+    "Modelled size",
+    "Ø79.4 × 114.3 mm"
+   ],
+   [
+    "Origin",
+    "Base contact end at z=0, lamp axis +Z"
+   ]
+  ],
+  "tris": 26112,
+  "glb": "models/lamps-g25-e26.glb",
+  "thumb": "thumbs/lamps-g25-e26.jpg",
+  "orbit": "20deg 75deg auto",
+  "sources": [
+   {
+    "label": "McMaster-Carr G25 LED bulbs (3 1/8 in dia, 4 1/2 in long)",
+    "url": "https://www.mcmaster.com/light-bulbs/bulb-shape-number~g25"
+   },
+   {
+    "label": "Lightopedia - lamp size reference (designation = diameter in 1/8 in)",
+    "url": "https://www.lightopedia.com/lamp-size-reference"
+   },
+   {
+    "label": "Engineers Edge - lamp base / socket screw thread table (ANSI)",
+    "url": "https://ns2.engineersedge.com/hardware/light_lamp_socket_threads_table__15841.htm"
+   }
+  ],
+  "reference": "Bulb designation = max diameter in eighths of an inch (ANSI C79.1); MOL from the cited ANSI C78.20 outline or spec sheet; Edison thread from the ANSI lamp-base thread table."
+ },
+ {
+  "slug": "lamps-br30-e26",
+  "name": "BR30 LED reflector lamp, E26 base",
+  "family": "LED replacement lamps & lampholder",
+  "standard": "ANSI C78.21 / C79.1 outline · ANSI C81.61 E26 base",
+  "category": "Electrical",
+  "key": "BR30 · Ø95.2 mm · MOL 136.5 mm · E26",
+  "keywords": "br30 recessed can downlight flood bulb e26 led",
+  "summary": "LED BR30 bulged-reflector flood lamp for 5-6 in recessed cans: E26 screw base with true Edison thread, white heat-sink neck and a wide frosted dome.",
+  "specs": [
+   [
+    "Designation",
+    "BR30"
+   ],
+   [
+    "Max diameter",
+    "95.2 mm (3.75 in)"
+   ],
+   [
+    "MOL (max overall length)",
+    "136.5 mm (5.38 in)"
+   ],
+   [
+    "Base",
+    "E26 medium screw (E26/24), 7 TPI (3.63 mm pitch), rounded thread, Ø26.2 mm major"
+   ],
+   [
+    "Modelled size",
+    "Ø95.3 × 136.5 mm"
+   ],
+   [
+    "Origin",
+    "Base contact end at z=0, lamp axis +Z"
+   ]
+  ],
+  "tris": 31296,
+  "glb": "models/lamps-br30-e26.glb",
+  "thumb": "thumbs/lamps-br30-e26.jpg",
+  "orbit": "20deg 75deg auto",
+  "sources": [
+   {
+    "label": "McMaster-Carr BR30 LED bulbs (3 3/4 in dia, 5-5 1/2 in long)",
+    "url": "https://www.mcmaster.com/light-bulbs/bulb-shape-number~br30/"
+   },
+   {
+    "label": "Lightopedia - lamp size reference (designation = diameter in 1/8 in)",
+    "url": "https://www.lightopedia.com/lamp-size-reference"
+   },
+   {
+    "label": "Engineers Edge - lamp base / socket screw thread table (ANSI)",
+    "url": "https://ns2.engineersedge.com/hardware/light_lamp_socket_threads_table__15841.htm"
+   }
+  ],
+  "reference": "Bulb designation = max diameter in eighths of an inch (ANSI C79.1); MOL from the cited ANSI C78.20 outline or spec sheet; Edison thread from the ANSI lamp-base thread table."
+ },
+ {
+  "slug": "lamps-br40-e26",
+  "name": "BR40 LED reflector lamp, E26 base",
+  "family": "LED replacement lamps & lampholder",
+  "standard": "ANSI C78.21 / C79.1 outline · ANSI C81.61 E26 base",
+  "category": "Electrical",
+  "key": "BR40 · Ø127.0 mm · MOL 163.5 mm · E26",
+  "keywords": "br40 flood bulb recessed 6 inch can e26 led",
+  "summary": "LED BR40 bulged-reflector flood lamp: E26 screw base with true Edison thread, white heat-sink neck and a 5 in frosted dome.",
+  "specs": [
+   [
+    "Designation",
+    "BR40"
+   ],
+   [
+    "Max diameter",
+    "127.0 mm (5.00 in)"
+   ],
+   [
+    "MOL (max overall length)",
+    "163.5 mm (6.44 in)"
+   ],
+   [
+    "Base",
+    "E26 medium screw (E26/24), 7 TPI (3.63 mm pitch), rounded thread, Ø26.2 mm major"
+   ],
+   [
+    "Modelled size",
+    "Ø127.0 × 163.5 mm"
+   ],
+   [
+    "Origin",
+    "Base contact end at z=0, lamp axis +Z"
+   ]
+  ],
+  "tris": 31296,
+  "glb": "models/lamps-br40-e26.glb",
+  "thumb": "thumbs/lamps-br40-e26.jpg",
+  "orbit": "20deg 75deg auto",
+  "sources": [
+   {
+    "label": "McMaster-Carr BR40 LED bulbs (5 in dia, 6 3/8-6 7/16 in long)",
+    "url": "https://www.mcmaster.com/light-bulbs/bulb-shape-number~br40/"
+   },
+   {
+    "label": "Lightopedia - lamp size reference (designation = diameter in 1/8 in)",
+    "url": "https://www.lightopedia.com/lamp-size-reference"
+   },
+   {
+    "label": "Engineers Edge - lamp base / socket screw thread table (ANSI)",
+    "url": "https://ns2.engineersedge.com/hardware/light_lamp_socket_threads_table__15841.htm"
+   }
+  ],
+  "reference": "Bulb designation = max diameter in eighths of an inch (ANSI C79.1); MOL from the cited ANSI C78.20 outline or spec sheet; Edison thread from the ANSI lamp-base thread table."
+ },
+ {
+  "slug": "lamps-par20-e26",
+  "name": "PAR20 LED lamp, E26 base",
+  "family": "LED replacement lamps & lampholder",
+  "standard": "ANSI C78.21 / C79.1 outline · ANSI C81.61 E26 base",
+  "category": "Electrical",
+  "key": "PAR20 · Ø63.5 mm · MOL 85.7 mm · E26",
+  "keywords": "par20 spot flood track light e26 led",
+  "summary": "LED PAR20 spot: E26 base with true Edison thread, insulating neck, finned aluminium heat-sink body and a polycarbonate front lens.",
+  "specs": [
+   [
+    "Designation",
+    "PAR20"
+   ],
+   [
+    "Max diameter",
+    "63.5 mm (2.50 in)"
+   ],
+   [
+    "MOL (max overall length)",
+    "85.7 mm (3.38 in)"
+   ],
+   [
+    "Base",
+    "E26 medium screw (E26/24), 7 TPI (3.63 mm pitch), rounded thread, Ø26.2 mm major"
+   ],
+   [
+    "Modelled size",
+    "Ø63.5 × 85.7 mm"
+   ],
+   [
+    "Origin",
+    "Base contact end at z=0, lamp axis +Z"
+   ]
+  ],
+  "tris": 27456,
+  "glb": "models/lamps-par20-e26.glb",
+  "thumb": "thumbs/lamps-par20-e26.jpg",
+  "orbit": "20deg 75deg auto",
+  "sources": [
+   {
+    "label": "McMaster-Carr PAR LED bulbs (PAR20/PAR30L/PAR38 dia & length)",
+    "url": "https://www.mcmaster.com/par-shape-light-bulbs"
+   },
+   {
+    "label": "Lightopedia - lamp size reference (designation = diameter in 1/8 in)",
+    "url": "https://www.lightopedia.com/lamp-size-reference"
+   },
+   {
+    "label": "Engineers Edge - lamp base / socket screw thread table (ANSI)",
+    "url": "https://ns2.engineersedge.com/hardware/light_lamp_socket_threads_table__15841.htm"
+   }
+  ],
+  "reference": "Bulb designation = max diameter in eighths of an inch (ANSI C79.1); MOL from the cited ANSI C78.20 outline or spec sheet; Edison thread from the ANSI lamp-base thread table."
+ },
+ {
+  "slug": "lamps-par30l-e26",
+  "name": "PAR30 long-neck LED lamp, E26 base",
+  "family": "LED replacement lamps & lampholder",
+  "standard": "ANSI C78.21 / C79.1 outline · ANSI C81.61 E26 base",
+  "category": "Electrical",
+  "key": "PAR30L · Ø95.2 mm · MOL 117.5 mm · E26",
+  "keywords": "par30 long neck par30l flood track recessed e26 led",
+  "summary": "LED PAR30 long-neck flood: E26 base with true Edison thread on an extended neck, finned aluminium heat-sink body and a domed polycarbonate lens.",
+  "specs": [
+   [
+    "Designation",
+    "PAR30L"
+   ],
+   [
+    "Max diameter",
+    "95.2 mm (3.75 in)"
+   ],
+   [
+    "MOL (max overall length)",
+    "117.5 mm (4.62 in)"
+   ],
+   [
+    "Base",
+    "E26 medium screw (E26/24), 7 TPI (3.63 mm pitch), rounded thread, Ø26.2 mm major"
+   ],
+   [
+    "Modelled size",
+    "Ø95.3 × 117.5 mm"
+   ],
+   [
+    "Origin",
+    "Base contact end at z=0, lamp axis +Z"
+   ]
+  ],
+  "tris": 30720,
+  "glb": "models/lamps-par30l-e26.glb",
+  "thumb": "thumbs/lamps-par30l-e26.jpg",
+  "orbit": "20deg 75deg auto",
+  "sources": [
+   {
+    "label": "McMaster-Carr PAR LED bulbs (PAR20/PAR30L/PAR38 dia & length)",
+    "url": "https://www.mcmaster.com/par-shape-light-bulbs"
+   },
+   {
+    "label": "Lightopedia - lamp size reference (designation = diameter in 1/8 in)",
+    "url": "https://www.lightopedia.com/lamp-size-reference"
+   },
+   {
+    "label": "Engineers Edge - lamp base / socket screw thread table (ANSI)",
+    "url": "https://ns2.engineersedge.com/hardware/light_lamp_socket_threads_table__15841.htm"
+   }
+  ],
+  "reference": "Bulb designation = max diameter in eighths of an inch (ANSI C79.1); MOL from the cited ANSI C78.20 outline or spec sheet; Edison thread from the ANSI lamp-base thread table."
+ },
+ {
+  "slug": "lamps-par38-e26",
+  "name": "PAR38 LED lamp, E26 base",
+  "family": "LED replacement lamps & lampholder",
+  "standard": "ANSI C78.21 / C79.1 outline · ANSI C81.61 E26 base",
+  "category": "Electrical",
+  "key": "PAR38 · Ø120.6 mm · MOL 134.9 mm · E26",
+  "keywords": "par38 outdoor flood spot security light e26 led",
+  "summary": "LED PAR38 flood: E26 base with true Edison thread, finned aluminium heat-sink cone (24 radial fins) and a domed polycarbonate lens.",
+  "specs": [
+   [
+    "Designation",
+    "PAR38"
+   ],
+   [
+    "Max diameter",
+    "120.6 mm (4.75 in)"
+   ],
+   [
+    "MOL (max overall length)",
+    "134.9 mm (5.31 in)"
+   ],
+   [
+    "Base",
+    "E26 medium screw (E26/24), 7 TPI (3.63 mm pitch), rounded thread, Ø26.2 mm major"
+   ],
+   [
+    "Modelled size",
+    "Ø120.7 × 134.9 mm"
+   ],
+   [
+    "Origin",
+    "Base contact end at z=0, lamp axis +Z"
+   ]
+  ],
+  "tris": 33984,
+  "glb": "models/lamps-par38-e26.glb",
+  "thumb": "thumbs/lamps-par38-e26.jpg",
+  "orbit": "20deg 75deg auto",
+  "sources": [
+   {
+    "label": "McMaster-Carr PAR LED bulbs (PAR20/PAR30L/PAR38 dia & length)",
+    "url": "https://www.mcmaster.com/par-shape-light-bulbs"
+   },
+   {
+    "label": "Lightopedia - lamp size reference (designation = diameter in 1/8 in)",
+    "url": "https://www.lightopedia.com/lamp-size-reference"
+   },
+   {
+    "label": "Engineers Edge - lamp base / socket screw thread table (ANSI)",
+    "url": "https://ns2.engineersedge.com/hardware/light_lamp_socket_threads_table__15841.htm"
+   }
+  ],
+  "reference": "Bulb designation = max diameter in eighths of an inch (ANSI C79.1); MOL from the cited ANSI C78.20 outline or spec sheet; Edison thread from the ANSI lamp-base thread table."
+ },
+ {
+  "slug": "lamps-st19-e26-filament",
+  "name": "ST19 LED filament lamp, E26 base",
+  "family": "LED replacement lamps & lampholder",
+  "standard": "ANSI C78.20 / C79.1 outline · ANSI C81.61 E26 base",
+  "category": "Electrical",
+  "key": "ST19 · Ø60.3 mm · MOL 139.7 mm · E26",
+  "keywords": "st19 edison vintage filament bulb clear e26 led",
+  "summary": "Vintage-style ST19 LED filament lamp: hollow clear-glass envelope with glass stem, support wires and four LED filament strips, on an E26 base with true Edison thread.",
+  "specs": [
+   [
+    "Designation",
+    "ST19"
+   ],
+   [
+    "Max diameter",
+    "60.3 mm (2.38 in)"
+   ],
+   [
+    "MOL (max overall length)",
+    "139.7 mm (5.50 in)"
+   ],
+   [
+    "Base",
+    "E26 medium screw (E26/24), 7 TPI (3.63 mm pitch), rounded thread, Ø26.2 mm major"
+   ],
+   [
+    "Modelled size",
+    "Ø60.3 × 139.7 mm"
+   ],
+   [
+    "Origin",
+    "Base contact end at z=0, lamp axis +Z"
+   ]
+  ],
+  "tris": 30204,
+  "glb": "models/lamps-st19-e26-filament.glb",
+  "thumb": "thumbs/lamps-st19-e26-filament.jpg",
+  "orbit": "20deg 75deg auto",
+  "sources": [
+   {
+    "label": "ST19 LED filament spec sheet (MOL 5.5 in)",
+    "url": "https://appshopfy.feit.com/storage/files/pdfs/ST19-CL-VG-LED_SpecSheet.pdf"
+   },
+   {
+    "label": "Lightopedia - lamp size reference (designation = diameter in 1/8 in)",
+    "url": "https://www.lightopedia.com/lamp-size-reference"
+   },
+   {
+    "label": "Engineers Edge - lamp base / socket screw thread table (ANSI)",
+    "url": "https://ns2.engineersedge.com/hardware/light_lamp_socket_threads_table__15841.htm"
+   }
+  ],
+  "reference": "Bulb designation = max diameter in eighths of an inch (ANSI C79.1); MOL from the cited ANSI C78.20 outline or spec sheet; Edison thread from the ANSI lamp-base thread table."
+ },
+ {
+  "slug": "lamps-b11-e12",
+  "name": "B11 LED filament candle, E12 base",
+  "family": "LED replacement lamps & lampholder",
+  "standard": "ANSI C78.20 / C79.1 outline · ANSI C81.61 E12 base",
+  "category": "Electrical",
+  "key": "B11 · Ø34.9 mm · MOL 100.8 mm · E12",
+  "keywords": "b11 candelabra chandelier torpedo candle bulb e12 led filament",
+  "summary": "B11 blunt-tip candle lamp: hollow clear glass, glass stem and two LED filament strips on an E12 candelabra base with true 10 TPI Edison thread.",
+  "specs": [
+   [
+    "Designation",
+    "B11"
+   ],
+   [
+    "Max diameter",
+    "34.9 mm (1.38 in)"
+   ],
+   [
+    "MOL (max overall length)",
+    "100.8 mm (3.97 in)"
+   ],
+   [
+    "Base",
+    "E12 candelabra screw, 10 TPI (2.54 mm pitch), rounded thread, Ø11.8 mm major"
+   ],
+   [
+    "Modelled size",
+    "Ø34.9 × 100.8 mm"
+   ],
+   [
+    "Origin",
+    "Base contact end at z=0, lamp axis +Z"
+   ]
+  ],
+  "tris": 26292,
+  "glb": "models/lamps-b11-e12.glb",
+  "thumb": "thumbs/lamps-b11-e12.jpg",
+  "orbit": "20deg 75deg auto",
+  "sources": [
+   {
+    "label": "B11 LED filament candle spec (1 3/8 in dia, MOL 3 31/32 in)",
+    "url": "https://www.relyonpdi.com/products/satco-s21268"
+   },
+   {
+    "label": "Lightopedia - lamp size reference (designation = diameter in 1/8 in)",
+    "url": "https://www.lightopedia.com/lamp-size-reference"
+   },
+   {
+    "label": "Engineers Edge - lamp base / socket screw thread table (ANSI)",
+    "url": "https://ns2.engineersedge.com/hardware/light_lamp_socket_threads_table__15841.htm"
+   }
+  ],
+  "reference": "Bulb designation = max diameter in eighths of an inch (ANSI C79.1); MOL from the cited ANSI C78.20 outline or spec sheet; Edison thread from the ANSI lamp-base thread table."
+ },
+ {
+  "slug": "lamps-ca10-e12-flame",
+  "name": "CA10 flame-tip LED candle, E12 base",
+  "family": "LED replacement lamps & lampholder",
+  "standard": "ANSI C78.20 / C79.1 outline · ANSI C81.61 E12 base",
+  "category": "Electrical",
+  "key": "CA10 · Ø31.8 mm · MOL 119.9 mm · E12",
+  "keywords": "ca10 flame tip bent tip candle chandelier bulb e12 led",
+  "summary": "CA10 bent (flame) tip candle lamp: hollow clear glass with the characteristic off-axis tip, LED filaments on a glass stem, E12 candelabra base with true 10 TPI Edison thread.",
+  "specs": [
+   [
+    "Designation",
+    "CA10"
+   ],
+   [
+    "Max diameter",
+    "31.8 mm (1.25 in)"
+   ],
+   [
+    "MOL (max overall length)",
+    "119.9 mm (4.72 in)"
+   ],
+   [
+    "Base",
+    "E12 candelabra screw, 10 TPI (2.54 mm pitch), rounded thread, Ø11.8 mm major"
+   ],
+   [
+    "Modelled size",
+    "Ø31.8 × 119.9 mm"
+   ],
+   [
+    "Origin",
+    "Base contact end at z=0, lamp axis +Z"
+   ]
+  ],
+  "tris": 26272,
+  "glb": "models/lamps-ca10-e12-flame.glb",
+  "thumb": "thumbs/lamps-ca10-e12-flame.jpg",
+  "orbit": "20deg 75deg auto",
+  "sources": [
+   {
+    "label": "CA10 LED candelabra spec sheet (MOL 4.72 in)",
+    "url": "https://media.satco.com/specsheets/pdf/S21883.pdf"
+   },
+   {
+    "label": "Lightopedia - lamp size reference (designation = diameter in 1/8 in)",
+    "url": "https://www.lightopedia.com/lamp-size-reference"
+   },
+   {
+    "label": "Engineers Edge - lamp base / socket screw thread table (ANSI)",
+    "url": "https://ns2.engineersedge.com/hardware/light_lamp_socket_threads_table__15841.htm"
+   }
+  ],
+  "reference": "Bulb designation = max diameter in eighths of an inch (ANSI C79.1); MOL from the cited ANSI C78.20 outline or spec sheet; Edison thread from the ANSI lamp-base thread table."
+ },
+ {
+  "slug": "lamps-mr16-gu5_3",
+  "name": "MR16 LED spot, GU5.3 bi-pin",
+  "family": "LED replacement lamps & lampholder",
+  "standard": "IEC 60061-1 GU5.3 cap · MR16 (2 in) outline",
+  "category": "Electrical",
+  "key": "MR16 · Ø50.5 mm · MOL 45.5 mm · GU5.3",
+  "keywords": "mr16 gu5.3 12v bi-pin spot halogen replacement led",
+  "summary": "12 V MR16 LED spot: two 1.5 mm brass pins at 5.33 mm spacing in a ceramic neck, finned aluminium heat-sink reflector body and a flat front lens.",
+  "specs": [
+   [
+    "Designation",
+    "MR16"
+   ],
+   [
+    "Max diameter",
+    "50.5 mm (1.99 in)"
+   ],
+   [
+    "MOL (max overall length)",
+    "45.5 mm (1.79 in)"
+   ],
+   [
+    "Base",
+    "GU5.3 bi-pin, 5.33 mm centres, Ø1.5 mm pins"
+   ],
+   [
+    "Modelled size",
+    "Ø50.5 × 45.5 mm"
+   ],
+   [
+    "Origin",
+    "Base contact end at z=0, lamp axis +Z"
+   ]
+  ],
+  "tris": 8960,
+  "glb": "models/lamps-mr16-gu5_3.glb",
+  "thumb": "thumbs/lamps-mr16-gu5_3.jpg",
+  "orbit": "20deg 75deg auto",
+  "sources": [
+   {
+    "label": "MR16 GU5.3 LED spot datasheet (D 50.5 mm, C 45.5 mm)",
+    "url": "https://www.signify.com/api/assets/v1/file/Signify/content/929001280491_EU.en_AA.PROF.FP-1/LEDspots_5W_MR16_830_60D.pdf"
+   },
+   {
+    "label": "Wikipedia - Bi-pin lamp base (GU5.3 5.33 mm, GU10 10 mm, G13 12.7 mm / 2.35 mm pins)",
+    "url": "https://en.wikipedia.org/wiki/Bi-pin_lamp_base"
+   }
+  ],
+  "reference": "Bulb designation = max diameter in eighths of an inch (ANSI C79.1); MOL from the cited ANSI C78.20 outline or spec sheet; Edison thread from the ANSI lamp-base thread table."
+ },
+ {
+  "slug": "lamps-gu10-spot",
+  "name": "GU10 LED spot (MR16 format)",
+  "family": "LED replacement lamps & lampholder",
+  "standard": "IEC 60061-1 GU10 cap · 50 mm (2 in) spot outline",
+  "category": "Electrical",
+  "key": "GU10 · Ø50.0 mm · MOL 55.0 mm · GU10",
+  "keywords": "gu10 twist lock spot downlight 120v 230v led",
+  "summary": "Mains-voltage GU10 LED spot: twist-lock pins (5 mm heads on 3.4 mm shanks) at 10 mm spacing in a ceramic neck, finned aluminium body, flat front lens.",
+  "specs": [
+   [
+    "Designation",
+    "GU10"
+   ],
+   [
+    "Max diameter",
+    "50.0 mm (1.97 in)"
+   ],
+   [
+    "MOL (max overall length)",
+    "55.0 mm (2.17 in)"
+   ],
+   [
+    "Base",
+    "GU10 twist-lock bi-pin, 10 mm centres"
+   ],
+   [
+    "Modelled size",
+    "Ø50.0 × 55.0 mm"
+   ],
+   [
+    "Origin",
+    "Base contact end at z=0, lamp axis +Z"
+   ]
+  ],
+  "tris": 9184,
+  "glb": "models/lamps-gu10-spot.glb",
+  "thumb": "thumbs/lamps-gu10-spot.jpg",
+  "orbit": "20deg 75deg auto",
+  "sources": [
+   {
+    "label": "GU10 PAR16 LED spot datasheet (D 50 mm, C 55 mm)",
+    "url": "https://images.philips.com/is/content/PhilipsConsumer/PDFDownloads/Argentine/Technical%2DDownloads/ODLI20161010%5F103%2DUPD%2Des%5FAR%2DMASTER%2DLEDspotMV%2DD%2D5.5%2D50W%2DGU10%2D827%2D25D%2DFicha%2DT%C3%A9cnica.pdf"
+   },
+   {
+    "label": "Wikipedia - Bi-pin lamp base (GU5.3 5.33 mm, GU10 10 mm, G13 12.7 mm / 2.35 mm pins)",
+    "url": "https://en.wikipedia.org/wiki/Bi-pin_lamp_base"
+   }
+  ],
+  "reference": "Bulb designation = max diameter in eighths of an inch (ANSI C79.1); MOL from the cited ANSI C78.20 outline or spec sheet; Edison thread from the ANSI lamp-base thread table."
+ },
+ {
+  "slug": "lamps-par16-gu10",
+  "name": "PAR16 LED lamp, GU10 base",
+  "family": "LED replacement lamps & lampholder",
+  "standard": "IEC 60061-1 GU10 cap · PAR16 outline",
+  "category": "Electrical",
+  "key": "PAR16 · Ø50.0 mm · MOL 53.0 mm · GU10",
+  "keywords": "par16 gu10 spot track light led",
+  "summary": "PAR16 LED spot with a GU10 twist-lock base: white polycarbonate housing flaring to a 2 in domed front lens.",
+  "specs": [
+   [
+    "Designation",
+    "PAR16"
+   ],
+   [
+    "Max diameter",
+    "50.0 mm (1.97 in)"
+   ],
+   [
+    "MOL (max overall length)",
+    "53.0 mm (2.09 in)"
+   ],
+   [
+    "Base",
+    "GU10 twist-lock bi-pin, 10 mm centres"
+   ],
+   [
+    "Modelled size",
+    "Ø50.0 × 53.0 mm"
+   ],
+   [
+    "Origin",
+    "Base contact end at z=0, lamp axis +Z"
+   ]
+  ],
+  "tris": 7392,
+  "glb": "models/lamps-par16-gu10.glb",
+  "thumb": "thumbs/lamps-par16-gu10.jpg",
+  "orbit": "20deg 75deg auto",
+  "sources": [
+   {
+    "label": "PAR16 GU10 LED spot datasheet (D 50 mm, C 53 mm)",
+    "url": "https://www.assets.lighting.philips.com/is/content/PhilipsLighting/fp929001300604-pss-global"
+   },
+   {
+    "label": "Wikipedia - Bi-pin lamp base (GU5.3 5.33 mm, GU10 10 mm, G13 12.7 mm / 2.35 mm pins)",
+    "url": "https://en.wikipedia.org/wiki/Bi-pin_lamp_base"
+   }
+  ],
+  "reference": "Bulb designation = max diameter in eighths of an inch (ANSI C79.1); MOL from the cited ANSI C78.20 outline or spec sheet; Edison thread from the ANSI lamp-base thread table."
+ },
+ {
+  "slug": "lamps-t8-4ft-g13",
+  "name": "T8 4 ft LED tube, G13 bi-pin",
+  "family": "LED replacement lamps & lampholder",
+  "standard": "IEC 60061-1 G13 cap · T8 (1 in) 4 ft tube",
+  "category": "Electrical",
+  "key": "T8 · Ø25.4 mm · MOL 1213.6 mm · G13",
+  "keywords": "t8 4ft 48 in led tube g13 medium bi-pin fluorescent replacement",
+  "summary": "4 ft T8 LED tube: aluminium back half, frosted diffuser front half, aluminium end caps with fibre insulators and G13 bi-pins (12.7 mm spacing, 2.35 mm pins).",
+  "specs": [
+   [
+    "Designation",
+    "T8"
+   ],
+   [
+    "Max diameter",
+    "25.4 mm (1.00 in)"
+   ],
+   [
+    "MOL (max overall length)",
+    "1213.6 mm (47.78 in)"
+   ],
+   [
+    "Base",
+    "G13 medium bi-pin, 12.7 mm centres, Ø2.35 mm pins"
+   ],
+   [
+    "Modelled size",
+    "Ø26.0 × 1213.6 mm"
+   ],
+   [
+    "Origin",
+    "Pin tips at x ends"
+   ]
+  ],
+  "tris": 1344,
+  "glb": "models/lamps-t8-4ft-g13.glb",
+  "thumb": "thumbs/lamps-t8-4ft-g13.jpg",
+  "orbit": "20deg 75deg auto",
+  "sources": [
+   {
+    "label": "4 ft T8 LED tube spec sheet (MOL 47.8 in, 1 in dia, G13)",
+    "url": "https://cdn.shopify.com/s/files/1/0011/5517/0351/files/PRE-54019_Spec_Sheet.pdf"
+   },
+   {
+    "label": "Wikipedia - Bi-pin lamp base (GU5.3 5.33 mm, GU10 10 mm, G13 12.7 mm / 2.35 mm pins)",
+    "url": "https://en.wikipedia.org/wiki/Bi-pin_lamp_base"
+   }
+  ],
+  "reference": "Bulb designation = max diameter in eighths of an inch (ANSI C79.1); MOL from the cited ANSI C78.20 outline or spec sheet; Edison thread from the ANSI lamp-base thread table."
+ },
+ {
+  "slug": "lamps-e26-keyless-socket",
+  "name": "E26 keyless lampholder (porcelain)",
+  "family": "LED replacement lamps & lampholder",
+  "standard": "ANSI C81.61/C81.63 medium socket thread",
+  "category": "Electrical",
+  "key": "E26 socket · Ø44.4 mm · H 37.3 mm · E26 socket",
+  "keywords": "e26 keyless lamp holder socket porcelain ceiling medium base",
+  "summary": "Keyless medium-base (E26) porcelain lampholder: unglazed porcelain body with a nickel-plated screw shell carrying the true 7 TPI socket thread and a brass centre contact.",
+  "specs": [
+   [
+    "Designation",
+    "E26 socket"
+   ],
+   [
+    "Max diameter",
+    "44.4 mm (1.75 in)"
+   ],
+   [
+    "Height",
+    "37.3 mm (1.47 in)"
+   ],
+   [
+    "Thread",
+    "Medium (E26) socket shell, 7 TPI, Ø26.6 mm major"
+   ],
+   [
+    "Mounting",
+    "Fits 3 1/4 in or 4 in outlet box (keyless, back-wired)"
+   ],
+   [
+    "Modelled size",
+    "Ø44.5 × 37.3 mm"
+   ],
+   [
+    "Origin",
+    "Base contact end at z=0, lamp axis +Z"
+   ]
+  ],
+  "tris": 17664,
+  "glb": "models/lamps-e26-keyless-socket.glb",
+  "thumb": "thumbs/lamps-e26-keyless-socket.jpg",
+  "orbit": "20deg 75deg auto",
+  "sources": [
+   {
+    "label": "Keyless medium-base porcelain lampholder (1.750 in dia x 1.470 in high)",
+    "url": "https://www.stoneway.com/Leviton-Incandescent/c4726-m4508"
+   },
+   {
+    "label": "Engineers Edge - lamp base / socket screw thread table (ANSI)",
+    "url": "https://ns2.engineersedge.com/hardware/light_lamp_socket_threads_table__15841.htm"
+   }
+  ],
+  "reference": "Bulb designation = max diameter in eighths of an inch (ANSI C79.1); MOL from the cited ANSI C78.20 outline or spec sheet; Edison thread from the ANSI lamp-base thread table."
+ }
+]
