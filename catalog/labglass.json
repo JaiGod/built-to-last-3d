@@ -1,0 +1,1844 @@
+[
+ {
+  "slug": "labglass-beaker-low-50ml",
+  "name": "50 mL low-form beaker (Griffin)",
+  "family": "Laboratory glassware",
+  "standard": "ISO 3819 low form, borosilicate 3.3",
+  "category": "Science",
+  "key": "50 mL · Ø42 × 60 mm · wall 1.0 mm",
+  "keywords": "beaker 50ml griffin low form glass borosilicate lab chemistry spout graduated",
+  "summary": "Low-form (Griffin) beaker, 50 mL, borosilicate glass: flared fire-polished rim with pouring spout, rounded base edge, approximate white-enamel graduation and a marking field. Graduation heights are solved from the modelled inner volume.",
+  "specs": [
+   [
+    "Outside diameter",
+    "42 mm"
+   ],
+   [
+    "Overall height",
+    "60 mm"
+   ],
+   [
+    "Wall",
+    "1.0 mm"
+   ],
+   [
+    "Base edge radius",
+    "3.8 mm"
+   ],
+   [
+    "Brimful volume (modelled)",
+    "73 mL"
+   ],
+   [
+    "Material",
+    "Borosilicate glass 3.3 (n ≈ 1.47), clear"
+   ],
+   [
+    "Origin",
+    "Base at z = 0, axis +Z"
+   ],
+   [
+    "Modelled size",
+    "44.9 × 44.9 × 60.1 mm"
+   ]
+  ],
+  "tris": 15104,
+  "glb": "models/labglass-beaker-low-50ml.glb",
+  "thumb": "thumbs/labglass-beaker-low-50ml.jpg",
+  "orbit": "20deg 70deg auto",
+  "sources": [
+   {
+    "label": "ISO 3819:1985 Laboratory glassware - Beakers (dimension table, sample pages)",
+    "url": "https://cdn.standards.iteh.ai/samples/9363/39ba051c1ee64e2e9e76ee0687660d5d/ISO-3819-1985.pdf"
+   },
+   {
+    "label": "Reagecon - DWK DURAN low-form beaker 600 mL (90 x 125 mm)",
+    "url": "https://www.reagecon.com/en-gb/dwk-duran-beakers-glass-low-form-600ml-4665745"
+   }
+  ],
+  "reference": "ISO 3819 Table (low form): external diameter and overall height, minimum wall thickness; base radius and brim flare per ISO 3819 clauses 7.1-7.2, 8.3."
+ },
+ {
+  "slug": "labglass-beaker-low-100ml",
+  "name": "100 mL low-form beaker (Griffin)",
+  "family": "Laboratory glassware",
+  "standard": "ISO 3819 low form, borosilicate 3.3",
+  "category": "Science",
+  "key": "100 mL · Ø50 × 70 mm · wall 1.1 mm",
+  "keywords": "beaker 100ml griffin low form glass borosilicate lab chemistry spout graduated",
+  "summary": "Low-form (Griffin) beaker, 100 mL, borosilicate glass: flared fire-polished rim with pouring spout, rounded base edge, approximate white-enamel graduation and a marking field. Graduation heights are solved from the modelled inner volume.",
+  "specs": [
+   [
+    "Outside diameter",
+    "50 mm"
+   ],
+   [
+    "Overall height",
+    "70 mm"
+   ],
+   [
+    "Wall",
+    "1.1 mm"
+   ],
+   [
+    "Base edge radius",
+    "4.5 mm"
+   ],
+   [
+    "Brimful volume (modelled)",
+    "122 mL"
+   ],
+   [
+    "Material",
+    "Borosilicate glass 3.3 (n ≈ 1.47), clear"
+   ],
+   [
+    "Origin",
+    "Base at z = 0, axis +Z"
+   ],
+   [
+    "Modelled size",
+    "53.5 × 53.5 × 70.2 mm"
+   ]
+  ],
+  "tris": 15616,
+  "glb": "models/labglass-beaker-low-100ml.glb",
+  "thumb": "thumbs/labglass-beaker-low-100ml.jpg",
+  "orbit": "20deg 70deg auto",
+  "sources": [
+   {
+    "label": "ISO 3819:1985 Laboratory glassware - Beakers (dimension table, sample pages)",
+    "url": "https://cdn.standards.iteh.ai/samples/9363/39ba051c1ee64e2e9e76ee0687660d5d/ISO-3819-1985.pdf"
+   },
+   {
+    "label": "Reagecon - DWK DURAN low-form beaker 600 mL (90 x 125 mm)",
+    "url": "https://www.reagecon.com/en-gb/dwk-duran-beakers-glass-low-form-600ml-4665745"
+   }
+  ],
+  "reference": "ISO 3819 Table (low form): external diameter and overall height, minimum wall thickness; base radius and brim flare per ISO 3819 clauses 7.1-7.2, 8.3."
+ },
+ {
+  "slug": "labglass-beaker-low-250ml",
+  "name": "250 mL low-form beaker (Griffin)",
+  "family": "Laboratory glassware",
+  "standard": "ISO 3819 low form, borosilicate 3.3",
+  "category": "Science",
+  "key": "250 mL · Ø70 × 95 mm · wall 1.3 mm",
+  "keywords": "beaker 250ml griffin low form glass borosilicate lab chemistry spout graduated",
+  "summary": "Low-form (Griffin) beaker, 250 mL, borosilicate glass: flared fire-polished rim with pouring spout, rounded base edge, approximate white-enamel graduation and a marking field. Graduation heights are solved from the modelled inner volume.",
+  "specs": [
+   [
+    "Outside diameter",
+    "70 mm"
+   ],
+   [
+    "Overall height",
+    "95 mm"
+   ],
+   [
+    "Wall",
+    "1.3 mm"
+   ],
+   [
+    "Base edge radius",
+    "11.9 mm"
+   ],
+   [
+    "Brimful volume (modelled)",
+    "328 mL"
+   ],
+   [
+    "Material",
+    "Borosilicate glass 3.3 (n ≈ 1.47), clear"
+   ],
+   [
+    "Origin",
+    "Base at z = 0, axis +Z"
+   ],
+   [
+    "Modelled size",
+    "74.8 × 74.8 × 95.2 mm"
+   ]
+  ],
+  "tris": 16128,
+  "glb": "models/labglass-beaker-low-250ml.glb",
+  "thumb": "thumbs/labglass-beaker-low-250ml.jpg",
+  "orbit": "20deg 70deg auto",
+  "sources": [
+   {
+    "label": "ISO 3819:1985 Laboratory glassware - Beakers (dimension table, sample pages)",
+    "url": "https://cdn.standards.iteh.ai/samples/9363/39ba051c1ee64e2e9e76ee0687660d5d/ISO-3819-1985.pdf"
+   },
+   {
+    "label": "Reagecon - DWK DURAN low-form beaker 600 mL (90 x 125 mm)",
+    "url": "https://www.reagecon.com/en-gb/dwk-duran-beakers-glass-low-form-600ml-4665745"
+   }
+  ],
+  "reference": "ISO 3819 Table (low form): external diameter and overall height, minimum wall thickness; base radius and brim flare per ISO 3819 clauses 7.1-7.2, 8.3."
+ },
+ {
+  "slug": "labglass-beaker-low-400ml",
+  "name": "400 mL low-form beaker (Griffin)",
+  "family": "Laboratory glassware",
+  "standard": "ISO 3819 low form, borosilicate 3.3",
+  "category": "Science",
+  "key": "400 mL · Ø80 × 110 mm · wall 1.4 mm",
+  "keywords": "beaker 400ml griffin low form glass borosilicate lab chemistry spout graduated",
+  "summary": "Low-form (Griffin) beaker, 400 mL, borosilicate glass: flared fire-polished rim with pouring spout, rounded base edge, approximate white-enamel graduation and a marking field. Graduation heights are solved from the modelled inner volume.",
+  "specs": [
+   [
+    "Outside diameter",
+    "80 mm"
+   ],
+   [
+    "Overall height",
+    "110 mm"
+   ],
+   [
+    "Wall",
+    "1.4 mm"
+   ],
+   [
+    "Base edge radius",
+    "13.6 mm"
+   ],
+   [
+    "Brimful volume (modelled)",
+    "499 mL"
+   ],
+   [
+    "Material",
+    "Borosilicate glass 3.3 (n ≈ 1.47), clear"
+   ],
+   [
+    "Origin",
+    "Base at z = 0, axis +Z"
+   ],
+   [
+    "Modelled size",
+    "85.4 × 85.4 × 110.2 mm"
+   ]
+  ],
+  "tris": 17664,
+  "glb": "models/labglass-beaker-low-400ml.glb",
+  "thumb": "thumbs/labglass-beaker-low-400ml.jpg",
+  "orbit": "20deg 70deg auto",
+  "sources": [
+   {
+    "label": "ISO 3819:1985 Laboratory glassware - Beakers (dimension table, sample pages)",
+    "url": "https://cdn.standards.iteh.ai/samples/9363/39ba051c1ee64e2e9e76ee0687660d5d/ISO-3819-1985.pdf"
+   },
+   {
+    "label": "Reagecon - DWK DURAN low-form beaker 600 mL (90 x 125 mm)",
+    "url": "https://www.reagecon.com/en-gb/dwk-duran-beakers-glass-low-form-600ml-4665745"
+   }
+  ],
+  "reference": "ISO 3819 Table (low form): external diameter and overall height, minimum wall thickness; base radius and brim flare per ISO 3819 clauses 7.1-7.2, 8.3."
+ },
+ {
+  "slug": "labglass-beaker-low-600ml",
+  "name": "600 mL low-form beaker (Griffin)",
+  "family": "Laboratory glassware",
+  "standard": "ISO 3819 low form, borosilicate 3.3",
+  "category": "Science",
+  "key": "600 mL · Ø90 × 125 mm · wall 1.5 mm",
+  "keywords": "beaker 600ml griffin low form glass borosilicate lab chemistry spout graduated",
+  "summary": "Low-form (Griffin) beaker, 600 mL, borosilicate glass: flared fire-polished rim with pouring spout, rounded base edge, approximate white-enamel graduation and a marking field. Graduation heights are solved from the modelled inner volume.",
+  "specs": [
+   [
+    "Outside diameter",
+    "90 mm"
+   ],
+   [
+    "Overall height",
+    "125 mm"
+   ],
+   [
+    "Wall",
+    "1.5 mm"
+   ],
+   [
+    "Base edge radius",
+    "15.3 mm"
+   ],
+   [
+    "Brimful volume (modelled)",
+    "720 mL"
+   ],
+   [
+    "Material",
+    "Borosilicate glass 3.3 (n ≈ 1.47), clear"
+   ],
+   [
+    "Origin",
+    "Base at z = 0, axis +Z"
+   ],
+   [
+    "Modelled size",
+    "96.0 × 96.0 × 125.2 mm"
+   ]
+  ],
+  "tris": 18176,
+  "glb": "models/labglass-beaker-low-600ml.glb",
+  "thumb": "thumbs/labglass-beaker-low-600ml.jpg",
+  "orbit": "20deg 70deg auto",
+  "sources": [
+   {
+    "label": "ISO 3819:1985 Laboratory glassware - Beakers (dimension table, sample pages)",
+    "url": "https://cdn.standards.iteh.ai/samples/9363/39ba051c1ee64e2e9e76ee0687660d5d/ISO-3819-1985.pdf"
+   },
+   {
+    "label": "Reagecon - DWK DURAN low-form beaker 600 mL (90 x 125 mm)",
+    "url": "https://www.reagecon.com/en-gb/dwk-duran-beakers-glass-low-form-600ml-4665745"
+   }
+  ],
+  "reference": "ISO 3819 Table (low form): external diameter and overall height, minimum wall thickness; base radius and brim flare per ISO 3819 clauses 7.1-7.2, 8.3."
+ },
+ {
+  "slug": "labglass-beaker-low-1000ml",
+  "name": "1000 mL low-form beaker (Griffin)",
+  "family": "Laboratory glassware",
+  "standard": "ISO 3819 low form, borosilicate 3.3",
+  "category": "Science",
+  "key": "1000 mL · Ø105 × 145 mm · wall 1.6 mm",
+  "keywords": "beaker 1000ml griffin low form glass borosilicate lab chemistry spout graduated",
+  "summary": "Low-form (Griffin) beaker, 1000 mL, borosilicate glass: flared fire-polished rim with pouring spout, rounded base edge, approximate white-enamel graduation and a marking field. Graduation heights are solved from the modelled inner volume.",
+  "specs": [
+   [
+    "Outside diameter",
+    "105 mm"
+   ],
+   [
+    "Overall height",
+    "145 mm"
+   ],
+   [
+    "Wall",
+    "1.6 mm"
+   ],
+   [
+    "Base edge radius",
+    "17.9 mm"
+   ],
+   [
+    "Brimful volume (modelled)",
+    "1146 mL"
+   ],
+   [
+    "Material",
+    "Borosilicate glass 3.3 (n ≈ 1.47), clear"
+   ],
+   [
+    "Origin",
+    "Base at z = 0, axis +Z"
+   ],
+   [
+    "Modelled size",
+    "112.0 × 112.0 × 145.2 mm"
+   ]
+  ],
+  "tris": 20224,
+  "glb": "models/labglass-beaker-low-1000ml.glb",
+  "thumb": "thumbs/labglass-beaker-low-1000ml.jpg",
+  "orbit": "20deg 70deg auto",
+  "sources": [
+   {
+    "label": "ISO 3819:1985 Laboratory glassware - Beakers (dimension table, sample pages)",
+    "url": "https://cdn.standards.iteh.ai/samples/9363/39ba051c1ee64e2e9e76ee0687660d5d/ISO-3819-1985.pdf"
+   },
+   {
+    "label": "Reagecon - DWK DURAN low-form beaker 600 mL (90 x 125 mm)",
+    "url": "https://www.reagecon.com/en-gb/dwk-duran-beakers-glass-low-form-600ml-4665745"
+   }
+  ],
+  "reference": "ISO 3819 Table (low form): external diameter and overall height, minimum wall thickness; base radius and brim flare per ISO 3819 clauses 7.1-7.2, 8.3."
+ },
+ {
+  "slug": "labglass-erlenmeyer-100ml",
+  "name": "100 mL Erlenmeyer flask (narrow neck)",
+  "family": "Laboratory glassware",
+  "standard": "ISO 1773 narrow-neck conical flask, borosilicate 3.3",
+  "category": "Science",
+  "key": "100 mL · Ø64 × 105 mm · neck Ø22 mm",
+  "keywords": "erlenmeyer conical flask 100ml narrow neck glass borosilicate titration",
+  "summary": "Narrow-necked conical (Erlenmeyer) flask, 100 mL: flat base with rounded heel, straight cone, rounded shoulder and a cylindrical neck with a heavy beaded rim; approximate white graduation solved from the inner volume.",
+  "specs": [
+   [
+    "Body diameter",
+    "64 mm"
+   ],
+   [
+    "Neck OD",
+    "22 mm"
+   ],
+   [
+    "Overall height",
+    "105 mm"
+   ],
+   [
+    "Wall",
+    "1.2 mm"
+   ],
+   [
+    "Brimful volume (modelled)",
+    "133 mL"
+   ],
+   [
+    "Material",
+    "Borosilicate glass 3.3 (n ≈ 1.47), clear"
+   ],
+   [
+    "Origin",
+    "Base at z = 0, axis +Z"
+   ],
+   [
+    "Modelled size",
+    "64.0 × 64.0 × 105.0 mm"
+   ]
+  ],
+  "tris": 20736,
+  "glb": "models/labglass-erlenmeyer-100ml.glb",
+  "thumb": "thumbs/labglass-erlenmeyer-100ml.jpg",
+  "orbit": "20deg 70deg auto",
+  "sources": [
+   {
+    "label": "ISO 1773:1997 Narrow-necked boiling flasks (conical flask table, sample pages)",
+    "url": "https://cdn.standards.iteh.ai/samples/25437/32e0ce6068f54a9a90048b7fcbe57676/ISO-1773-1997.pdf"
+   }
+  ],
+  "reference": "ISO 1773:1997 Table 1 (conical flasks): body diameter, neck external diameter, overall height."
+ },
+ {
+  "slug": "labglass-erlenmeyer-250ml",
+  "name": "250 mL Erlenmeyer flask (narrow neck)",
+  "family": "Laboratory glassware",
+  "standard": "ISO 1773 narrow-neck conical flask, borosilicate 3.3",
+  "category": "Science",
+  "key": "250 mL · Ø85 × 145 mm · neck Ø34 mm",
+  "keywords": "erlenmeyer conical flask 250ml narrow neck glass borosilicate titration",
+  "summary": "Narrow-necked conical (Erlenmeyer) flask, 250 mL: flat base with rounded heel, straight cone, rounded shoulder and a cylindrical neck with a heavy beaded rim; approximate white graduation solved from the inner volume.",
+  "specs": [
+   [
+    "Body diameter",
+    "85 mm"
+   ],
+   [
+    "Neck OD",
+    "34 mm"
+   ],
+   [
+    "Overall height",
+    "145 mm"
+   ],
+   [
+    "Wall",
+    "1.4 mm"
+   ],
+   [
+    "Brimful volume (modelled)",
+    "353 mL"
+   ],
+   [
+    "Material",
+    "Borosilicate glass 3.3 (n ≈ 1.47), clear"
+   ],
+   [
+    "Origin",
+    "Base at z = 0, axis +Z"
+   ],
+   [
+    "Modelled size",
+    "85.0 × 85.0 × 145.0 mm"
+   ]
+  ],
+  "tris": 22272,
+  "glb": "models/labglass-erlenmeyer-250ml.glb",
+  "thumb": "thumbs/labglass-erlenmeyer-250ml.jpg",
+  "orbit": "20deg 70deg auto",
+  "sources": [
+   {
+    "label": "ISO 1773:1997 Narrow-necked boiling flasks (conical flask table, sample pages)",
+    "url": "https://cdn.standards.iteh.ai/samples/25437/32e0ce6068f54a9a90048b7fcbe57676/ISO-1773-1997.pdf"
+   }
+  ],
+  "reference": "ISO 1773:1997 Table 1 (conical flasks): body diameter, neck external diameter, overall height."
+ },
+ {
+  "slug": "labglass-erlenmeyer-500ml",
+  "name": "500 mL Erlenmeyer flask (narrow neck)",
+  "family": "Laboratory glassware",
+  "standard": "ISO 1773 narrow-neck conical flask, borosilicate 3.3",
+  "category": "Science",
+  "key": "500 mL · Ø105 × 180 mm · neck Ø34 mm",
+  "keywords": "erlenmeyer conical flask 500ml narrow neck glass borosilicate titration",
+  "summary": "Narrow-necked conical (Erlenmeyer) flask, 500 mL: flat base with rounded heel, straight cone, rounded shoulder and a cylindrical neck with a heavy beaded rim; approximate white graduation solved from the inner volume.",
+  "specs": [
+   [
+    "Body diameter",
+    "105 mm"
+   ],
+   [
+    "Neck OD",
+    "34 mm"
+   ],
+   [
+    "Overall height",
+    "180 mm"
+   ],
+   [
+    "Wall",
+    "1.5 mm"
+   ],
+   [
+    "Brimful volume (modelled)",
+    "619 mL"
+   ],
+   [
+    "Material",
+    "Borosilicate glass 3.3 (n ≈ 1.47), clear"
+   ],
+   [
+    "Origin",
+    "Base at z = 0, axis +Z"
+   ],
+   [
+    "Modelled size",
+    "105.0 × 105.0 × 180.0 mm"
+   ]
+  ],
+  "tris": 25856,
+  "glb": "models/labglass-erlenmeyer-500ml.glb",
+  "thumb": "thumbs/labglass-erlenmeyer-500ml.jpg",
+  "orbit": "20deg 70deg auto",
+  "sources": [
+   {
+    "label": "ISO 1773:1997 Narrow-necked boiling flasks (conical flask table, sample pages)",
+    "url": "https://cdn.standards.iteh.ai/samples/25437/32e0ce6068f54a9a90048b7fcbe57676/ISO-1773-1997.pdf"
+   }
+  ],
+  "reference": "ISO 1773:1997 Table 1 (conical flasks): body diameter, neck external diameter, overall height."
+ },
+ {
+  "slug": "labglass-erlenmeyer-1000ml",
+  "name": "1000 mL Erlenmeyer flask (narrow neck)",
+  "family": "Laboratory glassware",
+  "standard": "ISO 1773 narrow-neck conical flask, borosilicate 3.3",
+  "category": "Science",
+  "key": "1000 mL · Ø131 × 220 mm · neck Ø42 mm",
+  "keywords": "erlenmeyer conical flask 1000ml narrow neck glass borosilicate titration",
+  "summary": "Narrow-necked conical (Erlenmeyer) flask, 1000 mL: flat base with rounded heel, straight cone, rounded shoulder and a cylindrical neck with a heavy beaded rim; approximate white graduation solved from the inner volume.",
+  "specs": [
+   [
+    "Body diameter",
+    "131 mm"
+   ],
+   [
+    "Neck OD",
+    "42 mm"
+   ],
+   [
+    "Overall height",
+    "220 mm"
+   ],
+   [
+    "Wall",
+    "1.6 mm"
+   ],
+   [
+    "Brimful volume (modelled)",
+    "1195 mL"
+   ],
+   [
+    "Material",
+    "Borosilicate glass 3.3 (n ≈ 1.47), clear"
+   ],
+   [
+    "Origin",
+    "Base at z = 0, axis +Z"
+   ],
+   [
+    "Modelled size",
+    "131.0 × 131.0 × 220.0 mm"
+   ]
+  ],
+  "tris": 28928,
+  "glb": "models/labglass-erlenmeyer-1000ml.glb",
+  "thumb": "thumbs/labglass-erlenmeyer-1000ml.jpg",
+  "orbit": "20deg 70deg auto",
+  "sources": [
+   {
+    "label": "ISO 1773:1997 Narrow-necked boiling flasks (conical flask table, sample pages)",
+    "url": "https://cdn.standards.iteh.ai/samples/25437/32e0ce6068f54a9a90048b7fcbe57676/ISO-1773-1997.pdf"
+   }
+  ],
+  "reference": "ISO 1773:1997 Table 1 (conical flasks): body diameter, neck external diameter, overall height."
+ },
+ {
+  "slug": "labglass-round-bottom-100ml-ns29",
+  "name": "100 mL round-bottom flask, NS 29/32",
+  "family": "Laboratory glassware",
+  "standard": "ISO 1773 spherical body · ISO 383 NS 29/32 socket",
+  "category": "Science",
+  "key": "100 mL · Ø64 × 105 mm · NS 29/32",
+  "keywords": "round bottom flask 100ml 29/32 ground glass joint rbf boiling flask distillation rotavap",
+  "summary": "Single-neck round-bottom flask, 100 mL: spherical body with a filleted neck ending in a female NS 29/32 ground-glass socket (1:10 taper, frosted ground zone).",
+  "specs": [
+   [
+    "Sphere OD",
+    "64 mm"
+   ],
+   [
+    "Overall height",
+    "105 mm"
+   ],
+   [
+    "Joint",
+    "NS 29/32 socket (ISO 383)"
+   ],
+   [
+    "Socket",
+    "Ø29.2 → Ø26.0 mm over 32 mm (1:10)"
+   ],
+   [
+    "Wall",
+    "1.3 mm"
+   ],
+   [
+    "Bulb volume (modelled)",
+    "123 mL"
+   ],
+   [
+    "Material",
+    "Borosilicate glass 3.3 (n ≈ 1.47), clear"
+   ],
+   [
+    "Origin",
+    "Base at z = 0, axis +Z"
+   ],
+   [
+    "Modelled size",
+    "64.0 × 64.0 × 104.8 mm"
+   ]
+  ],
+  "tris": 21728,
+  "glb": "models/labglass-round-bottom-100ml-ns29.glb",
+  "thumb": "thumbs/labglass-round-bottom-100ml-ns29.jpg",
+  "orbit": "20deg 70deg auto",
+  "sources": [
+   {
+    "label": "TH Geyer - single-neck round-bottom flasks NS 29/32 (flask dia & height table)",
+    "url": "https://www.thgeyer.com/lab/shop/einhals-rundkolben-1000-ml-ns/labsolute-/7690108_en"
+   },
+   {
+    "label": "DWK - DURAN round bottom flask NS 29/32, 250 mL (85 x 140 mm)",
+    "url": "https://www.dwk.com/duran-round-bottom-flask-ns-2932-250-ml-241703702"
+   },
+   {
+    "label": "Iowa State Chemistry - ground glass joint technical sheet (ISO 383 sizes, 1:10 taper)",
+    "url": "https://www.chem.iastate.edu/files/inline-files/Glass_connections_%20Technical%20Sheet_1.pdf"
+   }
+  ],
+  "reference": "Flask diameter and height from the cited NS 29/32 tables; socket per ISO 383 (29.2 mm large end, 32 mm ground length, 1:10 taper)."
+ },
+ {
+  "slug": "labglass-round-bottom-250ml-ns29",
+  "name": "250 mL round-bottom flask, NS 29/32",
+  "family": "Laboratory glassware",
+  "standard": "ISO 1773 spherical body · ISO 383 NS 29/32 socket",
+  "category": "Science",
+  "key": "250 mL · Ø85 × 140 mm · NS 29/32",
+  "keywords": "round bottom flask 250ml 29/32 ground glass joint rbf boiling flask distillation rotavap",
+  "summary": "Single-neck round-bottom flask, 250 mL: spherical body with a filleted neck ending in a female NS 29/32 ground-glass socket (1:10 taper, frosted ground zone).",
+  "specs": [
+   [
+    "Sphere OD",
+    "85 mm"
+   ],
+   [
+    "Overall height",
+    "140 mm"
+   ],
+   [
+    "Joint",
+    "NS 29/32 socket (ISO 383)"
+   ],
+   [
+    "Socket",
+    "Ø29.2 → Ø26.0 mm over 32 mm (1:10)"
+   ],
+   [
+    "Wall",
+    "1.5 mm"
+   ],
+   [
+    "Bulb volume (modelled)",
+    "291 mL"
+   ],
+   [
+    "Material",
+    "Borosilicate glass 3.3 (n ≈ 1.47), clear"
+   ],
+   [
+    "Origin",
+    "Base at z = 0, axis +Z"
+   ],
+   [
+    "Modelled size",
+    "85.0 × 85.0 × 139.8 mm"
+   ]
+  ],
+  "tris": 23072,
+  "glb": "models/labglass-round-bottom-250ml-ns29.glb",
+  "thumb": "thumbs/labglass-round-bottom-250ml-ns29.jpg",
+  "orbit": "20deg 70deg auto",
+  "sources": [
+   {
+    "label": "TH Geyer - single-neck round-bottom flasks NS 29/32 (flask dia & height table)",
+    "url": "https://www.thgeyer.com/lab/shop/einhals-rundkolben-1000-ml-ns/labsolute-/7690108_en"
+   },
+   {
+    "label": "DWK - DURAN round bottom flask NS 29/32, 250 mL (85 x 140 mm)",
+    "url": "https://www.dwk.com/duran-round-bottom-flask-ns-2932-250-ml-241703702"
+   },
+   {
+    "label": "Iowa State Chemistry - ground glass joint technical sheet (ISO 383 sizes, 1:10 taper)",
+    "url": "https://www.chem.iastate.edu/files/inline-files/Glass_connections_%20Technical%20Sheet_1.pdf"
+   }
+  ],
+  "reference": "Flask diameter and height from the cited NS 29/32 tables; socket per ISO 383 (29.2 mm large end, 32 mm ground length, 1:10 taper)."
+ },
+ {
+  "slug": "labglass-round-bottom-500ml-ns29",
+  "name": "500 mL round-bottom flask, NS 29/32",
+  "family": "Laboratory glassware",
+  "standard": "ISO 1773 spherical body · ISO 383 NS 29/32 socket",
+  "category": "Science",
+  "key": "500 mL · Ø105 × 163 mm · NS 29/32",
+  "keywords": "round bottom flask 500ml 29/32 ground glass joint rbf boiling flask distillation rotavap",
+  "summary": "Single-neck round-bottom flask, 500 mL: spherical body with a filleted neck ending in a female NS 29/32 ground-glass socket (1:10 taper, frosted ground zone).",
+  "specs": [
+   [
+    "Sphere OD",
+    "105 mm"
+   ],
+   [
+    "Overall height",
+    "163 mm"
+   ],
+   [
+    "Joint",
+    "NS 29/32 socket (ISO 383)"
+   ],
+   [
+    "Socket",
+    "Ø29.2 → Ø26.0 mm over 32 mm (1:10)"
+   ],
+   [
+    "Wall",
+    "1.6 mm"
+   ],
+   [
+    "Bulb volume (modelled)",
+    "554 mL"
+   ],
+   [
+    "Material",
+    "Borosilicate glass 3.3 (n ≈ 1.47), clear"
+   ],
+   [
+    "Origin",
+    "Base at z = 0, axis +Z"
+   ],
+   [
+    "Modelled size",
+    "105.0 × 105.0 × 162.8 mm"
+   ]
+  ],
+  "tris": 23968,
+  "glb": "models/labglass-round-bottom-500ml-ns29.glb",
+  "thumb": "thumbs/labglass-round-bottom-500ml-ns29.jpg",
+  "orbit": "20deg 70deg auto",
+  "sources": [
+   {
+    "label": "TH Geyer - single-neck round-bottom flasks NS 29/32 (flask dia & height table)",
+    "url": "https://www.thgeyer.com/lab/shop/einhals-rundkolben-1000-ml-ns/labsolute-/7690108_en"
+   },
+   {
+    "label": "DWK - DURAN round bottom flask NS 29/32, 250 mL (85 x 140 mm)",
+    "url": "https://www.dwk.com/duran-round-bottom-flask-ns-2932-250-ml-241703702"
+   },
+   {
+    "label": "Iowa State Chemistry - ground glass joint technical sheet (ISO 383 sizes, 1:10 taper)",
+    "url": "https://www.chem.iastate.edu/files/inline-files/Glass_connections_%20Technical%20Sheet_1.pdf"
+   }
+  ],
+  "reference": "Flask diameter and height from the cited NS 29/32 tables; socket per ISO 383 (29.2 mm large end, 32 mm ground length, 1:10 taper)."
+ },
+ {
+  "slug": "labglass-cylinder-10ml",
+  "name": "10 mL graduated cylinder, hexagonal base",
+  "family": "Laboratory glassware",
+  "standard": "ISO 4788 tall form, class B, borosilicate 3.3",
+  "category": "Science",
+  "key": "10 mL · Ø14 × 137 mm · 0.2 mL divisions",
+  "keywords": "graduated cylinder measuring cylinder 10ml hexagonal base spout class b glass",
+  "summary": "Tall-form graduated measuring cylinder, 10 mL, with pouring spout and fused hexagonal glass foot. Blue scale in 0.2 mL divisions from the ISO 4788 lowest graduation to nominal; every line height is solved from the modelled bore.",
+  "specs": [
+   [
+    "Outside diameter",
+    "14 mm"
+   ],
+   [
+    "Overall height",
+    "137 mm"
+   ],
+   [
+    "Subdivision",
+    "0.2 mL"
+   ],
+   [
+    "Wall",
+    "1.0 mm"
+   ],
+   [
+    "Hex foot (across corners)",
+    "42 mm × 5.3 mm"
+   ],
+   [
+    "Nominal mark height",
+    "94 mm (43 mm below rim)"
+   ],
+   [
+    "Graduation lines",
+    "44"
+   ],
+   [
+    "Material",
+    "Borosilicate glass 3.3 (n ≈ 1.47), clear"
+   ],
+   [
+    "Origin",
+    "Base at z = 0, axis +Z"
+   ],
+   [
+    "Modelled size",
+    "36.8 × 41.5 × 137.0 mm"
+   ]
+  ],
+  "tris": 14976,
+  "glb": "models/labglass-cylinder-10ml.glb",
+  "thumb": "thumbs/labglass-cylinder-10ml.jpg",
+  "orbit": "20deg 70deg auto",
+  "sources": [
+   {
+    "label": "ISO 4788:2005 Graduated measuring cylinders (Table 1, sample pages)",
+    "url": "https://cdn.standards.iteh.ai/samples/38679/b2a8838a12ae419a96ade7b59c80e28e/ISO-4788-2005.pdf"
+   },
+   {
+    "label": "DWK - DURAN measuring cylinder, hexagonal base, class B (d x h table)",
+    "url": "https://www.dwk.com/duran-measuring-cylinder-with-hexagonal-base-class-b?switch=IN"
+   },
+   {
+    "label": "Eisco - 100 mL class A cylinder, hexagonal base (32/29 mm, 2.9 in base)",
+    "url": "https://www.eiscolabs.com/collections/glassware/products/ch0345k"
+   }
+  ],
+  "reference": "ISO 4788:2005 Table 1 (subdivision, lowest graduation, overall height); body diameter/height from the DURAN class B table; hex foot width scaled between the published 100 mL (2.9 in) and 1000 mL (5.4 in) bases."
+ },
+ {
+  "slug": "labglass-cylinder-25ml",
+  "name": "25 mL graduated cylinder, hexagonal base",
+  "family": "Laboratory glassware",
+  "standard": "ISO 4788 tall form, class B, borosilicate 3.3",
+  "category": "Science",
+  "key": "25 mL · Ø21 × 167 mm · 0.5 mL divisions",
+  "keywords": "graduated cylinder measuring cylinder 25ml hexagonal base spout class b glass",
+  "summary": "Tall-form graduated measuring cylinder, 25 mL, with pouring spout and fused hexagonal glass foot. Blue scale in 0.5 mL divisions from the ISO 4788 lowest graduation to nominal; every line height is solved from the modelled bore.",
+  "specs": [
+   [
+    "Outside diameter",
+    "21 mm"
+   ],
+   [
+    "Overall height",
+    "167 mm"
+   ],
+   [
+    "Subdivision",
+    "0.5 mL"
+   ],
+   [
+    "Wall",
+    "1.2 mm"
+   ],
+   [
+    "Hex foot (across corners)",
+    "58 mm × 5.7 mm"
+   ],
+   [
+    "Nominal mark height",
+    "98 mm (69 mm below rim)"
+   ],
+   [
+    "Graduation lines",
+    "46"
+   ],
+   [
+    "Material",
+    "Borosilicate glass 3.3 (n ≈ 1.47), clear"
+   ],
+   [
+    "Origin",
+    "Base at z = 0, axis +Z"
+   ],
+   [
+    "Modelled size",
+    "50.1 × 56.6 × 167.0 mm"
+   ]
+  ],
+  "tris": 15552,
+  "glb": "models/labglass-cylinder-25ml.glb",
+  "thumb": "thumbs/labglass-cylinder-25ml.jpg",
+  "orbit": "20deg 70deg auto",
+  "sources": [
+   {
+    "label": "ISO 4788:2005 Graduated measuring cylinders (Table 1, sample pages)",
+    "url": "https://cdn.standards.iteh.ai/samples/38679/b2a8838a12ae419a96ade7b59c80e28e/ISO-4788-2005.pdf"
+   },
+   {
+    "label": "DWK - DURAN measuring cylinder, hexagonal base, class B (d x h table)",
+    "url": "https://www.dwk.com/duran-measuring-cylinder-with-hexagonal-base-class-b?switch=IN"
+   },
+   {
+    "label": "Eisco - 100 mL class A cylinder, hexagonal base (32/29 mm, 2.9 in base)",
+    "url": "https://www.eiscolabs.com/collections/glassware/products/ch0345k"
+   }
+  ],
+  "reference": "ISO 4788:2005 Table 1 (subdivision, lowest graduation, overall height); body diameter/height from the DURAN class B table; hex foot width scaled between the published 100 mL (2.9 in) and 1000 mL (5.4 in) bases."
+ },
+ {
+  "slug": "labglass-cylinder-50ml",
+  "name": "50 mL graduated cylinder, hexagonal base",
+  "family": "Laboratory glassware",
+  "standard": "ISO 4788 tall form, class B, borosilicate 3.3",
+  "category": "Science",
+  "key": "50 mL · Ø25 × 196 mm · 1 mL divisions",
+  "keywords": "graduated cylinder measuring cylinder 50ml hexagonal base spout class b glass",
+  "summary": "Tall-form graduated measuring cylinder, 50 mL, with pouring spout and fused hexagonal glass foot. Blue scale in 1 mL divisions from the ISO 4788 lowest graduation to nominal; every line height is solved from the modelled bore.",
+  "specs": [
+   [
+    "Outside diameter",
+    "25 mm"
+   ],
+   [
+    "Overall height",
+    "196 mm"
+   ],
+   [
+    "Subdivision",
+    "1 mL"
+   ],
+   [
+    "Wall",
+    "1.3 mm"
+   ],
+   [
+    "Hex foot (across corners)",
+    "66 mm × 6.0 mm"
+   ],
+   [
+    "Nominal mark height",
+    "134 mm (62 mm below rim)"
+   ],
+   [
+    "Graduation lines",
+    "46"
+   ],
+   [
+    "Material",
+    "Borosilicate glass 3.3 (n ≈ 1.47), clear"
+   ],
+   [
+    "Origin",
+    "Base at z = 0, axis +Z"
+   ],
+   [
+    "Modelled size",
+    "57.2 × 64.6 × 196.0 mm"
+   ]
+  ],
+  "tris": 16320,
+  "glb": "models/labglass-cylinder-50ml.glb",
+  "thumb": "thumbs/labglass-cylinder-50ml.jpg",
+  "orbit": "20deg 70deg auto",
+  "sources": [
+   {
+    "label": "ISO 4788:2005 Graduated measuring cylinders (Table 1, sample pages)",
+    "url": "https://cdn.standards.iteh.ai/samples/38679/b2a8838a12ae419a96ade7b59c80e28e/ISO-4788-2005.pdf"
+   },
+   {
+    "label": "DWK - DURAN measuring cylinder, hexagonal base, class B (d x h table)",
+    "url": "https://www.dwk.com/duran-measuring-cylinder-with-hexagonal-base-class-b?switch=IN"
+   },
+   {
+    "label": "Eisco - 100 mL class A cylinder, hexagonal base (32/29 mm, 2.9 in base)",
+    "url": "https://www.eiscolabs.com/collections/glassware/products/ch0345k"
+   }
+  ],
+  "reference": "ISO 4788:2005 Table 1 (subdivision, lowest graduation, overall height); body diameter/height from the DURAN class B table; hex foot width scaled between the published 100 mL (2.9 in) and 1000 mL (5.4 in) bases."
+ },
+ {
+  "slug": "labglass-cylinder-100ml",
+  "name": "100 mL graduated cylinder, hexagonal base",
+  "family": "Laboratory glassware",
+  "standard": "ISO 4788 tall form, class B, borosilicate 3.3",
+  "category": "Science",
+  "key": "100 mL · Ø29 × 256 mm · 1 mL divisions",
+  "keywords": "graduated cylinder measuring cylinder 100ml hexagonal base spout class b glass",
+  "summary": "Tall-form graduated measuring cylinder, 100 mL, with pouring spout and fused hexagonal glass foot. Blue scale in 1 mL divisions from the ISO 4788 lowest graduation to nominal; every line height is solved from the modelled bore.",
+  "specs": [
+   [
+    "Outside diameter",
+    "29 mm"
+   ],
+   [
+    "Overall height",
+    "256 mm"
+   ],
+   [
+    "Subdivision",
+    "1 mL"
+   ],
+   [
+    "Wall",
+    "1.5 mm"
+   ],
+   [
+    "Hex foot (across corners)",
+    "74 mm × 6.2 mm"
+   ],
+   [
+    "Nominal mark height",
+    "195 mm (61 mm below rim)"
+   ],
+   [
+    "Graduation lines",
+    "91"
+   ],
+   [
+    "Material",
+    "Borosilicate glass 3.3 (n ≈ 1.47), clear"
+   ],
+   [
+    "Origin",
+    "Base at z = 0, axis +Z"
+   ],
+   [
+    "Modelled size",
+    "64.1 × 72.4 × 256.0 mm"
+   ]
+  ],
+  "tris": 17856,
+  "glb": "models/labglass-cylinder-100ml.glb",
+  "thumb": "thumbs/labglass-cylinder-100ml.jpg",
+  "orbit": "20deg 70deg auto",
+  "sources": [
+   {
+    "label": "ISO 4788:2005 Graduated measuring cylinders (Table 1, sample pages)",
+    "url": "https://cdn.standards.iteh.ai/samples/38679/b2a8838a12ae419a96ade7b59c80e28e/ISO-4788-2005.pdf"
+   },
+   {
+    "label": "DWK - DURAN measuring cylinder, hexagonal base, class B (d x h table)",
+    "url": "https://www.dwk.com/duran-measuring-cylinder-with-hexagonal-base-class-b?switch=IN"
+   },
+   {
+    "label": "Eisco - 100 mL class A cylinder, hexagonal base (32/29 mm, 2.9 in base)",
+    "url": "https://www.eiscolabs.com/collections/glassware/products/ch0345k"
+   }
+  ],
+  "reference": "ISO 4788:2005 Table 1 (subdivision, lowest graduation, overall height); body diameter/height from the DURAN class B table; hex foot width scaled between the published 100 mL (2.9 in) and 1000 mL (5.4 in) bases."
+ },
+ {
+  "slug": "labglass-cylinder-250ml",
+  "name": "250 mL graduated cylinder, hexagonal base",
+  "family": "Laboratory glassware",
+  "standard": "ISO 4788 tall form, class B, borosilicate 3.3",
+  "category": "Science",
+  "key": "250 mL · Ø39 × 331 mm · 2 mL divisions",
+  "keywords": "graduated cylinder measuring cylinder 250ml hexagonal base spout class b glass",
+  "summary": "Tall-form graduated measuring cylinder, 250 mL, with pouring spout and fused hexagonal glass foot. Blue scale in 2 mL divisions from the ISO 4788 lowest graduation to nominal; every line height is solved from the modelled bore.",
+  "specs": [
+   [
+    "Outside diameter",
+    "39 mm"
+   ],
+   [
+    "Overall height",
+    "331 mm"
+   ],
+   [
+    "Subdivision",
+    "2 mL"
+   ],
+   [
+    "Wall",
+    "1.7 mm"
+   ],
+   [
+    "Hex foot (across corners)",
+    "93 mm × 6.8 mm"
+   ],
+   [
+    "Nominal mark height",
+    "259 mm (72 mm below rim)"
+   ],
+   [
+    "Graduation lines",
+    "113"
+   ],
+   [
+    "Material",
+    "Borosilicate glass 3.3 (n ≈ 1.47), clear"
+   ],
+   [
+    "Origin",
+    "Base at z = 0, axis +Z"
+   ],
+   [
+    "Modelled size",
+    "80.3 × 90.8 × 331.1 mm"
+   ]
+  ],
+  "tris": 20160,
+  "glb": "models/labglass-cylinder-250ml.glb",
+  "thumb": "thumbs/labglass-cylinder-250ml.jpg",
+  "orbit": "20deg 70deg auto",
+  "sources": [
+   {
+    "label": "ISO 4788:2005 Graduated measuring cylinders (Table 1, sample pages)",
+    "url": "https://cdn.standards.iteh.ai/samples/38679/b2a8838a12ae419a96ade7b59c80e28e/ISO-4788-2005.pdf"
+   },
+   {
+    "label": "DWK - DURAN measuring cylinder, hexagonal base, class B (d x h table)",
+    "url": "https://www.dwk.com/duran-measuring-cylinder-with-hexagonal-base-class-b?switch=IN"
+   },
+   {
+    "label": "Eisco - 100 mL class A cylinder, hexagonal base (32/29 mm, 2.9 in base)",
+    "url": "https://www.eiscolabs.com/collections/glassware/products/ch0345k"
+   }
+  ],
+  "reference": "ISO 4788:2005 Table 1 (subdivision, lowest graduation, overall height); body diameter/height from the DURAN class B table; hex foot width scaled between the published 100 mL (2.9 in) and 1000 mL (5.4 in) bases."
+ },
+ {
+  "slug": "labglass-cylinder-500ml",
+  "name": "500 mL graduated cylinder, hexagonal base",
+  "family": "Laboratory glassware",
+  "standard": "ISO 4788 tall form, class B, borosilicate 3.3",
+  "category": "Science",
+  "key": "500 mL · Ø53 × 360 mm · 5 mL divisions",
+  "keywords": "graduated cylinder measuring cylinder 500ml hexagonal base spout class b glass",
+  "summary": "Tall-form graduated measuring cylinder, 500 mL, with pouring spout and fused hexagonal glass foot. Blue scale in 5 mL divisions from the ISO 4788 lowest graduation to nominal; every line height is solved from the modelled bore.",
+  "specs": [
+   [
+    "Outside diameter",
+    "53 mm"
+   ],
+   [
+    "Overall height",
+    "360 mm"
+   ],
+   [
+    "Subdivision",
+    "5 mL"
+   ],
+   [
+    "Wall",
+    "1.9 mm"
+   ],
+   [
+    "Hex foot (across corners)",
+    "117 mm × 7.5 mm"
+   ],
+   [
+    "Nominal mark height",
+    "271 mm (89 mm below rim)"
+   ],
+   [
+    "Graduation lines",
+    "91"
+   ],
+   [
+    "Material",
+    "Borosilicate glass 3.3 (n ≈ 1.47), clear"
+   ],
+   [
+    "Origin",
+    "Base at z = 0, axis +Z"
+   ],
+   [
+    "Modelled size",
+    "101.5 × 114.7 × 360.1 mm"
+   ]
+  ],
+  "tris": 20544,
+  "glb": "models/labglass-cylinder-500ml.glb",
+  "thumb": "thumbs/labglass-cylinder-500ml.jpg",
+  "orbit": "20deg 70deg auto",
+  "sources": [
+   {
+    "label": "ISO 4788:2005 Graduated measuring cylinders (Table 1, sample pages)",
+    "url": "https://cdn.standards.iteh.ai/samples/38679/b2a8838a12ae419a96ade7b59c80e28e/ISO-4788-2005.pdf"
+   },
+   {
+    "label": "DWK - DURAN measuring cylinder, hexagonal base, class B (d x h table)",
+    "url": "https://www.dwk.com/duran-measuring-cylinder-with-hexagonal-base-class-b?switch=IN"
+   },
+   {
+    "label": "Eisco - 100 mL class A cylinder, hexagonal base (32/29 mm, 2.9 in base)",
+    "url": "https://www.eiscolabs.com/collections/glassware/products/ch0345k"
+   }
+  ],
+  "reference": "ISO 4788:2005 Table 1 (subdivision, lowest graduation, overall height); body diameter/height from the DURAN class B table; hex foot width scaled between the published 100 mL (2.9 in) and 1000 mL (5.4 in) bases."
+ },
+ {
+  "slug": "labglass-cylinder-1000ml",
+  "name": "1000 mL graduated cylinder, hexagonal base",
+  "family": "Laboratory glassware",
+  "standard": "ISO 4788 tall form, class B, borosilicate 3.3",
+  "category": "Science",
+  "key": "1000 mL · Ø65 × 460 mm · 10 mL divisions",
+  "keywords": "graduated cylinder measuring cylinder 1000ml hexagonal base spout class b glass",
+  "summary": "Tall-form graduated measuring cylinder, 1000 mL, with pouring spout and fused hexagonal glass foot. Blue scale in 10 mL divisions from the ISO 4788 lowest graduation to nominal; every line height is solved from the modelled bore.",
+  "specs": [
+   [
+    "Outside diameter",
+    "65 mm"
+   ],
+   [
+    "Overall height",
+    "460 mm"
+   ],
+   [
+    "Subdivision",
+    "10 mL"
+   ],
+   [
+    "Wall",
+    "2.0 mm"
+   ],
+   [
+    "Hex foot (across corners)",
+    "137 mm × 8.1 mm"
+   ],
+   [
+    "Nominal mark height",
+    "351 mm (109 mm below rim)"
+   ],
+   [
+    "Graduation lines",
+    "91"
+   ],
+   [
+    "Material",
+    "Borosilicate glass 3.3 (n ≈ 1.47), clear"
+   ],
+   [
+    "Origin",
+    "Base at z = 0, axis +Z"
+   ],
+   [
+    "Modelled size",
+    "118.7 × 134.0 × 460.1 mm"
+   ]
+  ],
+  "tris": 23808,
+  "glb": "models/labglass-cylinder-1000ml.glb",
+  "thumb": "thumbs/labglass-cylinder-1000ml.jpg",
+  "orbit": "20deg 70deg auto",
+  "sources": [
+   {
+    "label": "ISO 4788:2005 Graduated measuring cylinders (Table 1, sample pages)",
+    "url": "https://cdn.standards.iteh.ai/samples/38679/b2a8838a12ae419a96ade7b59c80e28e/ISO-4788-2005.pdf"
+   },
+   {
+    "label": "DWK - DURAN measuring cylinder, hexagonal base, class B (d x h table)",
+    "url": "https://www.dwk.com/duran-measuring-cylinder-with-hexagonal-base-class-b?switch=IN"
+   },
+   {
+    "label": "Eisco - 100 mL class A cylinder, hexagonal base (32/29 mm, 2.9 in base)",
+    "url": "https://www.eiscolabs.com/collections/glassware/products/ch0345k"
+   }
+  ],
+  "reference": "ISO 4788:2005 Table 1 (subdivision, lowest graduation, overall height); body diameter/height from the DURAN class B table; hex foot width scaled between the published 100 mL (2.9 in) and 1000 mL (5.4 in) bases."
+ },
+ {
+  "slug": "labglass-volumetric-50ml",
+  "name": "50 mL volumetric flask, NS 12/21",
+  "family": "Laboratory glassware",
+  "standard": "ISO 1042 one-mark volumetric flask · ISO 383 NS 12/21",
+  "category": "Science",
+  "key": "50 mL · Ø50 × 140 mm · NS 12/21",
+  "keywords": "volumetric flask 50ml one mark class a b glass 12/21 stopper analytical",
+  "summary": "One-mark volumetric flask, 50 mL: flat-based bulb, long neck with an encircling white ring mark and an NS 12/21 ground socket. The bulb is solved so the mark sits on the neck exactly at 50 mL of modelled inner volume.",
+  "specs": [
+   [
+    "Bulb diameter",
+    "50 mm"
+   ],
+   [
+    "Overall height",
+    "140 mm"
+   ],
+   [
+    "Joint",
+    "NS 12/21 socket"
+   ],
+   [
+    "Neck bore",
+    "9.6 mm"
+   ],
+   [
+    "Ring mark height",
+    "68.9 mm"
+   ],
+   [
+    "Wall",
+    "1.1 mm"
+   ],
+   [
+    "Material",
+    "Borosilicate glass 3.3 (n ≈ 1.47), clear"
+   ],
+   [
+    "Origin",
+    "Base at z = 0, axis +Z"
+   ],
+   [
+    "Modelled size",
+    "50.0 × 50.0 × 139.7 mm"
+   ]
+  ],
+  "tris": 27456,
+  "glb": "models/labglass-volumetric-50ml.glb",
+  "thumb": "thumbs/labglass-volumetric-50ml.jpg",
+  "orbit": "20deg 70deg auto",
+  "sources": [
+   {
+    "label": "DWK - DURAN volumetric flask class B (d x h, stopper NS table)",
+    "url": "https://www.dwk.com/duran-volumetric-flask-class-b?switch=NZ"
+   },
+   {
+    "label": "Iowa State Chemistry - ground glass joint technical sheet (ISO 383 sizes, 1:10 taper)",
+    "url": "https://www.chem.iastate.edu/files/inline-files/Glass_connections_%20Technical%20Sheet_1.pdf"
+   }
+  ],
+  "reference": "Bulb diameter, height and stopper size from the DURAN volumetric flask table; socket per ISO 383."
+ },
+ {
+  "slug": "labglass-volumetric-100ml",
+  "name": "100 mL volumetric flask, NS 14/23",
+  "family": "Laboratory glassware",
+  "standard": "ISO 1042 one-mark volumetric flask · ISO 383 NS 14/23",
+  "category": "Science",
+  "key": "100 mL · Ø60 × 170 mm · NS 14/23",
+  "keywords": "volumetric flask 100ml one mark class a b glass 14/23 stopper analytical",
+  "summary": "One-mark volumetric flask, 100 mL: flat-based bulb, long neck with an encircling white ring mark and an NS 14/23 ground socket. The bulb is solved so the mark sits on the neck exactly at 100 mL of modelled inner volume.",
+  "specs": [
+   [
+    "Bulb diameter",
+    "60 mm"
+   ],
+   [
+    "Overall height",
+    "170 mm"
+   ],
+   [
+    "Joint",
+    "NS 14/23 socket"
+   ],
+   [
+    "Neck bore",
+    "11.4 mm"
+   ],
+   [
+    "Ring mark height",
+    "89.8 mm"
+   ],
+   [
+    "Wall",
+    "1.2 mm"
+   ],
+   [
+    "Material",
+    "Borosilicate glass 3.3 (n ≈ 1.47), clear"
+   ],
+   [
+    "Origin",
+    "Base at z = 0, axis +Z"
+   ],
+   [
+    "Modelled size",
+    "60.0 × 60.0 × 169.7 mm"
+   ]
+  ],
+  "tris": 27456,
+  "glb": "models/labglass-volumetric-100ml.glb",
+  "thumb": "thumbs/labglass-volumetric-100ml.jpg",
+  "orbit": "20deg 70deg auto",
+  "sources": [
+   {
+    "label": "DWK - DURAN volumetric flask class B (d x h, stopper NS table)",
+    "url": "https://www.dwk.com/duran-volumetric-flask-class-b?switch=NZ"
+   },
+   {
+    "label": "Iowa State Chemistry - ground glass joint technical sheet (ISO 383 sizes, 1:10 taper)",
+    "url": "https://www.chem.iastate.edu/files/inline-files/Glass_connections_%20Technical%20Sheet_1.pdf"
+   }
+  ],
+  "reference": "Bulb diameter, height and stopper size from the DURAN volumetric flask table; socket per ISO 383."
+ },
+ {
+  "slug": "labglass-volumetric-250ml",
+  "name": "250 mL volumetric flask, NS 14/23",
+  "family": "Laboratory glassware",
+  "standard": "ISO 1042 one-mark volumetric flask · ISO 383 NS 14/23",
+  "category": "Science",
+  "key": "250 mL · Ø80 × 220 mm · NS 14/23",
+  "keywords": "volumetric flask 250ml one mark class a b glass 14/23 stopper analytical",
+  "summary": "One-mark volumetric flask, 250 mL: flat-based bulb, long neck with an encircling white ring mark and an NS 14/23 ground socket. The bulb is solved so the mark sits on the neck exactly at 250 mL of modelled inner volume.",
+  "specs": [
+   [
+    "Bulb diameter",
+    "80 mm"
+   ],
+   [
+    "Overall height",
+    "220 mm"
+   ],
+   [
+    "Joint",
+    "NS 14/23 socket"
+   ],
+   [
+    "Neck bore",
+    "11.4 mm"
+   ],
+   [
+    "Ring mark height",
+    "126.3 mm"
+   ],
+   [
+    "Wall",
+    "1.4 mm"
+   ],
+   [
+    "Material",
+    "Borosilicate glass 3.3 (n ≈ 1.47), clear"
+   ],
+   [
+    "Origin",
+    "Base at z = 0, axis +Z"
+   ],
+   [
+    "Modelled size",
+    "80.0 × 80.0 × 219.7 mm"
+   ]
+  ],
+  "tris": 28608,
+  "glb": "models/labglass-volumetric-250ml.glb",
+  "thumb": "thumbs/labglass-volumetric-250ml.jpg",
+  "orbit": "20deg 70deg auto",
+  "sources": [
+   {
+    "label": "DWK - DURAN volumetric flask class B (d x h, stopper NS table)",
+    "url": "https://www.dwk.com/duran-volumetric-flask-class-b?switch=NZ"
+   },
+   {
+    "label": "Iowa State Chemistry - ground glass joint technical sheet (ISO 383 sizes, 1:10 taper)",
+    "url": "https://www.chem.iastate.edu/files/inline-files/Glass_connections_%20Technical%20Sheet_1.pdf"
+   }
+  ],
+  "reference": "Bulb diameter, height and stopper size from the DURAN volumetric flask table; socket per ISO 383."
+ },
+ {
+  "slug": "labglass-volumetric-500ml",
+  "name": "500 mL volumetric flask, NS 19/26",
+  "family": "Laboratory glassware",
+  "standard": "ISO 1042 one-mark volumetric flask · ISO 383 NS 19/26",
+  "category": "Science",
+  "key": "500 mL · Ø100 × 260 mm · NS 19/26",
+  "keywords": "volumetric flask 500ml one mark class a b glass 19/26 stopper analytical",
+  "summary": "One-mark volumetric flask, 500 mL: flat-based bulb, long neck with an encircling white ring mark and an NS 19/26 ground socket. The bulb is solved so the mark sits on the neck exactly at 500 mL of modelled inner volume.",
+  "specs": [
+   [
+    "Bulb diameter",
+    "100 mm"
+   ],
+   [
+    "Overall height",
+    "260 mm"
+   ],
+   [
+    "Joint",
+    "NS 19/26 socket"
+   ],
+   [
+    "Neck bore",
+    "15.4 mm"
+   ],
+   [
+    "Ring mark height",
+    "155.5 mm"
+   ],
+   [
+    "Wall",
+    "1.6 mm"
+   ],
+   [
+    "Material",
+    "Borosilicate glass 3.3 (n ≈ 1.47), clear"
+   ],
+   [
+    "Origin",
+    "Base at z = 0, axis +Z"
+   ],
+   [
+    "Modelled size",
+    "100.0 × 100.0 × 259.7 mm"
+   ]
+  ],
+  "tris": 28608,
+  "glb": "models/labglass-volumetric-500ml.glb",
+  "thumb": "thumbs/labglass-volumetric-500ml.jpg",
+  "orbit": "20deg 70deg auto",
+  "sources": [
+   {
+    "label": "DWK - DURAN volumetric flask class B (d x h, stopper NS table)",
+    "url": "https://www.dwk.com/duran-volumetric-flask-class-b?switch=NZ"
+   },
+   {
+    "label": "Iowa State Chemistry - ground glass joint technical sheet (ISO 383 sizes, 1:10 taper)",
+    "url": "https://www.chem.iastate.edu/files/inline-files/Glass_connections_%20Technical%20Sheet_1.pdf"
+   }
+  ],
+  "reference": "Bulb diameter, height and stopper size from the DURAN volumetric flask table; socket per ISO 383."
+ },
+ {
+  "slug": "labglass-test-tube-12x75",
+  "name": "Rimless medium-wall test tube 12 × 75 mm",
+  "family": "Laboratory glassware",
+  "standard": "Borosilicate 3.3 test tube (OD × length)",
+  "category": "Science",
+  "key": "Ø12 × 75 mm · wall 1.0 mm",
+  "keywords": "test tube 12x75 mm borosilicate glass round bottom culture tube",
+  "summary": "Rimless medium-wall test tube 12 × 75 mm: hemispherical bottom, fire-polished rimless mouth, 1.0 mm wall.",
+  "specs": [
+   [
+    "Outside diameter",
+    "12 mm"
+   ],
+   [
+    "Length",
+    "75 mm"
+   ],
+   [
+    "Wall",
+    "1.0 mm"
+   ],
+   [
+    "Capacity (modelled, brimful)",
+    "5.6 mL"
+   ],
+   [
+    "Material",
+    "Borosilicate glass 3.3 (n ≈ 1.47), clear"
+   ],
+   [
+    "Origin",
+    "Base at z = 0, axis +Z"
+   ],
+   [
+    "Modelled size",
+    "12.0 × 12.0 × 75.0 mm"
+   ]
+  ],
+  "tris": 6528,
+  "glb": "models/labglass-test-tube-12x75.glb",
+  "thumb": "thumbs/labglass-test-tube-12x75.jpg",
+  "orbit": "20deg 70deg auto",
+  "sources": [
+   {
+    "label": "DWK - PYREX medium-wall rimless test tube 12 x 75 mm (1.0 mm wall)",
+    "url": "https://www.dwk.com/pyrex-test-tubes-medium-wall-without-rim-12-x-75-mm-162204m"
+   }
+  ],
+  "reference": "OD, length and wall from the cited manufacturer table."
+ },
+ {
+  "slug": "labglass-test-tube-16x150",
+  "name": "Rimless heavy-wall test tube 16 × 150 mm",
+  "family": "Laboratory glassware",
+  "standard": "Borosilicate 3.3 test tube (OD × length)",
+  "category": "Science",
+  "key": "Ø16 × 150 mm · wall 1.8 mm",
+  "keywords": "test tube 16x150 mm borosilicate glass round bottom culture tube",
+  "summary": "Rimless heavy-wall test tube 16 × 150 mm: hemispherical bottom, fire-polished rimless mouth, 1.8 mm wall.",
+  "specs": [
+   [
+    "Outside diameter",
+    "16 mm"
+   ],
+   [
+    "Length",
+    "150 mm"
+   ],
+   [
+    "Wall",
+    "1.8 mm"
+   ],
+   [
+    "Capacity (modelled, brimful)",
+    "17.5 mL"
+   ],
+   [
+    "Material",
+    "Borosilicate glass 3.3 (n ≈ 1.47), clear"
+   ],
+   [
+    "Origin",
+    "Base at z = 0, axis +Z"
+   ],
+   [
+    "Modelled size",
+    "16.1 × 16.1 × 150.0 mm"
+   ]
+  ],
+  "tris": 8064,
+  "glb": "models/labglass-test-tube-16x150.glb",
+  "thumb": "thumbs/labglass-test-tube-16x150.jpg",
+  "orbit": "20deg 70deg auto",
+  "sources": [
+   {
+    "label": "DWK - PYREX heavy-wall test tubes (OD x L, wall table)",
+    "url": "https://www.dwk.com/pyrex-test-tube-heavy-wall?switch=BR"
+   }
+  ],
+  "reference": "OD, length and wall from the cited manufacturer table."
+ },
+ {
+  "slug": "labglass-test-tube-25x150",
+  "name": "Test tube with beaded rim 25 × 150 mm",
+  "family": "Laboratory glassware",
+  "standard": "Borosilicate 3.3 test tube (OD × length)",
+  "category": "Science",
+  "key": "Ø25 × 150 mm · wall 0.65 mm",
+  "keywords": "test tube 25x150 mm borosilicate glass round bottom culture tube",
+  "summary": "Test tube with beaded rim 25 × 150 mm: hemispherical bottom, beaded mouth, 0.65 mm wall.",
+  "specs": [
+   [
+    "Outside diameter",
+    "25 mm"
+   ],
+   [
+    "Length",
+    "150 mm"
+   ],
+   [
+    "Wall",
+    "0.65 mm"
+   ],
+   [
+    "Capacity (modelled, brimful)",
+    "63.8 mL"
+   ],
+   [
+    "Material",
+    "Borosilicate glass 3.3 (n ≈ 1.47), clear"
+   ],
+   [
+    "Origin",
+    "Base at z = 0, axis +Z"
+   ],
+   [
+    "Modelled size",
+    "25.7 × 25.7 × 150.0 mm"
+   ]
+  ],
+  "tris": 8064,
+  "glb": "models/labglass-test-tube-25x150.glb",
+  "thumb": "thumbs/labglass-test-tube-25x150.jpg",
+  "orbit": "20deg 70deg auto",
+  "sources": [
+   {
+    "label": "DWK - FIOLAX borosilicate test tube with beaded rim (25 x 150, 0.6-0.7 mm)",
+    "url": "https://www.dwk.com/fiolax-borosilicate-test-tube-with-beaded-rim?switch=DE"
+   }
+  ],
+  "reference": "OD, length and wall from the cited manufacturer table."
+ },
+ {
+  "slug": "labglass-petri-dish-90x15",
+  "name": "Petri dish 90 × 15 mm with lid",
+  "family": "Laboratory glassware",
+  "standard": "Glass Petri dish, beaded edges",
+  "category": "Science",
+  "key": "Ø90 × 15 mm · bottom ID 84 mm",
+  "keywords": "petri dish 90mm glass culture dish lid microbiology agar",
+  "summary": "Reusable glass Petri dish: bottom and loose-fitting lid, each a thin-walled dish with a beaded rim, shown closed (overall 15 mm).",
+  "specs": [
+   [
+    "Lid OD",
+    "90.0 mm"
+   ],
+   [
+    "Bottom OD",
+    "86.4 mm"
+   ],
+   [
+    "Bottom ID",
+    "84.0 mm"
+   ],
+   [
+    "Closed height",
+    "15.0 mm"
+   ],
+   [
+    "Wall / base",
+    "1.2 / 1.5 mm"
+   ],
+   [
+    "Material",
+    "Borosilicate glass 3.3 (n ≈ 1.47), clear"
+   ],
+   [
+    "Origin",
+    "Base at z = 0, axis +Z"
+   ],
+   [
+    "Modelled size",
+    "90.2 × 90.2 × 15.0 mm"
+   ]
+  ],
+  "tris": 29440,
+  "glb": "models/labglass-petri-dish-90x15.glb",
+  "thumb": "thumbs/labglass-petri-dish-90x15.jpg",
+  "orbit": "20deg 70deg auto",
+  "sources": [
+   {
+    "label": "Eisco - glass Petri dish 90 x 15 mm (OD 90, ID 84, beaded edges)",
+    "url": "https://www.eiscolabs.com/products/ch0368c"
+   },
+   {
+    "label": "Fisher Scientific - reusable borosilicate Petri dishes (beaded edges, size range)",
+    "url": "https://www.fishersci.com/shop/products/pyrex-reusable-petri-dishes-complete-6/p-4909050"
+   }
+  ],
+  "reference": "OD 90 mm, height 15 mm and ID 84 mm from the cited listing; wall/base thickness and lid clearance chosen to fit those values."
+ },
+ {
+  "slug": "labglass-funnel-75mm",
+  "name": "75 mm filter funnel, 60°",
+  "family": "Laboratory glassware",
+  "standard": "Borosilicate 3.3 analytical funnel, 60° cone",
+  "category": "Science",
+  "key": "Ø75 mm · 60° · stem Ø8 × 70 mm",
+  "keywords": "funnel 75mm filter funnel glass 60 degree plain stem",
+  "summary": "Plain-stem filter funnel: 60° cone, 75 mm beaded rim, 8 mm stem about 70 mm long, 1.5 mm wall.",
+  "specs": [
+   [
+    "Top diameter",
+    "75 mm"
+   ],
+   [
+    "Cone angle",
+    "60°"
+   ],
+   [
+    "Stem",
+    "Ø8 × 70 mm"
+   ],
+   [
+    "Overall height",
+    "128 mm"
+   ],
+   [
+    "Wall",
+    "1.5 mm"
+   ],
+   [
+    "Material",
+    "Borosilicate glass 3.3 (n ≈ 1.47), clear"
+   ],
+   [
+    "Origin",
+    "Base at z = 0, axis +Z"
+   ],
+   [
+    "Modelled size",
+    "76.2 × 76.2 × 129.2 mm"
+   ]
+  ],
+  "tris": 14336,
+  "glb": "models/labglass-funnel-75mm.glb",
+  "thumb": "thumbs/labglass-funnel-75mm.jpg",
+  "orbit": "20deg 70deg auto",
+  "sources": [
+   {
+    "label": "Eisco - filter funnel 75 mm, 60 deg, 8 mm plain stem, borosilicate 3.3",
+    "url": "https://www.eiscolabs.com/products/ch0456c"
+   }
+  ],
+  "reference": "Top diameter, cone angle, stem diameter and stem length from the cited listing; cone height follows from 60°."
+ },
+ {
+  "slug": "labglass-watch-glass-100mm",
+  "name": "100 mm watch glass",
+  "family": "Laboratory glassware",
+  "standard": "Watch glass, ground edge",
+  "category": "Science",
+  "key": "Ø100 mm · 2.0 mm thick",
+  "keywords": "watch glass 100mm clock glass evaporating cover concave",
+  "summary": "Concave watch glass, 100 mm diameter, 2.0 mm uniform thickness with a ground (frosted) edge. Spherical sag of 10 mm.",
+  "specs": [
+   [
+    "Diameter",
+    "100 mm"
+   ],
+   [
+    "Thickness",
+    "2.0 mm"
+   ],
+   [
+    "Sag (assumed)",
+    "10 mm"
+   ],
+   [
+    "Radius of curvature",
+    "130 mm"
+   ],
+   [
+    "Material",
+    "Borosilicate glass 3.3 (n ≈ 1.47), clear"
+   ],
+   [
+    "Origin",
+    "Base at z = 0, axis +Z"
+   ],
+   [
+    "Modelled size",
+    "100.3 × 100.3 × 11.8 mm"
+   ]
+  ],
+  "tris": 16000,
+  "glb": "models/labglass-watch-glass-100mm.glb",
+  "thumb": "thumbs/labglass-watch-glass-100mm.jpg",
+  "orbit": "20deg 70deg auto",
+  "sources": [
+   {
+    "label": "Eisco - watch glass 100 mm, 2.0 mm thick, ground edges",
+    "url": "https://www.eiscolabs.com/products/ch0554e"
+   }
+  ],
+  "reference": "Diameter and thickness from the cited listing; the 10 mm sag is an assumed typical curvature (not published)."
+ }
+]
