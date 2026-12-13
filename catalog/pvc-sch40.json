@@ -1,0 +1,2734 @@
+[
+ {
+  "slug": "pvc-pipe-sch40-0_5in-2ft",
+  "name": "1/2 in Schedule 40 PVC pipe, 2 ft",
+  "family": "PVC Schedule 40 pipe & fittings",
+  "standard": "ASTM D1785 Schedule 40",
+  "category": "Plumbing",
+  "key": "OD 0.840 in · wall 0.109 in min · 24 in long",
+  "keywords": "pvc pipe schedule 40 sch40 1/2 inch white plumbing d1785",
+  "summary": "1/2 in nominal Schedule 40 PVC pressure pipe cut to a 2 ft (609.6 mm) length with square, unbevelled ends. Outside diameter and minimum wall per ASTM D1785; white PVC 1120.",
+  "specs": [
+   [
+    "Nominal size",
+    "1/2 in"
+   ],
+   [
+    "Outside diameter",
+    "0.840 in (21.3 mm)"
+   ],
+   [
+    "Wall (minimum)",
+    "0.109 in (2.8 mm)"
+   ],
+   [
+    "Inside diameter (at min wall)",
+    "0.622 in (15.8 mm)"
+   ],
+   [
+    "Length",
+    "24 in (609.6 mm)"
+   ],
+   [
+    "Ends",
+    "Square cut, no bevel"
+   ],
+   [
+    "Origin",
+    "Centre of one end face, pipe axis +Z"
+   ]
+  ],
+  "tris": 512,
+  "glb": "models/pvc-pipe-sch40-0_5in-2ft.glb",
+  "thumb": "thumbs/pvc-pipe-sch40-0_5in-2ft.jpg",
+  "orbit": "25deg 60deg auto",
+  "sources": [
+   {
+    "label": "Engineering ToolBox — ASTM D1785 Sch 40/80 PVC pipe dimensions",
+    "url": "https://engineeringtoolbox.com/pvc-cpvc-pipes-dimensions-d_795.html"
+   },
+   {
+    "label": "ASTM D1785-15 (preview) — PVC pipe Schedules 40, 80, 120",
+    "url": "https://cdn.standards.iteh.ai/samples/91983/dc7ba115c3a34e3bb77160a817a41c53/ASTM-D1785-15.pdf"
+   }
+  ],
+  "reference": "ASTM D1785 Table (Schedule 40 OD and minimum wall)."
+ },
+ {
+  "slug": "pvc-pipe-sch40-0_75in-2ft",
+  "name": "3/4 in Schedule 40 PVC pipe, 2 ft",
+  "family": "PVC Schedule 40 pipe & fittings",
+  "standard": "ASTM D1785 Schedule 40",
+  "category": "Plumbing",
+  "key": "OD 1.050 in · wall 0.113 in min · 24 in long",
+  "keywords": "pvc pipe schedule 40 sch40 3/4 inch white plumbing d1785",
+  "summary": "3/4 in nominal Schedule 40 PVC pressure pipe cut to a 2 ft (609.6 mm) length with square, unbevelled ends. Outside diameter and minimum wall per ASTM D1785; white PVC 1120.",
+  "specs": [
+   [
+    "Nominal size",
+    "3/4 in"
+   ],
+   [
+    "Outside diameter",
+    "1.050 in (26.7 mm)"
+   ],
+   [
+    "Wall (minimum)",
+    "0.113 in (2.9 mm)"
+   ],
+   [
+    "Inside diameter (at min wall)",
+    "0.824 in (20.9 mm)"
+   ],
+   [
+    "Length",
+    "24 in (609.6 mm)"
+   ],
+   [
+    "Ends",
+    "Square cut, no bevel"
+   ],
+   [
+    "Origin",
+    "Centre of one end face, pipe axis +Z"
+   ]
+  ],
+  "tris": 512,
+  "glb": "models/pvc-pipe-sch40-0_75in-2ft.glb",
+  "thumb": "thumbs/pvc-pipe-sch40-0_75in-2ft.jpg",
+  "orbit": "25deg 60deg auto",
+  "sources": [
+   {
+    "label": "Engineering ToolBox — ASTM D1785 Sch 40/80 PVC pipe dimensions",
+    "url": "https://engineeringtoolbox.com/pvc-cpvc-pipes-dimensions-d_795.html"
+   },
+   {
+    "label": "ASTM D1785-15 (preview) — PVC pipe Schedules 40, 80, 120",
+    "url": "https://cdn.standards.iteh.ai/samples/91983/dc7ba115c3a34e3bb77160a817a41c53/ASTM-D1785-15.pdf"
+   }
+  ],
+  "reference": "ASTM D1785 Table (Schedule 40 OD and minimum wall)."
+ },
+ {
+  "slug": "pvc-pipe-sch40-1in-2ft",
+  "name": "1 in Schedule 40 PVC pipe, 2 ft",
+  "family": "PVC Schedule 40 pipe & fittings",
+  "standard": "ASTM D1785 Schedule 40",
+  "category": "Plumbing",
+  "key": "OD 1.315 in · wall 0.133 in min · 24 in long",
+  "keywords": "pvc pipe schedule 40 sch40 1 inch white plumbing d1785",
+  "summary": "1 in nominal Schedule 40 PVC pressure pipe cut to a 2 ft (609.6 mm) length with square, unbevelled ends. Outside diameter and minimum wall per ASTM D1785; white PVC 1120.",
+  "specs": [
+   [
+    "Nominal size",
+    "1 in"
+   ],
+   [
+    "Outside diameter",
+    "1.315 in (33.4 mm)"
+   ],
+   [
+    "Wall (minimum)",
+    "0.133 in (3.4 mm)"
+   ],
+   [
+    "Inside diameter (at min wall)",
+    "1.049 in (26.6 mm)"
+   ],
+   [
+    "Length",
+    "24 in (609.6 mm)"
+   ],
+   [
+    "Ends",
+    "Square cut, no bevel"
+   ],
+   [
+    "Origin",
+    "Centre of one end face, pipe axis +Z"
+   ]
+  ],
+  "tris": 512,
+  "glb": "models/pvc-pipe-sch40-1in-2ft.glb",
+  "thumb": "thumbs/pvc-pipe-sch40-1in-2ft.jpg",
+  "orbit": "25deg 60deg auto",
+  "sources": [
+   {
+    "label": "Engineering ToolBox — ASTM D1785 Sch 40/80 PVC pipe dimensions",
+    "url": "https://engineeringtoolbox.com/pvc-cpvc-pipes-dimensions-d_795.html"
+   },
+   {
+    "label": "ASTM D1785-15 (preview) — PVC pipe Schedules 40, 80, 120",
+    "url": "https://cdn.standards.iteh.ai/samples/91983/dc7ba115c3a34e3bb77160a817a41c53/ASTM-D1785-15.pdf"
+   }
+  ],
+  "reference": "ASTM D1785 Table (Schedule 40 OD and minimum wall)."
+ },
+ {
+  "slug": "pvc-pipe-sch40-1_25in-2ft",
+  "name": "1-1/4 in Schedule 40 PVC pipe, 2 ft",
+  "family": "PVC Schedule 40 pipe & fittings",
+  "standard": "ASTM D1785 Schedule 40",
+  "category": "Plumbing",
+  "key": "OD 1.660 in · wall 0.140 in min · 24 in long",
+  "keywords": "pvc pipe schedule 40 sch40 1-1/4 inch white plumbing d1785",
+  "summary": "1-1/4 in nominal Schedule 40 PVC pressure pipe cut to a 2 ft (609.6 mm) length with square, unbevelled ends. Outside diameter and minimum wall per ASTM D1785; white PVC 1120.",
+  "specs": [
+   [
+    "Nominal size",
+    "1-1/4 in"
+   ],
+   [
+    "Outside diameter",
+    "1.660 in (42.2 mm)"
+   ],
+   [
+    "Wall (minimum)",
+    "0.140 in (3.6 mm)"
+   ],
+   [
+    "Inside diameter (at min wall)",
+    "1.380 in (35.1 mm)"
+   ],
+   [
+    "Length",
+    "24 in (609.6 mm)"
+   ],
+   [
+    "Ends",
+    "Square cut, no bevel"
+   ],
+   [
+    "Origin",
+    "Centre of one end face, pipe axis +Z"
+   ]
+  ],
+  "tris": 512,
+  "glb": "models/pvc-pipe-sch40-1_25in-2ft.glb",
+  "thumb": "thumbs/pvc-pipe-sch40-1_25in-2ft.jpg",
+  "orbit": "25deg 60deg auto",
+  "sources": [
+   {
+    "label": "Engineering ToolBox — ASTM D1785 Sch 40/80 PVC pipe dimensions",
+    "url": "https://engineeringtoolbox.com/pvc-cpvc-pipes-dimensions-d_795.html"
+   },
+   {
+    "label": "ASTM D1785-15 (preview) — PVC pipe Schedules 40, 80, 120",
+    "url": "https://cdn.standards.iteh.ai/samples/91983/dc7ba115c3a34e3bb77160a817a41c53/ASTM-D1785-15.pdf"
+   }
+  ],
+  "reference": "ASTM D1785 Table (Schedule 40 OD and minimum wall)."
+ },
+ {
+  "slug": "pvc-pipe-sch40-1_5in-2ft",
+  "name": "1-1/2 in Schedule 40 PVC pipe, 2 ft",
+  "family": "PVC Schedule 40 pipe & fittings",
+  "standard": "ASTM D1785 Schedule 40",
+  "category": "Plumbing",
+  "key": "OD 1.900 in · wall 0.145 in min · 24 in long",
+  "keywords": "pvc pipe schedule 40 sch40 1-1/2 inch white plumbing d1785",
+  "summary": "1-1/2 in nominal Schedule 40 PVC pressure pipe cut to a 2 ft (609.6 mm) length with square, unbevelled ends. Outside diameter and minimum wall per ASTM D1785; white PVC 1120.",
+  "specs": [
+   [
+    "Nominal size",
+    "1-1/2 in"
+   ],
+   [
+    "Outside diameter",
+    "1.900 in (48.3 mm)"
+   ],
+   [
+    "Wall (minimum)",
+    "0.145 in (3.7 mm)"
+   ],
+   [
+    "Inside diameter (at min wall)",
+    "1.610 in (40.9 mm)"
+   ],
+   [
+    "Length",
+    "24 in (609.6 mm)"
+   ],
+   [
+    "Ends",
+    "Square cut, no bevel"
+   ],
+   [
+    "Origin",
+    "Centre of one end face, pipe axis +Z"
+   ]
+  ],
+  "tris": 512,
+  "glb": "models/pvc-pipe-sch40-1_5in-2ft.glb",
+  "thumb": "thumbs/pvc-pipe-sch40-1_5in-2ft.jpg",
+  "orbit": "25deg 60deg auto",
+  "sources": [
+   {
+    "label": "Engineering ToolBox — ASTM D1785 Sch 40/80 PVC pipe dimensions",
+    "url": "https://engineeringtoolbox.com/pvc-cpvc-pipes-dimensions-d_795.html"
+   },
+   {
+    "label": "ASTM D1785-15 (preview) — PVC pipe Schedules 40, 80, 120",
+    "url": "https://cdn.standards.iteh.ai/samples/91983/dc7ba115c3a34e3bb77160a817a41c53/ASTM-D1785-15.pdf"
+   }
+  ],
+  "reference": "ASTM D1785 Table (Schedule 40 OD and minimum wall)."
+ },
+ {
+  "slug": "pvc-pipe-sch40-2in-2ft",
+  "name": "2 in Schedule 40 PVC pipe, 2 ft",
+  "family": "PVC Schedule 40 pipe & fittings",
+  "standard": "ASTM D1785 Schedule 40",
+  "category": "Plumbing",
+  "key": "OD 2.375 in · wall 0.154 in min · 24 in long",
+  "keywords": "pvc pipe schedule 40 sch40 2 inch white plumbing d1785",
+  "summary": "2 in nominal Schedule 40 PVC pressure pipe cut to a 2 ft (609.6 mm) length with square, unbevelled ends. Outside diameter and minimum wall per ASTM D1785; white PVC 1120.",
+  "specs": [
+   [
+    "Nominal size",
+    "2 in"
+   ],
+   [
+    "Outside diameter",
+    "2.375 in (60.3 mm)"
+   ],
+   [
+    "Wall (minimum)",
+    "0.154 in (3.9 mm)"
+   ],
+   [
+    "Inside diameter (at min wall)",
+    "2.067 in (52.5 mm)"
+   ],
+   [
+    "Length",
+    "24 in (609.6 mm)"
+   ],
+   [
+    "Ends",
+    "Square cut, no bevel"
+   ],
+   [
+    "Origin",
+    "Centre of one end face, pipe axis +Z"
+   ]
+  ],
+  "tris": 1024,
+  "glb": "models/pvc-pipe-sch40-2in-2ft.glb",
+  "thumb": "thumbs/pvc-pipe-sch40-2in-2ft.jpg",
+  "orbit": "25deg 60deg auto",
+  "sources": [
+   {
+    "label": "Engineering ToolBox — ASTM D1785 Sch 40/80 PVC pipe dimensions",
+    "url": "https://engineeringtoolbox.com/pvc-cpvc-pipes-dimensions-d_795.html"
+   },
+   {
+    "label": "ASTM D1785-15 (preview) — PVC pipe Schedules 40, 80, 120",
+    "url": "https://cdn.standards.iteh.ai/samples/91983/dc7ba115c3a34e3bb77160a817a41c53/ASTM-D1785-15.pdf"
+   }
+  ],
+  "reference": "ASTM D1785 Table (Schedule 40 OD and minimum wall)."
+ },
+ {
+  "slug": "pvc-pipe-sch40-3in-2ft",
+  "name": "3 in Schedule 40 PVC pipe, 2 ft",
+  "family": "PVC Schedule 40 pipe & fittings",
+  "standard": "ASTM D1785 Schedule 40",
+  "category": "Plumbing",
+  "key": "OD 3.500 in · wall 0.216 in min · 24 in long",
+  "keywords": "pvc pipe schedule 40 sch40 3 inch white plumbing d1785",
+  "summary": "3 in nominal Schedule 40 PVC pressure pipe cut to a 2 ft (609.6 mm) length with square, unbevelled ends. Outside diameter and minimum wall per ASTM D1785; white PVC 1120.",
+  "specs": [
+   [
+    "Nominal size",
+    "3 in"
+   ],
+   [
+    "Outside diameter",
+    "3.500 in (88.9 mm)"
+   ],
+   [
+    "Wall (minimum)",
+    "0.216 in (5.5 mm)"
+   ],
+   [
+    "Inside diameter (at min wall)",
+    "3.068 in (77.9 mm)"
+   ],
+   [
+    "Length",
+    "24 in (609.6 mm)"
+   ],
+   [
+    "Ends",
+    "Square cut, no bevel"
+   ],
+   [
+    "Origin",
+    "Centre of one end face, pipe axis +Z"
+   ]
+  ],
+  "tris": 1024,
+  "glb": "models/pvc-pipe-sch40-3in-2ft.glb",
+  "thumb": "thumbs/pvc-pipe-sch40-3in-2ft.jpg",
+  "orbit": "25deg 60deg auto",
+  "sources": [
+   {
+    "label": "Engineering ToolBox — ASTM D1785 Sch 40/80 PVC pipe dimensions",
+    "url": "https://engineeringtoolbox.com/pvc-cpvc-pipes-dimensions-d_795.html"
+   },
+   {
+    "label": "ASTM D1785-15 (preview) — PVC pipe Schedules 40, 80, 120",
+    "url": "https://cdn.standards.iteh.ai/samples/91983/dc7ba115c3a34e3bb77160a817a41c53/ASTM-D1785-15.pdf"
+   }
+  ],
+  "reference": "ASTM D1785 Table (Schedule 40 OD and minimum wall)."
+ },
+ {
+  "slug": "pvc-pipe-sch40-4in-2ft",
+  "name": "4 in Schedule 40 PVC pipe, 2 ft",
+  "family": "PVC Schedule 40 pipe & fittings",
+  "standard": "ASTM D1785 Schedule 40",
+  "category": "Plumbing",
+  "key": "OD 4.500 in · wall 0.237 in min · 24 in long",
+  "keywords": "pvc pipe schedule 40 sch40 4 inch white plumbing d1785",
+  "summary": "4 in nominal Schedule 40 PVC pressure pipe cut to a 2 ft (609.6 mm) length with square, unbevelled ends. Outside diameter and minimum wall per ASTM D1785; white PVC 1120.",
+  "specs": [
+   [
+    "Nominal size",
+    "4 in"
+   ],
+   [
+    "Outside diameter",
+    "4.500 in (114.3 mm)"
+   ],
+   [
+    "Wall (minimum)",
+    "0.237 in (6.0 mm)"
+   ],
+   [
+    "Inside diameter (at min wall)",
+    "4.026 in (102.3 mm)"
+   ],
+   [
+    "Length",
+    "24 in (609.6 mm)"
+   ],
+   [
+    "Ends",
+    "Square cut, no bevel"
+   ],
+   [
+    "Origin",
+    "Centre of one end face, pipe axis +Z"
+   ]
+  ],
+  "tris": 1024,
+  "glb": "models/pvc-pipe-sch40-4in-2ft.glb",
+  "thumb": "thumbs/pvc-pipe-sch40-4in-2ft.jpg",
+  "orbit": "25deg 60deg auto",
+  "sources": [
+   {
+    "label": "Engineering ToolBox — ASTM D1785 Sch 40/80 PVC pipe dimensions",
+    "url": "https://engineeringtoolbox.com/pvc-cpvc-pipes-dimensions-d_795.html"
+   },
+   {
+    "label": "ASTM D1785-15 (preview) — PVC pipe Schedules 40, 80, 120",
+    "url": "https://cdn.standards.iteh.ai/samples/91983/dc7ba115c3a34e3bb77160a817a41c53/ASTM-D1785-15.pdf"
+   }
+  ],
+  "reference": "ASTM D1785 Table (Schedule 40 OD and minimum wall)."
+ },
+ {
+  "slug": "pvc-coupling-sch40-0_5in",
+  "name": "1/2 in PVC Sch 40 coupling",
+  "family": "PVC Schedule 40 pipe & fittings",
+  "standard": "ASTM D2466 Schedule 40",
+  "category": "Plumbing",
+  "key": "slip × slip · L 1-19/32 in · hub Ø 1-3/32 in",
+  "keywords": "pvc coupling sch40 1/2 inch socket slip solvent weld d2466",
+  "summary": "Socket × socket coupling for 1/2 in Sch 40 pipe: two tapered solvent-weld sockets with a centre pipe stop. Socket diameters from ASTM D2466, length/hub OD from a Sch 40 fitting dimension sheet.",
+  "specs": [
+   [
+    "Overall length L",
+    "1.594 in (40.5 mm)"
+   ],
+   [
+    "Hub OD M",
+    "1.094 in (27.8 mm)"
+   ],
+   [
+    "Centre stop N",
+    "0.094 in (2.4 mm)"
+   ],
+   [
+    "Socket entrance Ø (A)",
+    "0.848 in (21.5 mm)"
+   ],
+   [
+    "Socket bottom Ø (B)",
+    "0.836 in (21.2 mm)"
+   ],
+   [
+    "Socket depth (modelled / D2466 min C)",
+    "0.750 in / 0.688 in"
+   ],
+   [
+    "Waterway Ø (D)",
+    "0.578 in (14.7 mm)"
+   ],
+   [
+    "Origin",
+    "Coupling centre on axis"
+   ]
+  ],
+  "tris": 1536,
+  "glb": "models/pvc-coupling-sch40-0_5in.glb",
+  "thumb": "thumbs/pvc-coupling-sch40-0_5in.jpg",
+  "orbit": "25deg 60deg auto",
+  "sources": [
+   {
+    "label": "ASTM D2466-23 (preview) — Table 1 tapered sockets",
+    "url": "https://cdn.standards.iteh.ai/samples/115891/0d2d083d0605409182d9788a12d6b13d/ASTM-D2466-23.pdf"
+   },
+   {
+    "label": "Sch 40 PVC fittings dimension sheet (distributor PDF)",
+    "url": "https://punchout.hipco.com/images/additional/PVCSCH40FITTINGS.pdf"
+   }
+  ],
+  "reference": "ASTM D2466 Table 1 sockets; L/M/N from Sch 40 dimension sheet (part series 429)."
+ },
+ {
+  "slug": "pvc-coupling-sch40-0_75in",
+  "name": "3/4 in PVC Sch 40 coupling",
+  "family": "PVC Schedule 40 pipe & fittings",
+  "standard": "ASTM D2466 Schedule 40",
+  "category": "Plumbing",
+  "key": "slip × slip · L 2-3/32 in · hub Ø 1-5/16 in",
+  "keywords": "pvc coupling sch40 3/4 inch socket slip solvent weld d2466",
+  "summary": "Socket × socket coupling for 3/4 in Sch 40 pipe: two tapered solvent-weld sockets with a centre pipe stop. Socket diameters from ASTM D2466, length/hub OD from a Sch 40 fitting dimension sheet.",
+  "specs": [
+   [
+    "Overall length L",
+    "2.094 in (53.2 mm)"
+   ],
+   [
+    "Hub OD M",
+    "1.312 in (33.3 mm)"
+   ],
+   [
+    "Centre stop N",
+    "0.094 in (2.4 mm)"
+   ],
+   [
+    "Socket entrance Ø (A)",
+    "1.058 in (26.9 mm)"
+   ],
+   [
+    "Socket bottom Ø (B)",
+    "1.046 in (26.6 mm)"
+   ],
+   [
+    "Socket depth (modelled / D2466 min C)",
+    "1.000 in / 0.719 in"
+   ],
+   [
+    "Waterway Ø (D)",
+    "0.740 in (18.8 mm)"
+   ],
+   [
+    "Origin",
+    "Coupling centre on axis"
+   ]
+  ],
+  "tris": 1536,
+  "glb": "models/pvc-coupling-sch40-0_75in.glb",
+  "thumb": "thumbs/pvc-coupling-sch40-0_75in.jpg",
+  "orbit": "25deg 60deg auto",
+  "sources": [
+   {
+    "label": "ASTM D2466-23 (preview) — Table 1 tapered sockets",
+    "url": "https://cdn.standards.iteh.ai/samples/115891/0d2d083d0605409182d9788a12d6b13d/ASTM-D2466-23.pdf"
+   },
+   {
+    "label": "Sch 40 PVC fittings dimension sheet (distributor PDF)",
+    "url": "https://punchout.hipco.com/images/additional/PVCSCH40FITTINGS.pdf"
+   }
+  ],
+  "reference": "ASTM D2466 Table 1 sockets; L/M/N from Sch 40 dimension sheet (part series 429)."
+ },
+ {
+  "slug": "pvc-coupling-sch40-1in",
+  "name": "1 in PVC Sch 40 coupling",
+  "family": "PVC Schedule 40 pipe & fittings",
+  "standard": "ASTM D2466 Schedule 40",
+  "category": "Plumbing",
+  "key": "slip × slip · L 2-1/8 in · hub Ø 1-9/16 in",
+  "keywords": "pvc coupling sch40 1 inch socket slip solvent weld d2466",
+  "summary": "Socket × socket coupling for 1 in Sch 40 pipe: two tapered solvent-weld sockets with a centre pipe stop. Socket diameters from ASTM D2466, length/hub OD from a Sch 40 fitting dimension sheet.",
+  "specs": [
+   [
+    "Overall length L",
+    "2.125 in (54.0 mm)"
+   ],
+   [
+    "Hub OD M",
+    "1.562 in (39.7 mm)"
+   ],
+   [
+    "Centre stop N",
+    "0.125 in (3.2 mm)"
+   ],
+   [
+    "Socket entrance Ø (A)",
+    "1.325 in (33.7 mm)"
+   ],
+   [
+    "Socket bottom Ø (B)",
+    "1.310 in (33.3 mm)"
+   ],
+   [
+    "Socket depth (modelled / D2466 min C)",
+    "1.000 in / 0.875 in"
+   ],
+   [
+    "Waterway Ø (D)",
+    "0.990 in (25.1 mm)"
+   ],
+   [
+    "Origin",
+    "Coupling centre on axis"
+   ]
+  ],
+  "tris": 1536,
+  "glb": "models/pvc-coupling-sch40-1in.glb",
+  "thumb": "thumbs/pvc-coupling-sch40-1in.jpg",
+  "orbit": "25deg 60deg auto",
+  "sources": [
+   {
+    "label": "ASTM D2466-23 (preview) — Table 1 tapered sockets",
+    "url": "https://cdn.standards.iteh.ai/samples/115891/0d2d083d0605409182d9788a12d6b13d/ASTM-D2466-23.pdf"
+   },
+   {
+    "label": "Sch 40 PVC fittings dimension sheet (distributor PDF)",
+    "url": "https://punchout.hipco.com/images/additional/PVCSCH40FITTINGS.pdf"
+   }
+  ],
+  "reference": "ASTM D2466 Table 1 sockets; L/M/N from Sch 40 dimension sheet (part series 429)."
+ },
+ {
+  "slug": "pvc-coupling-sch40-1_25in",
+  "name": "1-1/4 in PVC Sch 40 coupling",
+  "family": "PVC Schedule 40 pipe & fittings",
+  "standard": "ASTM D2466 Schedule 40",
+  "category": "Plumbing",
+  "key": "slip × slip · L 2-11/32 in · hub Ø 2 in",
+  "keywords": "pvc coupling sch40 1-1/4 inch socket slip solvent weld d2466",
+  "summary": "Socket × socket coupling for 1-1/4 in Sch 40 pipe: two tapered solvent-weld sockets with a centre pipe stop. Socket diameters from ASTM D2466, length/hub OD from a Sch 40 fitting dimension sheet.",
+  "specs": [
+   [
+    "Overall length L",
+    "2.344 in (59.5 mm)"
+   ],
+   [
+    "Hub OD M",
+    "2.000 in (50.8 mm)"
+   ],
+   [
+    "Centre stop N",
+    "0.094 in (2.4 mm)"
+   ],
+   [
+    "Socket entrance Ø (A)",
+    "1.670 in (42.4 mm)"
+   ],
+   [
+    "Socket bottom Ø (B)",
+    "1.655 in (42.0 mm)"
+   ],
+   [
+    "Socket depth (modelled / D2466 min C)",
+    "1.125 in / 0.938 in"
+   ],
+   [
+    "Waterway Ø (D)",
+    "1.335 in (33.9 mm)"
+   ],
+   [
+    "Origin",
+    "Coupling centre on axis"
+   ]
+  ],
+  "tris": 2304,
+  "glb": "models/pvc-coupling-sch40-1_25in.glb",
+  "thumb": "thumbs/pvc-coupling-sch40-1_25in.jpg",
+  "orbit": "25deg 60deg auto",
+  "sources": [
+   {
+    "label": "ASTM D2466-23 (preview) — Table 1 tapered sockets",
+    "url": "https://cdn.standards.iteh.ai/samples/115891/0d2d083d0605409182d9788a12d6b13d/ASTM-D2466-23.pdf"
+   },
+   {
+    "label": "Sch 40 PVC fittings dimension sheet (distributor PDF)",
+    "url": "https://punchout.hipco.com/images/additional/PVCSCH40FITTINGS.pdf"
+   }
+  ],
+  "reference": "ASTM D2466 Table 1 sockets; L/M/N from Sch 40 dimension sheet (part series 429)."
+ },
+ {
+  "slug": "pvc-coupling-sch40-1_5in",
+  "name": "1-1/2 in PVC Sch 40 coupling",
+  "family": "PVC Schedule 40 pipe & fittings",
+  "standard": "ASTM D2466 Schedule 40",
+  "category": "Plumbing",
+  "key": "slip × slip · L 2-5/8 in · hub Ø 2-7/32 in",
+  "keywords": "pvc coupling sch40 1-1/2 inch socket slip solvent weld d2466",
+  "summary": "Socket × socket coupling for 1-1/2 in Sch 40 pipe: two tapered solvent-weld sockets with a centre pipe stop. Socket diameters from ASTM D2466, length/hub OD from a Sch 40 fitting dimension sheet.",
+  "specs": [
+   [
+    "Overall length L",
+    "2.625 in (66.7 mm)"
+   ],
+   [
+    "Hub OD M",
+    "2.219 in (56.4 mm)"
+   ],
+   [
+    "Centre stop N",
+    "0.125 in (3.2 mm)"
+   ],
+   [
+    "Socket entrance Ø (A)",
+    "1.912 in (48.6 mm)"
+   ],
+   [
+    "Socket bottom Ø (B)",
+    "1.894 in (48.1 mm)"
+   ],
+   [
+    "Socket depth (modelled / D2466 min C)",
+    "1.250 in / 1.094 in"
+   ],
+   [
+    "Waterway Ø (D)",
+    "1.564 in (39.7 mm)"
+   ],
+   [
+    "Origin",
+    "Coupling centre on axis"
+   ]
+  ],
+  "tris": 2304,
+  "glb": "models/pvc-coupling-sch40-1_5in.glb",
+  "thumb": "thumbs/pvc-coupling-sch40-1_5in.jpg",
+  "orbit": "25deg 60deg auto",
+  "sources": [
+   {
+    "label": "ASTM D2466-23 (preview) — Table 1 tapered sockets",
+    "url": "https://cdn.standards.iteh.ai/samples/115891/0d2d083d0605409182d9788a12d6b13d/ASTM-D2466-23.pdf"
+   },
+   {
+    "label": "Sch 40 PVC fittings dimension sheet (distributor PDF)",
+    "url": "https://punchout.hipco.com/images/additional/PVCSCH40FITTINGS.pdf"
+   }
+  ],
+  "reference": "ASTM D2466 Table 1 sockets; L/M/N from Sch 40 dimension sheet (part series 429)."
+ },
+ {
+  "slug": "pvc-coupling-sch40-2in",
+  "name": "2 in PVC Sch 40 coupling",
+  "family": "PVC Schedule 40 pipe & fittings",
+  "standard": "ASTM D2466 Schedule 40",
+  "category": "Plumbing",
+  "key": "slip × slip · L 2-7/8 in · hub Ø 2-3/4 in",
+  "keywords": "pvc coupling sch40 2 inch socket slip solvent weld d2466",
+  "summary": "Socket × socket coupling for 2 in Sch 40 pipe: two tapered solvent-weld sockets with a centre pipe stop. Socket diameters from ASTM D2466, length/hub OD from a Sch 40 fitting dimension sheet.",
+  "specs": [
+   [
+    "Overall length L",
+    "2.875 in (73.0 mm)"
+   ],
+   [
+    "Hub OD M",
+    "2.750 in (69.8 mm)"
+   ],
+   [
+    "Centre stop N",
+    "0.125 in (3.2 mm)"
+   ],
+   [
+    "Socket entrance Ø (A)",
+    "2.387 in (60.6 mm)"
+   ],
+   [
+    "Socket bottom Ø (B)",
+    "2.369 in (60.2 mm)"
+   ],
+   [
+    "Socket depth (modelled / D2466 min C)",
+    "1.375 in / 1.156 in"
+   ],
+   [
+    "Waterway Ø (D)",
+    "2.021 in (51.3 mm)"
+   ],
+   [
+    "Origin",
+    "Coupling centre on axis"
+   ]
+  ],
+  "tris": 2304,
+  "glb": "models/pvc-coupling-sch40-2in.glb",
+  "thumb": "thumbs/pvc-coupling-sch40-2in.jpg",
+  "orbit": "25deg 60deg auto",
+  "sources": [
+   {
+    "label": "ASTM D2466-23 (preview) — Table 1 tapered sockets",
+    "url": "https://cdn.standards.iteh.ai/samples/115891/0d2d083d0605409182d9788a12d6b13d/ASTM-D2466-23.pdf"
+   },
+   {
+    "label": "Sch 40 PVC fittings dimension sheet (distributor PDF)",
+    "url": "https://punchout.hipco.com/images/additional/PVCSCH40FITTINGS.pdf"
+   }
+  ],
+  "reference": "ASTM D2466 Table 1 sockets; L/M/N from Sch 40 dimension sheet (part series 429)."
+ },
+ {
+  "slug": "pvc-elbow90-sch40-0_5in",
+  "name": "1/2 in PVC Sch 40 90° elbow",
+  "family": "PVC Schedule 40 pipe & fittings",
+  "standard": "ASTM D2466 Schedule 40",
+  "category": "Plumbing",
+  "key": "slip × slip · centre-to-face 1-1/4 in · hub Ø 1-1/16 in",
+  "keywords": "pvc 90 degree elbow ell sch40 1/2 inch socket slip solvent weld",
+  "summary": "90° socket × socket elbow for 1/2 in Sch 40 pipe, with tapered solvent-weld sockets, waterway bore and the rounded back of a moulded short-turn ell.",
+  "specs": [
+   [
+    "Centre to face H",
+    "1.250 in (31.8 mm)"
+   ],
+   [
+    "Laying length G (centre to socket bottom)",
+    "0.500 in (12.7 mm)"
+   ],
+   [
+    "Hub OD M",
+    "1.062 in (27.0 mm)"
+   ],
+   [
+    "Socket entrance Ø (A)",
+    "0.848 in (21.5 mm)"
+   ],
+   [
+    "Socket bottom Ø (B)",
+    "0.836 in (21.2 mm)"
+   ],
+   [
+    "Socket depth (modelled / D2466 min C)",
+    "0.750 in / 0.688 in"
+   ],
+   [
+    "Waterway Ø (D)",
+    "0.578 in (14.7 mm)"
+   ],
+   [
+    "Origin",
+    "Intersection of centrelines"
+   ]
+  ],
+  "tris": 4854,
+  "glb": "models/pvc-elbow90-sch40-0_5in.glb",
+  "thumb": "thumbs/pvc-elbow90-sch40-0_5in.jpg",
+  "orbit": "25deg 60deg auto",
+  "sources": [
+   {
+    "label": "ASTM D2466-23 (preview) — Table 1 tapered sockets",
+    "url": "https://cdn.standards.iteh.ai/samples/115891/0d2d083d0605409182d9788a12d6b13d/ASTM-D2466-23.pdf"
+   },
+   {
+    "label": "Sch 40 PVC fittings dimension sheet (distributor PDF)",
+    "url": "https://punchout.hipco.com/images/additional/PVCSCH40FITTINGS.pdf"
+   }
+  ],
+  "reference": "ASTM D2466 Table 1 sockets; H/G/M from Sch 40 dimension sheet (part series 406)."
+ },
+ {
+  "slug": "pvc-elbow90-sch40-0_75in",
+  "name": "3/4 in PVC Sch 40 90° elbow",
+  "family": "PVC Schedule 40 pipe & fittings",
+  "standard": "ASTM D2466 Schedule 40",
+  "category": "Plumbing",
+  "key": "slip × slip · centre-to-face 1-1/2 in · hub Ø 1-5/16 in",
+  "keywords": "pvc 90 degree elbow ell sch40 3/4 inch socket slip solvent weld",
+  "summary": "90° socket × socket elbow for 3/4 in Sch 40 pipe, with tapered solvent-weld sockets, waterway bore and the rounded back of a moulded short-turn ell.",
+  "specs": [
+   [
+    "Centre to face H",
+    "1.500 in (38.1 mm)"
+   ],
+   [
+    "Laying length G (centre to socket bottom)",
+    "0.500 in (12.7 mm)"
+   ],
+   [
+    "Hub OD M",
+    "1.312 in (33.3 mm)"
+   ],
+   [
+    "Socket entrance Ø (A)",
+    "1.058 in (26.9 mm)"
+   ],
+   [
+    "Socket bottom Ø (B)",
+    "1.046 in (26.6 mm)"
+   ],
+   [
+    "Socket depth (modelled / D2466 min C)",
+    "1.000 in / 0.719 in"
+   ],
+   [
+    "Waterway Ø (D)",
+    "0.740 in (18.8 mm)"
+   ],
+   [
+    "Origin",
+    "Intersection of centrelines"
+   ]
+  ],
+  "tris": 4856,
+  "glb": "models/pvc-elbow90-sch40-0_75in.glb",
+  "thumb": "thumbs/pvc-elbow90-sch40-0_75in.jpg",
+  "orbit": "25deg 60deg auto",
+  "sources": [
+   {
+    "label": "ASTM D2466-23 (preview) — Table 1 tapered sockets",
+    "url": "https://cdn.standards.iteh.ai/samples/115891/0d2d083d0605409182d9788a12d6b13d/ASTM-D2466-23.pdf"
+   },
+   {
+    "label": "Sch 40 PVC fittings dimension sheet (distributor PDF)",
+    "url": "https://punchout.hipco.com/images/additional/PVCSCH40FITTINGS.pdf"
+   }
+  ],
+  "reference": "ASTM D2466 Table 1 sockets; H/G/M from Sch 40 dimension sheet (part series 406)."
+ },
+ {
+  "slug": "pvc-elbow90-sch40-1in",
+  "name": "1 in PVC Sch 40 90° elbow",
+  "family": "PVC Schedule 40 pipe & fittings",
+  "standard": "ASTM D2466 Schedule 40",
+  "category": "Plumbing",
+  "key": "slip × slip · centre-to-face 1-13/16 in · hub Ø 1-5/8 in",
+  "keywords": "pvc 90 degree elbow ell sch40 1 inch socket slip solvent weld",
+  "summary": "90° socket × socket elbow for 1 in Sch 40 pipe, with tapered solvent-weld sockets, waterway bore and the rounded back of a moulded short-turn ell.",
+  "specs": [
+   [
+    "Centre to face H",
+    "1.812 in (46.0 mm)"
+   ],
+   [
+    "Laying length G (centre to socket bottom)",
+    "0.688 in (17.5 mm)"
+   ],
+   [
+    "Hub OD M",
+    "1.625 in (41.3 mm)"
+   ],
+   [
+    "Socket entrance Ø (A)",
+    "1.325 in (33.7 mm)"
+   ],
+   [
+    "Socket bottom Ø (B)",
+    "1.310 in (33.3 mm)"
+   ],
+   [
+    "Socket depth (modelled / D2466 min C)",
+    "1.125 in / 0.875 in"
+   ],
+   [
+    "Waterway Ø (D)",
+    "0.990 in (25.1 mm)"
+   ],
+   [
+    "Origin",
+    "Intersection of centrelines"
+   ]
+  ],
+  "tris": 4850,
+  "glb": "models/pvc-elbow90-sch40-1in.glb",
+  "thumb": "thumbs/pvc-elbow90-sch40-1in.jpg",
+  "orbit": "25deg 60deg auto",
+  "sources": [
+   {
+    "label": "ASTM D2466-23 (preview) — Table 1 tapered sockets",
+    "url": "https://cdn.standards.iteh.ai/samples/115891/0d2d083d0605409182d9788a12d6b13d/ASTM-D2466-23.pdf"
+   },
+   {
+    "label": "Sch 40 PVC fittings dimension sheet (distributor PDF)",
+    "url": "https://punchout.hipco.com/images/additional/PVCSCH40FITTINGS.pdf"
+   }
+  ],
+  "reference": "ASTM D2466 Table 1 sockets; H/G/M from Sch 40 dimension sheet (part series 406)."
+ },
+ {
+  "slug": "pvc-elbow90-sch40-1_25in",
+  "name": "1-1/4 in PVC Sch 40 90° elbow",
+  "family": "PVC Schedule 40 pipe & fittings",
+  "standard": "ASTM D2466 Schedule 40",
+  "category": "Plumbing",
+  "key": "slip × slip · centre-to-face 2-7/32 in · hub Ø 1-31/32 in",
+  "keywords": "pvc 90 degree elbow ell sch40 1-1/4 inch socket slip solvent weld",
+  "summary": "90° socket × socket elbow for 1-1/4 in Sch 40 pipe, with tapered solvent-weld sockets, waterway bore and the rounded back of a moulded short-turn ell.",
+  "specs": [
+   [
+    "Centre to face H",
+    "2.219 in (56.4 mm)"
+   ],
+   [
+    "Laying length G (centre to socket bottom)",
+    "1.031 in (26.2 mm)"
+   ],
+   [
+    "Hub OD M",
+    "1.969 in (50.0 mm)"
+   ],
+   [
+    "Socket entrance Ø (A)",
+    "1.670 in (42.4 mm)"
+   ],
+   [
+    "Socket bottom Ø (B)",
+    "1.655 in (42.0 mm)"
+   ],
+   [
+    "Socket depth (modelled / D2466 min C)",
+    "1.188 in / 0.938 in"
+   ],
+   [
+    "Waterway Ø (D)",
+    "1.335 in (33.9 mm)"
+   ],
+   [
+    "Origin",
+    "Intersection of centrelines"
+   ]
+  ],
+  "tris": 11208,
+  "glb": "models/pvc-elbow90-sch40-1_25in.glb",
+  "thumb": "thumbs/pvc-elbow90-sch40-1_25in.jpg",
+  "orbit": "25deg 60deg auto",
+  "sources": [
+   {
+    "label": "ASTM D2466-23 (preview) — Table 1 tapered sockets",
+    "url": "https://cdn.standards.iteh.ai/samples/115891/0d2d083d0605409182d9788a12d6b13d/ASTM-D2466-23.pdf"
+   },
+   {
+    "label": "Sch 40 PVC fittings dimension sheet (distributor PDF)",
+    "url": "https://punchout.hipco.com/images/additional/PVCSCH40FITTINGS.pdf"
+   }
+  ],
+  "reference": "ASTM D2466 Table 1 sockets; H/G/M from Sch 40 dimension sheet (part series 406)."
+ },
+ {
+  "slug": "pvc-elbow90-sch40-1_5in",
+  "name": "1-1/2 in PVC Sch 40 90° elbow",
+  "family": "PVC Schedule 40 pipe & fittings",
+  "standard": "ASTM D2466 Schedule 40",
+  "category": "Plumbing",
+  "key": "slip × slip · centre-to-face 2-5/16 in · hub Ø 2-1/4 in",
+  "keywords": "pvc 90 degree elbow ell sch40 1-1/2 inch socket slip solvent weld",
+  "summary": "90° socket × socket elbow for 1-1/2 in Sch 40 pipe, with tapered solvent-weld sockets, waterway bore and the rounded back of a moulded short-turn ell.",
+  "specs": [
+   [
+    "Centre to face H",
+    "2.312 in (58.7 mm)"
+   ],
+   [
+    "Laying length G (centre to socket bottom)",
+    "1.000 in (25.4 mm)"
+   ],
+   [
+    "Hub OD M",
+    "2.250 in (57.1 mm)"
+   ],
+   [
+    "Socket entrance Ø (A)",
+    "1.912 in (48.6 mm)"
+   ],
+   [
+    "Socket bottom Ø (B)",
+    "1.894 in (48.1 mm)"
+   ],
+   [
+    "Socket depth (modelled / D2466 min C)",
+    "1.312 in / 1.094 in"
+   ],
+   [
+    "Waterway Ø (D)",
+    "1.564 in (39.7 mm)"
+   ],
+   [
+    "Origin",
+    "Intersection of centrelines"
+   ]
+  ],
+  "tris": 9194,
+  "glb": "models/pvc-elbow90-sch40-1_5in.glb",
+  "thumb": "thumbs/pvc-elbow90-sch40-1_5in.jpg",
+  "orbit": "25deg 60deg auto",
+  "sources": [
+   {
+    "label": "ASTM D2466-23 (preview) — Table 1 tapered sockets",
+    "url": "https://cdn.standards.iteh.ai/samples/115891/0d2d083d0605409182d9788a12d6b13d/ASTM-D2466-23.pdf"
+   },
+   {
+    "label": "Sch 40 PVC fittings dimension sheet (distributor PDF)",
+    "url": "https://punchout.hipco.com/images/additional/PVCSCH40FITTINGS.pdf"
+   }
+  ],
+  "reference": "ASTM D2466 Table 1 sockets; H/G/M from Sch 40 dimension sheet (part series 406)."
+ },
+ {
+  "slug": "pvc-elbow90-sch40-2in",
+  "name": "2 in PVC Sch 40 90° elbow",
+  "family": "PVC Schedule 40 pipe & fittings",
+  "standard": "ASTM D2466 Schedule 40",
+  "category": "Plumbing",
+  "key": "slip × slip · centre-to-face 2-21/32 in · hub Ø 2-3/4 in",
+  "keywords": "pvc 90 degree elbow ell sch40 2 inch socket slip solvent weld",
+  "summary": "90° socket × socket elbow for 2 in Sch 40 pipe, with tapered solvent-weld sockets, waterway bore and the rounded back of a moulded short-turn ell.",
+  "specs": [
+   [
+    "Centre to face H",
+    "2.656 in (67.5 mm)"
+   ],
+   [
+    "Laying length G (centre to socket bottom)",
+    "1.281 in (32.5 mm)"
+   ],
+   [
+    "Hub OD M",
+    "2.750 in (69.8 mm)"
+   ],
+   [
+    "Socket entrance Ø (A)",
+    "2.387 in (60.6 mm)"
+   ],
+   [
+    "Socket bottom Ø (B)",
+    "2.369 in (60.2 mm)"
+   ],
+   [
+    "Socket depth (modelled / D2466 min C)",
+    "1.375 in / 1.156 in"
+   ],
+   [
+    "Waterway Ø (D)",
+    "2.021 in (51.3 mm)"
+   ],
+   [
+    "Origin",
+    "Intersection of centrelines"
+   ]
+  ],
+  "tris": 9186,
+  "glb": "models/pvc-elbow90-sch40-2in.glb",
+  "thumb": "thumbs/pvc-elbow90-sch40-2in.jpg",
+  "orbit": "25deg 60deg auto",
+  "sources": [
+   {
+    "label": "ASTM D2466-23 (preview) — Table 1 tapered sockets",
+    "url": "https://cdn.standards.iteh.ai/samples/115891/0d2d083d0605409182d9788a12d6b13d/ASTM-D2466-23.pdf"
+   },
+   {
+    "label": "Sch 40 PVC fittings dimension sheet (distributor PDF)",
+    "url": "https://punchout.hipco.com/images/additional/PVCSCH40FITTINGS.pdf"
+   }
+  ],
+  "reference": "ASTM D2466 Table 1 sockets; H/G/M from Sch 40 dimension sheet (part series 406)."
+ },
+ {
+  "slug": "pvc-elbow45-sch40-0_5in",
+  "name": "1/2 in PVC Sch 40 45° elbow",
+  "family": "PVC Schedule 40 pipe & fittings",
+  "standard": "ASTM D2466 Schedule 40",
+  "category": "Plumbing",
+  "key": "slip × slip · centre-to-face 1 in · hub Ø 1-3/16 in",
+  "keywords": "pvc 45 degree elbow ell sch40 1/2 inch socket slip solvent weld",
+  "summary": "45° socket × socket elbow for 1/2 in Sch 40 pipe, with tapered solvent-weld sockets, waterway bore and the rounded back of a moulded short-turn ell.",
+  "specs": [
+   [
+    "Centre to face H",
+    "1.000 in (25.4 mm)"
+   ],
+   [
+    "Laying length J (centre to socket bottom)",
+    "0.250 in (6.3 mm)"
+   ],
+   [
+    "Hub OD M",
+    "1.188 in (30.2 mm)"
+   ],
+   [
+    "Socket entrance Ø (A)",
+    "0.848 in (21.5 mm)"
+   ],
+   [
+    "Socket bottom Ø (B)",
+    "0.836 in (21.2 mm)"
+   ],
+   [
+    "Socket depth (modelled / D2466 min C)",
+    "0.750 in / 0.688 in"
+   ],
+   [
+    "Waterway Ø (D)",
+    "0.578 in (14.7 mm)"
+   ],
+   [
+    "Origin",
+    "Intersection of centrelines"
+   ]
+  ],
+  "tris": 4042,
+  "glb": "models/pvc-elbow45-sch40-0_5in.glb",
+  "thumb": "thumbs/pvc-elbow45-sch40-0_5in.jpg",
+  "orbit": "25deg 60deg auto",
+  "sources": [
+   {
+    "label": "ASTM D2466-23 (preview) — Table 1 tapered sockets",
+    "url": "https://cdn.standards.iteh.ai/samples/115891/0d2d083d0605409182d9788a12d6b13d/ASTM-D2466-23.pdf"
+   },
+   {
+    "label": "Sch 40 PVC fittings dimension sheet (distributor PDF)",
+    "url": "https://punchout.hipco.com/images/additional/PVCSCH40FITTINGS.pdf"
+   }
+  ],
+  "reference": "ASTM D2466 Table 1 sockets; H/J/M from Sch 40 dimension sheet (part series 417)."
+ },
+ {
+  "slug": "pvc-elbow45-sch40-0_75in",
+  "name": "3/4 in PVC Sch 40 45° elbow",
+  "family": "PVC Schedule 40 pipe & fittings",
+  "standard": "ASTM D2466 Schedule 40",
+  "category": "Plumbing",
+  "key": "slip × slip · centre-to-face 1-5/16 in · hub Ø 1-5/16 in",
+  "keywords": "pvc 45 degree elbow ell sch40 3/4 inch socket slip solvent weld",
+  "summary": "45° socket × socket elbow for 3/4 in Sch 40 pipe, with tapered solvent-weld sockets, waterway bore and the rounded back of a moulded short-turn ell.",
+  "specs": [
+   [
+    "Centre to face H",
+    "1.312 in (33.3 mm)"
+   ],
+   [
+    "Laying length J (centre to socket bottom)",
+    "0.312 in (7.9 mm)"
+   ],
+   [
+    "Hub OD M",
+    "1.312 in (33.3 mm)"
+   ],
+   [
+    "Socket entrance Ø (A)",
+    "1.058 in (26.9 mm)"
+   ],
+   [
+    "Socket bottom Ø (B)",
+    "1.046 in (26.6 mm)"
+   ],
+   [
+    "Socket depth (modelled / D2466 min C)",
+    "1.000 in / 0.719 in"
+   ],
+   [
+    "Waterway Ø (D)",
+    "0.740 in (18.8 mm)"
+   ],
+   [
+    "Origin",
+    "Intersection of centrelines"
+   ]
+  ],
+  "tris": 4016,
+  "glb": "models/pvc-elbow45-sch40-0_75in.glb",
+  "thumb": "thumbs/pvc-elbow45-sch40-0_75in.jpg",
+  "orbit": "25deg 60deg auto",
+  "sources": [
+   {
+    "label": "ASTM D2466-23 (preview) — Table 1 tapered sockets",
+    "url": "https://cdn.standards.iteh.ai/samples/115891/0d2d083d0605409182d9788a12d6b13d/ASTM-D2466-23.pdf"
+   },
+   {
+    "label": "Sch 40 PVC fittings dimension sheet (distributor PDF)",
+    "url": "https://punchout.hipco.com/images/additional/PVCSCH40FITTINGS.pdf"
+   }
+  ],
+  "reference": "ASTM D2466 Table 1 sockets; H/J/M from Sch 40 dimension sheet (part series 417)."
+ },
+ {
+  "slug": "pvc-elbow45-sch40-1in",
+  "name": "1 in PVC Sch 40 45° elbow",
+  "family": "PVC Schedule 40 pipe & fittings",
+  "standard": "ASTM D2466 Schedule 40",
+  "category": "Plumbing",
+  "key": "slip × slip · centre-to-face 1-13/32 in · hub Ø 1-5/8 in",
+  "keywords": "pvc 45 degree elbow ell sch40 1 inch socket slip solvent weld",
+  "summary": "45° socket × socket elbow for 1 in Sch 40 pipe, with tapered solvent-weld sockets, waterway bore and the rounded back of a moulded short-turn ell.",
+  "specs": [
+   [
+    "Centre to face H",
+    "1.406 in (35.7 mm)"
+   ],
+   [
+    "Laying length J (centre to socket bottom)",
+    "0.281 in (7.1 mm)"
+   ],
+   [
+    "Hub OD M",
+    "1.625 in (41.3 mm)"
+   ],
+   [
+    "Socket entrance Ø (A)",
+    "1.325 in (33.7 mm)"
+   ],
+   [
+    "Socket bottom Ø (B)",
+    "1.310 in (33.3 mm)"
+   ],
+   [
+    "Socket depth (modelled / D2466 min C)",
+    "1.125 in / 0.875 in"
+   ],
+   [
+    "Waterway Ø (D)",
+    "0.990 in (25.1 mm)"
+   ],
+   [
+    "Origin",
+    "Intersection of centrelines"
+   ]
+  ],
+  "tris": 4052,
+  "glb": "models/pvc-elbow45-sch40-1in.glb",
+  "thumb": "thumbs/pvc-elbow45-sch40-1in.jpg",
+  "orbit": "25deg 60deg auto",
+  "sources": [
+   {
+    "label": "ASTM D2466-23 (preview) — Table 1 tapered sockets",
+    "url": "https://cdn.standards.iteh.ai/samples/115891/0d2d083d0605409182d9788a12d6b13d/ASTM-D2466-23.pdf"
+   },
+   {
+    "label": "Sch 40 PVC fittings dimension sheet (distributor PDF)",
+    "url": "https://punchout.hipco.com/images/additional/PVCSCH40FITTINGS.pdf"
+   }
+  ],
+  "reference": "ASTM D2466 Table 1 sockets; H/J/M from Sch 40 dimension sheet (part series 417)."
+ },
+ {
+  "slug": "pvc-elbow45-sch40-1_25in",
+  "name": "1-1/4 in PVC Sch 40 45° elbow",
+  "family": "PVC Schedule 40 pipe & fittings",
+  "standard": "ASTM D2466 Schedule 40",
+  "category": "Plumbing",
+  "key": "slip × slip · centre-to-face 1-5/8 in · hub Ø 1-31/32 in",
+  "keywords": "pvc 45 degree elbow ell sch40 1-1/4 inch socket slip solvent weld",
+  "summary": "45° socket × socket elbow for 1-1/4 in Sch 40 pipe, with tapered solvent-weld sockets, waterway bore and the rounded back of a moulded short-turn ell.",
+  "specs": [
+   [
+    "Centre to face H",
+    "1.625 in (41.3 mm)"
+   ],
+   [
+    "Laying length J (centre to socket bottom)",
+    "0.375 in (9.5 mm)"
+   ],
+   [
+    "Hub OD M",
+    "1.969 in (50.0 mm)"
+   ],
+   [
+    "Socket entrance Ø (A)",
+    "1.670 in (42.4 mm)"
+   ],
+   [
+    "Socket bottom Ø (B)",
+    "1.655 in (42.0 mm)"
+   ],
+   [
+    "Socket depth (modelled / D2466 min C)",
+    "1.250 in / 0.938 in"
+   ],
+   [
+    "Waterway Ø (D)",
+    "1.335 in (33.9 mm)"
+   ],
+   [
+    "Origin",
+    "Intersection of centrelines"
+   ]
+  ],
+  "tris": 9006,
+  "glb": "models/pvc-elbow45-sch40-1_25in.glb",
+  "thumb": "thumbs/pvc-elbow45-sch40-1_25in.jpg",
+  "orbit": "25deg 60deg auto",
+  "sources": [
+   {
+    "label": "ASTM D2466-23 (preview) — Table 1 tapered sockets",
+    "url": "https://cdn.standards.iteh.ai/samples/115891/0d2d083d0605409182d9788a12d6b13d/ASTM-D2466-23.pdf"
+   },
+   {
+    "label": "Sch 40 PVC fittings dimension sheet (distributor PDF)",
+    "url": "https://punchout.hipco.com/images/additional/PVCSCH40FITTINGS.pdf"
+   }
+  ],
+  "reference": "ASTM D2466 Table 1 sockets; H/J/M from Sch 40 dimension sheet (part series 417)."
+ },
+ {
+  "slug": "pvc-elbow45-sch40-1_5in",
+  "name": "1-1/2 in PVC Sch 40 45° elbow",
+  "family": "PVC Schedule 40 pipe & fittings",
+  "standard": "ASTM D2466 Schedule 40",
+  "category": "Plumbing",
+  "key": "slip × slip · centre-to-face 1-3/4 in · hub Ø 2-7/32 in",
+  "keywords": "pvc 45 degree elbow ell sch40 1-1/2 inch socket slip solvent weld",
+  "summary": "45° socket × socket elbow for 1-1/2 in Sch 40 pipe, with tapered solvent-weld sockets, waterway bore and the rounded back of a moulded short-turn ell.",
+  "specs": [
+   [
+    "Centre to face H",
+    "1.750 in (44.4 mm)"
+   ],
+   [
+    "Laying length J (centre to socket bottom)",
+    "0.438 in (11.1 mm)"
+   ],
+   [
+    "Hub OD M",
+    "2.219 in (56.4 mm)"
+   ],
+   [
+    "Socket entrance Ø (A)",
+    "1.912 in (48.6 mm)"
+   ],
+   [
+    "Socket bottom Ø (B)",
+    "1.894 in (48.1 mm)"
+   ],
+   [
+    "Socket depth (modelled / D2466 min C)",
+    "1.312 in / 1.094 in"
+   ],
+   [
+    "Waterway Ø (D)",
+    "1.564 in (39.7 mm)"
+   ],
+   [
+    "Origin",
+    "Intersection of centrelines"
+   ]
+  ],
+  "tris": 8970,
+  "glb": "models/pvc-elbow45-sch40-1_5in.glb",
+  "thumb": "thumbs/pvc-elbow45-sch40-1_5in.jpg",
+  "orbit": "25deg 60deg auto",
+  "sources": [
+   {
+    "label": "ASTM D2466-23 (preview) — Table 1 tapered sockets",
+    "url": "https://cdn.standards.iteh.ai/samples/115891/0d2d083d0605409182d9788a12d6b13d/ASTM-D2466-23.pdf"
+   },
+   {
+    "label": "Sch 40 PVC fittings dimension sheet (distributor PDF)",
+    "url": "https://punchout.hipco.com/images/additional/PVCSCH40FITTINGS.pdf"
+   }
+  ],
+  "reference": "ASTM D2466 Table 1 sockets; H/J/M from Sch 40 dimension sheet (part series 417)."
+ },
+ {
+  "slug": "pvc-elbow45-sch40-2in",
+  "name": "2 in PVC Sch 40 45° elbow",
+  "family": "PVC Schedule 40 pipe & fittings",
+  "standard": "ASTM D2466 Schedule 40",
+  "category": "Plumbing",
+  "key": "slip × slip · centre-to-face 2 in · hub Ø 2-3/4 in",
+  "keywords": "pvc 45 degree elbow ell sch40 2 inch socket slip solvent weld",
+  "summary": "45° socket × socket elbow for 2 in Sch 40 pipe, with tapered solvent-weld sockets, waterway bore and the rounded back of a moulded short-turn ell.",
+  "specs": [
+   [
+    "Centre to face H",
+    "2.000 in (50.8 mm)"
+   ],
+   [
+    "Laying length J (centre to socket bottom)",
+    "0.625 in (15.9 mm)"
+   ],
+   [
+    "Hub OD M",
+    "2.750 in (69.8 mm)"
+   ],
+   [
+    "Socket entrance Ø (A)",
+    "2.387 in (60.6 mm)"
+   ],
+   [
+    "Socket bottom Ø (B)",
+    "2.369 in (60.2 mm)"
+   ],
+   [
+    "Socket depth (modelled / D2466 min C)",
+    "1.375 in / 1.156 in"
+   ],
+   [
+    "Waterway Ø (D)",
+    "2.021 in (51.3 mm)"
+   ],
+   [
+    "Origin",
+    "Intersection of centrelines"
+   ]
+  ],
+  "tris": 7240,
+  "glb": "models/pvc-elbow45-sch40-2in.glb",
+  "thumb": "thumbs/pvc-elbow45-sch40-2in.jpg",
+  "orbit": "25deg 60deg auto",
+  "sources": [
+   {
+    "label": "ASTM D2466-23 (preview) — Table 1 tapered sockets",
+    "url": "https://cdn.standards.iteh.ai/samples/115891/0d2d083d0605409182d9788a12d6b13d/ASTM-D2466-23.pdf"
+   },
+   {
+    "label": "Sch 40 PVC fittings dimension sheet (distributor PDF)",
+    "url": "https://punchout.hipco.com/images/additional/PVCSCH40FITTINGS.pdf"
+   }
+  ],
+  "reference": "ASTM D2466 Table 1 sockets; H/J/M from Sch 40 dimension sheet (part series 417)."
+ },
+ {
+  "slug": "pvc-tee-sch40-0_5in",
+  "name": "1/2 in PVC Sch 40 tee",
+  "family": "PVC Schedule 40 pipe & fittings",
+  "standard": "ASTM D2466 Schedule 40",
+  "category": "Plumbing",
+  "key": "slip × slip × slip · L 2-1/2 in · hub Ø 1-1/16 in",
+  "keywords": "pvc tee sch40 1/2 inch socket slip solvent weld d2466 equal tee",
+  "summary": "Equal socket tee for 1/2 in Sch 40 pipe: three tapered solvent-weld sockets and a through waterway with branch.",
+  "specs": [
+   [
+    "Overall length L",
+    "2.500 in (63.5 mm)"
+   ],
+   [
+    "Centre to face H",
+    "1.250 in (31.8 mm)"
+   ],
+   [
+    "Laying length G",
+    "0.500 in (12.7 mm)"
+   ],
+   [
+    "Hub OD M",
+    "1.062 in (27.0 mm)"
+   ],
+   [
+    "Socket entrance Ø (A)",
+    "0.848 in (21.5 mm)"
+   ],
+   [
+    "Socket bottom Ø (B)",
+    "0.836 in (21.2 mm)"
+   ],
+   [
+    "Socket depth (modelled / D2466 min C)",
+    "0.750 in / 0.688 in"
+   ],
+   [
+    "Waterway Ø (D)",
+    "0.578 in (14.7 mm)"
+   ],
+   [
+    "Origin",
+    "Intersection of centrelines"
+   ]
+  ],
+  "tris": 3156,
+  "glb": "models/pvc-tee-sch40-0_5in.glb",
+  "thumb": "thumbs/pvc-tee-sch40-0_5in.jpg",
+  "orbit": "25deg 60deg auto",
+  "sources": [
+   {
+    "label": "ASTM D2466-23 (preview) — Table 1 tapered sockets",
+    "url": "https://cdn.standards.iteh.ai/samples/115891/0d2d083d0605409182d9788a12d6b13d/ASTM-D2466-23.pdf"
+   },
+   {
+    "label": "Sch 40 PVC fittings dimension sheet (distributor PDF)",
+    "url": "https://punchout.hipco.com/images/additional/PVCSCH40FITTINGS.pdf"
+   },
+   {
+    "label": "Sch 40 PVC tee submittal (G/H/L/M definitions)",
+    "url": "https://cdn11.bigcommerce.com/s-h7xitcpvze/content/products/specifications/PVC40TS05.pdf"
+   }
+  ],
+  "reference": "ASTM D2466 Table 1 sockets; G/H/L/M from Sch 40 dimension sheet (part series 401)."
+ },
+ {
+  "slug": "pvc-tee-sch40-0_75in",
+  "name": "3/4 in PVC Sch 40 tee",
+  "family": "PVC Schedule 40 pipe & fittings",
+  "standard": "ASTM D2466 Schedule 40",
+  "category": "Plumbing",
+  "key": "slip × slip × slip · L 3-1/8 in · hub Ø 1-5/16 in",
+  "keywords": "pvc tee sch40 3/4 inch socket slip solvent weld d2466 equal tee",
+  "summary": "Equal socket tee for 3/4 in Sch 40 pipe: three tapered solvent-weld sockets and a through waterway with branch.",
+  "specs": [
+   [
+    "Overall length L",
+    "3.125 in (79.4 mm)"
+   ],
+   [
+    "Centre to face H",
+    "1.562 in (39.7 mm)"
+   ],
+   [
+    "Laying length G",
+    "0.562 in (14.3 mm)"
+   ],
+   [
+    "Hub OD M",
+    "1.312 in (33.3 mm)"
+   ],
+   [
+    "Socket entrance Ø (A)",
+    "1.058 in (26.9 mm)"
+   ],
+   [
+    "Socket bottom Ø (B)",
+    "1.046 in (26.6 mm)"
+   ],
+   [
+    "Socket depth (modelled / D2466 min C)",
+    "1.000 in / 0.719 in"
+   ],
+   [
+    "Waterway Ø (D)",
+    "0.740 in (18.8 mm)"
+   ],
+   [
+    "Origin",
+    "Intersection of centrelines"
+   ]
+  ],
+  "tris": 2780,
+  "glb": "models/pvc-tee-sch40-0_75in.glb",
+  "thumb": "thumbs/pvc-tee-sch40-0_75in.jpg",
+  "orbit": "25deg 60deg auto",
+  "sources": [
+   {
+    "label": "ASTM D2466-23 (preview) — Table 1 tapered sockets",
+    "url": "https://cdn.standards.iteh.ai/samples/115891/0d2d083d0605409182d9788a12d6b13d/ASTM-D2466-23.pdf"
+   },
+   {
+    "label": "Sch 40 PVC fittings dimension sheet (distributor PDF)",
+    "url": "https://punchout.hipco.com/images/additional/PVCSCH40FITTINGS.pdf"
+   },
+   {
+    "label": "Sch 40 PVC tee submittal (G/H/L/M definitions)",
+    "url": "https://cdn11.bigcommerce.com/s-h7xitcpvze/content/products/specifications/PVC40TS05.pdf"
+   }
+  ],
+  "reference": "ASTM D2466 Table 1 sockets; G/H/L/M from Sch 40 dimension sheet (part series 401)."
+ },
+ {
+  "slug": "pvc-tee-sch40-1in",
+  "name": "1 in PVC Sch 40 tee",
+  "family": "PVC Schedule 40 pipe & fittings",
+  "standard": "ASTM D2466 Schedule 40",
+  "category": "Plumbing",
+  "key": "slip × slip × slip · L 3-1/2 in · hub Ø 1-5/8 in",
+  "keywords": "pvc tee sch40 1 inch socket slip solvent weld d2466 equal tee",
+  "summary": "Equal socket tee for 1 in Sch 40 pipe: three tapered solvent-weld sockets and a through waterway with branch.",
+  "specs": [
+   [
+    "Overall length L",
+    "3.500 in (88.9 mm)"
+   ],
+   [
+    "Centre to face H",
+    "1.750 in (44.4 mm)"
+   ],
+   [
+    "Laying length G",
+    "0.688 in (17.5 mm)"
+   ],
+   [
+    "Hub OD M",
+    "1.625 in (41.3 mm)"
+   ],
+   [
+    "Socket entrance Ø (A)",
+    "1.325 in (33.7 mm)"
+   ],
+   [
+    "Socket bottom Ø (B)",
+    "1.310 in (33.3 mm)"
+   ],
+   [
+    "Socket depth (modelled / D2466 min C)",
+    "1.062 in / 0.875 in"
+   ],
+   [
+    "Waterway Ø (D)",
+    "0.990 in (25.1 mm)"
+   ],
+   [
+    "Origin",
+    "Intersection of centrelines"
+   ]
+  ],
+  "tris": 2804,
+  "glb": "models/pvc-tee-sch40-1in.glb",
+  "thumb": "thumbs/pvc-tee-sch40-1in.jpg",
+  "orbit": "25deg 60deg auto",
+  "sources": [
+   {
+    "label": "ASTM D2466-23 (preview) — Table 1 tapered sockets",
+    "url": "https://cdn.standards.iteh.ai/samples/115891/0d2d083d0605409182d9788a12d6b13d/ASTM-D2466-23.pdf"
+   },
+   {
+    "label": "Sch 40 PVC fittings dimension sheet (distributor PDF)",
+    "url": "https://punchout.hipco.com/images/additional/PVCSCH40FITTINGS.pdf"
+   },
+   {
+    "label": "Sch 40 PVC tee submittal (G/H/L/M definitions)",
+    "url": "https://cdn11.bigcommerce.com/s-h7xitcpvze/content/products/specifications/PVC40TS05.pdf"
+   }
+  ],
+  "reference": "ASTM D2466 Table 1 sockets; G/H/L/M from Sch 40 dimension sheet (part series 401)."
+ },
+ {
+  "slug": "pvc-tee-sch40-1_25in",
+  "name": "1-1/4 in PVC Sch 40 tee",
+  "family": "PVC Schedule 40 pipe & fittings",
+  "standard": "ASTM D2466 Schedule 40",
+  "category": "Plumbing",
+  "key": "slip × slip × slip · L 4-1/4 in · hub Ø 1-15/16 in",
+  "keywords": "pvc tee sch40 1-1/4 inch socket slip solvent weld d2466 equal tee",
+  "summary": "Equal socket tee for 1-1/4 in Sch 40 pipe: three tapered solvent-weld sockets and a through waterway with branch.",
+  "specs": [
+   [
+    "Overall length L",
+    "4.250 in (107.9 mm)"
+   ],
+   [
+    "Centre to face H",
+    "2.125 in (54.0 mm)"
+   ],
+   [
+    "Laying length G",
+    "0.875 in (22.2 mm)"
+   ],
+   [
+    "Hub OD M",
+    "1.938 in (49.2 mm)"
+   ],
+   [
+    "Socket entrance Ø (A)",
+    "1.670 in (42.4 mm)"
+   ],
+   [
+    "Socket bottom Ø (B)",
+    "1.655 in (42.0 mm)"
+   ],
+   [
+    "Socket depth (modelled / D2466 min C)",
+    "1.250 in / 0.938 in"
+   ],
+   [
+    "Waterway Ø (D)",
+    "1.335 in (33.9 mm)"
+   ],
+   [
+    "Origin",
+    "Intersection of centrelines"
+   ]
+  ],
+  "tris": 4204,
+  "glb": "models/pvc-tee-sch40-1_25in.glb",
+  "thumb": "thumbs/pvc-tee-sch40-1_25in.jpg",
+  "orbit": "25deg 60deg auto",
+  "sources": [
+   {
+    "label": "ASTM D2466-23 (preview) — Table 1 tapered sockets",
+    "url": "https://cdn.standards.iteh.ai/samples/115891/0d2d083d0605409182d9788a12d6b13d/ASTM-D2466-23.pdf"
+   },
+   {
+    "label": "Sch 40 PVC fittings dimension sheet (distributor PDF)",
+    "url": "https://punchout.hipco.com/images/additional/PVCSCH40FITTINGS.pdf"
+   },
+   {
+    "label": "Sch 40 PVC tee submittal (G/H/L/M definitions)",
+    "url": "https://cdn11.bigcommerce.com/s-h7xitcpvze/content/products/specifications/PVC40TS05.pdf"
+   }
+  ],
+  "reference": "ASTM D2466 Table 1 sockets; G/H/L/M from Sch 40 dimension sheet (part series 401)."
+ },
+ {
+  "slug": "pvc-tee-sch40-1_5in",
+  "name": "1-1/2 in PVC Sch 40 tee",
+  "family": "PVC Schedule 40 pipe & fittings",
+  "standard": "ASTM D2466 Schedule 40",
+  "category": "Plumbing",
+  "key": "slip × slip × slip · L 4-3/4 in · hub Ø 2-7/32 in",
+  "keywords": "pvc tee sch40 1-1/2 inch socket slip solvent weld d2466 equal tee",
+  "summary": "Equal socket tee for 1-1/2 in Sch 40 pipe: three tapered solvent-weld sockets and a through waterway with branch.",
+  "specs": [
+   [
+    "Overall length L",
+    "4.750 in (120.6 mm)"
+   ],
+   [
+    "Centre to face H",
+    "2.375 in (60.3 mm)"
+   ],
+   [
+    "Laying length G",
+    "1.062 in (27.0 mm)"
+   ],
+   [
+    "Hub OD M",
+    "2.219 in (56.4 mm)"
+   ],
+   [
+    "Socket entrance Ø (A)",
+    "1.912 in (48.6 mm)"
+   ],
+   [
+    "Socket bottom Ø (B)",
+    "1.894 in (48.1 mm)"
+   ],
+   [
+    "Socket depth (modelled / D2466 min C)",
+    "1.312 in / 1.094 in"
+   ],
+   [
+    "Waterway Ø (D)",
+    "1.564 in (39.7 mm)"
+   ],
+   [
+    "Origin",
+    "Intersection of centrelines"
+   ]
+  ],
+  "tris": 4204,
+  "glb": "models/pvc-tee-sch40-1_5in.glb",
+  "thumb": "thumbs/pvc-tee-sch40-1_5in.jpg",
+  "orbit": "25deg 60deg auto",
+  "sources": [
+   {
+    "label": "ASTM D2466-23 (preview) — Table 1 tapered sockets",
+    "url": "https://cdn.standards.iteh.ai/samples/115891/0d2d083d0605409182d9788a12d6b13d/ASTM-D2466-23.pdf"
+   },
+   {
+    "label": "Sch 40 PVC fittings dimension sheet (distributor PDF)",
+    "url": "https://punchout.hipco.com/images/additional/PVCSCH40FITTINGS.pdf"
+   },
+   {
+    "label": "Sch 40 PVC tee submittal (G/H/L/M definitions)",
+    "url": "https://cdn11.bigcommerce.com/s-h7xitcpvze/content/products/specifications/PVC40TS05.pdf"
+   }
+  ],
+  "reference": "ASTM D2466 Table 1 sockets; G/H/L/M from Sch 40 dimension sheet (part series 401)."
+ },
+ {
+  "slug": "pvc-tee-sch40-2in",
+  "name": "2 in PVC Sch 40 tee",
+  "family": "PVC Schedule 40 pipe & fittings",
+  "standard": "ASTM D2466 Schedule 40",
+  "category": "Plumbing",
+  "key": "slip × slip × slip · L 5-3/8 in · hub Ø 2-23/32 in",
+  "keywords": "pvc tee sch40 2 inch socket slip solvent weld d2466 equal tee",
+  "summary": "Equal socket tee for 2 in Sch 40 pipe: three tapered solvent-weld sockets and a through waterway with branch.",
+  "specs": [
+   [
+    "Overall length L",
+    "5.375 in (136.5 mm)"
+   ],
+   [
+    "Centre to face H",
+    "2.688 in (68.3 mm)"
+   ],
+   [
+    "Laying length G",
+    "1.312 in (33.3 mm)"
+   ],
+   [
+    "Hub OD M",
+    "2.719 in (69.1 mm)"
+   ],
+   [
+    "Socket entrance Ø (A)",
+    "2.387 in (60.6 mm)"
+   ],
+   [
+    "Socket bottom Ø (B)",
+    "2.369 in (60.2 mm)"
+   ],
+   [
+    "Socket depth (modelled / D2466 min C)",
+    "1.375 in / 1.156 in"
+   ],
+   [
+    "Waterway Ø (D)",
+    "2.021 in (51.3 mm)"
+   ],
+   [
+    "Origin",
+    "Intersection of centrelines"
+   ]
+  ],
+  "tris": 4204,
+  "glb": "models/pvc-tee-sch40-2in.glb",
+  "thumb": "thumbs/pvc-tee-sch40-2in.jpg",
+  "orbit": "25deg 60deg auto",
+  "sources": [
+   {
+    "label": "ASTM D2466-23 (preview) — Table 1 tapered sockets",
+    "url": "https://cdn.standards.iteh.ai/samples/115891/0d2d083d0605409182d9788a12d6b13d/ASTM-D2466-23.pdf"
+   },
+   {
+    "label": "Sch 40 PVC fittings dimension sheet (distributor PDF)",
+    "url": "https://punchout.hipco.com/images/additional/PVCSCH40FITTINGS.pdf"
+   },
+   {
+    "label": "Sch 40 PVC tee submittal (G/H/L/M definitions)",
+    "url": "https://cdn11.bigcommerce.com/s-h7xitcpvze/content/products/specifications/PVC40TS05.pdf"
+   }
+  ],
+  "reference": "ASTM D2466 Table 1 sockets; G/H/L/M from Sch 40 dimension sheet (part series 401)."
+ },
+ {
+  "slug": "pvc-cap-sch40-0_5in",
+  "name": "1/2 in PVC Sch 40 cap",
+  "family": "PVC Schedule 40 pipe & fittings",
+  "standard": "ASTM D2466 Schedule 40",
+  "category": "Plumbing",
+  "key": "slip · overall 1-1/32 in · Ø 1-3/32 in",
+  "keywords": "pvc cap end cap sch40 1/2 inch socket slip solvent weld",
+  "summary": "Socket end cap for 1/2 in Sch 40 pipe with a flat, solid end wall and rounded bottom edge. Socket per ASTM D2466.",
+  "specs": [
+   [
+    "Overall length W",
+    "1.031 in (26.2 mm)"
+   ],
+   [
+    "OD M",
+    "1.094 in (27.8 mm)"
+   ],
+   [
+    "End wall thickness",
+    "0.281 in (7.1 mm)"
+   ],
+   [
+    "Socket entrance Ø (A)",
+    "0.848 in (21.5 mm)"
+   ],
+   [
+    "Socket bottom Ø (B)",
+    "0.836 in (21.2 mm)"
+   ],
+   [
+    "Socket depth (modelled / D2466 min C)",
+    "0.750 in / 0.688 in"
+   ],
+   [
+    "Waterway Ø (D)",
+    "0.578 in (14.7 mm)"
+   ],
+   [
+    "Origin",
+    "Socket face centre, opening +Z"
+   ]
+  ],
+  "tris": 1536,
+  "glb": "models/pvc-cap-sch40-0_5in.glb",
+  "thumb": "thumbs/pvc-cap-sch40-0_5in.jpg",
+  "orbit": "25deg 60deg auto",
+  "sources": [
+   {
+    "label": "ASTM D2466-23 (preview) — Table 1 tapered sockets",
+    "url": "https://cdn.standards.iteh.ai/samples/115891/0d2d083d0605409182d9788a12d6b13d/ASTM-D2466-23.pdf"
+   },
+   {
+    "label": "Sch 40 PVC fittings dimension sheet (distributor PDF)",
+    "url": "https://punchout.hipco.com/images/additional/PVCSCH40FITTINGS.pdf"
+   }
+  ],
+  "reference": "ASTM D2466 Table 1 sockets; M/W from Sch 40 dimension sheet (part series 447); socket depth as series 429 coupling."
+ },
+ {
+  "slug": "pvc-cap-sch40-0_75in",
+  "name": "3/4 in PVC Sch 40 cap",
+  "family": "PVC Schedule 40 pipe & fittings",
+  "standard": "ASTM D2466 Schedule 40",
+  "category": "Plumbing",
+  "key": "slip · overall 1-5/16 in · Ø 1-5/16 in",
+  "keywords": "pvc cap end cap sch40 3/4 inch socket slip solvent weld",
+  "summary": "Socket end cap for 3/4 in Sch 40 pipe with a flat, solid end wall and rounded bottom edge. Socket per ASTM D2466.",
+  "specs": [
+   [
+    "Overall length W",
+    "1.312 in (33.3 mm)"
+   ],
+   [
+    "OD M",
+    "1.312 in (33.3 mm)"
+   ],
+   [
+    "End wall thickness",
+    "0.312 in (7.9 mm)"
+   ],
+   [
+    "Socket entrance Ø (A)",
+    "1.058 in (26.9 mm)"
+   ],
+   [
+    "Socket bottom Ø (B)",
+    "1.046 in (26.6 mm)"
+   ],
+   [
+    "Socket depth (modelled / D2466 min C)",
+    "1.000 in / 0.719 in"
+   ],
+   [
+    "Waterway Ø (D)",
+    "0.740 in (18.8 mm)"
+   ],
+   [
+    "Origin",
+    "Socket face centre, opening +Z"
+   ]
+  ],
+  "tris": 1536,
+  "glb": "models/pvc-cap-sch40-0_75in.glb",
+  "thumb": "thumbs/pvc-cap-sch40-0_75in.jpg",
+  "orbit": "25deg 60deg auto",
+  "sources": [
+   {
+    "label": "ASTM D2466-23 (preview) — Table 1 tapered sockets",
+    "url": "https://cdn.standards.iteh.ai/samples/115891/0d2d083d0605409182d9788a12d6b13d/ASTM-D2466-23.pdf"
+   },
+   {
+    "label": "Sch 40 PVC fittings dimension sheet (distributor PDF)",
+    "url": "https://punchout.hipco.com/images/additional/PVCSCH40FITTINGS.pdf"
+   }
+  ],
+  "reference": "ASTM D2466 Table 1 sockets; M/W from Sch 40 dimension sheet (part series 447); socket depth as series 429 coupling."
+ },
+ {
+  "slug": "pvc-cap-sch40-1in",
+  "name": "1 in PVC Sch 40 cap",
+  "family": "PVC Schedule 40 pipe & fittings",
+  "standard": "ASTM D2466 Schedule 40",
+  "category": "Plumbing",
+  "key": "slip · overall 1-9/16 in · Ø 1-9/16 in",
+  "keywords": "pvc cap end cap sch40 1 inch socket slip solvent weld",
+  "summary": "Socket end cap for 1 in Sch 40 pipe with a flat, solid end wall and rounded bottom edge. Socket per ASTM D2466.",
+  "specs": [
+   [
+    "Overall length W",
+    "1.562 in (39.7 mm)"
+   ],
+   [
+    "OD M",
+    "1.562 in (39.7 mm)"
+   ],
+   [
+    "End wall thickness",
+    "0.563 in (14.3 mm)"
+   ],
+   [
+    "Socket entrance Ø (A)",
+    "1.325 in (33.7 mm)"
+   ],
+   [
+    "Socket bottom Ø (B)",
+    "1.310 in (33.3 mm)"
+   ],
+   [
+    "Socket depth (modelled / D2466 min C)",
+    "1.000 in / 0.875 in"
+   ],
+   [
+    "Waterway Ø (D)",
+    "0.990 in (25.1 mm)"
+   ],
+   [
+    "Origin",
+    "Socket face centre, opening +Z"
+   ]
+  ],
+  "tris": 1536,
+  "glb": "models/pvc-cap-sch40-1in.glb",
+  "thumb": "thumbs/pvc-cap-sch40-1in.jpg",
+  "orbit": "25deg 60deg auto",
+  "sources": [
+   {
+    "label": "ASTM D2466-23 (preview) — Table 1 tapered sockets",
+    "url": "https://cdn.standards.iteh.ai/samples/115891/0d2d083d0605409182d9788a12d6b13d/ASTM-D2466-23.pdf"
+   },
+   {
+    "label": "Sch 40 PVC fittings dimension sheet (distributor PDF)",
+    "url": "https://punchout.hipco.com/images/additional/PVCSCH40FITTINGS.pdf"
+   }
+  ],
+  "reference": "ASTM D2466 Table 1 sockets; M/W from Sch 40 dimension sheet (part series 447); socket depth as series 429 coupling."
+ },
+ {
+  "slug": "pvc-cap-sch40-1_25in",
+  "name": "1-1/4 in PVC Sch 40 cap",
+  "family": "PVC Schedule 40 pipe & fittings",
+  "standard": "ASTM D2466 Schedule 40",
+  "category": "Plumbing",
+  "key": "slip · overall 1-3/4 in · Ø 1-31/32 in",
+  "keywords": "pvc cap end cap sch40 1-1/4 inch socket slip solvent weld",
+  "summary": "Socket end cap for 1-1/4 in Sch 40 pipe with a flat, solid end wall and rounded bottom edge. Socket per ASTM D2466.",
+  "specs": [
+   [
+    "Overall length W",
+    "1.750 in (44.4 mm)"
+   ],
+   [
+    "OD M",
+    "1.969 in (50.0 mm)"
+   ],
+   [
+    "End wall thickness",
+    "0.625 in (15.9 mm)"
+   ],
+   [
+    "Socket entrance Ø (A)",
+    "1.670 in (42.4 mm)"
+   ],
+   [
+    "Socket bottom Ø (B)",
+    "1.655 in (42.0 mm)"
+   ],
+   [
+    "Socket depth (modelled / D2466 min C)",
+    "1.125 in / 0.938 in"
+   ],
+   [
+    "Waterway Ø (D)",
+    "1.335 in (33.9 mm)"
+   ],
+   [
+    "Origin",
+    "Socket face centre, opening +Z"
+   ]
+  ],
+  "tris": 2304,
+  "glb": "models/pvc-cap-sch40-1_25in.glb",
+  "thumb": "thumbs/pvc-cap-sch40-1_25in.jpg",
+  "orbit": "25deg 60deg auto",
+  "sources": [
+   {
+    "label": "ASTM D2466-23 (preview) — Table 1 tapered sockets",
+    "url": "https://cdn.standards.iteh.ai/samples/115891/0d2d083d0605409182d9788a12d6b13d/ASTM-D2466-23.pdf"
+   },
+   {
+    "label": "Sch 40 PVC fittings dimension sheet (distributor PDF)",
+    "url": "https://punchout.hipco.com/images/additional/PVCSCH40FITTINGS.pdf"
+   }
+  ],
+  "reference": "ASTM D2466 Table 1 sockets; M/W from Sch 40 dimension sheet (part series 447); socket depth as series 429 coupling."
+ },
+ {
+  "slug": "pvc-cap-sch40-1_5in",
+  "name": "1-1/2 in PVC Sch 40 cap",
+  "family": "PVC Schedule 40 pipe & fittings",
+  "standard": "ASTM D2466 Schedule 40",
+  "category": "Plumbing",
+  "key": "slip · overall 1-7/8 in · Ø 2-1/4 in",
+  "keywords": "pvc cap end cap sch40 1-1/2 inch socket slip solvent weld",
+  "summary": "Socket end cap for 1-1/2 in Sch 40 pipe with a flat, solid end wall and rounded bottom edge. Socket per ASTM D2466.",
+  "specs": [
+   [
+    "Overall length W",
+    "1.875 in (47.6 mm)"
+   ],
+   [
+    "OD M",
+    "2.250 in (57.1 mm)"
+   ],
+   [
+    "End wall thickness",
+    "0.625 in (15.9 mm)"
+   ],
+   [
+    "Socket entrance Ø (A)",
+    "1.912 in (48.6 mm)"
+   ],
+   [
+    "Socket bottom Ø (B)",
+    "1.894 in (48.1 mm)"
+   ],
+   [
+    "Socket depth (modelled / D2466 min C)",
+    "1.250 in / 1.094 in"
+   ],
+   [
+    "Waterway Ø (D)",
+    "1.564 in (39.7 mm)"
+   ],
+   [
+    "Origin",
+    "Socket face centre, opening +Z"
+   ]
+  ],
+  "tris": 2304,
+  "glb": "models/pvc-cap-sch40-1_5in.glb",
+  "thumb": "thumbs/pvc-cap-sch40-1_5in.jpg",
+  "orbit": "25deg 60deg auto",
+  "sources": [
+   {
+    "label": "ASTM D2466-23 (preview) — Table 1 tapered sockets",
+    "url": "https://cdn.standards.iteh.ai/samples/115891/0d2d083d0605409182d9788a12d6b13d/ASTM-D2466-23.pdf"
+   },
+   {
+    "label": "Sch 40 PVC fittings dimension sheet (distributor PDF)",
+    "url": "https://punchout.hipco.com/images/additional/PVCSCH40FITTINGS.pdf"
+   }
+  ],
+  "reference": "ASTM D2466 Table 1 sockets; M/W from Sch 40 dimension sheet (part series 447); socket depth as series 429 coupling."
+ },
+ {
+  "slug": "pvc-cap-sch40-2in",
+  "name": "2 in PVC Sch 40 cap",
+  "family": "PVC Schedule 40 pipe & fittings",
+  "standard": "ASTM D2466 Schedule 40",
+  "category": "Plumbing",
+  "key": "slip · overall 2-1/32 in · Ø 2-23/32 in",
+  "keywords": "pvc cap end cap sch40 2 inch socket slip solvent weld",
+  "summary": "Socket end cap for 2 in Sch 40 pipe with a flat, solid end wall and rounded bottom edge. Socket per ASTM D2466.",
+  "specs": [
+   [
+    "Overall length W",
+    "2.031 in (51.6 mm)"
+   ],
+   [
+    "OD M",
+    "2.719 in (69.1 mm)"
+   ],
+   [
+    "End wall thickness",
+    "0.656 in (16.7 mm)"
+   ],
+   [
+    "Socket entrance Ø (A)",
+    "2.387 in (60.6 mm)"
+   ],
+   [
+    "Socket bottom Ø (B)",
+    "2.369 in (60.2 mm)"
+   ],
+   [
+    "Socket depth (modelled / D2466 min C)",
+    "1.375 in / 1.156 in"
+   ],
+   [
+    "Waterway Ø (D)",
+    "2.021 in (51.3 mm)"
+   ],
+   [
+    "Origin",
+    "Socket face centre, opening +Z"
+   ]
+  ],
+  "tris": 2304,
+  "glb": "models/pvc-cap-sch40-2in.glb",
+  "thumb": "thumbs/pvc-cap-sch40-2in.jpg",
+  "orbit": "25deg 60deg auto",
+  "sources": [
+   {
+    "label": "ASTM D2466-23 (preview) — Table 1 tapered sockets",
+    "url": "https://cdn.standards.iteh.ai/samples/115891/0d2d083d0605409182d9788a12d6b13d/ASTM-D2466-23.pdf"
+   },
+   {
+    "label": "Sch 40 PVC fittings dimension sheet (distributor PDF)",
+    "url": "https://punchout.hipco.com/images/additional/PVCSCH40FITTINGS.pdf"
+   }
+  ],
+  "reference": "ASTM D2466 Table 1 sockets; M/W from Sch 40 dimension sheet (part series 447); socket depth as series 429 coupling."
+ },
+ {
+  "slug": "pvc-female-adapter-sch40-0_5in",
+  "name": "1/2 in PVC Sch 40 female adapter",
+  "family": "PVC Schedule 40 pipe & fittings",
+  "standard": "ASTM D2466 Schedule 40 / ASME B1.20.1",
+  "category": "Plumbing",
+  "key": "slip × 1/2-14 FNPT · L 1-9/16 in",
+  "keywords": "pvc female adapter fpt fipt npt sch40 1/2 inch socket thread",
+  "summary": "Socket × female NPT adapter for 1/2 in Sch 40 pipe. Internal thread is a true helical 60° NPT form on a 1:16 taper (pitch diameter E1 at the face per ASME B1.20.1); socket per ASTM D2466.",
+  "specs": [
+   [
+    "Overall length L",
+    "1.562 in (39.7 mm)"
+   ],
+   [
+    "Hub OD M",
+    "1.094 in (27.8 mm)"
+   ],
+   [
+    "Thread",
+    "1/2-14 NPT (internal)"
+   ],
+   [
+    "Pitch Ø at face E1",
+    "0.778 in (19.8 mm)"
+   ],
+   [
+    "Hand-tight engagement L1",
+    "0.320 in (8.1 mm)"
+   ],
+   [
+    "Effective thread L2",
+    "0.534 in (13.6 mm)"
+   ],
+   [
+    "Modelled thread length",
+    "0.688 in (17.5 mm)"
+   ],
+   [
+    "Socket entrance Ø (A)",
+    "0.848 in (21.5 mm)"
+   ],
+   [
+    "Socket bottom Ø (B)",
+    "0.836 in (21.2 mm)"
+   ],
+   [
+    "Socket depth (modelled / D2466 min C)",
+    "0.750 in / 0.688 in"
+   ],
+   [
+    "Waterway Ø (D)",
+    "0.578 in (14.7 mm)"
+   ],
+   [
+    "Origin",
+    "Socket face centre, thread end +Z"
+   ]
+  ],
+  "tris": 9500,
+  "glb": "models/pvc-female-adapter-sch40-0_5in.glb",
+  "thumb": "thumbs/pvc-female-adapter-sch40-0_5in.jpg",
+  "orbit": "25deg 60deg auto",
+  "sources": [
+   {
+    "label": "ASTM D2466-23 (preview) — Table 1 tapered sockets",
+    "url": "https://cdn.standards.iteh.ai/samples/115891/0d2d083d0605409182d9788a12d6b13d/ASTM-D2466-23.pdf"
+   },
+   {
+    "label": "Sch 40 PVC fittings dimension sheet (distributor PDF)",
+    "url": "https://punchout.hipco.com/images/additional/PVCSCH40FITTINGS.pdf"
+   },
+   {
+    "label": "ASME B1.20.1 NPT thread dimensions table",
+    "url": "https://www.chicagotube.com/products-2/valves-fittings/asme-standard-taper-pipe-thread-dimensions/"
+   }
+  ],
+  "reference": "ASTM D2466 sockets; L/M/N from Sch 40 dimension sheet (series 435); NPT per ASME B1.20.1."
+ },
+ {
+  "slug": "pvc-female-adapter-sch40-0_75in",
+  "name": "3/4 in PVC Sch 40 female adapter",
+  "family": "PVC Schedule 40 pipe & fittings",
+  "standard": "ASTM D2466 Schedule 40 / ASME B1.20.1",
+  "category": "Plumbing",
+  "key": "slip × 3/4-14 FNPT · L 1-13/16 in",
+  "keywords": "pvc female adapter fpt fipt npt sch40 3/4 inch socket thread",
+  "summary": "Socket × female NPT adapter for 3/4 in Sch 40 pipe. Internal thread is a true helical 60° NPT form on a 1:16 taper (pitch diameter E1 at the face per ASME B1.20.1); socket per ASTM D2466.",
+  "specs": [
+   [
+    "Overall length L",
+    "1.812 in (46.0 mm)"
+   ],
+   [
+    "Hub OD M",
+    "1.312 in (33.3 mm)"
+   ],
+   [
+    "Thread",
+    "3/4-14 NPT (internal)"
+   ],
+   [
+    "Pitch Ø at face E1",
+    "0.989 in (25.1 mm)"
+   ],
+   [
+    "Hand-tight engagement L1",
+    "0.339 in (8.6 mm)"
+   ],
+   [
+    "Effective thread L2",
+    "0.546 in (13.9 mm)"
+   ],
+   [
+    "Modelled thread length",
+    "0.687 in (17.5 mm)"
+   ],
+   [
+    "Socket entrance Ø (A)",
+    "1.058 in (26.9 mm)"
+   ],
+   [
+    "Socket bottom Ø (B)",
+    "1.046 in (26.6 mm)"
+   ],
+   [
+    "Socket depth (modelled / D2466 min C)",
+    "1.000 in / 0.719 in"
+   ],
+   [
+    "Waterway Ø (D)",
+    "0.740 in (18.8 mm)"
+   ],
+   [
+    "Origin",
+    "Socket face centre, thread end +Z"
+   ]
+  ],
+  "tris": 9500,
+  "glb": "models/pvc-female-adapter-sch40-0_75in.glb",
+  "thumb": "thumbs/pvc-female-adapter-sch40-0_75in.jpg",
+  "orbit": "25deg 60deg auto",
+  "sources": [
+   {
+    "label": "ASTM D2466-23 (preview) — Table 1 tapered sockets",
+    "url": "https://cdn.standards.iteh.ai/samples/115891/0d2d083d0605409182d9788a12d6b13d/ASTM-D2466-23.pdf"
+   },
+   {
+    "label": "Sch 40 PVC fittings dimension sheet (distributor PDF)",
+    "url": "https://punchout.hipco.com/images/additional/PVCSCH40FITTINGS.pdf"
+   },
+   {
+    "label": "ASME B1.20.1 NPT thread dimensions table",
+    "url": "https://www.chicagotube.com/products-2/valves-fittings/asme-standard-taper-pipe-thread-dimensions/"
+   }
+  ],
+  "reference": "ASTM D2466 sockets; L/M/N from Sch 40 dimension sheet (series 435); NPT per ASME B1.20.1."
+ },
+ {
+  "slug": "pvc-female-adapter-sch40-1in",
+  "name": "1 in PVC Sch 40 female adapter",
+  "family": "PVC Schedule 40 pipe & fittings",
+  "standard": "ASTM D2466 Schedule 40 / ASME B1.20.1",
+  "category": "Plumbing",
+  "key": "slip × 1-11-1/2 FNPT · L 2-7/32 in",
+  "keywords": "pvc female adapter fpt fipt npt sch40 1 inch socket thread",
+  "summary": "Socket × female NPT adapter for 1 in Sch 40 pipe. Internal thread is a true helical 60° NPT form on a 1:16 taper (pitch diameter E1 at the face per ASME B1.20.1); socket per ASTM D2466.",
+  "specs": [
+   [
+    "Overall length L",
+    "2.219 in (56.4 mm)"
+   ],
+   [
+    "Hub OD M",
+    "1.625 in (41.3 mm)"
+   ],
+   [
+    "Thread",
+    "1-11-1/2 NPT (internal)"
+   ],
+   [
+    "Pitch Ø at face E1",
+    "1.239 in (31.5 mm)"
+   ],
+   [
+    "Hand-tight engagement L1",
+    "0.400 in (10.2 mm)"
+   ],
+   [
+    "Effective thread L2",
+    "0.683 in (17.3 mm)"
+   ],
+   [
+    "Modelled thread length",
+    "0.938 in (23.8 mm)"
+   ],
+   [
+    "Socket entrance Ø (A)",
+    "1.325 in (33.7 mm)"
+   ],
+   [
+    "Socket bottom Ø (B)",
+    "1.310 in (33.3 mm)"
+   ],
+   [
+    "Socket depth (modelled / D2466 min C)",
+    "1.000 in / 0.875 in"
+   ],
+   [
+    "Waterway Ø (D)",
+    "0.990 in (25.1 mm)"
+   ],
+   [
+    "Origin",
+    "Socket face centre, thread end +Z"
+   ]
+  ],
+  "tris": 10388,
+  "glb": "models/pvc-female-adapter-sch40-1in.glb",
+  "thumb": "thumbs/pvc-female-adapter-sch40-1in.jpg",
+  "orbit": "25deg 60deg auto",
+  "sources": [
+   {
+    "label": "ASTM D2466-23 (preview) — Table 1 tapered sockets",
+    "url": "https://cdn.standards.iteh.ai/samples/115891/0d2d083d0605409182d9788a12d6b13d/ASTM-D2466-23.pdf"
+   },
+   {
+    "label": "Sch 40 PVC fittings dimension sheet (distributor PDF)",
+    "url": "https://punchout.hipco.com/images/additional/PVCSCH40FITTINGS.pdf"
+   },
+   {
+    "label": "ASME B1.20.1 NPT thread dimensions table",
+    "url": "https://www.chicagotube.com/products-2/valves-fittings/asme-standard-taper-pipe-thread-dimensions/"
+   }
+  ],
+  "reference": "ASTM D2466 sockets; L/M/N from Sch 40 dimension sheet (series 435); NPT per ASME B1.20.1."
+ },
+ {
+  "slug": "pvc-female-adapter-sch40-1_25in",
+  "name": "1-1/4 in PVC Sch 40 female adapter",
+  "family": "PVC Schedule 40 pipe & fittings",
+  "standard": "ASTM D2466 Schedule 40 / ASME B1.20.1",
+  "category": "Plumbing",
+  "key": "slip × 1-1/4-11-1/2 FNPT · L 2-9/32 in",
+  "keywords": "pvc female adapter fpt fipt npt sch40 1-1/4 inch socket thread",
+  "summary": "Socket × female NPT adapter for 1-1/4 in Sch 40 pipe. Internal thread is a true helical 60° NPT form on a 1:16 taper (pitch diameter E1 at the face per ASME B1.20.1); socket per ASTM D2466.",
+  "specs": [
+   [
+    "Overall length L",
+    "2.281 in (57.9 mm)"
+   ],
+   [
+    "Hub OD M",
+    "1.969 in (50.0 mm)"
+   ],
+   [
+    "Thread",
+    "1-1/4-11-1/2 NPT (internal)"
+   ],
+   [
+    "Pitch Ø at face E1",
+    "1.583 in (40.2 mm)"
+   ],
+   [
+    "Hand-tight engagement L1",
+    "0.420 in (10.7 mm)"
+   ],
+   [
+    "Effective thread L2",
+    "0.707 in (18.0 mm)"
+   ],
+   [
+    "Modelled thread length",
+    "1.094 in (27.8 mm)"
+   ],
+   [
+    "Socket entrance Ø (A)",
+    "1.670 in (42.4 mm)"
+   ],
+   [
+    "Socket bottom Ø (B)",
+    "1.655 in (42.0 mm)"
+   ],
+   [
+    "Socket depth (modelled / D2466 min C)",
+    "1.125 in / 0.938 in"
+   ],
+   [
+    "Waterway Ø (D)",
+    "1.335 in (33.9 mm)"
+   ],
+   [
+    "Origin",
+    "Socket face centre, thread end +Z"
+   ]
+  ],
+  "tris": 11768,
+  "glb": "models/pvc-female-adapter-sch40-1_25in.glb",
+  "thumb": "thumbs/pvc-female-adapter-sch40-1_25in.jpg",
+  "orbit": "25deg 60deg auto",
+  "sources": [
+   {
+    "label": "ASTM D2466-23 (preview) — Table 1 tapered sockets",
+    "url": "https://cdn.standards.iteh.ai/samples/115891/0d2d083d0605409182d9788a12d6b13d/ASTM-D2466-23.pdf"
+   },
+   {
+    "label": "Sch 40 PVC fittings dimension sheet (distributor PDF)",
+    "url": "https://punchout.hipco.com/images/additional/PVCSCH40FITTINGS.pdf"
+   },
+   {
+    "label": "ASME B1.20.1 NPT thread dimensions table",
+    "url": "https://www.chicagotube.com/products-2/valves-fittings/asme-standard-taper-pipe-thread-dimensions/"
+   }
+  ],
+  "reference": "ASTM D2466 sockets; L/M/N from Sch 40 dimension sheet (series 435); NPT per ASME B1.20.1."
+ },
+ {
+  "slug": "pvc-female-adapter-sch40-1_5in",
+  "name": "1-1/2 in PVC Sch 40 female adapter",
+  "family": "PVC Schedule 40 pipe & fittings",
+  "standard": "ASTM D2466 Schedule 40 / ASME B1.20.1",
+  "category": "Plumbing",
+  "key": "slip × 1-1/2-11-1/2 FNPT · L 2-5/16 in",
+  "keywords": "pvc female adapter fpt fipt npt sch40 1-1/2 inch socket thread",
+  "summary": "Socket × female NPT adapter for 1-1/2 in Sch 40 pipe. Internal thread is a true helical 60° NPT form on a 1:16 taper (pitch diameter E1 at the face per ASME B1.20.1); socket per ASTM D2466.",
+  "specs": [
+   [
+    "Overall length L",
+    "2.312 in (58.7 mm)"
+   ],
+   [
+    "Hub OD M",
+    "2.219 in (56.4 mm)"
+   ],
+   [
+    "Thread",
+    "1-1/2-11-1/2 NPT (internal)"
+   ],
+   [
+    "Pitch Ø at face E1",
+    "1.822 in (46.3 mm)"
+   ],
+   [
+    "Hand-tight engagement L1",
+    "0.420 in (10.7 mm)"
+   ],
+   [
+    "Effective thread L2",
+    "0.724 in (18.4 mm)"
+   ],
+   [
+    "Modelled thread length",
+    "0.969 in (24.6 mm)"
+   ],
+   [
+    "Socket entrance Ø (A)",
+    "1.912 in (48.6 mm)"
+   ],
+   [
+    "Socket bottom Ø (B)",
+    "1.894 in (48.1 mm)"
+   ],
+   [
+    "Socket depth (modelled / D2466 min C)",
+    "1.250 in / 1.094 in"
+   ],
+   [
+    "Waterway Ø (D)",
+    "1.564 in (39.7 mm)"
+   ],
+   [
+    "Origin",
+    "Socket face centre, thread end +Z"
+   ]
+  ],
+  "tris": 10664,
+  "glb": "models/pvc-female-adapter-sch40-1_5in.glb",
+  "thumb": "thumbs/pvc-female-adapter-sch40-1_5in.jpg",
+  "orbit": "25deg 60deg auto",
+  "sources": [
+   {
+    "label": "ASTM D2466-23 (preview) — Table 1 tapered sockets",
+    "url": "https://cdn.standards.iteh.ai/samples/115891/0d2d083d0605409182d9788a12d6b13d/ASTM-D2466-23.pdf"
+   },
+   {
+    "label": "Sch 40 PVC fittings dimension sheet (distributor PDF)",
+    "url": "https://punchout.hipco.com/images/additional/PVCSCH40FITTINGS.pdf"
+   },
+   {
+    "label": "ASME B1.20.1 NPT thread dimensions table",
+    "url": "https://www.chicagotube.com/products-2/valves-fittings/asme-standard-taper-pipe-thread-dimensions/"
+   }
+  ],
+  "reference": "ASTM D2466 sockets; L/M/N from Sch 40 dimension sheet (series 435); NPT per ASME B1.20.1."
+ },
+ {
+  "slug": "pvc-female-adapter-sch40-2in",
+  "name": "2 in PVC Sch 40 female adapter",
+  "family": "PVC Schedule 40 pipe & fittings",
+  "standard": "ASTM D2466 Schedule 40 / ASME B1.20.1",
+  "category": "Plumbing",
+  "key": "slip × 2-11-1/2 FNPT · L 2-1/2 in",
+  "keywords": "pvc female adapter fpt fipt npt sch40 2 inch socket thread",
+  "summary": "Socket × female NPT adapter for 2 in Sch 40 pipe. Internal thread is a true helical 60° NPT form on a 1:16 taper (pitch diameter E1 at the face per ASME B1.20.1); socket per ASTM D2466.",
+  "specs": [
+   [
+    "Overall length L",
+    "2.500 in (63.5 mm)"
+   ],
+   [
+    "Hub OD M",
+    "2.750 in (69.8 mm)"
+   ],
+   [
+    "Thread",
+    "2-11-1/2 NPT (internal)"
+   ],
+   [
+    "Pitch Ø at face E1",
+    "2.296 in (58.3 mm)"
+   ],
+   [
+    "Hand-tight engagement L1",
+    "0.436 in (11.1 mm)"
+   ],
+   [
+    "Effective thread L2",
+    "0.756 in (19.2 mm)"
+   ],
+   [
+    "Modelled thread length",
+    "1.000 in (25.4 mm)"
+   ],
+   [
+    "Socket entrance Ø (A)",
+    "2.387 in (60.6 mm)"
+   ],
+   [
+    "Socket bottom Ø (B)",
+    "2.369 in (60.2 mm)"
+   ],
+   [
+    "Socket depth (modelled / D2466 min C)",
+    "1.375 in / 1.156 in"
+   ],
+   [
+    "Waterway Ø (D)",
+    "2.021 in (51.3 mm)"
+   ],
+   [
+    "Origin",
+    "Socket face centre, thread end +Z"
+   ]
+  ],
+  "tris": 10940,
+  "glb": "models/pvc-female-adapter-sch40-2in.glb",
+  "thumb": "thumbs/pvc-female-adapter-sch40-2in.jpg",
+  "orbit": "25deg 60deg auto",
+  "sources": [
+   {
+    "label": "ASTM D2466-23 (preview) — Table 1 tapered sockets",
+    "url": "https://cdn.standards.iteh.ai/samples/115891/0d2d083d0605409182d9788a12d6b13d/ASTM-D2466-23.pdf"
+   },
+   {
+    "label": "Sch 40 PVC fittings dimension sheet (distributor PDF)",
+    "url": "https://punchout.hipco.com/images/additional/PVCSCH40FITTINGS.pdf"
+   },
+   {
+    "label": "ASME B1.20.1 NPT thread dimensions table",
+    "url": "https://www.chicagotube.com/products-2/valves-fittings/asme-standard-taper-pipe-thread-dimensions/"
+   }
+  ],
+  "reference": "ASTM D2466 sockets; L/M/N from Sch 40 dimension sheet (series 435); NPT per ASME B1.20.1."
+ }
+]
