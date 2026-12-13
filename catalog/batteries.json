@@ -1,0 +1,1837 @@
+[
+ {
+  "slug": "battery-aaaa",
+  "name": "AAAA cell (LR61)",
+  "family": "Cylindrical cells",
+  "standard": "IEC LR61 / ANSI 25A",
+  "category": "Batteries",
+  "tris": 10560,
+  "glb": "models/battery-aaaa.glb",
+  "thumb": "thumbs/battery-aaaa.jpg",
+  "sources": [
+   {
+    "label": "AAAA (LR61) datasheet — dimension drawing (Farnell)",
+    "url": "https://www.farnell.com/datasheets/1756257.pdf"
+   },
+   {
+    "label": "Wikipedia — List of battery sizes (IEC/ANSI dimensions)",
+    "url": "https://en.wikipedia.org/wiki/List_of_battery_sizes"
+   }
+  ],
+  "orbit": "20deg 70deg auto",
+  "key": "Ø8.3 × 42.5 mm · 1.5 V",
+  "keywords": "aaaa quad a lr61 e96 25a stylus pen battery",
+  "summary": "AAAA cell (LR61) at the standard's maximum size. Modelled: nickel-plated steel can with the positive pip, plain unbranded label rolled over both shoulders, and the crimped negative end with its seal ring and flat contact.",
+  "specs": [
+   [
+    "Chemistry",
+    "Alkaline"
+   ],
+   [
+    "Nominal voltage",
+    "1.5 V"
+   ],
+   [
+    "Diameter (max)",
+    "8.3 mm"
+   ],
+   [
+    "Height (max)",
+    "42.5 mm"
+   ],
+   [
+    "+ pip diameter",
+    "3.8 mm"
+   ],
+   [
+    "+ pip height",
+    "0.8 mm"
+   ],
+   [
+    "− contact flat (min)",
+    "3.6 mm"
+   ],
+   [
+    "Origin",
+    "Bottom centre (− end)"
+   ]
+  ],
+  "reference": "Diameter/height = IEC 60086-2 maximums; pip and negative-contact values from the cited datasheet drawing."
+ },
+ {
+  "slug": "battery-aaa",
+  "name": "AAA cell (LR03)",
+  "family": "Cylindrical cells",
+  "standard": "IEC LR03 / ANSI 24A",
+  "category": "Batteries",
+  "tris": 10560,
+  "glb": "models/battery-aaa.glb",
+  "thumb": "thumbs/battery-aaa.jpg",
+  "sources": [
+   {
+    "label": "Alkaline AAA (LR03) datasheet — dimension drawing",
+    "url": "https://data.energizer.com/pdfs/EN92EU0126.pdf"
+   },
+   {
+    "label": "Wikipedia — List of battery sizes (IEC/ANSI dimensions)",
+    "url": "https://en.wikipedia.org/wiki/List_of_battery_sizes"
+   }
+  ],
+  "orbit": "20deg 70deg auto",
+  "key": "Ø10.5 × 44.5 mm · 1.5 V",
+  "keywords": "aaa triple a lr03 24a micro battery",
+  "summary": "AAA cell (LR03) at the standard's maximum size. Modelled: nickel-plated steel can with the positive pip, plain unbranded label rolled over both shoulders, and the crimped negative end with its seal ring and flat contact.",
+  "specs": [
+   [
+    "Chemistry",
+    "Alkaline"
+   ],
+   [
+    "Nominal voltage",
+    "1.5 V"
+   ],
+   [
+    "Diameter (max)",
+    "10.5 mm"
+   ],
+   [
+    "Height (max)",
+    "44.5 mm"
+   ],
+   [
+    "+ pip diameter",
+    "3.8 mm"
+   ],
+   [
+    "+ pip height",
+    "0.8 mm"
+   ],
+   [
+    "− contact flat (min)",
+    "4.3 mm"
+   ],
+   [
+    "Origin",
+    "Bottom centre (− end)"
+   ]
+  ],
+  "reference": "Diameter/height = IEC 60086-2 maximums; pip and negative-contact values from the cited datasheet drawing."
+ },
+ {
+  "slug": "battery-aa",
+  "name": "AA cell (LR6)",
+  "family": "Cylindrical cells",
+  "standard": "IEC LR6 / ANSI 15A",
+  "category": "Batteries",
+  "tris": 10560,
+  "glb": "models/battery-aa.glb",
+  "thumb": "thumbs/battery-aa.jpg",
+  "sources": [
+   {
+    "label": "Alkaline AA (LR6) manufacturer datasheet — dimension drawing",
+    "url": "https://courses.egr.uh.edu/ECE/ECE2100/Archive/Spring%202024%20Honors/E91.pdf"
+   },
+   {
+    "label": "LR6 1.5 V datasheet (Mouser)",
+    "url": "https://www.mouser.com/datasheet/2/737/AA_LR6_1.5V-1101009.pdf"
+   },
+   {
+    "label": "Wikipedia — List of battery sizes (IEC/ANSI dimensions)",
+    "url": "https://en.wikipedia.org/wiki/List_of_battery_sizes"
+   }
+  ],
+  "orbit": "20deg 70deg auto",
+  "key": "Ø14.5 × 50.5 mm · 1.5 V",
+  "keywords": "aa double a lr6 15a mignon battery",
+  "summary": "AA cell (LR6) at the standard's maximum size. Modelled: nickel-plated steel can with the positive pip, plain unbranded label rolled over both shoulders, and the crimped negative end with its seal ring and flat contact.",
+  "specs": [
+   [
+    "Chemistry",
+    "Alkaline"
+   ],
+   [
+    "Nominal voltage",
+    "1.5 V"
+   ],
+   [
+    "Diameter (max)",
+    "14.5 mm"
+   ],
+   [
+    "Height (max)",
+    "50.5 mm"
+   ],
+   [
+    "+ pip diameter",
+    "5.5 mm"
+   ],
+   [
+    "+ pip height",
+    "1.2 mm"
+   ],
+   [
+    "− contact flat (min)",
+    "7 mm"
+   ],
+   [
+    "Origin",
+    "Bottom centre (− end)"
+   ]
+  ],
+  "reference": "Diameter/height = IEC 60086-2 maximums; pip and negative-contact values from the cited datasheet drawing."
+ },
+ {
+  "slug": "battery-c",
+  "name": "C cell (LR14)",
+  "family": "Cylindrical cells",
+  "standard": "IEC LR14 / ANSI 14A",
+  "category": "Batteries",
+  "tris": 10560,
+  "glb": "models/battery-c.glb",
+  "thumb": "thumbs/battery-c.jpg",
+  "sources": [
+   {
+    "label": "Alkaline C (LR14) datasheet — dimension drawing",
+    "url": "https://hallaweb.jlab.org/tech/Detectors/public_html/manuals/data_sheets-manuals/D-F/D/duracell/MX1400.pdf"
+   },
+   {
+    "label": "Wikipedia — List of battery sizes (IEC/ANSI dimensions)",
+    "url": "https://en.wikipedia.org/wiki/List_of_battery_sizes"
+   }
+  ],
+  "orbit": "20deg 70deg auto",
+  "key": "Ø26.2 × 50 mm · 1.5 V",
+  "keywords": "c cell lr14 14a baby battery",
+  "summary": "C cell (LR14) at the standard's maximum size. Modelled: nickel-plated steel can with the positive pip, plain unbranded label rolled over both shoulders, and the crimped negative end with its seal ring and flat contact.",
+  "specs": [
+   [
+    "Chemistry",
+    "Alkaline"
+   ],
+   [
+    "Nominal voltage",
+    "1.5 V"
+   ],
+   [
+    "Diameter (max)",
+    "26.2 mm"
+   ],
+   [
+    "Height (max)",
+    "50 mm"
+   ],
+   [
+    "+ pip diameter",
+    "7.5 mm"
+   ],
+   [
+    "+ pip height",
+    "1.5 mm"
+   ],
+   [
+    "− contact flat (min)",
+    "13 mm"
+   ],
+   [
+    "Origin",
+    "Bottom centre (− end)"
+   ]
+  ],
+  "reference": "Diameter/height = IEC 60086-2 maximums; pip and negative-contact values from the cited datasheet drawing."
+ },
+ {
+  "slug": "battery-d",
+  "name": "D cell (LR20)",
+  "family": "Cylindrical cells",
+  "standard": "IEC LR20 / ANSI 13A",
+  "category": "Batteries",
+  "tris": 10560,
+  "glb": "models/battery-d.glb",
+  "thumb": "thumbs/battery-d.jpg",
+  "sources": [
+   {
+    "label": "LR20 datasheet (TME) — dimension drawing",
+    "url": "https://www.tme.eu/Document/239eb261811a67c0592be523880bc0b7/bat-lr20-egb.pdf"
+   },
+   {
+    "label": "LR20 datasheet — dimension drawing",
+    "url": "https://data.energizer.com/pdfs/lr20ult_ceu.pdf"
+   },
+   {
+    "label": "Wikipedia — List of battery sizes (IEC/ANSI dimensions)",
+    "url": "https://en.wikipedia.org/wiki/List_of_battery_sizes"
+   }
+  ],
+  "orbit": "20deg 70deg auto",
+  "key": "Ø34.2 × 61.5 mm · 1.5 V",
+  "keywords": "d cell lr20 13a mono flashlight battery",
+  "summary": "D cell (LR20) at the standard's maximum size. Modelled: nickel-plated steel can with the positive pip, plain unbranded label rolled over both shoulders, and the crimped negative end with its seal ring and flat contact.",
+  "specs": [
+   [
+    "Chemistry",
+    "Alkaline"
+   ],
+   [
+    "Nominal voltage",
+    "1.5 V"
+   ],
+   [
+    "Diameter (max)",
+    "34.2 mm"
+   ],
+   [
+    "Height (max)",
+    "61.5 mm"
+   ],
+   [
+    "+ pip diameter",
+    "9.5 mm"
+   ],
+   [
+    "+ pip height",
+    "1.5 mm"
+   ],
+   [
+    "− contact flat (min)",
+    "18 mm"
+   ],
+   [
+    "Origin",
+    "Bottom centre (− end)"
+   ]
+  ],
+  "reference": "Diameter/height = IEC 60086-2 maximums; pip and negative-contact values from the cited datasheet drawing."
+ },
+ {
+  "slug": "battery-n",
+  "name": "N cell (LR1)",
+  "family": "Cylindrical cells",
+  "standard": "IEC LR1 / ANSI 910A",
+  "category": "Batteries",
+  "tris": 10560,
+  "glb": "models/battery-n.glb",
+  "thumb": "thumbs/battery-n.jpg",
+  "sources": [
+   {
+    "label": "N (LR1) datasheet — dimension drawing",
+    "url": "https://hallaweb.jlab.org/tech/Detectors/public_html/manuals/data_sheets-manuals/D-F/D/duracell/MN9100.pdf"
+   },
+   {
+    "label": "Wikipedia — List of battery sizes (IEC/ANSI dimensions)",
+    "url": "https://en.wikipedia.org/wiki/List_of_battery_sizes"
+   }
+  ],
+  "orbit": "20deg 70deg auto",
+  "key": "Ø12 × 30.2 mm · 1.5 V",
+  "keywords": "n cell lr1 910a lady battery",
+  "summary": "N cell (LR1) at the standard's maximum size. Modelled: nickel-plated steel can with the positive pip, plain unbranded label rolled over both shoulders, and the crimped negative end with its seal ring and flat contact.",
+  "specs": [
+   [
+    "Chemistry",
+    "Alkaline"
+   ],
+   [
+    "Nominal voltage",
+    "1.5 V"
+   ],
+   [
+    "Diameter (max)",
+    "12 mm"
+   ],
+   [
+    "Height (max)",
+    "30.2 mm"
+   ],
+   [
+    "+ pip diameter",
+    "4.5 mm"
+   ],
+   [
+    "+ pip height",
+    "0.6 mm"
+   ],
+   [
+    "− contact flat (min)",
+    "5 mm"
+   ],
+   [
+    "Origin",
+    "Bottom centre (− end)"
+   ]
+  ],
+  "reference": "Diameter/height = IEC 60086-2 maximums; pip and negative-contact values from the cited datasheet drawing."
+ },
+ {
+  "slug": "battery-a23",
+  "name": "A23 (8LR932) 12 V",
+  "family": "Cylindrical cells",
+  "standard": "IEC 8LR932 / ANSI 1181A",
+  "category": "Batteries",
+  "tris": 10560,
+  "glb": "models/battery-a23.glb",
+  "thumb": "thumbs/battery-a23.jpg",
+  "sources": [
+   {
+    "label": "Wikipedia — List of battery sizes (IEC/ANSI dimensions)",
+    "url": "https://en.wikipedia.org/wiki/List_of_battery_sizes"
+   },
+   {
+    "label": "IEC 60086-2 Primary batteries — physical & electrical specifications (preview)",
+    "url": "https://webstore.iec.ch/p-preview/info_iec60086-2%7Bed11.0%7Den.pdf"
+   }
+  ],
+  "orbit": "20deg 70deg auto",
+  "key": "Ø10.3 × 28.5 mm · 12 V",
+  "keywords": "a23 23a 8lr932 mn21 12v remote key fob garage battery",
+  "summary": "A23 (8LR932) 12 V at the standard's maximum size. Modelled: nickel-plated steel can with the positive pip, plain unbranded label rolled over both shoulders, and the crimped negative end with its seal ring and flat contact. Terminal pip/flat sizes are scaled from the AAA/N drawings (not in the published table).",
+  "specs": [
+   [
+    "Chemistry",
+    "Alkaline (8 stacked LR932 buttons)"
+   ],
+   [
+    "Nominal voltage",
+    "12 V"
+   ],
+   [
+    "Diameter (max)",
+    "10.3 mm"
+   ],
+   [
+    "Height (max)",
+    "28.5 mm"
+   ],
+   [
+    "+ pip diameter",
+    "4.4 mm"
+   ],
+   [
+    "+ pip height",
+    "0.8 mm"
+   ],
+   [
+    "− contact flat (min)",
+    "5 mm"
+   ],
+   [
+    "Origin",
+    "Bottom centre (− end)"
+   ]
+  ],
+  "reference": "Diameter/height = IEC 60086-2 maximums; pip and negative-contact values from the cited datasheet drawing."
+ },
+ {
+  "slug": "battery-cr123a",
+  "name": "CR123A lithium cell",
+  "family": "Cylindrical cells",
+  "standard": "IEC CR17345 / ANSI 5018LC",
+  "category": "Batteries",
+  "tris": 15936,
+  "glb": "models/battery-cr123a.glb",
+  "thumb": "thumbs/battery-cr123a.jpg",
+  "sources": [
+   {
+    "label": "CR123A datasheet — Ø17.0 × 34.5 mm max",
+    "url": "https://energy.panasonic.cn/dam/master/pdf/en/datasheet/lithium/CR123A_Datasheet_EN_240701.pdf"
+   },
+   {
+    "label": "Wikipedia — List of battery sizes (IEC/ANSI dimensions)",
+    "url": "https://en.wikipedia.org/wiki/List_of_battery_sizes"
+   }
+  ],
+  "orbit": "20deg 70deg auto",
+  "key": "Ø17 × 34.5 mm · 3 V",
+  "keywords": "cr123a cr123 123a cr17345 16340 camera flashlight battery",
+  "summary": "CR123A lithium cell. Modelled: steel can (negative), positive cap at the crimped end with the insulating ring, crimp groove below the cap, plain shrink wrap rolled over both shoulders, flat negative base.",
+  "specs": [
+   [
+    "Chemistry",
+    "Lithium-manganese dioxide (primary)"
+   ],
+   [
+    "Nominal voltage",
+    "3 V"
+   ],
+   [
+    "Diameter",
+    "17 mm"
+   ],
+   [
+    "Height",
+    "34.5 mm"
+   ],
+   [
+    "+ cap diameter (modelled)",
+    "6 mm"
+   ],
+   [
+    "Top style",
+    "Button cap"
+   ],
+   [
+    "Origin",
+    "Bottom centre (− end)"
+   ]
+  ],
+  "reference": "Max diameter/height from the cited datasheet and the IEC designation."
+ },
+ {
+  "slug": "battery-cr2",
+  "name": "CR2 lithium cell",
+  "family": "Cylindrical cells",
+  "standard": "IEC CR15H270 / ANSI 5046LC",
+  "category": "Batteries",
+  "tris": 15936,
+  "glb": "models/battery-cr2.glb",
+  "thumb": "thumbs/battery-cr2.jpg",
+  "sources": [
+   {
+    "label": "Wikipedia — List of battery sizes (IEC/ANSI dimensions)",
+    "url": "https://en.wikipedia.org/wiki/List_of_battery_sizes"
+   },
+   {
+    "label": "IEC 60086-2 Primary batteries — physical & electrical specifications (preview)",
+    "url": "https://webstore.iec.ch/p-preview/info_iec60086-2%7Bed11.0%7Den.pdf"
+   }
+  ],
+  "orbit": "20deg 70deg auto",
+  "key": "Ø15.6 × 27 mm · 3 V",
+  "keywords": "cr2 cr15h270 camera rangefinder battery",
+  "summary": "CR2 lithium cell. Modelled: steel can (negative), positive cap at the crimped end with the insulating ring, crimp groove below the cap, plain shrink wrap rolled over both shoulders, flat negative base.",
+  "specs": [
+   [
+    "Chemistry",
+    "Lithium-manganese dioxide (primary)"
+   ],
+   [
+    "Nominal voltage",
+    "3 V"
+   ],
+   [
+    "Diameter",
+    "15.6 mm"
+   ],
+   [
+    "Height",
+    "27 mm"
+   ],
+   [
+    "+ cap diameter (modelled)",
+    "5.5 mm"
+   ],
+   [
+    "Top style",
+    "Button cap"
+   ],
+   [
+    "Origin",
+    "Bottom centre (− end)"
+   ]
+  ],
+  "reference": "Max diameter/height from the cited datasheet and the IEC designation."
+ },
+ {
+  "slug": "battery-li-10440",
+  "name": "10440 Li-ion cell",
+  "family": "Li-ion cells",
+  "standard": "IEC 61960-3 cylindrical 10440 (Ø10 × 44 mm)",
+  "category": "Batteries",
+  "tris": 15936,
+  "glb": "models/battery-li-10440.glb",
+  "thumb": "thumbs/battery-li-10440.jpg",
+  "sources": [
+   {
+    "label": "Battery Design — 18650 cylindrical cells (IEC 61960 naming)",
+    "url": "https://www.batterydesign.net/battery-cell/formats/cylindrical-cells/18650-cylindrical-cells/"
+   },
+   {
+    "label": "Battery Design — 21700 cylindrical cells",
+    "url": "https://www.batterydesign.net/battery-cell/formats/cylindrical-cells/21700-cylindrical-cells/"
+   },
+   {
+    "label": "Wikipedia — List of battery sizes (IEC/ANSI dimensions)",
+    "url": "https://en.wikipedia.org/wiki/List_of_battery_sizes"
+   }
+  ],
+  "orbit": "20deg 70deg auto",
+  "key": "Ø10 × 44 mm · 3.6–3.7 V",
+  "keywords": "10440 li-ion lithium ion rechargeable cell flat top vape flashlight ebike battery",
+  "summary": "10440 Li-ion cell. Modelled: steel can (negative), positive cap at the crimped end with the insulating ring, crimp groove below the cap, plain shrink wrap rolled over both shoulders, flat negative base.",
+  "specs": [
+   [
+    "Chemistry",
+    "Lithium-ion (rechargeable)"
+   ],
+   [
+    "Nominal voltage",
+    "3.6–3.7 V"
+   ],
+   [
+    "Diameter",
+    "10 mm"
+   ],
+   [
+    "Height",
+    "44 mm"
+   ],
+   [
+    "+ cap diameter (modelled)",
+    "4 mm"
+   ],
+   [
+    "Top style",
+    "Flat top"
+   ],
+   [
+    "Origin",
+    "Bottom centre (− end)"
+   ]
+  ],
+  "reference": "IEC 61960 naming: first digits = diameter, last = height (mm); unprotected flat-top cell. Cap/groove proportions are typical, not standardised."
+ },
+ {
+  "slug": "battery-li-14500",
+  "name": "14500 Li-ion cell",
+  "family": "Li-ion cells",
+  "standard": "IEC 61960-3 cylindrical 14500 (Ø14 × 50 mm)",
+  "category": "Batteries",
+  "tris": 15936,
+  "glb": "models/battery-li-14500.glb",
+  "thumb": "thumbs/battery-li-14500.jpg",
+  "sources": [
+   {
+    "label": "Battery Design — 18650 cylindrical cells (IEC 61960 naming)",
+    "url": "https://www.batterydesign.net/battery-cell/formats/cylindrical-cells/18650-cylindrical-cells/"
+   },
+   {
+    "label": "Battery Design — 21700 cylindrical cells",
+    "url": "https://www.batterydesign.net/battery-cell/formats/cylindrical-cells/21700-cylindrical-cells/"
+   },
+   {
+    "label": "Wikipedia — List of battery sizes (IEC/ANSI dimensions)",
+    "url": "https://en.wikipedia.org/wiki/List_of_battery_sizes"
+   }
+  ],
+  "orbit": "20deg 70deg auto",
+  "key": "Ø14 × 50 mm · 3.6–3.7 V",
+  "keywords": "14500 li-ion lithium ion rechargeable cell flat top vape flashlight ebike battery",
+  "summary": "14500 Li-ion cell. Modelled: steel can (negative), positive cap at the crimped end with the insulating ring, crimp groove below the cap, plain shrink wrap rolled over both shoulders, flat negative base.",
+  "specs": [
+   [
+    "Chemistry",
+    "Lithium-ion (rechargeable)"
+   ],
+   [
+    "Nominal voltage",
+    "3.6–3.7 V"
+   ],
+   [
+    "Diameter",
+    "14 mm"
+   ],
+   [
+    "Height",
+    "50 mm"
+   ],
+   [
+    "+ cap diameter (modelled)",
+    "5.5 mm"
+   ],
+   [
+    "Top style",
+    "Flat top"
+   ],
+   [
+    "Origin",
+    "Bottom centre (− end)"
+   ]
+  ],
+  "reference": "IEC 61960 naming: first digits = diameter, last = height (mm); unprotected flat-top cell. Cap/groove proportions are typical, not standardised."
+ },
+ {
+  "slug": "battery-li-16340",
+  "name": "16340 Li-ion cell",
+  "family": "Li-ion cells",
+  "standard": "IEC 61960-3 cylindrical 16340 (Ø16 × 34 mm)",
+  "category": "Batteries",
+  "tris": 15936,
+  "glb": "models/battery-li-16340.glb",
+  "thumb": "thumbs/battery-li-16340.jpg",
+  "sources": [
+   {
+    "label": "Battery Design — 18650 cylindrical cells (IEC 61960 naming)",
+    "url": "https://www.batterydesign.net/battery-cell/formats/cylindrical-cells/18650-cylindrical-cells/"
+   },
+   {
+    "label": "Battery Design — 21700 cylindrical cells",
+    "url": "https://www.batterydesign.net/battery-cell/formats/cylindrical-cells/21700-cylindrical-cells/"
+   },
+   {
+    "label": "Wikipedia — List of battery sizes (IEC/ANSI dimensions)",
+    "url": "https://en.wikipedia.org/wiki/List_of_battery_sizes"
+   }
+  ],
+  "orbit": "20deg 70deg auto",
+  "key": "Ø16 × 34 mm · 3.6–3.7 V",
+  "keywords": "16340 li-ion lithium ion rechargeable cell flat top vape flashlight ebike battery",
+  "summary": "16340 Li-ion cell. Modelled: steel can (negative), positive cap at the crimped end with the insulating ring, crimp groove below the cap, plain shrink wrap rolled over both shoulders, flat negative base.",
+  "specs": [
+   [
+    "Chemistry",
+    "Lithium-ion (rechargeable)"
+   ],
+   [
+    "Nominal voltage",
+    "3.6–3.7 V"
+   ],
+   [
+    "Diameter",
+    "16 mm"
+   ],
+   [
+    "Height",
+    "34 mm"
+   ],
+   [
+    "+ cap diameter (modelled)",
+    "7 mm"
+   ],
+   [
+    "Top style",
+    "Flat top"
+   ],
+   [
+    "Origin",
+    "Bottom centre (− end)"
+   ]
+  ],
+  "reference": "IEC 61960 naming: first digits = diameter, last = height (mm); unprotected flat-top cell. Cap/groove proportions are typical, not standardised."
+ },
+ {
+  "slug": "battery-li-18350",
+  "name": "18350 Li-ion cell",
+  "family": "Li-ion cells",
+  "standard": "IEC 61960-3 cylindrical 18350 (Ø18 × 35 mm)",
+  "category": "Batteries",
+  "tris": 15936,
+  "glb": "models/battery-li-18350.glb",
+  "thumb": "thumbs/battery-li-18350.jpg",
+  "sources": [
+   {
+    "label": "Battery Design — 18650 cylindrical cells (IEC 61960 naming)",
+    "url": "https://www.batterydesign.net/battery-cell/formats/cylindrical-cells/18650-cylindrical-cells/"
+   },
+   {
+    "label": "Battery Design — 21700 cylindrical cells",
+    "url": "https://www.batterydesign.net/battery-cell/formats/cylindrical-cells/21700-cylindrical-cells/"
+   },
+   {
+    "label": "Wikipedia — List of battery sizes (IEC/ANSI dimensions)",
+    "url": "https://en.wikipedia.org/wiki/List_of_battery_sizes"
+   }
+  ],
+  "orbit": "20deg 70deg auto",
+  "key": "Ø18 × 35 mm · 3.6–3.7 V",
+  "keywords": "18350 li-ion lithium ion rechargeable cell flat top vape flashlight ebike battery",
+  "summary": "18350 Li-ion cell. Modelled: steel can (negative), positive cap at the crimped end with the insulating ring, crimp groove below the cap, plain shrink wrap rolled over both shoulders, flat negative base.",
+  "specs": [
+   [
+    "Chemistry",
+    "Lithium-ion (rechargeable)"
+   ],
+   [
+    "Nominal voltage",
+    "3.6–3.7 V"
+   ],
+   [
+    "Diameter",
+    "18 mm"
+   ],
+   [
+    "Height",
+    "35 mm"
+   ],
+   [
+    "+ cap diameter (modelled)",
+    "8 mm"
+   ],
+   [
+    "Top style",
+    "Flat top"
+   ],
+   [
+    "Origin",
+    "Bottom centre (− end)"
+   ]
+  ],
+  "reference": "IEC 61960 naming: first digits = diameter, last = height (mm); unprotected flat-top cell. Cap/groove proportions are typical, not standardised."
+ },
+ {
+  "slug": "battery-li-18650",
+  "name": "18650 Li-ion cell",
+  "family": "Li-ion cells",
+  "standard": "IEC 61960-3 cylindrical 18650 (Ø18 × 65 mm)",
+  "category": "Batteries",
+  "tris": 15936,
+  "glb": "models/battery-li-18650.glb",
+  "thumb": "thumbs/battery-li-18650.jpg",
+  "sources": [
+   {
+    "label": "Battery Design — 18650 cylindrical cells (IEC 61960 naming)",
+    "url": "https://www.batterydesign.net/battery-cell/formats/cylindrical-cells/18650-cylindrical-cells/"
+   },
+   {
+    "label": "Battery Design — 21700 cylindrical cells",
+    "url": "https://www.batterydesign.net/battery-cell/formats/cylindrical-cells/21700-cylindrical-cells/"
+   },
+   {
+    "label": "Wikipedia — List of battery sizes (IEC/ANSI dimensions)",
+    "url": "https://en.wikipedia.org/wiki/List_of_battery_sizes"
+   }
+  ],
+  "orbit": "20deg 70deg auto",
+  "key": "Ø18 × 65 mm · 3.6–3.7 V",
+  "keywords": "18650 li-ion lithium ion rechargeable cell flat top vape flashlight ebike battery",
+  "summary": "18650 Li-ion cell. Modelled: steel can (negative), positive cap at the crimped end with the insulating ring, crimp groove below the cap, plain shrink wrap rolled over both shoulders, flat negative base.",
+  "specs": [
+   [
+    "Chemistry",
+    "Lithium-ion (rechargeable)"
+   ],
+   [
+    "Nominal voltage",
+    "3.6–3.7 V"
+   ],
+   [
+    "Diameter",
+    "18 mm"
+   ],
+   [
+    "Height",
+    "65 mm"
+   ],
+   [
+    "+ cap diameter (modelled)",
+    "8.5 mm"
+   ],
+   [
+    "Top style",
+    "Flat top"
+   ],
+   [
+    "Origin",
+    "Bottom centre (− end)"
+   ]
+  ],
+  "reference": "IEC 61960 naming: first digits = diameter, last = height (mm); unprotected flat-top cell. Cap/groove proportions are typical, not standardised."
+ },
+ {
+  "slug": "battery-li-21700",
+  "name": "21700 Li-ion cell",
+  "family": "Li-ion cells",
+  "standard": "IEC 61960-3 cylindrical 21700 (Ø21 × 70 mm)",
+  "category": "Batteries",
+  "tris": 15936,
+  "glb": "models/battery-li-21700.glb",
+  "thumb": "thumbs/battery-li-21700.jpg",
+  "sources": [
+   {
+    "label": "Battery Design — 18650 cylindrical cells (IEC 61960 naming)",
+    "url": "https://www.batterydesign.net/battery-cell/formats/cylindrical-cells/18650-cylindrical-cells/"
+   },
+   {
+    "label": "Battery Design — 21700 cylindrical cells",
+    "url": "https://www.batterydesign.net/battery-cell/formats/cylindrical-cells/21700-cylindrical-cells/"
+   },
+   {
+    "label": "Wikipedia — List of battery sizes (IEC/ANSI dimensions)",
+    "url": "https://en.wikipedia.org/wiki/List_of_battery_sizes"
+   }
+  ],
+  "orbit": "20deg 70deg auto",
+  "key": "Ø21 × 70 mm · 3.6–3.7 V",
+  "keywords": "21700 li-ion lithium ion rechargeable cell flat top vape flashlight ebike battery",
+  "summary": "21700 Li-ion cell. Modelled: steel can (negative), positive cap at the crimped end with the insulating ring, crimp groove below the cap, plain shrink wrap rolled over both shoulders, flat negative base.",
+  "specs": [
+   [
+    "Chemistry",
+    "Lithium-ion (rechargeable)"
+   ],
+   [
+    "Nominal voltage",
+    "3.6–3.7 V"
+   ],
+   [
+    "Diameter",
+    "21 mm"
+   ],
+   [
+    "Height",
+    "70 mm"
+   ],
+   [
+    "+ cap diameter (modelled)",
+    "10 mm"
+   ],
+   [
+    "Top style",
+    "Flat top"
+   ],
+   [
+    "Origin",
+    "Bottom centre (− end)"
+   ]
+  ],
+  "reference": "IEC 61960 naming: first digits = diameter, last = height (mm); unprotected flat-top cell. Cap/groove proportions are typical, not standardised."
+ },
+ {
+  "slug": "battery-li-26650",
+  "name": "26650 Li-ion cell",
+  "family": "Li-ion cells",
+  "standard": "IEC 61960-3 cylindrical 26650 (Ø26 × 65 mm)",
+  "category": "Batteries",
+  "tris": 15936,
+  "glb": "models/battery-li-26650.glb",
+  "thumb": "thumbs/battery-li-26650.jpg",
+  "sources": [
+   {
+    "label": "Battery Design — 18650 cylindrical cells (IEC 61960 naming)",
+    "url": "https://www.batterydesign.net/battery-cell/formats/cylindrical-cells/18650-cylindrical-cells/"
+   },
+   {
+    "label": "Battery Design — 21700 cylindrical cells",
+    "url": "https://www.batterydesign.net/battery-cell/formats/cylindrical-cells/21700-cylindrical-cells/"
+   },
+   {
+    "label": "Wikipedia — List of battery sizes (IEC/ANSI dimensions)",
+    "url": "https://en.wikipedia.org/wiki/List_of_battery_sizes"
+   }
+  ],
+  "orbit": "20deg 70deg auto",
+  "key": "Ø26 × 65 mm · 3.6–3.7 V",
+  "keywords": "26650 li-ion lithium ion rechargeable cell flat top vape flashlight ebike battery",
+  "summary": "26650 Li-ion cell. Modelled: steel can (negative), positive cap at the crimped end with the insulating ring, crimp groove below the cap, plain shrink wrap rolled over both shoulders, flat negative base.",
+  "specs": [
+   [
+    "Chemistry",
+    "Lithium-ion (rechargeable)"
+   ],
+   [
+    "Nominal voltage",
+    "3.6–3.7 V"
+   ],
+   [
+    "Diameter",
+    "26 mm"
+   ],
+   [
+    "Height",
+    "65 mm"
+   ],
+   [
+    "+ cap diameter (modelled)",
+    "12 mm"
+   ],
+   [
+    "Top style",
+    "Flat top"
+   ],
+   [
+    "Origin",
+    "Bottom centre (− end)"
+   ]
+  ],
+  "reference": "IEC 61960 naming: first digits = diameter, last = height (mm); unprotected flat-top cell. Cap/groove proportions are typical, not standardised."
+ },
+ {
+  "slug": "battery-li-4680",
+  "name": "4680 Li-ion cell",
+  "family": "Li-ion cells",
+  "standard": "46 mm cylindrical format (Ø46 × 80 mm)",
+  "category": "Batteries",
+  "tris": 8832,
+  "glb": "models/battery-li-4680.glb",
+  "thumb": "thumbs/battery-li-4680.jpg",
+  "sources": [
+   {
+    "label": "Fraunhofer ISI — 46 mm cylindrical cells as a new standard format",
+    "url": "https://isi.fraunhofer.de/en/blog/themen/batterie-update/46-mm-rundzellen-potenziale-standardformat-batteriezellen.html"
+   },
+   {
+    "label": "Wikipedia — List of battery sizes (IEC/ANSI dimensions)",
+    "url": "https://en.wikipedia.org/wiki/List_of_battery_sizes"
+   }
+  ],
+  "orbit": "20deg 70deg auto",
+  "key": "Ø46 × 80 mm · 3.6–3.7 V",
+  "keywords": "4680 46mm large format tabless ev cell battery",
+  "summary": "4680 Li-ion cell. Modelled: steel can (negative), positive cap at the crimped end with the insulating ring, flat negative base. Shown as a bare (unsleeved) nickel-plated steel can, as used in EV packs.",
+  "specs": [
+   [
+    "Chemistry",
+    "Lithium-ion (rechargeable)"
+   ],
+   [
+    "Nominal voltage",
+    "3.6–3.7 V"
+   ],
+   [
+    "Diameter",
+    "46 mm"
+   ],
+   [
+    "Height",
+    "80 mm"
+   ],
+   [
+    "+ cap diameter (modelled)",
+    "18 mm"
+   ],
+   [
+    "Top style",
+    "Flat top"
+   ],
+   [
+    "Origin",
+    "Bottom centre (− end)"
+   ]
+  ],
+  "reference": "IEC 61960 naming: first digits = diameter, last = height (mm); unprotected flat-top cell. Cap/groove proportions are typical, not standardised."
+ },
+ {
+  "slug": "battery-cr1220",
+  "name": "CR1220 lithium coin cell",
+  "family": "Coin & button cells",
+  "standard": "IEC CR1220",
+  "category": "Batteries",
+  "tris": 7424,
+  "glb": "models/battery-cr1220.glb",
+  "thumb": "thumbs/battery-cr1220.jpg",
+  "sources": [
+   {
+    "label": "CR2032 datasheet — Ø20.0 × 3.2 mm, (17) mm negative face",
+    "url": "https://www.murata.com/products/productdata/8808561147934/CR2032-DATASHEET.pdf"
+   },
+   {
+    "label": "Wikipedia — List of battery sizes (IEC/ANSI dimensions)",
+    "url": "https://en.wikipedia.org/wiki/List_of_battery_sizes"
+   }
+  ],
+  "orbit": "20deg 40deg auto",
+  "key": "Ø12.5 × 2 mm · 3 V",
+  "keywords": "cr1220 1220 coin cell lithium button 3v watch motherboard key fob battery",
+  "summary": "CR1220 lithium coin cell lying flat, negative side up: stainless positive can crimped over a dark plastic gasket ring around the raised negative cap.",
+  "specs": [
+   [
+    "Chemistry",
+    "Lithium-manganese dioxide"
+   ],
+   [
+    "Nominal voltage",
+    "3 V"
+   ],
+   [
+    "Diameter",
+    "12.5 mm"
+   ],
+   [
+    "Height",
+    "2 mm"
+   ],
+   [
+    "− cap diameter (modelled)",
+    "10.1 mm"
+   ],
+   [
+    "Origin",
+    "Bottom centre (+ can face)"
+   ]
+  ],
+  "reference": "IEC code gives diameter and height (e.g. CR2032 = Ø20 × 3.2 mm); negative-cap size scaled from the CR2032 drawing (17 mm reference)."
+ },
+ {
+  "slug": "battery-cr1616",
+  "name": "CR1616 lithium coin cell",
+  "family": "Coin & button cells",
+  "standard": "IEC CR1616",
+  "category": "Batteries",
+  "tris": 7424,
+  "glb": "models/battery-cr1616.glb",
+  "thumb": "thumbs/battery-cr1616.jpg",
+  "sources": [
+   {
+    "label": "CR2032 datasheet — Ø20.0 × 3.2 mm, (17) mm negative face",
+    "url": "https://www.murata.com/products/productdata/8808561147934/CR2032-DATASHEET.pdf"
+   },
+   {
+    "label": "Wikipedia — List of battery sizes (IEC/ANSI dimensions)",
+    "url": "https://en.wikipedia.org/wiki/List_of_battery_sizes"
+   }
+  ],
+  "orbit": "20deg 40deg auto",
+  "key": "Ø16 × 1.6 mm · 3 V",
+  "keywords": "cr1616 1616 coin cell lithium button 3v watch motherboard key fob battery",
+  "summary": "CR1616 lithium coin cell lying flat, negative side up: stainless positive can crimped over a dark plastic gasket ring around the raised negative cap.",
+  "specs": [
+   [
+    "Chemistry",
+    "Lithium-manganese dioxide"
+   ],
+   [
+    "Nominal voltage",
+    "3 V"
+   ],
+   [
+    "Diameter",
+    "16 mm"
+   ],
+   [
+    "Height",
+    "1.6 mm"
+   ],
+   [
+    "− cap diameter (modelled)",
+    "13.6 mm"
+   ],
+   [
+    "Origin",
+    "Bottom centre (+ can face)"
+   ]
+  ],
+  "reference": "IEC code gives diameter and height (e.g. CR2032 = Ø20 × 3.2 mm); negative-cap size scaled from the CR2032 drawing (17 mm reference)."
+ },
+ {
+  "slug": "battery-cr1620",
+  "name": "CR1620 lithium coin cell",
+  "family": "Coin & button cells",
+  "standard": "IEC CR1620",
+  "category": "Batteries",
+  "tris": 7424,
+  "glb": "models/battery-cr1620.glb",
+  "thumb": "thumbs/battery-cr1620.jpg",
+  "sources": [
+   {
+    "label": "CR2032 datasheet — Ø20.0 × 3.2 mm, (17) mm negative face",
+    "url": "https://www.murata.com/products/productdata/8808561147934/CR2032-DATASHEET.pdf"
+   },
+   {
+    "label": "Wikipedia — List of battery sizes (IEC/ANSI dimensions)",
+    "url": "https://en.wikipedia.org/wiki/List_of_battery_sizes"
+   }
+  ],
+  "orbit": "20deg 40deg auto",
+  "key": "Ø16 × 2 mm · 3 V",
+  "keywords": "cr1620 1620 coin cell lithium button 3v watch motherboard key fob battery",
+  "summary": "CR1620 lithium coin cell lying flat, negative side up: stainless positive can crimped over a dark plastic gasket ring around the raised negative cap.",
+  "specs": [
+   [
+    "Chemistry",
+    "Lithium-manganese dioxide"
+   ],
+   [
+    "Nominal voltage",
+    "3 V"
+   ],
+   [
+    "Diameter",
+    "16 mm"
+   ],
+   [
+    "Height",
+    "2 mm"
+   ],
+   [
+    "− cap diameter (modelled)",
+    "13.6 mm"
+   ],
+   [
+    "Origin",
+    "Bottom centre (+ can face)"
+   ]
+  ],
+  "reference": "IEC code gives diameter and height (e.g. CR2032 = Ø20 × 3.2 mm); negative-cap size scaled from the CR2032 drawing (17 mm reference)."
+ },
+ {
+  "slug": "battery-cr1632",
+  "name": "CR1632 lithium coin cell",
+  "family": "Coin & button cells",
+  "standard": "IEC CR1632",
+  "category": "Batteries",
+  "tris": 7424,
+  "glb": "models/battery-cr1632.glb",
+  "thumb": "thumbs/battery-cr1632.jpg",
+  "sources": [
+   {
+    "label": "CR2032 datasheet — Ø20.0 × 3.2 mm, (17) mm negative face",
+    "url": "https://www.murata.com/products/productdata/8808561147934/CR2032-DATASHEET.pdf"
+   },
+   {
+    "label": "Wikipedia — List of battery sizes (IEC/ANSI dimensions)",
+    "url": "https://en.wikipedia.org/wiki/List_of_battery_sizes"
+   }
+  ],
+  "orbit": "20deg 40deg auto",
+  "key": "Ø16 × 3.2 mm · 3 V",
+  "keywords": "cr1632 1632 coin cell lithium button 3v watch motherboard key fob battery",
+  "summary": "CR1632 lithium coin cell lying flat, negative side up: stainless positive can crimped over a dark plastic gasket ring around the raised negative cap.",
+  "specs": [
+   [
+    "Chemistry",
+    "Lithium-manganese dioxide"
+   ],
+   [
+    "Nominal voltage",
+    "3 V"
+   ],
+   [
+    "Diameter",
+    "16 mm"
+   ],
+   [
+    "Height",
+    "3.2 mm"
+   ],
+   [
+    "− cap diameter (modelled)",
+    "13.6 mm"
+   ],
+   [
+    "Origin",
+    "Bottom centre (+ can face)"
+   ]
+  ],
+  "reference": "IEC code gives diameter and height (e.g. CR2032 = Ø20 × 3.2 mm); negative-cap size scaled from the CR2032 drawing (17 mm reference)."
+ },
+ {
+  "slug": "battery-cr2016",
+  "name": "CR2016 lithium coin cell",
+  "family": "Coin & button cells",
+  "standard": "IEC CR2016",
+  "category": "Batteries",
+  "tris": 7424,
+  "glb": "models/battery-cr2016.glb",
+  "thumb": "thumbs/battery-cr2016.jpg",
+  "sources": [
+   {
+    "label": "CR2032 datasheet — Ø20.0 × 3.2 mm, (17) mm negative face",
+    "url": "https://www.murata.com/products/productdata/8808561147934/CR2032-DATASHEET.pdf"
+   },
+   {
+    "label": "Wikipedia — List of battery sizes (IEC/ANSI dimensions)",
+    "url": "https://en.wikipedia.org/wiki/List_of_battery_sizes"
+   }
+  ],
+  "orbit": "20deg 40deg auto",
+  "key": "Ø20 × 1.6 mm · 3 V",
+  "keywords": "cr2016 2016 coin cell lithium button 3v watch motherboard key fob battery",
+  "summary": "CR2016 lithium coin cell lying flat, negative side up: stainless positive can crimped over a dark plastic gasket ring around the raised negative cap.",
+  "specs": [
+   [
+    "Chemistry",
+    "Lithium-manganese dioxide"
+   ],
+   [
+    "Nominal voltage",
+    "3 V"
+   ],
+   [
+    "Diameter",
+    "20 mm"
+   ],
+   [
+    "Height",
+    "1.6 mm"
+   ],
+   [
+    "− cap diameter (modelled)",
+    "17 mm"
+   ],
+   [
+    "Origin",
+    "Bottom centre (+ can face)"
+   ]
+  ],
+  "reference": "IEC code gives diameter and height (e.g. CR2032 = Ø20 × 3.2 mm); negative-cap size scaled from the CR2032 drawing (17 mm reference)."
+ },
+ {
+  "slug": "battery-cr2025",
+  "name": "CR2025 lithium coin cell",
+  "family": "Coin & button cells",
+  "standard": "IEC CR2025",
+  "category": "Batteries",
+  "tris": 7424,
+  "glb": "models/battery-cr2025.glb",
+  "thumb": "thumbs/battery-cr2025.jpg",
+  "sources": [
+   {
+    "label": "CR2032 datasheet — Ø20.0 × 3.2 mm, (17) mm negative face",
+    "url": "https://www.murata.com/products/productdata/8808561147934/CR2032-DATASHEET.pdf"
+   },
+   {
+    "label": "Wikipedia — List of battery sizes (IEC/ANSI dimensions)",
+    "url": "https://en.wikipedia.org/wiki/List_of_battery_sizes"
+   }
+  ],
+  "orbit": "20deg 40deg auto",
+  "key": "Ø20 × 2.5 mm · 3 V",
+  "keywords": "cr2025 2025 coin cell lithium button 3v watch motherboard key fob battery",
+  "summary": "CR2025 lithium coin cell lying flat, negative side up: stainless positive can crimped over a dark plastic gasket ring around the raised negative cap.",
+  "specs": [
+   [
+    "Chemistry",
+    "Lithium-manganese dioxide"
+   ],
+   [
+    "Nominal voltage",
+    "3 V"
+   ],
+   [
+    "Diameter",
+    "20 mm"
+   ],
+   [
+    "Height",
+    "2.5 mm"
+   ],
+   [
+    "− cap diameter (modelled)",
+    "17 mm"
+   ],
+   [
+    "Origin",
+    "Bottom centre (+ can face)"
+   ]
+  ],
+  "reference": "IEC code gives diameter and height (e.g. CR2032 = Ø20 × 3.2 mm); negative-cap size scaled from the CR2032 drawing (17 mm reference)."
+ },
+ {
+  "slug": "battery-cr2032",
+  "name": "CR2032 lithium coin cell",
+  "family": "Coin & button cells",
+  "standard": "IEC CR2032",
+  "category": "Batteries",
+  "tris": 7424,
+  "glb": "models/battery-cr2032.glb",
+  "thumb": "thumbs/battery-cr2032.jpg",
+  "sources": [
+   {
+    "label": "CR2032 datasheet — Ø20.0 × 3.2 mm, (17) mm negative face",
+    "url": "https://www.murata.com/products/productdata/8808561147934/CR2032-DATASHEET.pdf"
+   },
+   {
+    "label": "Wikipedia — List of battery sizes (IEC/ANSI dimensions)",
+    "url": "https://en.wikipedia.org/wiki/List_of_battery_sizes"
+   }
+  ],
+  "orbit": "20deg 40deg auto",
+  "key": "Ø20 × 3.2 mm · 3 V",
+  "keywords": "cr2032 2032 coin cell lithium button 3v watch motherboard key fob battery",
+  "summary": "CR2032 lithium coin cell lying flat, negative side up: stainless positive can crimped over a dark plastic gasket ring around the raised negative cap.",
+  "specs": [
+   [
+    "Chemistry",
+    "Lithium-manganese dioxide"
+   ],
+   [
+    "Nominal voltage",
+    "3 V"
+   ],
+   [
+    "Diameter",
+    "20 mm"
+   ],
+   [
+    "Height",
+    "3.2 mm"
+   ],
+   [
+    "− cap diameter (modelled)",
+    "17 mm"
+   ],
+   [
+    "Origin",
+    "Bottom centre (+ can face)"
+   ]
+  ],
+  "reference": "IEC code gives diameter and height (e.g. CR2032 = Ø20 × 3.2 mm); negative-cap size scaled from the CR2032 drawing (17 mm reference)."
+ },
+ {
+  "slug": "battery-cr2430",
+  "name": "CR2430 lithium coin cell",
+  "family": "Coin & button cells",
+  "standard": "IEC CR2430",
+  "category": "Batteries",
+  "tris": 7424,
+  "glb": "models/battery-cr2430.glb",
+  "thumb": "thumbs/battery-cr2430.jpg",
+  "sources": [
+   {
+    "label": "CR2032 datasheet — Ø20.0 × 3.2 mm, (17) mm negative face",
+    "url": "https://www.murata.com/products/productdata/8808561147934/CR2032-DATASHEET.pdf"
+   },
+   {
+    "label": "Wikipedia — List of battery sizes (IEC/ANSI dimensions)",
+    "url": "https://en.wikipedia.org/wiki/List_of_battery_sizes"
+   }
+  ],
+  "orbit": "20deg 40deg auto",
+  "key": "Ø24.5 × 3 mm · 3 V",
+  "keywords": "cr2430 2430 coin cell lithium button 3v watch motherboard key fob battery",
+  "summary": "CR2430 lithium coin cell lying flat, negative side up: stainless positive can crimped over a dark plastic gasket ring around the raised negative cap.",
+  "specs": [
+   [
+    "Chemistry",
+    "Lithium-manganese dioxide"
+   ],
+   [
+    "Nominal voltage",
+    "3 V"
+   ],
+   [
+    "Diameter",
+    "24.5 mm"
+   ],
+   [
+    "Height",
+    "3 mm"
+   ],
+   [
+    "− cap diameter (modelled)",
+    "20.82 mm"
+   ],
+   [
+    "Origin",
+    "Bottom centre (+ can face)"
+   ]
+  ],
+  "reference": "IEC code gives diameter and height (e.g. CR2032 = Ø20 × 3.2 mm); negative-cap size scaled from the CR2032 drawing (17 mm reference)."
+ },
+ {
+  "slug": "battery-cr2450",
+  "name": "CR2450 lithium coin cell",
+  "family": "Coin & button cells",
+  "standard": "IEC CR2450",
+  "category": "Batteries",
+  "tris": 7424,
+  "glb": "models/battery-cr2450.glb",
+  "thumb": "thumbs/battery-cr2450.jpg",
+  "sources": [
+   {
+    "label": "CR2032 datasheet — Ø20.0 × 3.2 mm, (17) mm negative face",
+    "url": "https://www.murata.com/products/productdata/8808561147934/CR2032-DATASHEET.pdf"
+   },
+   {
+    "label": "Wikipedia — List of battery sizes (IEC/ANSI dimensions)",
+    "url": "https://en.wikipedia.org/wiki/List_of_battery_sizes"
+   }
+  ],
+  "orbit": "20deg 40deg auto",
+  "key": "Ø24.5 × 5 mm · 3 V",
+  "keywords": "cr2450 2450 coin cell lithium button 3v watch motherboard key fob battery",
+  "summary": "CR2450 lithium coin cell lying flat, negative side up: stainless positive can crimped over a dark plastic gasket ring around the raised negative cap.",
+  "specs": [
+   [
+    "Chemistry",
+    "Lithium-manganese dioxide"
+   ],
+   [
+    "Nominal voltage",
+    "3 V"
+   ],
+   [
+    "Diameter",
+    "24.5 mm"
+   ],
+   [
+    "Height",
+    "5 mm"
+   ],
+   [
+    "− cap diameter (modelled)",
+    "20.82 mm"
+   ],
+   [
+    "Origin",
+    "Bottom centre (+ can face)"
+   ]
+  ],
+  "reference": "IEC code gives diameter and height (e.g. CR2032 = Ø20 × 3.2 mm); negative-cap size scaled from the CR2032 drawing (17 mm reference)."
+ },
+ {
+  "slug": "battery-cr2477",
+  "name": "CR2477 lithium coin cell",
+  "family": "Coin & button cells",
+  "standard": "IEC CR2477",
+  "category": "Batteries",
+  "tris": 7424,
+  "glb": "models/battery-cr2477.glb",
+  "thumb": "thumbs/battery-cr2477.jpg",
+  "sources": [
+   {
+    "label": "CR2032 datasheet — Ø20.0 × 3.2 mm, (17) mm negative face",
+    "url": "https://www.murata.com/products/productdata/8808561147934/CR2032-DATASHEET.pdf"
+   },
+   {
+    "label": "Wikipedia — List of battery sizes (IEC/ANSI dimensions)",
+    "url": "https://en.wikipedia.org/wiki/List_of_battery_sizes"
+   }
+  ],
+  "orbit": "20deg 40deg auto",
+  "key": "Ø24.5 × 7.7 mm · 3 V",
+  "keywords": "cr2477 2477 coin cell lithium button 3v watch motherboard key fob battery",
+  "summary": "CR2477 lithium coin cell lying flat, negative side up: stainless positive can crimped over a dark plastic gasket ring around the raised negative cap.",
+  "specs": [
+   [
+    "Chemistry",
+    "Lithium-manganese dioxide"
+   ],
+   [
+    "Nominal voltage",
+    "3 V"
+   ],
+   [
+    "Diameter",
+    "24.5 mm"
+   ],
+   [
+    "Height",
+    "7.7 mm"
+   ],
+   [
+    "− cap diameter (modelled)",
+    "20.82 mm"
+   ],
+   [
+    "Origin",
+    "Bottom centre (+ can face)"
+   ]
+  ],
+  "reference": "IEC code gives diameter and height (e.g. CR2032 = Ø20 × 3.2 mm); negative-cap size scaled from the CR2032 drawing (17 mm reference)."
+ },
+ {
+  "slug": "battery-lr44",
+  "name": "LR44 / AG13 button cell",
+  "family": "Coin & button cells",
+  "standard": "IEC LR1154 (LR44)",
+  "category": "Batteries",
+  "tris": 7424,
+  "glb": "models/battery-lr44.glb",
+  "thumb": "thumbs/battery-lr44.jpg",
+  "sources": [
+   {
+    "label": "Wikipedia — List of battery sizes (IEC/ANSI dimensions)",
+    "url": "https://en.wikipedia.org/wiki/List_of_battery_sizes"
+   },
+   {
+    "label": "IEC 60086-2 Primary batteries — physical & electrical specifications (preview)",
+    "url": "https://webstore.iec.ch/p-preview/info_iec60086-2%7Bed11.0%7Den.pdf"
+   }
+  ],
+  "orbit": "20deg 40deg auto",
+  "key": "Ø11.6 × 5.4 mm · 1.5 V",
+  "keywords": "lr44 ag13 a76 357 lr1154 button cell battery",
+  "summary": "LR44 / AG13 button cell lying flat, negative side up: stainless positive can crimped over a dark plastic gasket ring around the raised negative cap.",
+  "specs": [
+   [
+    "Chemistry",
+    "Alkaline"
+   ],
+   [
+    "Nominal voltage",
+    "1.5 V"
+   ],
+   [
+    "Diameter",
+    "11.6 mm"
+   ],
+   [
+    "Height",
+    "5.4 mm"
+   ],
+   [
+    "− cap diameter (modelled)",
+    "7.66 mm"
+   ],
+   [
+    "Origin",
+    "Bottom centre (+ can face)"
+   ]
+  ],
+  "reference": "IEC code gives diameter and height (e.g. CR2032 = Ø20 × 3.2 mm); negative-cap size scaled from the CR2032 drawing (17 mm reference)."
+ },
+ {
+  "slug": "battery-lr41",
+  "name": "LR41 / AG3 button cell",
+  "family": "Coin & button cells",
+  "standard": "IEC LR736 (LR41)",
+  "category": "Batteries",
+  "tris": 7424,
+  "glb": "models/battery-lr41.glb",
+  "thumb": "thumbs/battery-lr41.jpg",
+  "sources": [
+   {
+    "label": "Wikipedia — List of battery sizes (IEC/ANSI dimensions)",
+    "url": "https://en.wikipedia.org/wiki/List_of_battery_sizes"
+   },
+   {
+    "label": "IEC 60086-2 Primary batteries — physical & electrical specifications (preview)",
+    "url": "https://webstore.iec.ch/p-preview/info_iec60086-2%7Bed11.0%7Den.pdf"
+   }
+  ],
+  "orbit": "20deg 40deg auto",
+  "key": "Ø7.9 × 3.6 mm · 1.5 V",
+  "keywords": "lr41 ag3 392 192 lr736 button cell thermometer battery",
+  "summary": "LR41 / AG3 button cell lying flat, negative side up: stainless positive can crimped over a dark plastic gasket ring around the raised negative cap.",
+  "specs": [
+   [
+    "Chemistry",
+    "Alkaline"
+   ],
+   [
+    "Nominal voltage",
+    "1.5 V"
+   ],
+   [
+    "Diameter",
+    "7.9 mm"
+   ],
+   [
+    "Height",
+    "3.6 mm"
+   ],
+   [
+    "− cap diameter (modelled)",
+    "5.21 mm"
+   ],
+   [
+    "Origin",
+    "Bottom centre (+ can face)"
+   ]
+  ],
+  "reference": "IEC code gives diameter and height (e.g. CR2032 = Ø20 × 3.2 mm); negative-cap size scaled from the CR2032 drawing (17 mm reference)."
+ },
+ {
+  "slug": "battery-sr626sw",
+  "name": "SR626SW / 377 watch cell",
+  "family": "Coin & button cells",
+  "standard": "IEC SR626",
+  "category": "Batteries",
+  "tris": 7424,
+  "glb": "models/battery-sr626sw.glb",
+  "thumb": "thumbs/battery-sr626sw.jpg",
+  "sources": [
+   {
+    "label": "Wikipedia — List of battery sizes (IEC/ANSI dimensions)",
+    "url": "https://en.wikipedia.org/wiki/List_of_battery_sizes"
+   },
+   {
+    "label": "IEC 60086-2 Primary batteries — physical & electrical specifications (preview)",
+    "url": "https://webstore.iec.ch/p-preview/info_iec60086-2%7Bed11.0%7Den.pdf"
+   }
+  ],
+  "orbit": "20deg 40deg auto",
+  "key": "Ø6.8 × 2.6 mm · 1.55 V",
+  "keywords": "sr626sw 377 376 ag4 sr626 watch battery battery",
+  "summary": "SR626SW / 377 watch cell lying flat, negative side up: stainless positive can crimped over a dark plastic gasket ring around the raised negative cap.",
+  "specs": [
+   [
+    "Chemistry",
+    "Silver oxide"
+   ],
+   [
+    "Nominal voltage",
+    "1.55 V"
+   ],
+   [
+    "Diameter",
+    "6.8 mm"
+   ],
+   [
+    "Height",
+    "2.6 mm"
+   ],
+   [
+    "− cap diameter (modelled)",
+    "4.49 mm"
+   ],
+   [
+    "Origin",
+    "Bottom centre (+ can face)"
+   ]
+  ],
+  "reference": "IEC code gives diameter and height (e.g. CR2032 = Ø20 × 3.2 mm); negative-cap size scaled from the CR2032 drawing (17 mm reference)."
+ },
+ {
+  "slug": "battery-lr1130",
+  "name": "LR1130 / AG10 button cell",
+  "family": "Coin & button cells",
+  "standard": "IEC LR1130 (LR54)",
+  "category": "Batteries",
+  "tris": 7424,
+  "glb": "models/battery-lr1130.glb",
+  "thumb": "thumbs/battery-lr1130.jpg",
+  "sources": [
+   {
+    "label": "Wikipedia — List of battery sizes (IEC/ANSI dimensions)",
+    "url": "https://en.wikipedia.org/wiki/List_of_battery_sizes"
+   },
+   {
+    "label": "IEC 60086-2 Primary batteries — physical & electrical specifications (preview)",
+    "url": "https://webstore.iec.ch/p-preview/info_iec60086-2%7Bed11.0%7Den.pdf"
+   }
+  ],
+  "orbit": "20deg 40deg auto",
+  "key": "Ø11.6 × 3.05 mm · 1.5 V",
+  "keywords": "lr1130 ag10 389 390 lr54 button cell calculator battery",
+  "summary": "LR1130 / AG10 button cell lying flat, negative side up: stainless positive can crimped over a dark plastic gasket ring around the raised negative cap.",
+  "specs": [
+   [
+    "Chemistry",
+    "Alkaline"
+   ],
+   [
+    "Nominal voltage",
+    "1.5 V"
+   ],
+   [
+    "Diameter",
+    "11.6 mm"
+   ],
+   [
+    "Height",
+    "3.05 mm"
+   ],
+   [
+    "− cap diameter (modelled)",
+    "7.66 mm"
+   ],
+   [
+    "Origin",
+    "Bottom centre (+ can face)"
+   ]
+  ],
+  "reference": "IEC code gives diameter and height (e.g. CR2032 = Ø20 × 3.2 mm); negative-cap size scaled from the CR2032 drawing (17 mm reference)."
+ },
+ {
+  "slug": "battery-9v-pp3",
+  "name": "9 V PP3 battery (6LR61)",
+  "family": "Rectangular batteries",
+  "standard": "IEC 6LR61 / ANSI 1604A",
+  "category": "Batteries",
+  "tris": 7544,
+  "glb": "models/battery-9v-pp3.glb",
+  "thumb": "thumbs/battery-9v-pp3.jpg",
+  "sources": [
+   {
+    "label": "6LR61 datasheet (Farnell) — 26.5 × 17.5 × 48.5 mm, 12.7 mm terminal centres",
+    "url": "https://www.farnell.com/datasheets/86314.pdf"
+   },
+   {
+    "label": "6LR61 datasheet (Adafruit)",
+    "url": "https://cdn-shop.adafruit.com/product-files/1321/6LR61.pdf"
+   },
+   {
+    "label": "Wikipedia — List of battery sizes (IEC/ANSI dimensions)",
+    "url": "https://en.wikipedia.org/wiki/List_of_battery_sizes"
+   }
+  ],
+  "orbit": "20deg 70deg auto",
+  "key": "26.5 × 17.5 × 48.5 mm · 9 V · snaps 12.7 mm",
+  "keywords": "9v pp3 6lr61 1604a e-block transistor radio smoke alarm battery snap",
+  "summary": "Rectangular 9 V battery at IEC 6LR61 maximum size: painted steel jacket with rolled seams, plastic top plate, small round male (+) stud and larger octagonal female (−) socket on 12.7 mm centres.",
+  "specs": [
+   [
+    "Chemistry",
+    "Alkaline (6 cells)"
+   ],
+   [
+    "Nominal voltage",
+    "9 V"
+   ],
+   [
+    "Length × width",
+    "26.5 × 17.5 mm"
+   ],
+   [
+    "Height incl. terminals",
+    "48.5 mm"
+   ],
+   [
+    "Terminal centres",
+    "12.7 mm"
+   ],
+   [
+    "+ terminal",
+    "Male stud, Ø6.1 mm base"
+   ],
+   [
+    "− terminal",
+    "Female octagon, 8.4 mm A/F"
+   ],
+   [
+    "Origin",
+    "Bottom centre"
+   ]
+  ],
+  "reference": "Body and 12.7 ± 0.25 mm terminal spacing from the 6LR61 datasheet; snap stud/socket proportions typical."
+ },
+ {
+  "slug": "battery-3lr12",
+  "name": "4.5 V flat battery (3LR12)",
+  "family": "Rectangular batteries",
+  "standard": "IEC 3LR12",
+  "category": "Batteries",
+  "tris": 416,
+  "glb": "models/battery-3lr12.glb",
+  "thumb": "thumbs/battery-3lr12.jpg",
+  "sources": [
+   {
+    "label": "3LR12 datasheet (RS) — 62 × 22 × 67 mm",
+    "url": "https://docs.rs-online.com/3bb4/A700000016242148.pdf"
+   },
+   {
+    "label": "3LR12 overview — short tab +, long tab −, 6–7 mm wide",
+    "url": "https://batteryequivalents.com/3lr12-4-5-volts-flat-battery.html"
+   },
+   {
+    "label": "Wikipedia — List of battery sizes (IEC/ANSI dimensions)",
+    "url": "https://en.wikipedia.org/wiki/List_of_battery_sizes"
+   }
+  ],
+  "orbit": "20deg 70deg auto",
+  "key": "62 × 22 × 67 mm · 4.5 V",
+  "keywords": "3lr12 3r12 4.5v flat battery pocket lamp mn1203 brass tabs",
+  "summary": "4.5 V flat pack (three R12 cells in series) at IEC 3LR12 maximum size, with plain unbranded wrapper and the two brass strip terminals: short = positive, long = negative.",
+  "specs": [
+   [
+    "Chemistry",
+    "Alkaline (3 cells)"
+   ],
+   [
+    "Nominal voltage",
+    "4.5 V"
+   ],
+   [
+    "Body",
+    "62 × 22 × 67 mm"
+   ],
+   [
+    "Tab width",
+    "6.5 mm"
+   ],
+   [
+    "+ tab (short)",
+    "9 mm"
+   ],
+   [
+    "− tab (long)",
+    "26 mm"
+   ],
+   [
+    "Origin",
+    "Bottom centre"
+   ]
+  ],
+  "reference": "Body from the 3LR12 datasheet; tab widths 6–7 mm per reference; tab lengths approximate."
+ }
+]
