@@ -1,0 +1,770 @@
+[
+ {
+  "slug": "sports-football-soccer-size5",
+  "name": "Football (soccer) ball, size 5",
+  "family": "Balls - football (soccer)",
+  "standard": "IFAB Laws of the Game, Law 2",
+  "category": "Sports",
+  "key": "Ø220 mm · circumference 69.0 cm (68-70 cm)",
+  "keywords": "soccer ball football size 5 truncated icosahedron 32 panel",
+  "summary": "Classic 32-panel football (12 black pentagons, 20 white hexagons on a truncated icosahedron), size 5, at the mid-range circumference of 69.0 cm. Panel seams are modelled as shallow stitched grooves; no logos.",
+  "specs": [
+   [
+    "Circumference",
+    "69.0 cm (allowed 68-70 cm)"
+   ],
+   [
+    "Diameter",
+    "219.6 mm"
+   ],
+   [
+    "Panels",
+    "32 (12 pentagons + 20 hexagons)"
+   ],
+   [
+    "Seam groove",
+    "≈3.4 mm wide × 1.1 mm deep"
+   ],
+   [
+    "Weight (size 5 rule)",
+    "410-450 g"
+   ],
+   [
+    "Origin",
+    "Ball centre"
+   ]
+  ],
+  "tris": 36480,
+  "glb": "models/sports-football-soccer-size5.glb",
+  "thumb": "thumbs/sports-football-soccer-size5.jpg",
+  "orbit": "20deg 70deg auto",
+  "sources": [
+   {
+    "label": "IFAB Laws of the Game - Law 2 The Ball",
+    "url": "https://www.theifab.com/laws/chapter/22/section/32"
+   },
+   {
+    "label": "Football ball sizes 3/4/5 circumference chart",
+    "url": "https://www.adidas.co.uk/blog/892669-football-ball-sizes-what-size-do-i-need"
+   }
+  ],
+  "reference": "IFAB Law 2: 68-70 cm circumference, 410-450 g."
+ },
+ {
+  "slug": "sports-football-soccer-size4",
+  "name": "Football (soccer) ball, size 4",
+  "family": "Balls - football (soccer)",
+  "standard": "Youth size (circumference per size chart)",
+  "category": "Sports",
+  "key": "Ø205 mm · circumference 64.5 cm (63-66 cm)",
+  "keywords": "soccer ball football size 4 truncated icosahedron 32 panel",
+  "summary": "Classic 32-panel football (12 black pentagons, 20 white hexagons on a truncated icosahedron), size 4, at the mid-range circumference of 64.5 cm. Panel seams are modelled as shallow stitched grooves; no logos.",
+  "specs": [
+   [
+    "Circumference",
+    "64.5 cm (allowed 63-66 cm)"
+   ],
+   [
+    "Diameter",
+    "205.3 mm"
+   ],
+   [
+    "Panels",
+    "32 (12 pentagons + 20 hexagons)"
+   ],
+   [
+    "Seam groove",
+    "≈3.4 mm wide × 1.1 mm deep"
+   ],
+   [
+    "Weight (size 5 rule)",
+    "lighter than size 5"
+   ],
+   [
+    "Origin",
+    "Ball centre"
+   ]
+  ],
+  "tris": 36480,
+  "glb": "models/sports-football-soccer-size4.glb",
+  "thumb": "thumbs/sports-football-soccer-size4.jpg",
+  "orbit": "20deg 70deg auto",
+  "sources": [
+   {
+    "label": "Football ball sizes 3/4/5 circumference chart",
+    "url": "https://www.adidas.co.uk/blog/892669-football-ball-sizes-what-size-do-i-need"
+   },
+   {
+    "label": "IFAB Laws of the Game - Law 2 The Ball",
+    "url": "https://www.theifab.com/laws/chapter/22/section/32"
+   }
+  ],
+  "reference": "Size 4 circumference range 63-66 cm from the size chart; modelled at mid-range."
+ },
+ {
+  "slug": "sports-football-soccer-size3",
+  "name": "Football (soccer) ball, size 3",
+  "family": "Balls - football (soccer)",
+  "standard": "Youth size (circumference per size chart)",
+  "category": "Sports",
+  "key": "Ø189 mm · circumference 59.5 cm (58-61 cm)",
+  "keywords": "soccer ball football size 3 truncated icosahedron 32 panel",
+  "summary": "Classic 32-panel football (12 black pentagons, 20 white hexagons on a truncated icosahedron), size 3, at the mid-range circumference of 59.5 cm. Panel seams are modelled as shallow stitched grooves; no logos.",
+  "specs": [
+   [
+    "Circumference",
+    "59.5 cm (allowed 58-61 cm)"
+   ],
+   [
+    "Diameter",
+    "189.4 mm"
+   ],
+   [
+    "Panels",
+    "32 (12 pentagons + 20 hexagons)"
+   ],
+   [
+    "Seam groove",
+    "≈3.4 mm wide × 1.1 mm deep"
+   ],
+   [
+    "Weight (size 5 rule)",
+    "lighter than size 5"
+   ],
+   [
+    "Origin",
+    "Ball centre"
+   ]
+  ],
+  "tris": 36480,
+  "glb": "models/sports-football-soccer-size3.glb",
+  "thumb": "thumbs/sports-football-soccer-size3.jpg",
+  "orbit": "20deg 70deg auto",
+  "sources": [
+   {
+    "label": "Football ball sizes 3/4/5 circumference chart",
+    "url": "https://www.adidas.co.uk/blog/892669-football-ball-sizes-what-size-do-i-need"
+   },
+   {
+    "label": "IFAB Laws of the Game - Law 2 The Ball",
+    "url": "https://www.theifab.com/laws/chapter/22/section/32"
+   }
+  ],
+  "reference": "Size 3 circumference range 58-61 cm from the size chart; modelled at mid-range."
+ },
+ {
+  "slug": "sports-basketball-size7",
+  "name": "Basketball, size 7",
+  "family": "Balls - basketball",
+  "standard": "FIBA Official Basketball Rules - Basketball Equipment",
+  "category": "Sports",
+  "key": "Ø242 mm · circumference 760.0 mm (750-770 mm)",
+  "keywords": "basketball size 7 fiba 8 panel channel pebbled",
+  "summary": "8-panel basketball (two crossing great-circle channels plus two curved side channels) at FIBA mid-range circumference. Black channels 6.0 mm wide (FIBA max 6.35 mm) and ~0.9 mm deep; pebbled orange surface baked into the normal map.",
+  "specs": [
+   [
+    "Circumference",
+    "760.0 mm (FIBA 750-770 mm)"
+   ],
+   [
+    "Diameter",
+    "241.9 mm"
+   ],
+   [
+    "Weight (FIBA)",
+    "580-620 g"
+   ],
+   [
+    "Channel width",
+    "6.0 mm (max 6.35 mm)"
+   ],
+   [
+    "Panels",
+    "8"
+   ],
+   [
+    "Origin",
+    "Ball centre"
+   ]
+  ],
+  "tris": 36480,
+  "glb": "models/sports-basketball-size7.glb",
+  "thumb": "thumbs/sports-basketball-size7.jpg",
+  "orbit": "20deg 70deg auto",
+  "sources": [
+   {
+    "label": "FIBA Official Basketball Rules 2026 - Basketball Equipment",
+    "url": "https://assets.fiba.basketball/image/upload/documents-corporate-fiba-official-rules-2026-equipment-v1-0.pdf"
+   }
+  ],
+  "reference": "FIBA Official Basketball Rules 2026, Basketball Equipment: ball circumference/weight by size, seams <= 6.35 mm."
+ },
+ {
+  "slug": "sports-basketball-size6",
+  "name": "Basketball, size 6",
+  "family": "Balls - basketball",
+  "standard": "FIBA Official Basketball Rules - Basketball Equipment",
+  "category": "Sports",
+  "key": "Ø230 mm · circumference 722.5 mm (715-730 mm)",
+  "keywords": "basketball size 6 fiba 8 panel channel pebbled",
+  "summary": "8-panel basketball (two crossing great-circle channels plus two curved side channels) at FIBA mid-range circumference. Black channels 6.0 mm wide (FIBA max 6.35 mm) and ~0.9 mm deep; pebbled orange surface baked into the normal map.",
+  "specs": [
+   [
+    "Circumference",
+    "722.5 mm (FIBA 715-730 mm)"
+   ],
+   [
+    "Diameter",
+    "230.0 mm"
+   ],
+   [
+    "Weight (FIBA)",
+    "510-550 g"
+   ],
+   [
+    "Channel width",
+    "6.0 mm (max 6.35 mm)"
+   ],
+   [
+    "Panels",
+    "8"
+   ],
+   [
+    "Origin",
+    "Ball centre"
+   ]
+  ],
+  "tris": 36480,
+  "glb": "models/sports-basketball-size6.glb",
+  "thumb": "thumbs/sports-basketball-size6.jpg",
+  "orbit": "20deg 70deg auto",
+  "sources": [
+   {
+    "label": "FIBA Official Basketball Rules 2026 - Basketball Equipment",
+    "url": "https://assets.fiba.basketball/image/upload/documents-corporate-fiba-official-rules-2026-equipment-v1-0.pdf"
+   }
+  ],
+  "reference": "FIBA Official Basketball Rules 2026, Basketball Equipment: ball circumference/weight by size, seams <= 6.35 mm."
+ },
+ {
+  "slug": "sports-tennis-ball",
+  "name": "Tennis ball (Type 2)",
+  "family": "Balls - tennis",
+  "standard": "ITF Rules of Tennis, Appendix I",
+  "category": "Sports",
+  "key": "Ø67.0 mm (ITF 65.4-68.6 mm) · 56.0-59.4 g",
+  "keywords": "tennis ball itf felt optic yellow type 2 medium",
+  "summary": "Felt-covered tennis ball at the mid ITF size (Type 1/2). The two dog-bone felt pieces meet along the classic closed seam curve, modelled as a 4 mm white rubber seam recessed below the felt; felt fuzz baked into the textures.",
+  "specs": [
+   [
+    "Diameter",
+    "67.0 mm (ITF 6.54-6.86 cm)"
+   ],
+   [
+    "Mass (ITF)",
+    "56.0-59.4 g"
+   ],
+   [
+    "Seam width",
+    "≈4 mm"
+   ],
+   [
+    "Colour",
+    "Optic yellow felt"
+   ],
+   [
+    "Origin",
+    "Ball centre"
+   ]
+  ],
+  "tris": 36480,
+  "glb": "models/sports-tennis-ball.glb",
+  "thumb": "thumbs/sports-tennis-ball.jpg",
+  "orbit": "20deg 70deg auto",
+  "sources": [
+   {
+    "label": "ITF Rules of Tennis 2026 - Appendix I (The Ball)",
+    "url": "https://www.world.tennis/media/7221/2026-rules-of-tennis-english.pdf"
+   }
+  ],
+  "reference": "ITF Rules of Tennis 2026, Appendix I: Type 1/2 size 6.54-6.86 cm, mass 56.0-59.4 g."
+ },
+ {
+  "slug": "sports-baseball",
+  "name": "Baseball",
+  "family": "Balls - baseball & softball",
+  "standard": "Official Baseball Rules 3.01",
+  "category": "Sports",
+  "key": "circumference 9.125 in (9-9.25 in) · Ø73.8 mm · 108 double stitches",
+  "keywords": "baseball hardball mlb rule 3.01 stitches red figure 8 cover",
+  "summary": "Regulation baseball: two figure-8 white leather cover pieces joined by 108 double red stitches. Seam groove, raised stitches and leather grain are geometry plus baked normal/colour maps; no logos or stamps.",
+  "specs": [
+   [
+    "Circumference",
+    "9.125 in / 231.8 mm (rule 9-9.25 in)"
+   ],
+   [
+    "Diameter",
+    "73.8 mm"
+   ],
+   [
+    "Weight (rule)",
+    "5-5.25 oz (142-149 g)"
+   ],
+   [
+    "Stitches",
+    "108 double stitches (red)"
+   ],
+   [
+    "Origin",
+    "Ball centre"
+   ]
+  ],
+  "tris": 36480,
+  "glb": "models/sports-baseball.glb",
+  "thumb": "thumbs/sports-baseball.jpg",
+  "orbit": "20deg 70deg auto",
+  "sources": [
+   {
+    "label": "Official Baseball Rules 3.01 The Ball",
+    "url": "https://baseballrulesacademy.com/official-rule/mlb/3-01-the-ball/"
+   },
+   {
+    "label": "Topend Sports - sports ball size comparison",
+    "url": "https://www.topendsports.com/resources/equipment/ball-size.htm"
+   }
+  ],
+  "reference": "Official Baseball Rules 3.01: 5-5.25 oz, 9-9.25 in circumference; modelled at mid-range."
+ },
+ {
+  "slug": "sports-softball-12in",
+  "name": "Softball, 12 inch (fastpitch)",
+  "family": "Balls - baseball & softball",
+  "standard": "International softball standard (12 in ball)",
+  "category": "Sports",
+  "key": "circumference 12.0 in (304.8 mm) · Ø97.0 mm",
+  "keywords": "softball 12 inch fastpitch optic yellow red stitches",
+  "summary": "12-inch fastpitch softball with optic-yellow cover and red stitching along the figure-8 seam (stitch count shown, 88 double stitches, is typical; rules fix size and weight).",
+  "specs": [
+   [
+    "Circumference",
+    "12.0 in / 304.8 mm"
+   ],
+   [
+    "Diameter",
+    "97.0 mm"
+   ],
+   [
+    "Weight",
+    "6.25-7 oz (177-198 g)"
+   ],
+   [
+    "Stitches",
+    "88 double (red)"
+   ],
+   [
+    "Origin",
+    "Ball centre"
+   ]
+  ],
+  "tris": 36480,
+  "glb": "models/sports-softball-12in.glb",
+  "thumb": "thumbs/sports-softball-12in.jpg",
+  "orbit": "20deg 70deg auto",
+  "sources": [
+   {
+    "label": "Softball (12 in) dimensions",
+    "url": "https://dimensions.com/element/softball"
+   },
+   {
+    "label": "Topend Sports - sports ball size comparison",
+    "url": "https://www.topendsports.com/resources/equipment/ball-size.htm"
+   }
+  ],
+  "reference": "12 in circumference, 9.7 cm diameter, 177-198 g (dimensions.com, International Softball Federation standard)."
+ },
+ {
+  "slug": "sports-volleyball",
+  "name": "Volleyball (indoor, 18-panel)",
+  "family": "Balls - volleyball",
+  "standard": "FIVB Official Volleyball Rules, Rule 3",
+  "category": "Sports",
+  "key": "circumference 66.0 cm (65-67 cm) · Ø210 mm",
+  "keywords": "volleyball indoor 18 panel fivb white",
+  "summary": "Indoor volleyball with the classic 18-panel layout (six groups of three strips, each group at right angles to its neighbours), uniform light colour as the rules allow.",
+  "specs": [
+   [
+    "Circumference",
+    "66.0 cm (FIVB 65-67 cm)"
+   ],
+   [
+    "Diameter",
+    "210.1 mm"
+   ],
+   [
+    "Weight (FIVB)",
+    "260-280 g"
+   ],
+   [
+    "Panels",
+    "18"
+   ],
+   [
+    "Origin",
+    "Ball centre"
+   ]
+  ],
+  "tris": 36480,
+  "glb": "models/sports-volleyball.glb",
+  "thumb": "thumbs/sports-volleyball.jpg",
+  "orbit": "20deg 70deg auto",
+  "sources": [
+   {
+    "label": "FIVB Official Volleyball Rules - Rule 3 Balls (circumference/weight)",
+    "url": "https://worldofvolley.com/latest_news/70681/official-volleyball-rules-part-6-facilities-and-equipment-balls.html"
+   },
+   {
+    "label": "FIVB Official Volleyball Rules",
+    "url": "https://www.fivb.com/volleyball/the-game/official-volleyball-rules/"
+   }
+  ],
+  "reference": "FIVB Rule 3.1: circumference 65-67 cm, weight 260-280 g; modelled at mid-range."
+ },
+ {
+  "slug": "sports-table-tennis-ball",
+  "name": "Table tennis ball (40 mm)",
+  "family": "Balls - table tennis",
+  "standard": "ITTF Laws of Table Tennis, Law 2.3",
+  "category": "Sports",
+  "key": "Ø40.0 mm · 2.7 g · white, matt",
+  "keywords": "table tennis ping pong ball 40mm ittf white",
+  "summary": "40 mm table-tennis ball, white and matt as Law 2.3 requires, with the faint equatorial seam ridge of a two-half plastic ball.",
+  "specs": [
+   [
+    "Diameter",
+    "40 mm"
+   ],
+   [
+    "Mass",
+    "2.7 g"
+   ],
+   [
+    "Colour",
+    "White (or orange), matt"
+   ],
+   [
+    "Origin",
+    "Ball centre"
+   ]
+  ],
+  "tris": 36480,
+  "glb": "models/sports-table-tennis-ball.glb",
+  "thumb": "thumbs/sports-table-tennis-ball.jpg",
+  "orbit": "20deg 70deg auto",
+  "sources": [
+   {
+    "label": "Laws of Table Tennis 2026-27, Law 2.3 The Ball",
+    "url": "https://www.tabletennisengland.co.uk/content/uploads/2026/07/Laws-of-Table-Tennis-2026-27.pdf"
+   },
+   {
+    "label": "Topend Sports - sports ball size comparison",
+    "url": "https://www.topendsports.com/resources/equipment/ball-size.htm"
+   }
+  ],
+  "reference": "Laws of Table Tennis 2026-27, Law 2.3: 40 mm, 2.7 g, white or orange, matt."
+ },
+ {
+  "slug": "sports-cricket-ball",
+  "name": "Cricket ball (men's, red leather)",
+  "family": "Balls - cricket",
+  "standard": "MCC Laws of Cricket, Law 4",
+  "category": "Sports",
+  "key": "circumference 22.65 cm (22.4-22.9 cm) · 155.9-163 g",
+  "keywords": "cricket ball red leather seam mcc law 4",
+  "summary": "Men's red-leather cricket ball: raised primary seam with six rows of cream stitching and recessed quarter seams on each half.",
+  "specs": [
+   [
+    "Circumference",
+    "22.65 cm (Law 4: 22.4-22.9 cm)"
+   ],
+   [
+    "Diameter",
+    "72.1 mm"
+   ],
+   [
+    "Weight",
+    "155.9-163 g (5.5-5.75 oz)"
+   ],
+   [
+    "Seam",
+    "Raised primary seam, 6 stitch rows"
+   ],
+   [
+    "Origin",
+    "Ball centre"
+   ]
+  ],
+  "tris": 36480,
+  "glb": "models/sports-cricket-ball.glb",
+  "thumb": "thumbs/sports-cricket-ball.jpg",
+  "orbit": "20deg 70deg auto",
+  "sources": [
+   {
+    "label": "MCC Laws of Cricket - Law 4 The Ball",
+    "url": "https://lords.org/mcc/laws/the-ball"
+   },
+   {
+    "label": "Topend Sports - sports ball size comparison",
+    "url": "https://www.topendsports.com/resources/equipment/ball-size.htm"
+   }
+  ],
+  "reference": "MCC Laws of Cricket, Law 4.1 men's ball: 155.9-163 g, 22.4-22.9 cm."
+ },
+ {
+  "slug": "sports-american-football",
+  "name": "American football (full size)",
+  "family": "Balls - American football",
+  "standard": "NFL ball specification",
+  "category": "Sports",
+  "key": "long axis 11.125 in · long circ. 28.25 in · short circ. 21.125 in",
+  "keywords": "american football nfl gridiron pebbled leather laces prolate",
+  "summary": "Full-size American football at mid-tolerance dimensions: four pebble-grain tan leather panels with recessed seams, eight white cross-laces over a longitudinal lace (lace layout representative; the spec fixes size and weight). Profile fitted so the modelled long circumference matches the rule value.",
+  "specs": [
+   [
+    "Long axis",
+    "11.125 in / 282.6 mm (11-11.25 in)"
+   ],
+   [
+    "Long circumference",
+    "28.25 in (28-28.5 in)"
+   ],
+   [
+    "Short circumference",
+    "21.125 in / 536.6 mm (21-21.25 in)"
+   ],
+   [
+    "Weight",
+    "14-15 oz"
+   ],
+   [
+    "Profile",
+    "r = b·sin(t)^1.082 (fitted)"
+   ],
+   [
+    "Origin",
+    "Ball centre, long axis = X"
+   ]
+  ],
+  "tris": 37252,
+  "glb": "models/sports-american-football.glb",
+  "thumb": "thumbs/sports-american-football.jpg",
+  "orbit": "30deg 70deg auto",
+  "sources": [
+   {
+    "label": "NFL Football Operations - the football (dimensions)",
+    "url": "https://operations.nfl.com/football-101/terms-glossary/glossary-terms-list/football"
+   }
+  ],
+  "reference": "NFL football spec: long axis 11-11.25 in, long circumference 28-28.5 in, short circumference 21-21.25 in, 14-15 oz."
+ },
+ {
+  "slug": "sports-golf-ball",
+  "name": "Golf ball (336 dimples)",
+  "family": "Balls - golf",
+  "standard": "R&A / USGA Rules of Equipment, Part 4",
+  "category": "Sports",
+  "key": "Ø42.67 mm (minimum) · 336 dimples · ≤45.93 g",
+  "keywords": "golf ball dimples 336 42.67mm usga r&a",
+  "summary": "Golf ball at the minimum legal diameter with 336 real geometric dimples (3.52 mm across, 0.25 mm deep) in latitude rings on each half and a plain mould parting line at the equator. Dimple pattern is representative - the Rules fix size, weight and symmetry, not the pattern.",
+  "specs": [
+   [
+    "Diameter",
+    "42.67 mm (minimum allowed)"
+   ],
+   [
+    "Weight",
+    "≤45.93 g (1.620 oz)"
+   ],
+   [
+    "Dimples",
+    "336 (rings per half: [1, 6, 12, 18, 23, 27, 31, 33, 17])"
+   ],
+   [
+    "Dimple diameter",
+    "3.52 mm"
+   ],
+   [
+    "Dimple depth",
+    "0.25 mm"
+   ],
+   [
+    "Origin",
+    "Ball centre"
+   ]
+  ],
+  "tris": 33192,
+  "glb": "models/sports-golf-ball.glb",
+  "thumb": "thumbs/sports-golf-ball.jpg",
+  "orbit": "20deg 70deg auto",
+  "sources": [
+   {
+    "label": "R&A Rules of Equipment Part 4 - Conformance of Balls",
+    "url": "https://www.randa.org/roe/the-rules-of-equipment/part-4-conformance-of-balls"
+   }
+  ],
+  "reference": "R&A Rules of Equipment Part 4: diameter not less than 1.680 in (42.67 mm), weight not more than 1.620 oz (45.93 g)."
+ },
+ {
+  "slug": "sports-ice-hockey-puck",
+  "name": "Ice hockey puck",
+  "family": "Pucks - ice hockey",
+  "standard": "IIHF Official Rule Book - Puck",
+  "category": "Sports",
+  "key": "Ø76.2 mm (3 in) × 25.4 mm (1 in) · 156-170 g",
+  "keywords": "ice hockey puck vulcanized rubber 3 inch iihf",
+  "summary": "Regulation ice hockey puck in black vulcanised rubber: flat faces, small edge round and the diamond-knurled grip band on the side (60 diamonds around). No print.",
+  "specs": [
+   [
+    "Diameter",
+    "76.2 mm (3 in)"
+   ],
+   [
+    "Thickness",
+    "25.4 mm (1 in)"
+   ],
+   [
+    "Weight",
+    "156-170 g"
+   ],
+   [
+    "Edge knurl pitch",
+    "3.99 mm"
+   ],
+   [
+    "Origin",
+    "Bottom face centre"
+   ]
+  ],
+  "tris": 44928,
+  "glb": "models/sports-ice-hockey-puck.glb",
+  "thumb": "thumbs/sports-ice-hockey-puck.jpg",
+  "orbit": "30deg 55deg auto",
+  "sources": [
+   {
+    "label": "IIHF Official Rule Book 2026-27 - Puck",
+    "url": "https://test.rulebook.iihf.com/documents/rule-book-2026-27/13"
+   }
+  ],
+  "reference": "IIHF Rule Book 2026-27: puck 2.5 cm thick, 7.6 cm diameter, 156-170 g (3 in × 1 in)."
+ },
+ {
+  "slug": "sports-pickleball-outdoor-40",
+  "name": "Pickleball, outdoor 40-hole",
+  "family": "Balls - pickleball",
+  "standard": "USA Pickleball Equipment Standards, Ball (2.D)",
+  "category": "Sports",
+  "key": "Ø74.2 mm (2.87-2.97 in) · 40 holes Ø7.1 mm",
+  "keywords": "pickleball outdoor 40 holes usa pickleball ball",
+  "summary": "Hollow moulded pickleball at the mid rule diameter with 40 circular holes. Hole size is an estimate (rules don't set it; outdoor holes are smaller than the 0.315 in indoor holes). Wall 1.63 mm, derived from the mid rule mass assuming polyethylene (0.95 g/cm³).",
+  "specs": [
+   [
+    "Diameter",
+    "2.92 in / 74.2 mm (2.87-2.97 in)"
+   ],
+   [
+    "Weight (rule)",
+    "22.1-26.5 g"
+   ],
+   [
+    "Holes",
+    "40 (rule 26-40)"
+   ],
+   [
+    "Hole diameter",
+    "7.1 mm (estimate)"
+   ],
+   [
+    "Wall thickness",
+    "1.63 mm (derived)"
+   ],
+   [
+    "Origin",
+    "Ball centre"
+   ]
+  ],
+  "tris": 13472,
+  "glb": "models/sports-pickleball-outdoor-40.glb",
+  "thumb": "thumbs/sports-pickleball-outdoor-40.jpg",
+  "orbit": "20deg 70deg auto",
+  "sources": [
+   {
+    "label": "USA Pickleball Equipment Standards Manual - Ball (2.D)",
+    "url": "https://www.pickleball.ph/uploads/1/2/5/9/125919777/-_official_equipment_standards_manual.pdf"
+   },
+   {
+    "label": "Pickleball holes: indoor hole 0.315 in; outdoor holes smaller",
+    "url": "https://pickleballunion.com/how-many-holes-in-a-pickleball/"
+   },
+   {
+    "label": "Topend Sports - sports ball size comparison",
+    "url": "https://www.topendsports.com/resources/equipment/ball-size.htm"
+   }
+  ],
+  "reference": "USA Pickleball equipment standards 2.D: 2.87-2.97 in, 22.1-26.5 g, 26-40 circular holes."
+ },
+ {
+  "slug": "sports-pickleball-indoor-26",
+  "name": "Pickleball, indoor 26-hole",
+  "family": "Balls - pickleball",
+  "standard": "USA Pickleball Equipment Standards, Ball (2.D)",
+  "category": "Sports",
+  "key": "Ø74.2 mm (2.87-2.97 in) · 26 holes Ø8.0 mm",
+  "keywords": "pickleball indoor 26 holes usa pickleball ball",
+  "summary": "Hollow moulded pickleball at the mid rule diameter with 26 circular holes. Holes 0.315 in (8.0 mm) as quoted for indoor balls. Wall 1.60 mm, derived from the mid rule mass assuming polyethylene (0.95 g/cm³).",
+  "specs": [
+   [
+    "Diameter",
+    "2.92 in / 74.2 mm (2.87-2.97 in)"
+   ],
+   [
+    "Weight (rule)",
+    "22.1-26.5 g"
+   ],
+   [
+    "Holes",
+    "26 (rule 26-40)"
+   ],
+   [
+    "Hole diameter",
+    "8.0 mm"
+   ],
+   [
+    "Wall thickness",
+    "1.60 mm (derived)"
+   ],
+   [
+    "Origin",
+    "Ball centre"
+   ]
+  ],
+  "tris": 12160,
+  "glb": "models/sports-pickleball-indoor-26.glb",
+  "thumb": "thumbs/sports-pickleball-indoor-26.jpg",
+  "orbit": "20deg 70deg auto",
+  "sources": [
+   {
+    "label": "USA Pickleball Equipment Standards Manual - Ball (2.D)",
+    "url": "https://www.pickleball.ph/uploads/1/2/5/9/125919777/-_official_equipment_standards_manual.pdf"
+   },
+   {
+    "label": "Pickleball holes: indoor hole 0.315 in; outdoor holes smaller",
+    "url": "https://pickleballunion.com/how-many-holes-in-a-pickleball/"
+   },
+   {
+    "label": "Topend Sports - sports ball size comparison",
+    "url": "https://www.topendsports.com/resources/equipment/ball-size.htm"
+   }
+  ],
+  "reference": "USA Pickleball equipment standards 2.D: 2.87-2.97 in, 22.1-26.5 g, 26-40 circular holes."
+ }
+]
