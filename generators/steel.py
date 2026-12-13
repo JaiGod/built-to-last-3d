@@ -91,6 +91,29 @@ def rsq(B, rad):
         pts += arc(cx, cy, rad, a0, a0 + math.pi / 2)[:-1] if rad > 0 else [(cx, cy)]
     return pts
 
+def ear_clip(pts):
+    """Triangulate a simple CCW polygon; returns index triples."""
+    idx = list(range(len(pts))); tris = []
+    def cross(o, a, b): return (a[0]-o[0])*(b[1]-o[1]) - (a[1]-o[1])*(b[0]-o[0])
+    def inside(p, a, b, c):
+        return cross(a, b, p) >= -1e-12 and cross(b, c, p) >= -1e-12 and cross(c, a, p) >= -1e-12
+    guard = 0
+    while len(idx) > 3 and guard < 100000:
+        guard += 1; n = len(idx); best = None
+        for i in range(n):
+            ia, ib, ic = idx[i - 1], idx[i], idx[(i + 1) % n]
+            a, b, c = pts[ia], pts[ib], pts[ic]
+            if cross(a, b, c) <= 1e-12: continue
+            if any(inside(pts[j], a, b, c) for j in idx if j not in (ia, ib, ic)): continue
+            # prefer the fattest ear to avoid slivers
+            l = max((a[0]-b[0])**2+(a[1]-b[1])**2, (b[0]-c[0])**2+(b[1]-c[1])**2, (c[0]-a[0])**2+(c[1]-a[1])**2)
+            q = cross(a, b, c) / l
+            if best is None or q > best[0]: best = (q, i, (ia, ib, ic))
+        if best is None: raise RuntimeError("ear clip failed")
+        tris.append(best[2]); idx.pop(best[1])
+    tris.append(tuple(idx))
+    return tris
+
 def solid_mesh(name, pts_in, mat):
     pts = [(y * IN, z * IN) for (y, z) in pts_in]
     bm = bmesh.new()
@@ -99,7 +122,9 @@ def solid_mesh(name, pts_in, mat):
     n = len(pts)
     for i in range(n):
         bm.faces.new((a[i], a[(i + 1) % n], b[(i + 1) % n], b[i]))
-    bm.faces.new(list(reversed(a))); bm.faces.new(b)
+    if area(pts) < 0: raise RuntimeError("profile not CCW")
+    for (i, j, k) in ear_clip(pts):
+        bm.faces.new((b[i], b[j], b[k])); bm.faces.new((a[k], a[j], a[i]))
     return finish_mesh(bm, name, mat)
 
 def hollow_mesh(name, outer_in, inner_in, mat):
