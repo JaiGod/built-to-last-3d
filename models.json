@@ -1,0 +1,68 @@
+{
+ "models": [
+  {
+   "slug": "cast-iron-skillet",
+   "name": "10¼-inch Cast-Iron Skillet",
+   "family": "Cookware",
+   "category": "Kitchen",
+   "key": "Ø26.0 cm rim · 5.1 cm deep",
+   "keywords": "pan frying pan lodge l8sk3 seasoned",
+   "summary": "Seasoned sand-cast iron skillet with two pour spouts, a teardrop hanging-hole handle with an open underside channel, and an assist lug. Hand-built, not generated.",
+   "reference": "Proportions follow the published specs of the Lodge L8SK3. No branding or casting marks reproduced.",
+   "specs": [
+    [
+     "Rim diameter",
+     "10.25 in · 26.0 cm"
+    ],
+    [
+     "Cooking surface",
+     "8 in · 20.3 cm"
+    ],
+    [
+     "Depth",
+     "2 in · 5.1 cm"
+    ],
+    [
+     "Overall length",
+     "16 in · 40.6 cm"
+    ],
+    [
+     "Wall / floor",
+     "≈ 5.6 mm / 5.5 mm"
+    ],
+    [
+     "Real weight",
+     "5.35 lb · 2.4 kg"
+    ],
+    [
+     "Material",
+     "Seasoned cast iron, baked 2K PBR maps"
+    ]
+   ],
+   "tris": 29128,
+   "glb": "models/cast-iron-skillet.glb",
+   "blend": "blend/cast-iron-skillet.blend",
+   "thumb": "thumbs/cast-iron-skillet.jpg",
+   "renders": [
+    "renders/cast-iron-skillet_hero.jpg",
+    "renders/cast-iron-skillet_top.jpg",
+    "renders/cast-iron-skillet_handle.jpg"
+   ],
+   "orbit": "30deg 60deg auto",
+   "sources": [
+    {
+     "label": "Chef Supplies — Lodge 10.25\" skillet specs",
+     "url": "https://www.chefsupplies.ca/collections/items-over-50/products/lodge-10-25-cast-iron-skillet"
+    },
+    {
+     "label": "Dimensions.com — Cast Iron Skillet 10.25\"",
+     "url": "https://www.dimensions.com/element/cast-iron-skillet-10-inch-lodge"
+    },
+    {
+     "label": "WebstaurantStore — Lodge L8SK3 specs",
+     "url": "https://www.webstaurantstore.com/lodge-l8sk3-10-1-4-pre-seasoned-cast-iron-skillet/530L8SK3.html"
+    }
+   ]
+  }
+ ]
+}

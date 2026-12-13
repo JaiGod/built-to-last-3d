@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Built to Last — true-scale 3D models of useful things</title>
+<meta name="description" content="Free, true-scale 3D models of useful real-world objects, built from published standards and manufacturer dimensions. GLB downloads, AR at real size.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/4.0.0/model-viewer.min.js"></script>
+<style>
+:root{--paper:#eeebe6;--card:#f7f5f1;--ink:#1c1b19;--muted:#6d6a64;--rule:#d6d1c8;--accent:#9c4a2b;--mono:'JetBrains Mono',ui-monospace,monospace}
+*{box-sizing:border-box}html,body{margin:0}
+body{background:var(--paper);color:var(--ink);font:15px/1.5 Inter,system-ui,sans-serif}
+a{color:inherit}
+header{padding:48px 6vw 24px;border-bottom:1px solid var(--rule)}
+.brand{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap}
+h1{font-size:clamp(30px,4.2vw,52px);letter-spacing:-.02em;margin:0;font-weight:700}
+.count{font-family:var(--mono);font-size:13px;color:var(--muted)}
+.lede{max-width:760px;color:#3b3934;font-size:17px;margin:12px 0 0}
+.tools{display:flex;gap:12px;flex-wrap:wrap;align-items:center;padding:20px 6vw;position:sticky;top:0;background:rgba(238,235,230,.94);backdrop-filter:blur(6px);z-index:5;border-bottom:1px solid var(--rule)}
+#q{flex:1 1 260px;max-width:420px;padding:10px 14px;border:1px solid var(--rule);border-radius:8px;background:#fff;font:inherit}
+.chips{display:flex;gap:6px;flex-wrap:wrap}
+.chip{border:1px solid var(--rule);background:transparent;border-radius:999px;padding:6px 12px;font:500 13px Inter,sans-serif;cursor:pointer;color:var(--ink)}
+.chip[aria-pressed=true]{background:var(--ink);color:#fff;border-color:var(--ink)}
+main{padding:24px 6vw 64px}
+.fam{margin:28px 0 8px;display:flex;justify-content:space-between;align-items:baseline;border-bottom:1px solid var(--rule);padding-bottom:6px}
+.fam h2{font-size:18px;margin:0}.fam span{font-family:var(--mono);font-size:12px;color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:14px;margin-top:12px}
+.card{background:var(--card);border:1px solid var(--rule);border-radius:10px;overflow:hidden;cursor:pointer;text-align:left;padding:0;font:inherit;color:inherit;transition:transform .15s,box-shadow .15s}
+.card:hover,.card:focus-visible{transform:translateY(-2px);box-shadow:0 6px 18px rgba(0,0,0,.08);outline:none}
+.card img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;background:#ddd8cf}
+.card .t{padding:10px 12px 12px}.card b{display:block;font-size:14px;font-weight:600}
+.card small{font-family:var(--mono);font-size:11.5px;color:var(--muted)}
+.empty{color:var(--muted);padding:40px 0}
+/* detail */
+#detail{position:fixed;inset:0;background:var(--paper);z-index:20;display:none;overflow:auto}
+#detail.open{display:block}
+.dwrap{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(320px,1fr);min-height:100vh}
+model-viewer{width:100%;height:100%;min-height:60vh;background:radial-gradient(circle at 50% 40%,#f6f4f0,#dcd7ce);--poster-color:transparent}
+.side{padding:36px 32px 48px;border-left:1px solid var(--rule);background:var(--card)}
+.back{font:500 13px Inter;border:1px solid var(--rule);background:#fff;border-radius:8px;padding:7px 12px;cursor:pointer}
+.side h2{font-size:28px;letter-spacing:-.01em;margin:18px 0 4px}
+.cat{font-family:var(--mono);font-size:12px;color:var(--accent);text-transform:uppercase;letter-spacing:.06em}
+table{width:100%;border-collapse:collapse;margin:18px 0;font-size:14px}
+td{padding:8px 0;border-bottom:1px solid var(--rule);vertical-align:top}
+td:first-child{color:var(--muted);width:44%}td:last-child{font-family:var(--mono);font-size:13px}
+.dl{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0 20px}
+.btn{display:inline-block;text-decoration:none;background:var(--ink);color:#fff;border-radius:8px;padding:9px 14px;font-weight:600;font-size:13px}
+.btn.alt{background:transparent;color:var(--ink);border:1px solid var(--ink)}
+.ref{font-size:13px;color:#4a4842}.ref ul{padding-left:18px;margin:6px 0}
+.shots{display:flex;gap:8px;margin-top:14px;flex-wrap:wrap}.shots img{width:96px;aspect-ratio:4/3;object-fit:cover;border-radius:6px;border:1px solid var(--rule);cursor:pointer}
+.arbtn{position:absolute;bottom:16px;right:16px}
+footer{padding:28px 6vw;border-top:1px solid var(--rule);font-size:13px;color:var(--muted)}
+@media(max-width:860px){.dwrap{grid-template-columns:1fr}.side{border-left:0;border-top:1px solid var(--rule)}model-viewer{min-height:55vh}}
+</style>
+</head>
+<body>
+<header>
+  <div class="brand"><h1>Built to Last</h1><span class="count" id="count"></span></div>
+  <p class="lede">Free, true-scale 3D models of useful real things. Every dimension comes from a published standard or manufacturer spec sheet, listed on each model. Open one on your phone to place it in your room at real size.</p>
+</header>
+<div class="tools">
+  <input id="q" type="search" placeholder="Search: M6, AA, 608 bearing, skillet…" aria-label="Search models">
+  <div class="chips" id="chips"></div>
+</div>
+<main id="list"></main>
+<section id="detail" aria-modal="true" role="dialog"></section>
+<footer>Modeled by Jaineil Rana (JaKing) · <a href="https://github.com/JaiGod/built-to-last-3d">Source on GitHub</a> · Units are metres in every GLB (1 unit = 1 m).</footer>
+<script>
+let DATA=[],cat='All';
+const $=s=>document.querySelector(s);
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+fetch('models.json').then(r=>r.json()).then(d=>{DATA=d.models;init();});
+function init(){
+  $('#count').textContent=DATA.length+' models';
+  const cats=['All',...new Set(DATA.map(m=>m.category))];
+  $('#chips').innerHTML=cats.map(c=>`<button class="chip" aria-pressed="${c===cat}" data-c="${esc(c)}">${esc(c)}</button>`).join('');
+  $('#chips').onclick=e=>{const b=e.target.closest('.chip');if(!b)return;cat=b.dataset.c;document.querySelectorAll('.chip').forEach(x=>x.setAttribute('aria-pressed',x.dataset.c===cat));render();};
+  $('#q').oninput=render; render(); route(); addEventListener('hashchange',route);
+}
+function render(){
+  const q=$('#q').value.trim().toLowerCase();
+  const list=DATA.filter(m=>(cat==='All'||m.category===cat)&&(!q||(m.name+' '+m.family+' '+(m.keywords||'')+' '+m.category).toLowerCase().includes(q)));
+  const fams={};list.forEach(m=>(fams[m.family]=fams[m.family]||[]).push(m));
+  $('#list').innerHTML=Object.keys(fams).length?Object.entries(fams).map(([f,ms])=>`
+    <div class="fam"><h2>${esc(f)}</h2><span>${ms.length} model${ms.length>1?'s':''}${ms[0].standard?' · '+esc(ms[0].standard):''}</span></div>
+    <div class="grid">${ms.map(m=>`<button class="card" data-s="${esc(m.slug)}"><img loading="lazy" src="${esc(m.thumb)}" alt="${esc(m.name)}"><div class="t"><b>${esc(m.name)}</b><small>${esc(m.key||'')}</small></div></button>`).join('')}</div>`).join(''):'<p class="empty">No models match.</p>';
+}
+$('#list').onclick=e=>{const c=e.target.closest('.card');if(c)location.hash='#/m/'+c.dataset.s;};
+function route(){
+  const m=location.hash.match(/^#\/m\/(.+)$/);const d=$('#detail');
+  if(!m){d.classList.remove('open');d.innerHTML='';document.body.style.overflow='';return;}
+  const x=DATA.find(y=>y.slug===decodeURIComponent(m[1]));if(!x){location.hash='';return;}
+  document.title=x.name+' — Built to Last';
+  d.innerHTML=`<div class="dwrap"><div style="position:relative">
+    <model-viewer src="${esc(x.glb)}" alt="${esc(x.name)}" camera-controls touch-action="pan-y" shadow-intensity="1" shadow-softness="0.8" exposure="1.05" environment-image="neutral" ar ar-modes="webxr scene-viewer quick-look" ar-scale="fixed" ${x.orbit?`camera-orbit="${esc(x.orbit)}"`:''}>
+      <button slot="ar-button" class="btn arbtn">View at real size (AR)</button></model-viewer></div>
+    <aside class="side"><button class="back" onclick="location.hash=''">← All models</button>
+      <div style="margin-top:18px" class="cat">${esc(x.category)} · ${esc(x.family)}</div><h2>${esc(x.name)}</h2>
+      <p>${esc(x.summary)}</p>
+      <table>${(x.specs||[]).map(r=>`<tr><td>${esc(r[0])}</td><td>${esc(r[1])}</td></tr>`).join('')}
+      ${x.tris?`<tr><td>Triangles</td><td>${x.tris.toLocaleString()}</td></tr>`:''}</table>
+      <div class="dl"><a class="btn" href="${esc(x.glb)}" download>Download GLB</a>${x.blend?`<a class="btn alt" href="${esc(x.blend)}" download>Blender file</a>`:''}</div>
+      <div class="ref"><b>Dimensions from</b>${x.reference?`<p style="margin:4px 0">${esc(x.reference)}</p>`:''}<ul>${(x.sources||[]).map(s=>`<li><a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.label)}</a></li>`).join('')}</ul></div>
+      ${x.renders&&x.renders.length?`<div class="shots">${x.renders.map(r=>`<a href="${esc(r)}" target="_blank"><img src="${esc(r)}" alt="render"></a>`).join('')}</div>`:''}
+    </aside></div>`;
+  d.classList.add('open');d.scrollTop=0;document.body.style.overflow='hidden';
+}
+addEventListener('keydown',e=>{if(e.key==='Escape'&&location.hash)location.hash='';});
+</script>
+</body>
+</html>

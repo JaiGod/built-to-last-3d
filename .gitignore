@@ -1,0 +1,4 @@
+renders/_check*
+renders/*.png
+textures/
+*.blend1
