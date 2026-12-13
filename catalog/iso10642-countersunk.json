@@ -1,0 +1,3527 @@
+[
+ {
+  "slug": "iso10642-m3x6",
+  "name": "M3 × 6 countersunk socket screw",
+  "family": "Countersunk socket screws",
+  "standard": "ISO 10642 / DIN 7991 (90° head)",
+  "category": "Hardware",
+  "key": "M3×0.5 · L 6 mm overall · Ø6.72 head · 2 mm hex key",
+  "keywords": "m3 countersunk flat head allen screw csk iso 10642 din 7991 6mm socket 90 degree black oxide",
+  "summary": "Hexagon socket countersunk (flat) head screw, M3 coarse thread, 6 mm overall length including the 90° head, fully threaded. True ISO 68-1 helical thread with chamfered tip and runout, narrow cylindrical land at the head edge, drill-point hex socket. Black-oxide alloy steel, class 10.9.",
+  "specs": [
+   [
+    "Thread",
+    "M3 × 0.5 (coarse)"
+   ],
+   [
+    "Length l (overall, incl. head)",
+    "6 mm"
+   ],
+   [
+    "Head angle",
+    "90°"
+   ],
+   [
+    "Head diameter dk (theoretical max)",
+    "6.72 mm"
+   ],
+   [
+    "Head diameter dk (actual min)",
+    "5.54 mm"
+   ],
+   [
+    "Modelled head diameter",
+    "6.31 mm"
+   ],
+   [
+    "Head height k (max)",
+    "1.86 mm"
+   ],
+   [
+    "Hex socket s",
+    "2 mm"
+   ],
+   [
+    "Socket depth t (min)",
+    "1.1 mm"
+   ],
+   [
+    "Thread length b",
+    "full"
+   ],
+   [
+    "Property class / finish",
+    "10.9 / black oxide"
+   ],
+   [
+    "Origin",
+    "Flat top of head (flush with part surface), shank toward −Z"
+   ]
+  ],
+  "tris": 4038,
+  "glb": "models/iso10642-m3x6.glb",
+  "thumb": "thumbs/iso10642-m3x6.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "fasten.it — DIN EN ISO 10642 dimension table",
+    "url": "https://fasten.it/norms/norm/din_en_iso_10642"
+   },
+   {
+    "label": "Westfield Fasteners — ISO 10642 countersunk socket screw dimensions (PDF)",
+    "url": "https://westfieldfasteners.co.uk/Standards/ScrewBolt-SHCsk-M.pdf"
+   }
+  ],
+  "reference": "ISO 10642:2020 table (P, b, dk theoretical max / actual min, k max, s, t min); thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "iso10642-m3x8",
+  "name": "M3 × 8 countersunk socket screw",
+  "family": "Countersunk socket screws",
+  "standard": "ISO 10642 / DIN 7991 (90° head)",
+  "category": "Hardware",
+  "key": "M3×0.5 · L 8 mm overall · Ø6.72 head · 2 mm hex key",
+  "keywords": "m3 countersunk flat head allen screw csk iso 10642 din 7991 8mm socket 90 degree black oxide",
+  "summary": "Hexagon socket countersunk (flat) head screw, M3 coarse thread, 8 mm overall length including the 90° head, fully threaded. True ISO 68-1 helical thread with chamfered tip and runout, narrow cylindrical land at the head edge, drill-point hex socket. Black-oxide alloy steel, class 10.9.",
+  "specs": [
+   [
+    "Thread",
+    "M3 × 0.5 (coarse)"
+   ],
+   [
+    "Length l (overall, incl. head)",
+    "8 mm"
+   ],
+   [
+    "Head angle",
+    "90°"
+   ],
+   [
+    "Head diameter dk (theoretical max)",
+    "6.72 mm"
+   ],
+   [
+    "Head diameter dk (actual min)",
+    "5.54 mm"
+   ],
+   [
+    "Modelled head diameter",
+    "6.31 mm"
+   ],
+   [
+    "Head height k (max)",
+    "1.86 mm"
+   ],
+   [
+    "Hex socket s",
+    "2 mm"
+   ],
+   [
+    "Socket depth t (min)",
+    "1.1 mm"
+   ],
+   [
+    "Thread length b",
+    "full"
+   ],
+   [
+    "Property class / finish",
+    "10.9 / black oxide"
+   ],
+   [
+    "Origin",
+    "Flat top of head (flush with part surface), shank toward −Z"
+   ]
+  ],
+  "tris": 5574,
+  "glb": "models/iso10642-m3x8.glb",
+  "thumb": "thumbs/iso10642-m3x8.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "fasten.it — DIN EN ISO 10642 dimension table",
+    "url": "https://fasten.it/norms/norm/din_en_iso_10642"
+   },
+   {
+    "label": "Westfield Fasteners — ISO 10642 countersunk socket screw dimensions (PDF)",
+    "url": "https://westfieldfasteners.co.uk/Standards/ScrewBolt-SHCsk-M.pdf"
+   }
+  ],
+  "reference": "ISO 10642:2020 table (P, b, dk theoretical max / actual min, k max, s, t min); thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "iso10642-m3x10",
+  "name": "M3 × 10 countersunk socket screw",
+  "family": "Countersunk socket screws",
+  "standard": "ISO 10642 / DIN 7991 (90° head)",
+  "category": "Hardware",
+  "key": "M3×0.5 · L 10 mm overall · Ø6.72 head · 2 mm hex key",
+  "keywords": "m3 countersunk flat head allen screw csk iso 10642 din 7991 10mm socket 90 degree black oxide",
+  "summary": "Hexagon socket countersunk (flat) head screw, M3 coarse thread, 10 mm overall length including the 90° head, fully threaded. True ISO 68-1 helical thread with chamfered tip and runout, narrow cylindrical land at the head edge, drill-point hex socket. Black-oxide alloy steel, class 10.9.",
+  "specs": [
+   [
+    "Thread",
+    "M3 × 0.5 (coarse)"
+   ],
+   [
+    "Length l (overall, incl. head)",
+    "10 mm"
+   ],
+   [
+    "Head angle",
+    "90°"
+   ],
+   [
+    "Head diameter dk (theoretical max)",
+    "6.72 mm"
+   ],
+   [
+    "Head diameter dk (actual min)",
+    "5.54 mm"
+   ],
+   [
+    "Modelled head diameter",
+    "6.31 mm"
+   ],
+   [
+    "Head height k (max)",
+    "1.86 mm"
+   ],
+   [
+    "Hex socket s",
+    "2 mm"
+   ],
+   [
+    "Socket depth t (min)",
+    "1.1 mm"
+   ],
+   [
+    "Thread length b",
+    "full"
+   ],
+   [
+    "Property class / finish",
+    "10.9 / black oxide"
+   ],
+   [
+    "Origin",
+    "Flat top of head (flush with part surface), shank toward −Z"
+   ]
+  ],
+  "tris": 7110,
+  "glb": "models/iso10642-m3x10.glb",
+  "thumb": "thumbs/iso10642-m3x10.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "fasten.it — DIN EN ISO 10642 dimension table",
+    "url": "https://fasten.it/norms/norm/din_en_iso_10642"
+   },
+   {
+    "label": "Westfield Fasteners — ISO 10642 countersunk socket screw dimensions (PDF)",
+    "url": "https://westfieldfasteners.co.uk/Standards/ScrewBolt-SHCsk-M.pdf"
+   }
+  ],
+  "reference": "ISO 10642:2020 table (P, b, dk theoretical max / actual min, k max, s, t min); thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "iso10642-m3x12",
+  "name": "M3 × 12 countersunk socket screw",
+  "family": "Countersunk socket screws",
+  "standard": "ISO 10642 / DIN 7991 (90° head)",
+  "category": "Hardware",
+  "key": "M3×0.5 · L 12 mm overall · Ø6.72 head · 2 mm hex key",
+  "keywords": "m3 countersunk flat head allen screw csk iso 10642 din 7991 12mm socket 90 degree black oxide",
+  "summary": "Hexagon socket countersunk (flat) head screw, M3 coarse thread, 12 mm overall length including the 90° head, fully threaded. True ISO 68-1 helical thread with chamfered tip and runout, narrow cylindrical land at the head edge, drill-point hex socket. Black-oxide alloy steel, class 10.9.",
+  "specs": [
+   [
+    "Thread",
+    "M3 × 0.5 (coarse)"
+   ],
+   [
+    "Length l (overall, incl. head)",
+    "12 mm"
+   ],
+   [
+    "Head angle",
+    "90°"
+   ],
+   [
+    "Head diameter dk (theoretical max)",
+    "6.72 mm"
+   ],
+   [
+    "Head diameter dk (actual min)",
+    "5.54 mm"
+   ],
+   [
+    "Modelled head diameter",
+    "6.31 mm"
+   ],
+   [
+    "Head height k (max)",
+    "1.86 mm"
+   ],
+   [
+    "Hex socket s",
+    "2 mm"
+   ],
+   [
+    "Socket depth t (min)",
+    "1.1 mm"
+   ],
+   [
+    "Thread length b",
+    "full"
+   ],
+   [
+    "Property class / finish",
+    "10.9 / black oxide"
+   ],
+   [
+    "Origin",
+    "Flat top of head (flush with part surface), shank toward −Z"
+   ]
+  ],
+  "tris": 8646,
+  "glb": "models/iso10642-m3x12.glb",
+  "thumb": "thumbs/iso10642-m3x12.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "fasten.it — DIN EN ISO 10642 dimension table",
+    "url": "https://fasten.it/norms/norm/din_en_iso_10642"
+   },
+   {
+    "label": "Westfield Fasteners — ISO 10642 countersunk socket screw dimensions (PDF)",
+    "url": "https://westfieldfasteners.co.uk/Standards/ScrewBolt-SHCsk-M.pdf"
+   }
+  ],
+  "reference": "ISO 10642:2020 table (P, b, dk theoretical max / actual min, k max, s, t min); thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "iso10642-m3x16",
+  "name": "M3 × 16 countersunk socket screw",
+  "family": "Countersunk socket screws",
+  "standard": "ISO 10642 / DIN 7991 (90° head)",
+  "category": "Hardware",
+  "key": "M3×0.5 · L 16 mm overall · Ø6.72 head · 2 mm hex key",
+  "keywords": "m3 countersunk flat head allen screw csk iso 10642 din 7991 16mm socket 90 degree black oxide",
+  "summary": "Hexagon socket countersunk (flat) head screw, M3 coarse thread, 16 mm overall length including the 90° head, fully threaded. True ISO 68-1 helical thread with chamfered tip and runout, narrow cylindrical land at the head edge, drill-point hex socket. Black-oxide alloy steel, class 10.9.",
+  "specs": [
+   [
+    "Thread",
+    "M3 × 0.5 (coarse)"
+   ],
+   [
+    "Length l (overall, incl. head)",
+    "16 mm"
+   ],
+   [
+    "Head angle",
+    "90°"
+   ],
+   [
+    "Head diameter dk (theoretical max)",
+    "6.72 mm"
+   ],
+   [
+    "Head diameter dk (actual min)",
+    "5.54 mm"
+   ],
+   [
+    "Modelled head diameter",
+    "6.31 mm"
+   ],
+   [
+    "Head height k (max)",
+    "1.86 mm"
+   ],
+   [
+    "Hex socket s",
+    "2 mm"
+   ],
+   [
+    "Socket depth t (min)",
+    "1.1 mm"
+   ],
+   [
+    "Thread length b",
+    "full"
+   ],
+   [
+    "Property class / finish",
+    "10.9 / black oxide"
+   ],
+   [
+    "Origin",
+    "Flat top of head (flush with part surface), shank toward −Z"
+   ]
+  ],
+  "tris": 11718,
+  "glb": "models/iso10642-m3x16.glb",
+  "thumb": "thumbs/iso10642-m3x16.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "fasten.it — DIN EN ISO 10642 dimension table",
+    "url": "https://fasten.it/norms/norm/din_en_iso_10642"
+   },
+   {
+    "label": "Westfield Fasteners — ISO 10642 countersunk socket screw dimensions (PDF)",
+    "url": "https://westfieldfasteners.co.uk/Standards/ScrewBolt-SHCsk-M.pdf"
+   }
+  ],
+  "reference": "ISO 10642:2020 table (P, b, dk theoretical max / actual min, k max, s, t min); thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "iso10642-m3x20",
+  "name": "M3 × 20 countersunk socket screw",
+  "family": "Countersunk socket screws",
+  "standard": "ISO 10642 / DIN 7991 (90° head)",
+  "category": "Hardware",
+  "key": "M3×0.5 · L 20 mm overall · Ø6.72 head · 2 mm hex key",
+  "keywords": "m3 countersunk flat head allen screw csk iso 10642 din 7991 20mm socket 90 degree black oxide",
+  "summary": "Hexagon socket countersunk (flat) head screw, M3 coarse thread, 20 mm overall length including the 90° head, fully threaded. True ISO 68-1 helical thread with chamfered tip and runout, narrow cylindrical land at the head edge, drill-point hex socket. Black-oxide alloy steel, class 10.9.",
+  "specs": [
+   [
+    "Thread",
+    "M3 × 0.5 (coarse)"
+   ],
+   [
+    "Length l (overall, incl. head)",
+    "20 mm"
+   ],
+   [
+    "Head angle",
+    "90°"
+   ],
+   [
+    "Head diameter dk (theoretical max)",
+    "6.72 mm"
+   ],
+   [
+    "Head diameter dk (actual min)",
+    "5.54 mm"
+   ],
+   [
+    "Modelled head diameter",
+    "6.31 mm"
+   ],
+   [
+    "Head height k (max)",
+    "1.86 mm"
+   ],
+   [
+    "Hex socket s",
+    "2 mm"
+   ],
+   [
+    "Socket depth t (min)",
+    "1.1 mm"
+   ],
+   [
+    "Thread length b",
+    "full"
+   ],
+   [
+    "Property class / finish",
+    "10.9 / black oxide"
+   ],
+   [
+    "Origin",
+    "Flat top of head (flush with part surface), shank toward −Z"
+   ]
+  ],
+  "tris": 14790,
+  "glb": "models/iso10642-m3x20.glb",
+  "thumb": "thumbs/iso10642-m3x20.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "fasten.it — DIN EN ISO 10642 dimension table",
+    "url": "https://fasten.it/norms/norm/din_en_iso_10642"
+   },
+   {
+    "label": "Westfield Fasteners — ISO 10642 countersunk socket screw dimensions (PDF)",
+    "url": "https://westfieldfasteners.co.uk/Standards/ScrewBolt-SHCsk-M.pdf"
+   }
+  ],
+  "reference": "ISO 10642:2020 table (P, b, dk theoretical max / actual min, k max, s, t min); thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "iso10642-m4x8",
+  "name": "M4 × 8 countersunk socket screw",
+  "family": "Countersunk socket screws",
+  "standard": "ISO 10642 / DIN 7991 (90° head)",
+  "category": "Hardware",
+  "key": "M4×0.7 · L 8 mm overall · Ø8.96 head · 2.5 mm hex key",
+  "keywords": "m4 countersunk flat head allen screw csk iso 10642 din 7991 8mm socket 90 degree black oxide",
+  "summary": "Hexagon socket countersunk (flat) head screw, M4 coarse thread, 8 mm overall length including the 90° head, fully threaded. True ISO 68-1 helical thread with chamfered tip and runout, narrow cylindrical land at the head edge, drill-point hex socket. Black-oxide alloy steel, class 10.9.",
+  "specs": [
+   [
+    "Thread",
+    "M4 × 0.7 (coarse)"
+   ],
+   [
+    "Length l (overall, incl. head)",
+    "8 mm"
+   ],
+   [
+    "Head angle",
+    "90°"
+   ],
+   [
+    "Head diameter dk (theoretical max)",
+    "8.96 mm"
+   ],
+   [
+    "Head diameter dk (actual min)",
+    "7.53 mm"
+   ],
+   [
+    "Modelled head diameter",
+    "8.46 mm"
+   ],
+   [
+    "Head height k (max)",
+    "2.48 mm"
+   ],
+   [
+    "Hex socket s",
+    "2.5 mm"
+   ],
+   [
+    "Socket depth t (min)",
+    "1.4 mm"
+   ],
+   [
+    "Thread length b",
+    "full"
+   ],
+   [
+    "Property class / finish",
+    "10.9 / black oxide"
+   ],
+   [
+    "Origin",
+    "Flat top of head (flush with part surface), shank toward −Z"
+   ]
+  ],
+  "tris": 3886,
+  "glb": "models/iso10642-m4x8.glb",
+  "thumb": "thumbs/iso10642-m4x8.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "fasten.it — DIN EN ISO 10642 dimension table",
+    "url": "https://fasten.it/norms/norm/din_en_iso_10642"
+   },
+   {
+    "label": "Westfield Fasteners — ISO 10642 countersunk socket screw dimensions (PDF)",
+    "url": "https://westfieldfasteners.co.uk/Standards/ScrewBolt-SHCsk-M.pdf"
+   }
+  ],
+  "reference": "ISO 10642:2020 table (P, b, dk theoretical max / actual min, k max, s, t min); thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "iso10642-m4x10",
+  "name": "M4 × 10 countersunk socket screw",
+  "family": "Countersunk socket screws",
+  "standard": "ISO 10642 / DIN 7991 (90° head)",
+  "category": "Hardware",
+  "key": "M4×0.7 · L 10 mm overall · Ø8.96 head · 2.5 mm hex key",
+  "keywords": "m4 countersunk flat head allen screw csk iso 10642 din 7991 10mm socket 90 degree black oxide",
+  "summary": "Hexagon socket countersunk (flat) head screw, M4 coarse thread, 10 mm overall length including the 90° head, fully threaded. True ISO 68-1 helical thread with chamfered tip and runout, narrow cylindrical land at the head edge, drill-point hex socket. Black-oxide alloy steel, class 10.9.",
+  "specs": [
+   [
+    "Thread",
+    "M4 × 0.7 (coarse)"
+   ],
+   [
+    "Length l (overall, incl. head)",
+    "10 mm"
+   ],
+   [
+    "Head angle",
+    "90°"
+   ],
+   [
+    "Head diameter dk (theoretical max)",
+    "8.96 mm"
+   ],
+   [
+    "Head diameter dk (actual min)",
+    "7.53 mm"
+   ],
+   [
+    "Modelled head diameter",
+    "8.46 mm"
+   ],
+   [
+    "Head height k (max)",
+    "2.48 mm"
+   ],
+   [
+    "Hex socket s",
+    "2.5 mm"
+   ],
+   [
+    "Socket depth t (min)",
+    "1.4 mm"
+   ],
+   [
+    "Thread length b",
+    "full"
+   ],
+   [
+    "Property class / finish",
+    "10.9 / black oxide"
+   ],
+   [
+    "Origin",
+    "Flat top of head (flush with part surface), shank toward −Z"
+   ]
+  ],
+  "tris": 4982,
+  "glb": "models/iso10642-m4x10.glb",
+  "thumb": "thumbs/iso10642-m4x10.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "fasten.it — DIN EN ISO 10642 dimension table",
+    "url": "https://fasten.it/norms/norm/din_en_iso_10642"
+   },
+   {
+    "label": "Westfield Fasteners — ISO 10642 countersunk socket screw dimensions (PDF)",
+    "url": "https://westfieldfasteners.co.uk/Standards/ScrewBolt-SHCsk-M.pdf"
+   }
+  ],
+  "reference": "ISO 10642:2020 table (P, b, dk theoretical max / actual min, k max, s, t min); thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "iso10642-m4x12",
+  "name": "M4 × 12 countersunk socket screw",
+  "family": "Countersunk socket screws",
+  "standard": "ISO 10642 / DIN 7991 (90° head)",
+  "category": "Hardware",
+  "key": "M4×0.7 · L 12 mm overall · Ø8.96 head · 2.5 mm hex key",
+  "keywords": "m4 countersunk flat head allen screw csk iso 10642 din 7991 12mm socket 90 degree black oxide",
+  "summary": "Hexagon socket countersunk (flat) head screw, M4 coarse thread, 12 mm overall length including the 90° head, fully threaded. True ISO 68-1 helical thread with chamfered tip and runout, narrow cylindrical land at the head edge, drill-point hex socket. Black-oxide alloy steel, class 10.9.",
+  "specs": [
+   [
+    "Thread",
+    "M4 × 0.7 (coarse)"
+   ],
+   [
+    "Length l (overall, incl. head)",
+    "12 mm"
+   ],
+   [
+    "Head angle",
+    "90°"
+   ],
+   [
+    "Head diameter dk (theoretical max)",
+    "8.96 mm"
+   ],
+   [
+    "Head diameter dk (actual min)",
+    "7.53 mm"
+   ],
+   [
+    "Modelled head diameter",
+    "8.46 mm"
+   ],
+   [
+    "Head height k (max)",
+    "2.48 mm"
+   ],
+   [
+    "Hex socket s",
+    "2.5 mm"
+   ],
+   [
+    "Socket depth t (min)",
+    "1.4 mm"
+   ],
+   [
+    "Thread length b",
+    "full"
+   ],
+   [
+    "Property class / finish",
+    "10.9 / black oxide"
+   ],
+   [
+    "Origin",
+    "Flat top of head (flush with part surface), shank toward −Z"
+   ]
+  ],
+  "tris": 6078,
+  "glb": "models/iso10642-m4x12.glb",
+  "thumb": "thumbs/iso10642-m4x12.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "fasten.it — DIN EN ISO 10642 dimension table",
+    "url": "https://fasten.it/norms/norm/din_en_iso_10642"
+   },
+   {
+    "label": "Westfield Fasteners — ISO 10642 countersunk socket screw dimensions (PDF)",
+    "url": "https://westfieldfasteners.co.uk/Standards/ScrewBolt-SHCsk-M.pdf"
+   }
+  ],
+  "reference": "ISO 10642:2020 table (P, b, dk theoretical max / actual min, k max, s, t min); thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "iso10642-m4x16",
+  "name": "M4 × 16 countersunk socket screw",
+  "family": "Countersunk socket screws",
+  "standard": "ISO 10642 / DIN 7991 (90° head)",
+  "category": "Hardware",
+  "key": "M4×0.7 · L 16 mm overall · Ø8.96 head · 2.5 mm hex key",
+  "keywords": "m4 countersunk flat head allen screw csk iso 10642 din 7991 16mm socket 90 degree black oxide",
+  "summary": "Hexagon socket countersunk (flat) head screw, M4 coarse thread, 16 mm overall length including the 90° head, fully threaded. True ISO 68-1 helical thread with chamfered tip and runout, narrow cylindrical land at the head edge, drill-point hex socket. Black-oxide alloy steel, class 10.9.",
+  "specs": [
+   [
+    "Thread",
+    "M4 × 0.7 (coarse)"
+   ],
+   [
+    "Length l (overall, incl. head)",
+    "16 mm"
+   ],
+   [
+    "Head angle",
+    "90°"
+   ],
+   [
+    "Head diameter dk (theoretical max)",
+    "8.96 mm"
+   ],
+   [
+    "Head diameter dk (actual min)",
+    "7.53 mm"
+   ],
+   [
+    "Modelled head diameter",
+    "8.46 mm"
+   ],
+   [
+    "Head height k (max)",
+    "2.48 mm"
+   ],
+   [
+    "Hex socket s",
+    "2.5 mm"
+   ],
+   [
+    "Socket depth t (min)",
+    "1.4 mm"
+   ],
+   [
+    "Thread length b",
+    "full"
+   ],
+   [
+    "Property class / finish",
+    "10.9 / black oxide"
+   ],
+   [
+    "Origin",
+    "Flat top of head (flush with part surface), shank toward −Z"
+   ]
+  ],
+  "tris": 8278,
+  "glb": "models/iso10642-m4x16.glb",
+  "thumb": "thumbs/iso10642-m4x16.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "fasten.it — DIN EN ISO 10642 dimension table",
+    "url": "https://fasten.it/norms/norm/din_en_iso_10642"
+   },
+   {
+    "label": "Westfield Fasteners — ISO 10642 countersunk socket screw dimensions (PDF)",
+    "url": "https://westfieldfasteners.co.uk/Standards/ScrewBolt-SHCsk-M.pdf"
+   }
+  ],
+  "reference": "ISO 10642:2020 table (P, b, dk theoretical max / actual min, k max, s, t min); thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "iso10642-m4x20",
+  "name": "M4 × 20 countersunk socket screw",
+  "family": "Countersunk socket screws",
+  "standard": "ISO 10642 / DIN 7991 (90° head)",
+  "category": "Hardware",
+  "key": "M4×0.7 · L 20 mm overall · Ø8.96 head · 2.5 mm hex key",
+  "keywords": "m4 countersunk flat head allen screw csk iso 10642 din 7991 20mm socket 90 degree black oxide",
+  "summary": "Hexagon socket countersunk (flat) head screw, M4 coarse thread, 20 mm overall length including the 90° head, fully threaded. True ISO 68-1 helical thread with chamfered tip and runout, narrow cylindrical land at the head edge, drill-point hex socket. Black-oxide alloy steel, class 10.9.",
+  "specs": [
+   [
+    "Thread",
+    "M4 × 0.7 (coarse)"
+   ],
+   [
+    "Length l (overall, incl. head)",
+    "20 mm"
+   ],
+   [
+    "Head angle",
+    "90°"
+   ],
+   [
+    "Head diameter dk (theoretical max)",
+    "8.96 mm"
+   ],
+   [
+    "Head diameter dk (actual min)",
+    "7.53 mm"
+   ],
+   [
+    "Modelled head diameter",
+    "8.46 mm"
+   ],
+   [
+    "Head height k (max)",
+    "2.48 mm"
+   ],
+   [
+    "Hex socket s",
+    "2.5 mm"
+   ],
+   [
+    "Socket depth t (min)",
+    "1.4 mm"
+   ],
+   [
+    "Thread length b",
+    "full"
+   ],
+   [
+    "Property class / finish",
+    "10.9 / black oxide"
+   ],
+   [
+    "Origin",
+    "Flat top of head (flush with part surface), shank toward −Z"
+   ]
+  ],
+  "tris": 10470,
+  "glb": "models/iso10642-m4x20.glb",
+  "thumb": "thumbs/iso10642-m4x20.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "fasten.it — DIN EN ISO 10642 dimension table",
+    "url": "https://fasten.it/norms/norm/din_en_iso_10642"
+   },
+   {
+    "label": "Westfield Fasteners — ISO 10642 countersunk socket screw dimensions (PDF)",
+    "url": "https://westfieldfasteners.co.uk/Standards/ScrewBolt-SHCsk-M.pdf"
+   }
+  ],
+  "reference": "ISO 10642:2020 table (P, b, dk theoretical max / actual min, k max, s, t min); thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "iso10642-m4x25",
+  "name": "M4 × 25 countersunk socket screw",
+  "family": "Countersunk socket screws",
+  "standard": "ISO 10642 / DIN 7991 (90° head)",
+  "category": "Hardware",
+  "key": "M4×0.7 · L 25 mm overall · Ø8.96 head · 2.5 mm hex key",
+  "keywords": "m4 countersunk flat head allen screw csk iso 10642 din 7991 25mm socket 90 degree black oxide",
+  "summary": "Hexagon socket countersunk (flat) head screw, M4 coarse thread, 25 mm overall length including the 90° head, partially threaded (20 mm thread length b). True ISO 68-1 helical thread with chamfered tip and runout, narrow cylindrical land at the head edge, drill-point hex socket. Black-oxide alloy steel, class 10.9.",
+  "specs": [
+   [
+    "Thread",
+    "M4 × 0.7 (coarse)"
+   ],
+   [
+    "Length l (overall, incl. head)",
+    "25 mm"
+   ],
+   [
+    "Head angle",
+    "90°"
+   ],
+   [
+    "Head diameter dk (theoretical max)",
+    "8.96 mm"
+   ],
+   [
+    "Head diameter dk (actual min)",
+    "7.53 mm"
+   ],
+   [
+    "Modelled head diameter",
+    "8.46 mm"
+   ],
+   [
+    "Head height k (max)",
+    "2.48 mm"
+   ],
+   [
+    "Hex socket s",
+    "2.5 mm"
+   ],
+   [
+    "Socket depth t (min)",
+    "1.4 mm"
+   ],
+   [
+    "Thread length b",
+    "20 mm"
+   ],
+   [
+    "Property class / finish",
+    "10.9 / black oxide"
+   ],
+   [
+    "Origin",
+    "Flat top of head (flush with part surface), shank toward −Z"
+   ]
+  ],
+  "tris": 13214,
+  "glb": "models/iso10642-m4x25.glb",
+  "thumb": "thumbs/iso10642-m4x25.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "fasten.it — DIN EN ISO 10642 dimension table",
+    "url": "https://fasten.it/norms/norm/din_en_iso_10642"
+   },
+   {
+    "label": "Westfield Fasteners — ISO 10642 countersunk socket screw dimensions (PDF)",
+    "url": "https://westfieldfasteners.co.uk/Standards/ScrewBolt-SHCsk-M.pdf"
+   }
+  ],
+  "reference": "ISO 10642:2020 table (P, b, dk theoretical max / actual min, k max, s, t min); thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "iso10642-m5x10",
+  "name": "M5 × 10 countersunk socket screw",
+  "family": "Countersunk socket screws",
+  "standard": "ISO 10642 / DIN 7991 (90° head)",
+  "category": "Hardware",
+  "key": "M5×0.8 · L 10 mm overall · Ø11.2 head · 3 mm hex key",
+  "keywords": "m5 countersunk flat head allen screw csk iso 10642 din 7991 10mm socket 90 degree black oxide",
+  "summary": "Hexagon socket countersunk (flat) head screw, M5 coarse thread, 10 mm overall length including the 90° head, fully threaded. True ISO 68-1 helical thread with chamfered tip and runout, narrow cylindrical land at the head edge, drill-point hex socket. Black-oxide alloy steel, class 10.9.",
+  "specs": [
+   [
+    "Thread",
+    "M5 × 0.8 (coarse)"
+   ],
+   [
+    "Length l (overall, incl. head)",
+    "10 mm"
+   ],
+   [
+    "Head angle",
+    "90°"
+   ],
+   [
+    "Head diameter dk (theoretical max)",
+    "11.2 mm"
+   ],
+   [
+    "Head diameter dk (actual min)",
+    "9.43 mm"
+   ],
+   [
+    "Modelled head diameter",
+    "10.58 mm"
+   ],
+   [
+    "Head height k (max)",
+    "3.1 mm"
+   ],
+   [
+    "Hex socket s",
+    "3 mm"
+   ],
+   [
+    "Socket depth t (min)",
+    "1.75 mm"
+   ],
+   [
+    "Thread length b",
+    "full"
+   ],
+   [
+    "Property class / finish",
+    "10.9 / black oxide"
+   ],
+   [
+    "Origin",
+    "Flat top of head (flush with part surface), shank toward −Z"
+   ]
+  ],
+  "tris": 4166,
+  "glb": "models/iso10642-m5x10.glb",
+  "thumb": "thumbs/iso10642-m5x10.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "fasten.it — DIN EN ISO 10642 dimension table",
+    "url": "https://fasten.it/norms/norm/din_en_iso_10642"
+   },
+   {
+    "label": "Westfield Fasteners — ISO 10642 countersunk socket screw dimensions (PDF)",
+    "url": "https://westfieldfasteners.co.uk/Standards/ScrewBolt-SHCsk-M.pdf"
+   }
+  ],
+  "reference": "ISO 10642:2020 table (P, b, dk theoretical max / actual min, k max, s, t min); thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "iso10642-m5x12",
+  "name": "M5 × 12 countersunk socket screw",
+  "family": "Countersunk socket screws",
+  "standard": "ISO 10642 / DIN 7991 (90° head)",
+  "category": "Hardware",
+  "key": "M5×0.8 · L 12 mm overall · Ø11.2 head · 3 mm hex key",
+  "keywords": "m5 countersunk flat head allen screw csk iso 10642 din 7991 12mm socket 90 degree black oxide",
+  "summary": "Hexagon socket countersunk (flat) head screw, M5 coarse thread, 12 mm overall length including the 90° head, fully threaded. True ISO 68-1 helical thread with chamfered tip and runout, narrow cylindrical land at the head edge, drill-point hex socket. Black-oxide alloy steel, class 10.9.",
+  "specs": [
+   [
+    "Thread",
+    "M5 × 0.8 (coarse)"
+   ],
+   [
+    "Length l (overall, incl. head)",
+    "12 mm"
+   ],
+   [
+    "Head angle",
+    "90°"
+   ],
+   [
+    "Head diameter dk (theoretical max)",
+    "11.2 mm"
+   ],
+   [
+    "Head diameter dk (actual min)",
+    "9.43 mm"
+   ],
+   [
+    "Modelled head diameter",
+    "10.58 mm"
+   ],
+   [
+    "Head height k (max)",
+    "3.1 mm"
+   ],
+   [
+    "Hex socket s",
+    "3 mm"
+   ],
+   [
+    "Socket depth t (min)",
+    "1.75 mm"
+   ],
+   [
+    "Thread length b",
+    "full"
+   ],
+   [
+    "Property class / finish",
+    "10.9 / black oxide"
+   ],
+   [
+    "Origin",
+    "Flat top of head (flush with part surface), shank toward −Z"
+   ]
+  ],
+  "tris": 5126,
+  "glb": "models/iso10642-m5x12.glb",
+  "thumb": "thumbs/iso10642-m5x12.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "fasten.it — DIN EN ISO 10642 dimension table",
+    "url": "https://fasten.it/norms/norm/din_en_iso_10642"
+   },
+   {
+    "label": "Westfield Fasteners — ISO 10642 countersunk socket screw dimensions (PDF)",
+    "url": "https://westfieldfasteners.co.uk/Standards/ScrewBolt-SHCsk-M.pdf"
+   }
+  ],
+  "reference": "ISO 10642:2020 table (P, b, dk theoretical max / actual min, k max, s, t min); thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "iso10642-m5x16",
+  "name": "M5 × 16 countersunk socket screw",
+  "family": "Countersunk socket screws",
+  "standard": "ISO 10642 / DIN 7991 (90° head)",
+  "category": "Hardware",
+  "key": "M5×0.8 · L 16 mm overall · Ø11.2 head · 3 mm hex key",
+  "keywords": "m5 countersunk flat head allen screw csk iso 10642 din 7991 16mm socket 90 degree black oxide",
+  "summary": "Hexagon socket countersunk (flat) head screw, M5 coarse thread, 16 mm overall length including the 90° head, fully threaded. True ISO 68-1 helical thread with chamfered tip and runout, narrow cylindrical land at the head edge, drill-point hex socket. Black-oxide alloy steel, class 10.9.",
+  "specs": [
+   [
+    "Thread",
+    "M5 × 0.8 (coarse)"
+   ],
+   [
+    "Length l (overall, incl. head)",
+    "16 mm"
+   ],
+   [
+    "Head angle",
+    "90°"
+   ],
+   [
+    "Head diameter dk (theoretical max)",
+    "11.2 mm"
+   ],
+   [
+    "Head diameter dk (actual min)",
+    "9.43 mm"
+   ],
+   [
+    "Modelled head diameter",
+    "10.58 mm"
+   ],
+   [
+    "Head height k (max)",
+    "3.1 mm"
+   ],
+   [
+    "Hex socket s",
+    "3 mm"
+   ],
+   [
+    "Socket depth t (min)",
+    "1.75 mm"
+   ],
+   [
+    "Thread length b",
+    "full"
+   ],
+   [
+    "Property class / finish",
+    "10.9 / black oxide"
+   ],
+   [
+    "Origin",
+    "Flat top of head (flush with part surface), shank toward −Z"
+   ]
+  ],
+  "tris": 7046,
+  "glb": "models/iso10642-m5x16.glb",
+  "thumb": "thumbs/iso10642-m5x16.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "fasten.it — DIN EN ISO 10642 dimension table",
+    "url": "https://fasten.it/norms/norm/din_en_iso_10642"
+   },
+   {
+    "label": "Westfield Fasteners — ISO 10642 countersunk socket screw dimensions (PDF)",
+    "url": "https://westfieldfasteners.co.uk/Standards/ScrewBolt-SHCsk-M.pdf"
+   }
+  ],
+  "reference": "ISO 10642:2020 table (P, b, dk theoretical max / actual min, k max, s, t min); thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "iso10642-m5x20",
+  "name": "M5 × 20 countersunk socket screw",
+  "family": "Countersunk socket screws",
+  "standard": "ISO 10642 / DIN 7991 (90° head)",
+  "category": "Hardware",
+  "key": "M5×0.8 · L 20 mm overall · Ø11.2 head · 3 mm hex key",
+  "keywords": "m5 countersunk flat head allen screw csk iso 10642 din 7991 20mm socket 90 degree black oxide",
+  "summary": "Hexagon socket countersunk (flat) head screw, M5 coarse thread, 20 mm overall length including the 90° head, fully threaded. True ISO 68-1 helical thread with chamfered tip and runout, narrow cylindrical land at the head edge, drill-point hex socket. Black-oxide alloy steel, class 10.9.",
+  "specs": [
+   [
+    "Thread",
+    "M5 × 0.8 (coarse)"
+   ],
+   [
+    "Length l (overall, incl. head)",
+    "20 mm"
+   ],
+   [
+    "Head angle",
+    "90°"
+   ],
+   [
+    "Head diameter dk (theoretical max)",
+    "11.2 mm"
+   ],
+   [
+    "Head diameter dk (actual min)",
+    "9.43 mm"
+   ],
+   [
+    "Modelled head diameter",
+    "10.58 mm"
+   ],
+   [
+    "Head height k (max)",
+    "3.1 mm"
+   ],
+   [
+    "Hex socket s",
+    "3 mm"
+   ],
+   [
+    "Socket depth t (min)",
+    "1.75 mm"
+   ],
+   [
+    "Thread length b",
+    "full"
+   ],
+   [
+    "Property class / finish",
+    "10.9 / black oxide"
+   ],
+   [
+    "Origin",
+    "Flat top of head (flush with part surface), shank toward −Z"
+   ]
+  ],
+  "tris": 8966,
+  "glb": "models/iso10642-m5x20.glb",
+  "thumb": "thumbs/iso10642-m5x20.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "fasten.it — DIN EN ISO 10642 dimension table",
+    "url": "https://fasten.it/norms/norm/din_en_iso_10642"
+   },
+   {
+    "label": "Westfield Fasteners — ISO 10642 countersunk socket screw dimensions (PDF)",
+    "url": "https://westfieldfasteners.co.uk/Standards/ScrewBolt-SHCsk-M.pdf"
+   }
+  ],
+  "reference": "ISO 10642:2020 table (P, b, dk theoretical max / actual min, k max, s, t min); thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "iso10642-m5x25",
+  "name": "M5 × 25 countersunk socket screw",
+  "family": "Countersunk socket screws",
+  "standard": "ISO 10642 / DIN 7991 (90° head)",
+  "category": "Hardware",
+  "key": "M5×0.8 · L 25 mm overall · Ø11.2 head · 3 mm hex key",
+  "keywords": "m5 countersunk flat head allen screw csk iso 10642 din 7991 25mm socket 90 degree black oxide",
+  "summary": "Hexagon socket countersunk (flat) head screw, M5 coarse thread, 25 mm overall length including the 90° head, fully threaded. True ISO 68-1 helical thread with chamfered tip and runout, narrow cylindrical land at the head edge, drill-point hex socket. Black-oxide alloy steel, class 10.9.",
+  "specs": [
+   [
+    "Thread",
+    "M5 × 0.8 (coarse)"
+   ],
+   [
+    "Length l (overall, incl. head)",
+    "25 mm"
+   ],
+   [
+    "Head angle",
+    "90°"
+   ],
+   [
+    "Head diameter dk (theoretical max)",
+    "11.2 mm"
+   ],
+   [
+    "Head diameter dk (actual min)",
+    "9.43 mm"
+   ],
+   [
+    "Modelled head diameter",
+    "10.58 mm"
+   ],
+   [
+    "Head height k (max)",
+    "3.1 mm"
+   ],
+   [
+    "Hex socket s",
+    "3 mm"
+   ],
+   [
+    "Socket depth t (min)",
+    "1.75 mm"
+   ],
+   [
+    "Thread length b",
+    "full"
+   ],
+   [
+    "Property class / finish",
+    "10.9 / black oxide"
+   ],
+   [
+    "Origin",
+    "Flat top of head (flush with part surface), shank toward −Z"
+   ]
+  ],
+  "tris": 11366,
+  "glb": "models/iso10642-m5x25.glb",
+  "thumb": "thumbs/iso10642-m5x25.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "fasten.it — DIN EN ISO 10642 dimension table",
+    "url": "https://fasten.it/norms/norm/din_en_iso_10642"
+   },
+   {
+    "label": "Westfield Fasteners — ISO 10642 countersunk socket screw dimensions (PDF)",
+    "url": "https://westfieldfasteners.co.uk/Standards/ScrewBolt-SHCsk-M.pdf"
+   }
+  ],
+  "reference": "ISO 10642:2020 table (P, b, dk theoretical max / actual min, k max, s, t min); thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "iso10642-m5x30",
+  "name": "M5 × 30 countersunk socket screw",
+  "family": "Countersunk socket screws",
+  "standard": "ISO 10642 / DIN 7991 (90° head)",
+  "category": "Hardware",
+  "key": "M5×0.8 · L 30 mm overall · Ø11.2 head · 3 mm hex key",
+  "keywords": "m5 countersunk flat head allen screw csk iso 10642 din 7991 30mm socket 90 degree black oxide",
+  "summary": "Hexagon socket countersunk (flat) head screw, M5 coarse thread, 30 mm overall length including the 90° head, partially threaded (22 mm thread length b). True ISO 68-1 helical thread with chamfered tip and runout, narrow cylindrical land at the head edge, drill-point hex socket. Black-oxide alloy steel, class 10.9.",
+  "specs": [
+   [
+    "Thread",
+    "M5 × 0.8 (coarse)"
+   ],
+   [
+    "Length l (overall, incl. head)",
+    "30 mm"
+   ],
+   [
+    "Head angle",
+    "90°"
+   ],
+   [
+    "Head diameter dk (theoretical max)",
+    "11.2 mm"
+   ],
+   [
+    "Head diameter dk (actual min)",
+    "9.43 mm"
+   ],
+   [
+    "Modelled head diameter",
+    "10.58 mm"
+   ],
+   [
+    "Head height k (max)",
+    "3.1 mm"
+   ],
+   [
+    "Hex socket s",
+    "3 mm"
+   ],
+   [
+    "Socket depth t (min)",
+    "1.75 mm"
+   ],
+   [
+    "Thread length b",
+    "22 mm"
+   ],
+   [
+    "Property class / finish",
+    "10.9 / black oxide"
+   ],
+   [
+    "Origin",
+    "Flat top of head (flush with part surface), shank toward −Z"
+   ]
+  ],
+  "tris": 13766,
+  "glb": "models/iso10642-m5x30.glb",
+  "thumb": "thumbs/iso10642-m5x30.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "fasten.it — DIN EN ISO 10642 dimension table",
+    "url": "https://fasten.it/norms/norm/din_en_iso_10642"
+   },
+   {
+    "label": "Westfield Fasteners — ISO 10642 countersunk socket screw dimensions (PDF)",
+    "url": "https://westfieldfasteners.co.uk/Standards/ScrewBolt-SHCsk-M.pdf"
+   }
+  ],
+  "reference": "ISO 10642:2020 table (P, b, dk theoretical max / actual min, k max, s, t min); thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "iso10642-m6x12",
+  "name": "M6 × 12 countersunk socket screw",
+  "family": "Countersunk socket screws",
+  "standard": "ISO 10642 / DIN 7991 (90° head)",
+  "category": "Hardware",
+  "key": "M6×1 · L 12 mm overall · Ø13.44 head · 4 mm hex key",
+  "keywords": "m6 countersunk flat head allen screw csk iso 10642 din 7991 12mm socket 90 degree black oxide",
+  "summary": "Hexagon socket countersunk (flat) head screw, M6 coarse thread, 12 mm overall length including the 90° head, fully threaded. True ISO 68-1 helical thread with chamfered tip and runout, narrow cylindrical land at the head edge, drill-point hex socket. Black-oxide alloy steel, class 10.9.",
+  "specs": [
+   [
+    "Thread",
+    "M6 × 1 (coarse)"
+   ],
+   [
+    "Length l (overall, incl. head)",
+    "12 mm"
+   ],
+   [
+    "Head angle",
+    "90°"
+   ],
+   [
+    "Head diameter dk (theoretical max)",
+    "13.44 mm"
+   ],
+   [
+    "Head diameter dk (actual min)",
+    "11.34 mm"
+   ],
+   [
+    "Modelled head diameter",
+    "12.71 mm"
+   ],
+   [
+    "Head height k (max)",
+    "3.72 mm"
+   ],
+   [
+    "Hex socket s",
+    "4 mm"
+   ],
+   [
+    "Socket depth t (min)",
+    "2.2 mm"
+   ],
+   [
+    "Thread length b",
+    "full"
+   ],
+   [
+    "Property class / finish",
+    "10.9 / black oxide"
+   ],
+   [
+    "Origin",
+    "Flat top of head (flush with part surface), shank toward −Z"
+   ]
+  ],
+  "tris": 6062,
+  "glb": "models/iso10642-m6x12.glb",
+  "thumb": "thumbs/iso10642-m6x12.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "fasten.it — DIN EN ISO 10642 dimension table",
+    "url": "https://fasten.it/norms/norm/din_en_iso_10642"
+   },
+   {
+    "label": "Westfield Fasteners — ISO 10642 countersunk socket screw dimensions (PDF)",
+    "url": "https://westfieldfasteners.co.uk/Standards/ScrewBolt-SHCsk-M.pdf"
+   }
+  ],
+  "reference": "ISO 10642:2020 table (P, b, dk theoretical max / actual min, k max, s, t min); thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "iso10642-m6x16",
+  "name": "M6 × 16 countersunk socket screw",
+  "family": "Countersunk socket screws",
+  "standard": "ISO 10642 / DIN 7991 (90° head)",
+  "category": "Hardware",
+  "key": "M6×1 · L 16 mm overall · Ø13.44 head · 4 mm hex key",
+  "keywords": "m6 countersunk flat head allen screw csk iso 10642 din 7991 16mm socket 90 degree black oxide",
+  "summary": "Hexagon socket countersunk (flat) head screw, M6 coarse thread, 16 mm overall length including the 90° head, fully threaded. True ISO 68-1 helical thread with chamfered tip and runout, narrow cylindrical land at the head edge, drill-point hex socket. Black-oxide alloy steel, class 10.9.",
+  "specs": [
+   [
+    "Thread",
+    "M6 × 1 (coarse)"
+   ],
+   [
+    "Length l (overall, incl. head)",
+    "16 mm"
+   ],
+   [
+    "Head angle",
+    "90°"
+   ],
+   [
+    "Head diameter dk (theoretical max)",
+    "13.44 mm"
+   ],
+   [
+    "Head diameter dk (actual min)",
+    "11.34 mm"
+   ],
+   [
+    "Modelled head diameter",
+    "12.71 mm"
+   ],
+   [
+    "Head height k (max)",
+    "3.72 mm"
+   ],
+   [
+    "Hex socket s",
+    "4 mm"
+   ],
+   [
+    "Socket depth t (min)",
+    "2.2 mm"
+   ],
+   [
+    "Thread length b",
+    "full"
+   ],
+   [
+    "Property class / finish",
+    "10.9 / black oxide"
+   ],
+   [
+    "Origin",
+    "Flat top of head (flush with part surface), shank toward −Z"
+   ]
+  ],
+  "tris": 8366,
+  "glb": "models/iso10642-m6x16.glb",
+  "thumb": "thumbs/iso10642-m6x16.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "fasten.it — DIN EN ISO 10642 dimension table",
+    "url": "https://fasten.it/norms/norm/din_en_iso_10642"
+   },
+   {
+    "label": "Westfield Fasteners — ISO 10642 countersunk socket screw dimensions (PDF)",
+    "url": "https://westfieldfasteners.co.uk/Standards/ScrewBolt-SHCsk-M.pdf"
+   }
+  ],
+  "reference": "ISO 10642:2020 table (P, b, dk theoretical max / actual min, k max, s, t min); thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "iso10642-m6x20",
+  "name": "M6 × 20 countersunk socket screw",
+  "family": "Countersunk socket screws",
+  "standard": "ISO 10642 / DIN 7991 (90° head)",
+  "category": "Hardware",
+  "key": "M6×1 · L 20 mm overall · Ø13.44 head · 4 mm hex key",
+  "keywords": "m6 countersunk flat head allen screw csk iso 10642 din 7991 20mm socket 90 degree black oxide",
+  "summary": "Hexagon socket countersunk (flat) head screw, M6 coarse thread, 20 mm overall length including the 90° head, fully threaded. True ISO 68-1 helical thread with chamfered tip and runout, narrow cylindrical land at the head edge, drill-point hex socket. Black-oxide alloy steel, class 10.9.",
+  "specs": [
+   [
+    "Thread",
+    "M6 × 1 (coarse)"
+   ],
+   [
+    "Length l (overall, incl. head)",
+    "20 mm"
+   ],
+   [
+    "Head angle",
+    "90°"
+   ],
+   [
+    "Head diameter dk (theoretical max)",
+    "13.44 mm"
+   ],
+   [
+    "Head diameter dk (actual min)",
+    "11.34 mm"
+   ],
+   [
+    "Modelled head diameter",
+    "12.71 mm"
+   ],
+   [
+    "Head height k (max)",
+    "3.72 mm"
+   ],
+   [
+    "Hex socket s",
+    "4 mm"
+   ],
+   [
+    "Socket depth t (min)",
+    "2.2 mm"
+   ],
+   [
+    "Thread length b",
+    "full"
+   ],
+   [
+    "Property class / finish",
+    "10.9 / black oxide"
+   ],
+   [
+    "Origin",
+    "Flat top of head (flush with part surface), shank toward −Z"
+   ]
+  ],
+  "tris": 10670,
+  "glb": "models/iso10642-m6x20.glb",
+  "thumb": "thumbs/iso10642-m6x20.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "fasten.it — DIN EN ISO 10642 dimension table",
+    "url": "https://fasten.it/norms/norm/din_en_iso_10642"
+   },
+   {
+    "label": "Westfield Fasteners — ISO 10642 countersunk socket screw dimensions (PDF)",
+    "url": "https://westfieldfasteners.co.uk/Standards/ScrewBolt-SHCsk-M.pdf"
+   }
+  ],
+  "reference": "ISO 10642:2020 table (P, b, dk theoretical max / actual min, k max, s, t min); thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "iso10642-m6x25",
+  "name": "M6 × 25 countersunk socket screw",
+  "family": "Countersunk socket screws",
+  "standard": "ISO 10642 / DIN 7991 (90° head)",
+  "category": "Hardware",
+  "key": "M6×1 · L 25 mm overall · Ø13.44 head · 4 mm hex key",
+  "keywords": "m6 countersunk flat head allen screw csk iso 10642 din 7991 25mm socket 90 degree black oxide",
+  "summary": "Hexagon socket countersunk (flat) head screw, M6 coarse thread, 25 mm overall length including the 90° head, fully threaded. True ISO 68-1 helical thread with chamfered tip and runout, narrow cylindrical land at the head edge, drill-point hex socket. Black-oxide alloy steel, class 10.9.",
+  "specs": [
+   [
+    "Thread",
+    "M6 × 1 (coarse)"
+   ],
+   [
+    "Length l (overall, incl. head)",
+    "25 mm"
+   ],
+   [
+    "Head angle",
+    "90°"
+   ],
+   [
+    "Head diameter dk (theoretical max)",
+    "13.44 mm"
+   ],
+   [
+    "Head diameter dk (actual min)",
+    "11.34 mm"
+   ],
+   [
+    "Modelled head diameter",
+    "12.71 mm"
+   ],
+   [
+    "Head height k (max)",
+    "3.72 mm"
+   ],
+   [
+    "Hex socket s",
+    "4 mm"
+   ],
+   [
+    "Socket depth t (min)",
+    "2.2 mm"
+   ],
+   [
+    "Thread length b",
+    "full"
+   ],
+   [
+    "Property class / finish",
+    "10.9 / black oxide"
+   ],
+   [
+    "Origin",
+    "Flat top of head (flush with part surface), shank toward −Z"
+   ]
+  ],
+  "tris": 13550,
+  "glb": "models/iso10642-m6x25.glb",
+  "thumb": "thumbs/iso10642-m6x25.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "fasten.it — DIN EN ISO 10642 dimension table",
+    "url": "https://fasten.it/norms/norm/din_en_iso_10642"
+   },
+   {
+    "label": "Westfield Fasteners — ISO 10642 countersunk socket screw dimensions (PDF)",
+    "url": "https://westfieldfasteners.co.uk/Standards/ScrewBolt-SHCsk-M.pdf"
+   }
+  ],
+  "reference": "ISO 10642:2020 table (P, b, dk theoretical max / actual min, k max, s, t min); thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "iso10642-m6x30",
+  "name": "M6 × 30 countersunk socket screw",
+  "family": "Countersunk socket screws",
+  "standard": "ISO 10642 / DIN 7991 (90° head)",
+  "category": "Hardware",
+  "key": "M6×1 · L 30 mm overall · Ø13.44 head · 4 mm hex key",
+  "keywords": "m6 countersunk flat head allen screw csk iso 10642 din 7991 30mm socket 90 degree black oxide",
+  "summary": "Hexagon socket countersunk (flat) head screw, M6 coarse thread, 30 mm overall length including the 90° head, fully threaded. True ISO 68-1 helical thread with chamfered tip and runout, narrow cylindrical land at the head edge, drill-point hex socket. Black-oxide alloy steel, class 10.9.",
+  "specs": [
+   [
+    "Thread",
+    "M6 × 1 (coarse)"
+   ],
+   [
+    "Length l (overall, incl. head)",
+    "30 mm"
+   ],
+   [
+    "Head angle",
+    "90°"
+   ],
+   [
+    "Head diameter dk (theoretical max)",
+    "13.44 mm"
+   ],
+   [
+    "Head diameter dk (actual min)",
+    "11.34 mm"
+   ],
+   [
+    "Modelled head diameter",
+    "12.71 mm"
+   ],
+   [
+    "Head height k (max)",
+    "3.72 mm"
+   ],
+   [
+    "Hex socket s",
+    "4 mm"
+   ],
+   [
+    "Socket depth t (min)",
+    "2.2 mm"
+   ],
+   [
+    "Thread length b",
+    "full"
+   ],
+   [
+    "Property class / finish",
+    "10.9 / black oxide"
+   ],
+   [
+    "Origin",
+    "Flat top of head (flush with part surface), shank toward −Z"
+   ]
+  ],
+  "tris": 16430,
+  "glb": "models/iso10642-m6x30.glb",
+  "thumb": "thumbs/iso10642-m6x30.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "fasten.it — DIN EN ISO 10642 dimension table",
+    "url": "https://fasten.it/norms/norm/din_en_iso_10642"
+   },
+   {
+    "label": "Westfield Fasteners — ISO 10642 countersunk socket screw dimensions (PDF)",
+    "url": "https://westfieldfasteners.co.uk/Standards/ScrewBolt-SHCsk-M.pdf"
+   }
+  ],
+  "reference": "ISO 10642:2020 table (P, b, dk theoretical max / actual min, k max, s, t min); thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "iso10642-m6x40",
+  "name": "M6 × 40 countersunk socket screw",
+  "family": "Countersunk socket screws",
+  "standard": "ISO 10642 / DIN 7991 (90° head)",
+  "category": "Hardware",
+  "key": "M6×1 · L 40 mm overall · Ø13.44 head · 4 mm hex key",
+  "keywords": "m6 countersunk flat head allen screw csk iso 10642 din 7991 40mm socket 90 degree black oxide",
+  "summary": "Hexagon socket countersunk (flat) head screw, M6 coarse thread, 40 mm overall length including the 90° head, partially threaded (24 mm thread length b). True ISO 68-1 helical thread with chamfered tip and runout, narrow cylindrical land at the head edge, drill-point hex socket. Black-oxide alloy steel, class 10.9.",
+  "specs": [
+   [
+    "Thread",
+    "M6 × 1 (coarse)"
+   ],
+   [
+    "Length l (overall, incl. head)",
+    "40 mm"
+   ],
+   [
+    "Head angle",
+    "90°"
+   ],
+   [
+    "Head diameter dk (theoretical max)",
+    "13.44 mm"
+   ],
+   [
+    "Head diameter dk (actual min)",
+    "11.34 mm"
+   ],
+   [
+    "Modelled head diameter",
+    "12.71 mm"
+   ],
+   [
+    "Head height k (max)",
+    "3.72 mm"
+   ],
+   [
+    "Hex socket s",
+    "4 mm"
+   ],
+   [
+    "Socket depth t (min)",
+    "2.2 mm"
+   ],
+   [
+    "Thread length b",
+    "24 mm"
+   ],
+   [
+    "Property class / finish",
+    "10.9 / black oxide"
+   ],
+   [
+    "Origin",
+    "Flat top of head (flush with part surface), shank toward −Z"
+   ]
+  ],
+  "tris": 22190,
+  "glb": "models/iso10642-m6x40.glb",
+  "thumb": "thumbs/iso10642-m6x40.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "fasten.it — DIN EN ISO 10642 dimension table",
+    "url": "https://fasten.it/norms/norm/din_en_iso_10642"
+   },
+   {
+    "label": "Westfield Fasteners — ISO 10642 countersunk socket screw dimensions (PDF)",
+    "url": "https://westfieldfasteners.co.uk/Standards/ScrewBolt-SHCsk-M.pdf"
+   }
+  ],
+  "reference": "ISO 10642:2020 table (P, b, dk theoretical max / actual min, k max, s, t min); thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "iso10642-m8x16",
+  "name": "M8 × 16 countersunk socket screw",
+  "family": "Countersunk socket screws",
+  "standard": "ISO 10642 / DIN 7991 (90° head)",
+  "category": "Hardware",
+  "key": "M8×1.25 · L 16 mm overall · Ø17.92 head · 5 mm hex key",
+  "keywords": "m8 countersunk flat head allen screw csk iso 10642 din 7991 16mm socket 90 degree black oxide",
+  "summary": "Hexagon socket countersunk (flat) head screw, M8 coarse thread, 16 mm overall length including the 90° head, fully threaded. True ISO 68-1 helical thread with chamfered tip and runout, narrow cylindrical land at the head edge, drill-point hex socket. Black-oxide alloy steel, class 10.9.",
+  "specs": [
+   [
+    "Thread",
+    "M8 × 1.25 (coarse)"
+   ],
+   [
+    "Length l (overall, incl. head)",
+    "16 mm"
+   ],
+   [
+    "Head angle",
+    "90°"
+   ],
+   [
+    "Head diameter dk (theoretical max)",
+    "17.92 mm"
+   ],
+   [
+    "Head diameter dk (actual min)",
+    "15.24 mm"
+   ],
+   [
+    "Modelled head diameter",
+    "16.98 mm"
+   ],
+   [
+    "Head height k (max)",
+    "4.96 mm"
+   ],
+   [
+    "Hex socket s",
+    "5 mm"
+   ],
+   [
+    "Socket depth t (min)",
+    "2.9 mm"
+   ],
+   [
+    "Thread length b",
+    "full"
+   ],
+   [
+    "Property class / finish",
+    "10.9 / black oxide"
+   ],
+   [
+    "Origin",
+    "Flat top of head (flush with part surface), shank toward −Z"
+   ]
+  ],
+  "tris": 6378,
+  "glb": "models/iso10642-m8x16.glb",
+  "thumb": "thumbs/iso10642-m8x16.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "fasten.it — DIN EN ISO 10642 dimension table",
+    "url": "https://fasten.it/norms/norm/din_en_iso_10642"
+   },
+   {
+    "label": "Westfield Fasteners — ISO 10642 countersunk socket screw dimensions (PDF)",
+    "url": "https://westfieldfasteners.co.uk/Standards/ScrewBolt-SHCsk-M.pdf"
+   }
+  ],
+  "reference": "ISO 10642:2020 table (P, b, dk theoretical max / actual min, k max, s, t min); thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "iso10642-m8x20",
+  "name": "M8 × 20 countersunk socket screw",
+  "family": "Countersunk socket screws",
+  "standard": "ISO 10642 / DIN 7991 (90° head)",
+  "category": "Hardware",
+  "key": "M8×1.25 · L 20 mm overall · Ø17.92 head · 5 mm hex key",
+  "keywords": "m8 countersunk flat head allen screw csk iso 10642 din 7991 20mm socket 90 degree black oxide",
+  "summary": "Hexagon socket countersunk (flat) head screw, M8 coarse thread, 20 mm overall length including the 90° head, fully threaded. True ISO 68-1 helical thread with chamfered tip and runout, narrow cylindrical land at the head edge, drill-point hex socket. Black-oxide alloy steel, class 10.9.",
+  "specs": [
+   [
+    "Thread",
+    "M8 × 1.25 (coarse)"
+   ],
+   [
+    "Length l (overall, incl. head)",
+    "20 mm"
+   ],
+   [
+    "Head angle",
+    "90°"
+   ],
+   [
+    "Head diameter dk (theoretical max)",
+    "17.92 mm"
+   ],
+   [
+    "Head diameter dk (actual min)",
+    "15.24 mm"
+   ],
+   [
+    "Modelled head diameter",
+    "16.98 mm"
+   ],
+   [
+    "Head height k (max)",
+    "4.96 mm"
+   ],
+   [
+    "Hex socket s",
+    "5 mm"
+   ],
+   [
+    "Socket depth t (min)",
+    "2.9 mm"
+   ],
+   [
+    "Thread length b",
+    "full"
+   ],
+   [
+    "Property class / finish",
+    "10.9 / black oxide"
+   ],
+   [
+    "Origin",
+    "Flat top of head (flush with part surface), shank toward −Z"
+   ]
+  ],
+  "tris": 8222,
+  "glb": "models/iso10642-m8x20.glb",
+  "thumb": "thumbs/iso10642-m8x20.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "fasten.it — DIN EN ISO 10642 dimension table",
+    "url": "https://fasten.it/norms/norm/din_en_iso_10642"
+   },
+   {
+    "label": "Westfield Fasteners — ISO 10642 countersunk socket screw dimensions (PDF)",
+    "url": "https://westfieldfasteners.co.uk/Standards/ScrewBolt-SHCsk-M.pdf"
+   }
+  ],
+  "reference": "ISO 10642:2020 table (P, b, dk theoretical max / actual min, k max, s, t min); thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "iso10642-m8x25",
+  "name": "M8 × 25 countersunk socket screw",
+  "family": "Countersunk socket screws",
+  "standard": "ISO 10642 / DIN 7991 (90° head)",
+  "category": "Hardware",
+  "key": "M8×1.25 · L 25 mm overall · Ø17.92 head · 5 mm hex key",
+  "keywords": "m8 countersunk flat head allen screw csk iso 10642 din 7991 25mm socket 90 degree black oxide",
+  "summary": "Hexagon socket countersunk (flat) head screw, M8 coarse thread, 25 mm overall length including the 90° head, fully threaded. True ISO 68-1 helical thread with chamfered tip and runout, narrow cylindrical land at the head edge, drill-point hex socket. Black-oxide alloy steel, class 10.9.",
+  "specs": [
+   [
+    "Thread",
+    "M8 × 1.25 (coarse)"
+   ],
+   [
+    "Length l (overall, incl. head)",
+    "25 mm"
+   ],
+   [
+    "Head angle",
+    "90°"
+   ],
+   [
+    "Head diameter dk (theoretical max)",
+    "17.92 mm"
+   ],
+   [
+    "Head diameter dk (actual min)",
+    "15.24 mm"
+   ],
+   [
+    "Modelled head diameter",
+    "16.98 mm"
+   ],
+   [
+    "Head height k (max)",
+    "4.96 mm"
+   ],
+   [
+    "Hex socket s",
+    "5 mm"
+   ],
+   [
+    "Socket depth t (min)",
+    "2.9 mm"
+   ],
+   [
+    "Thread length b",
+    "full"
+   ],
+   [
+    "Property class / finish",
+    "10.9 / black oxide"
+   ],
+   [
+    "Origin",
+    "Flat top of head (flush with part surface), shank toward −Z"
+   ]
+  ],
+  "tris": 10526,
+  "glb": "models/iso10642-m8x25.glb",
+  "thumb": "thumbs/iso10642-m8x25.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "fasten.it — DIN EN ISO 10642 dimension table",
+    "url": "https://fasten.it/norms/norm/din_en_iso_10642"
+   },
+   {
+    "label": "Westfield Fasteners — ISO 10642 countersunk socket screw dimensions (PDF)",
+    "url": "https://westfieldfasteners.co.uk/Standards/ScrewBolt-SHCsk-M.pdf"
+   }
+  ],
+  "reference": "ISO 10642:2020 table (P, b, dk theoretical max / actual min, k max, s, t min); thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "iso10642-m8x30",
+  "name": "M8 × 30 countersunk socket screw",
+  "family": "Countersunk socket screws",
+  "standard": "ISO 10642 / DIN 7991 (90° head)",
+  "category": "Hardware",
+  "key": "M8×1.25 · L 30 mm overall · Ø17.92 head · 5 mm hex key",
+  "keywords": "m8 countersunk flat head allen screw csk iso 10642 din 7991 30mm socket 90 degree black oxide",
+  "summary": "Hexagon socket countersunk (flat) head screw, M8 coarse thread, 30 mm overall length including the 90° head, fully threaded. True ISO 68-1 helical thread with chamfered tip and runout, narrow cylindrical land at the head edge, drill-point hex socket. Black-oxide alloy steel, class 10.9.",
+  "specs": [
+   [
+    "Thread",
+    "M8 × 1.25 (coarse)"
+   ],
+   [
+    "Length l (overall, incl. head)",
+    "30 mm"
+   ],
+   [
+    "Head angle",
+    "90°"
+   ],
+   [
+    "Head diameter dk (theoretical max)",
+    "17.92 mm"
+   ],
+   [
+    "Head diameter dk (actual min)",
+    "15.24 mm"
+   ],
+   [
+    "Modelled head diameter",
+    "16.98 mm"
+   ],
+   [
+    "Head height k (max)",
+    "4.96 mm"
+   ],
+   [
+    "Hex socket s",
+    "5 mm"
+   ],
+   [
+    "Socket depth t (min)",
+    "2.9 mm"
+   ],
+   [
+    "Thread length b",
+    "full"
+   ],
+   [
+    "Property class / finish",
+    "10.9 / black oxide"
+   ],
+   [
+    "Origin",
+    "Flat top of head (flush with part surface), shank toward −Z"
+   ]
+  ],
+  "tris": 12830,
+  "glb": "models/iso10642-m8x30.glb",
+  "thumb": "thumbs/iso10642-m8x30.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "fasten.it — DIN EN ISO 10642 dimension table",
+    "url": "https://fasten.it/norms/norm/din_en_iso_10642"
+   },
+   {
+    "label": "Westfield Fasteners — ISO 10642 countersunk socket screw dimensions (PDF)",
+    "url": "https://westfieldfasteners.co.uk/Standards/ScrewBolt-SHCsk-M.pdf"
+   }
+  ],
+  "reference": "ISO 10642:2020 table (P, b, dk theoretical max / actual min, k max, s, t min); thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "iso10642-m8x40",
+  "name": "M8 × 40 countersunk socket screw",
+  "family": "Countersunk socket screws",
+  "standard": "ISO 10642 / DIN 7991 (90° head)",
+  "category": "Hardware",
+  "key": "M8×1.25 · L 40 mm overall · Ø17.92 head · 5 mm hex key",
+  "keywords": "m8 countersunk flat head allen screw csk iso 10642 din 7991 40mm socket 90 degree black oxide",
+  "summary": "Hexagon socket countersunk (flat) head screw, M8 coarse thread, 40 mm overall length including the 90° head, partially threaded (28 mm thread length b). True ISO 68-1 helical thread with chamfered tip and runout, narrow cylindrical land at the head edge, drill-point hex socket. Black-oxide alloy steel, class 10.9.",
+  "specs": [
+   [
+    "Thread",
+    "M8 × 1.25 (coarse)"
+   ],
+   [
+    "Length l (overall, incl. head)",
+    "40 mm"
+   ],
+   [
+    "Head angle",
+    "90°"
+   ],
+   [
+    "Head diameter dk (theoretical max)",
+    "17.92 mm"
+   ],
+   [
+    "Head diameter dk (actual min)",
+    "15.24 mm"
+   ],
+   [
+    "Modelled head diameter",
+    "16.98 mm"
+   ],
+   [
+    "Head height k (max)",
+    "4.96 mm"
+   ],
+   [
+    "Hex socket s",
+    "5 mm"
+   ],
+   [
+    "Socket depth t (min)",
+    "2.9 mm"
+   ],
+   [
+    "Thread length b",
+    "28 mm"
+   ],
+   [
+    "Property class / finish",
+    "10.9 / black oxide"
+   ],
+   [
+    "Origin",
+    "Flat top of head (flush with part surface), shank toward −Z"
+   ]
+  ],
+  "tris": 17438,
+  "glb": "models/iso10642-m8x40.glb",
+  "thumb": "thumbs/iso10642-m8x40.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "fasten.it — DIN EN ISO 10642 dimension table",
+    "url": "https://fasten.it/norms/norm/din_en_iso_10642"
+   },
+   {
+    "label": "Westfield Fasteners — ISO 10642 countersunk socket screw dimensions (PDF)",
+    "url": "https://westfieldfasteners.co.uk/Standards/ScrewBolt-SHCsk-M.pdf"
+   }
+  ],
+  "reference": "ISO 10642:2020 table (P, b, dk theoretical max / actual min, k max, s, t min); thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "iso10642-m8x50",
+  "name": "M8 × 50 countersunk socket screw",
+  "family": "Countersunk socket screws",
+  "standard": "ISO 10642 / DIN 7991 (90° head)",
+  "category": "Hardware",
+  "key": "M8×1.25 · L 50 mm overall · Ø17.92 head · 5 mm hex key",
+  "keywords": "m8 countersunk flat head allen screw csk iso 10642 din 7991 50mm socket 90 degree black oxide",
+  "summary": "Hexagon socket countersunk (flat) head screw, M8 coarse thread, 50 mm overall length including the 90° head, partially threaded (28 mm thread length b). True ISO 68-1 helical thread with chamfered tip and runout, narrow cylindrical land at the head edge, drill-point hex socket. Black-oxide alloy steel, class 10.9.",
+  "specs": [
+   [
+    "Thread",
+    "M8 × 1.25 (coarse)"
+   ],
+   [
+    "Length l (overall, incl. head)",
+    "50 mm"
+   ],
+   [
+    "Head angle",
+    "90°"
+   ],
+   [
+    "Head diameter dk (theoretical max)",
+    "17.92 mm"
+   ],
+   [
+    "Head diameter dk (actual min)",
+    "15.24 mm"
+   ],
+   [
+    "Modelled head diameter",
+    "16.98 mm"
+   ],
+   [
+    "Head height k (max)",
+    "4.96 mm"
+   ],
+   [
+    "Hex socket s",
+    "5 mm"
+   ],
+   [
+    "Socket depth t (min)",
+    "2.9 mm"
+   ],
+   [
+    "Thread length b",
+    "28 mm"
+   ],
+   [
+    "Property class / finish",
+    "10.9 / black oxide"
+   ],
+   [
+    "Origin",
+    "Flat top of head (flush with part surface), shank toward −Z"
+   ]
+  ],
+  "tris": 22046,
+  "glb": "models/iso10642-m8x50.glb",
+  "thumb": "thumbs/iso10642-m8x50.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "fasten.it — DIN EN ISO 10642 dimension table",
+    "url": "https://fasten.it/norms/norm/din_en_iso_10642"
+   },
+   {
+    "label": "Westfield Fasteners — ISO 10642 countersunk socket screw dimensions (PDF)",
+    "url": "https://westfieldfasteners.co.uk/Standards/ScrewBolt-SHCsk-M.pdf"
+   }
+  ],
+  "reference": "ISO 10642:2020 table (P, b, dk theoretical max / actual min, k max, s, t min); thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "iso10642-m10x20",
+  "name": "M10 × 20 countersunk socket screw",
+  "family": "Countersunk socket screws",
+  "standard": "ISO 10642 / DIN 7991 (90° head)",
+  "category": "Hardware",
+  "key": "M10×1.5 · L 20 mm overall · Ø22.4 head · 6 mm hex key",
+  "keywords": "m10 countersunk flat head allen screw csk iso 10642 din 7991 20mm socket 90 degree black oxide",
+  "summary": "Hexagon socket countersunk (flat) head screw, M10 coarse thread, 20 mm overall length including the 90° head, fully threaded. True ISO 68-1 helical thread with chamfered tip and runout, narrow cylindrical land at the head edge, drill-point hex socket. Black-oxide alloy steel, class 10.9.",
+  "specs": [
+   [
+    "Thread",
+    "M10 × 1.5 (coarse)"
+   ],
+   [
+    "Length l (overall, incl. head)",
+    "20 mm"
+   ],
+   [
+    "Head angle",
+    "90°"
+   ],
+   [
+    "Head diameter dk (theoretical max)",
+    "22.4 mm"
+   ],
+   [
+    "Head diameter dk (actual min)",
+    "19.22 mm"
+   ],
+   [
+    "Modelled head diameter",
+    "21.29 mm"
+   ],
+   [
+    "Head height k (max)",
+    "6.2 mm"
+   ],
+   [
+    "Hex socket s",
+    "6 mm"
+   ],
+   [
+    "Socket depth t (min)",
+    "3.5 mm"
+   ],
+   [
+    "Thread length b",
+    "full"
+   ],
+   [
+    "Property class / finish",
+    "10.9 / black oxide"
+   ],
+   [
+    "Origin",
+    "Flat top of head (flush with part surface), shank toward −Z"
+   ]
+  ],
+  "tris": 6590,
+  "glb": "models/iso10642-m10x20.glb",
+  "thumb": "thumbs/iso10642-m10x20.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "fasten.it — DIN EN ISO 10642 dimension table",
+    "url": "https://fasten.it/norms/norm/din_en_iso_10642"
+   },
+   {
+    "label": "Westfield Fasteners — ISO 10642 countersunk socket screw dimensions (PDF)",
+    "url": "https://westfieldfasteners.co.uk/Standards/ScrewBolt-SHCsk-M.pdf"
+   }
+  ],
+  "reference": "ISO 10642:2020 table (P, b, dk theoretical max / actual min, k max, s, t min); thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "iso10642-m10x25",
+  "name": "M10 × 25 countersunk socket screw",
+  "family": "Countersunk socket screws",
+  "standard": "ISO 10642 / DIN 7991 (90° head)",
+  "category": "Hardware",
+  "key": "M10×1.5 · L 25 mm overall · Ø22.4 head · 6 mm hex key",
+  "keywords": "m10 countersunk flat head allen screw csk iso 10642 din 7991 25mm socket 90 degree black oxide",
+  "summary": "Hexagon socket countersunk (flat) head screw, M10 coarse thread, 25 mm overall length including the 90° head, fully threaded. True ISO 68-1 helical thread with chamfered tip and runout, narrow cylindrical land at the head edge, drill-point hex socket. Black-oxide alloy steel, class 10.9.",
+  "specs": [
+   [
+    "Thread",
+    "M10 × 1.5 (coarse)"
+   ],
+   [
+    "Length l (overall, incl. head)",
+    "25 mm"
+   ],
+   [
+    "Head angle",
+    "90°"
+   ],
+   [
+    "Head diameter dk (theoretical max)",
+    "22.4 mm"
+   ],
+   [
+    "Head diameter dk (actual min)",
+    "19.22 mm"
+   ],
+   [
+    "Modelled head diameter",
+    "21.29 mm"
+   ],
+   [
+    "Head height k (max)",
+    "6.2 mm"
+   ],
+   [
+    "Hex socket s",
+    "6 mm"
+   ],
+   [
+    "Socket depth t (min)",
+    "3.5 mm"
+   ],
+   [
+    "Thread length b",
+    "full"
+   ],
+   [
+    "Property class / finish",
+    "10.9 / black oxide"
+   ],
+   [
+    "Origin",
+    "Flat top of head (flush with part surface), shank toward −Z"
+   ]
+  ],
+  "tris": 8510,
+  "glb": "models/iso10642-m10x25.glb",
+  "thumb": "thumbs/iso10642-m10x25.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "fasten.it — DIN EN ISO 10642 dimension table",
+    "url": "https://fasten.it/norms/norm/din_en_iso_10642"
+   },
+   {
+    "label": "Westfield Fasteners — ISO 10642 countersunk socket screw dimensions (PDF)",
+    "url": "https://westfieldfasteners.co.uk/Standards/ScrewBolt-SHCsk-M.pdf"
+   }
+  ],
+  "reference": "ISO 10642:2020 table (P, b, dk theoretical max / actual min, k max, s, t min); thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "iso10642-m10x30",
+  "name": "M10 × 30 countersunk socket screw",
+  "family": "Countersunk socket screws",
+  "standard": "ISO 10642 / DIN 7991 (90° head)",
+  "category": "Hardware",
+  "key": "M10×1.5 · L 30 mm overall · Ø22.4 head · 6 mm hex key",
+  "keywords": "m10 countersunk flat head allen screw csk iso 10642 din 7991 30mm socket 90 degree black oxide",
+  "summary": "Hexagon socket countersunk (flat) head screw, M10 coarse thread, 30 mm overall length including the 90° head, fully threaded. True ISO 68-1 helical thread with chamfered tip and runout, narrow cylindrical land at the head edge, drill-point hex socket. Black-oxide alloy steel, class 10.9.",
+  "specs": [
+   [
+    "Thread",
+    "M10 × 1.5 (coarse)"
+   ],
+   [
+    "Length l (overall, incl. head)",
+    "30 mm"
+   ],
+   [
+    "Head angle",
+    "90°"
+   ],
+   [
+    "Head diameter dk (theoretical max)",
+    "22.4 mm"
+   ],
+   [
+    "Head diameter dk (actual min)",
+    "19.22 mm"
+   ],
+   [
+    "Modelled head diameter",
+    "21.29 mm"
+   ],
+   [
+    "Head height k (max)",
+    "6.2 mm"
+   ],
+   [
+    "Hex socket s",
+    "6 mm"
+   ],
+   [
+    "Socket depth t (min)",
+    "3.5 mm"
+   ],
+   [
+    "Thread length b",
+    "full"
+   ],
+   [
+    "Property class / finish",
+    "10.9 / black oxide"
+   ],
+   [
+    "Origin",
+    "Flat top of head (flush with part surface), shank toward −Z"
+   ]
+  ],
+  "tris": 10430,
+  "glb": "models/iso10642-m10x30.glb",
+  "thumb": "thumbs/iso10642-m10x30.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "fasten.it — DIN EN ISO 10642 dimension table",
+    "url": "https://fasten.it/norms/norm/din_en_iso_10642"
+   },
+   {
+    "label": "Westfield Fasteners — ISO 10642 countersunk socket screw dimensions (PDF)",
+    "url": "https://westfieldfasteners.co.uk/Standards/ScrewBolt-SHCsk-M.pdf"
+   }
+  ],
+  "reference": "ISO 10642:2020 table (P, b, dk theoretical max / actual min, k max, s, t min); thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "iso10642-m10x40",
+  "name": "M10 × 40 countersunk socket screw",
+  "family": "Countersunk socket screws",
+  "standard": "ISO 10642 / DIN 7991 (90° head)",
+  "category": "Hardware",
+  "key": "M10×1.5 · L 40 mm overall · Ø22.4 head · 6 mm hex key",
+  "keywords": "m10 countersunk flat head allen screw csk iso 10642 din 7991 40mm socket 90 degree black oxide",
+  "summary": "Hexagon socket countersunk (flat) head screw, M10 coarse thread, 40 mm overall length including the 90° head, fully threaded. True ISO 68-1 helical thread with chamfered tip and runout, narrow cylindrical land at the head edge, drill-point hex socket. Black-oxide alloy steel, class 10.9.",
+  "specs": [
+   [
+    "Thread",
+    "M10 × 1.5 (coarse)"
+   ],
+   [
+    "Length l (overall, incl. head)",
+    "40 mm"
+   ],
+   [
+    "Head angle",
+    "90°"
+   ],
+   [
+    "Head diameter dk (theoretical max)",
+    "22.4 mm"
+   ],
+   [
+    "Head diameter dk (actual min)",
+    "19.22 mm"
+   ],
+   [
+    "Modelled head diameter",
+    "21.29 mm"
+   ],
+   [
+    "Head height k (max)",
+    "6.2 mm"
+   ],
+   [
+    "Hex socket s",
+    "6 mm"
+   ],
+   [
+    "Socket depth t (min)",
+    "3.5 mm"
+   ],
+   [
+    "Thread length b",
+    "full"
+   ],
+   [
+    "Property class / finish",
+    "10.9 / black oxide"
+   ],
+   [
+    "Origin",
+    "Flat top of head (flush with part surface), shank toward −Z"
+   ]
+  ],
+  "tris": 14270,
+  "glb": "models/iso10642-m10x40.glb",
+  "thumb": "thumbs/iso10642-m10x40.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "fasten.it — DIN EN ISO 10642 dimension table",
+    "url": "https://fasten.it/norms/norm/din_en_iso_10642"
+   },
+   {
+    "label": "Westfield Fasteners — ISO 10642 countersunk socket screw dimensions (PDF)",
+    "url": "https://westfieldfasteners.co.uk/Standards/ScrewBolt-SHCsk-M.pdf"
+   }
+  ],
+  "reference": "ISO 10642:2020 table (P, b, dk theoretical max / actual min, k max, s, t min); thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "iso10642-m10x50",
+  "name": "M10 × 50 countersunk socket screw",
+  "family": "Countersunk socket screws",
+  "standard": "ISO 10642 / DIN 7991 (90° head)",
+  "category": "Hardware",
+  "key": "M10×1.5 · L 50 mm overall · Ø22.4 head · 6 mm hex key",
+  "keywords": "m10 countersunk flat head allen screw csk iso 10642 din 7991 50mm socket 90 degree black oxide",
+  "summary": "Hexagon socket countersunk (flat) head screw, M10 coarse thread, 50 mm overall length including the 90° head, partially threaded (32 mm thread length b). True ISO 68-1 helical thread with chamfered tip and runout, narrow cylindrical land at the head edge, drill-point hex socket. Black-oxide alloy steel, class 10.9.",
+  "specs": [
+   [
+    "Thread",
+    "M10 × 1.5 (coarse)"
+   ],
+   [
+    "Length l (overall, incl. head)",
+    "50 mm"
+   ],
+   [
+    "Head angle",
+    "90°"
+   ],
+   [
+    "Head diameter dk (theoretical max)",
+    "22.4 mm"
+   ],
+   [
+    "Head diameter dk (actual min)",
+    "19.22 mm"
+   ],
+   [
+    "Modelled head diameter",
+    "21.29 mm"
+   ],
+   [
+    "Head height k (max)",
+    "6.2 mm"
+   ],
+   [
+    "Hex socket s",
+    "6 mm"
+   ],
+   [
+    "Socket depth t (min)",
+    "3.5 mm"
+   ],
+   [
+    "Thread length b",
+    "32 mm"
+   ],
+   [
+    "Property class / finish",
+    "10.9 / black oxide"
+   ],
+   [
+    "Origin",
+    "Flat top of head (flush with part surface), shank toward −Z"
+   ]
+  ],
+  "tris": 18110,
+  "glb": "models/iso10642-m10x50.glb",
+  "thumb": "thumbs/iso10642-m10x50.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "fasten.it — DIN EN ISO 10642 dimension table",
+    "url": "https://fasten.it/norms/norm/din_en_iso_10642"
+   },
+   {
+    "label": "Westfield Fasteners — ISO 10642 countersunk socket screw dimensions (PDF)",
+    "url": "https://westfieldfasteners.co.uk/Standards/ScrewBolt-SHCsk-M.pdf"
+   }
+  ],
+  "reference": "ISO 10642:2020 table (P, b, dk theoretical max / actual min, k max, s, t min); thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "iso10642-m12x25",
+  "name": "M12 × 25 countersunk socket screw",
+  "family": "Countersunk socket screws",
+  "standard": "ISO 10642 / DIN 7991 (90° head)",
+  "category": "Hardware",
+  "key": "M12×1.75 · L 25 mm overall · Ø26.88 head · 8 mm hex key",
+  "keywords": "m12 countersunk flat head allen screw csk iso 10642 din 7991 25mm socket 90 degree black oxide",
+  "summary": "Hexagon socket countersunk (flat) head screw, M12 coarse thread, 25 mm overall length including the 90° head, fully threaded. True ISO 68-1 helical thread with chamfered tip and runout, narrow cylindrical land at the head edge, drill-point hex socket. Black-oxide alloy steel, class 10.9.",
+  "specs": [
+   [
+    "Thread",
+    "M12 × 1.75 (coarse)"
+   ],
+   [
+    "Length l (overall, incl. head)",
+    "25 mm"
+   ],
+   [
+    "Head angle",
+    "90°"
+   ],
+   [
+    "Head diameter dk (theoretical max)",
+    "26.88 mm"
+   ],
+   [
+    "Head diameter dk (actual min)",
+    "23.12 mm"
+   ],
+   [
+    "Modelled head diameter",
+    "25.56 mm"
+   ],
+   [
+    "Head height k (max)",
+    "7.44 mm"
+   ],
+   [
+    "Hex socket s",
+    "8 mm"
+   ],
+   [
+    "Socket depth t (min)",
+    "4.3 mm"
+   ],
+   [
+    "Thread length b",
+    "full"
+   ],
+   [
+    "Property class / finish",
+    "10.9 / black oxide"
+   ],
+   [
+    "Origin",
+    "Flat top of head (flush with part surface), shank toward −Z"
+   ]
+  ],
+  "tris": 7070,
+  "glb": "models/iso10642-m12x25.glb",
+  "thumb": "thumbs/iso10642-m12x25.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "fasten.it — DIN EN ISO 10642 dimension table",
+    "url": "https://fasten.it/norms/norm/din_en_iso_10642"
+   },
+   {
+    "label": "Westfield Fasteners — ISO 10642 countersunk socket screw dimensions (PDF)",
+    "url": "https://westfieldfasteners.co.uk/Standards/ScrewBolt-SHCsk-M.pdf"
+   }
+  ],
+  "reference": "ISO 10642:2020 table (P, b, dk theoretical max / actual min, k max, s, t min); thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "iso10642-m12x30",
+  "name": "M12 × 30 countersunk socket screw",
+  "family": "Countersunk socket screws",
+  "standard": "ISO 10642 / DIN 7991 (90° head)",
+  "category": "Hardware",
+  "key": "M12×1.75 · L 30 mm overall · Ø26.88 head · 8 mm hex key",
+  "keywords": "m12 countersunk flat head allen screw csk iso 10642 din 7991 30mm socket 90 degree black oxide",
+  "summary": "Hexagon socket countersunk (flat) head screw, M12 coarse thread, 30 mm overall length including the 90° head, fully threaded. True ISO 68-1 helical thread with chamfered tip and runout, narrow cylindrical land at the head edge, drill-point hex socket. Black-oxide alloy steel, class 10.9.",
+  "specs": [
+   [
+    "Thread",
+    "M12 × 1.75 (coarse)"
+   ],
+   [
+    "Length l (overall, incl. head)",
+    "30 mm"
+   ],
+   [
+    "Head angle",
+    "90°"
+   ],
+   [
+    "Head diameter dk (theoretical max)",
+    "26.88 mm"
+   ],
+   [
+    "Head diameter dk (actual min)",
+    "23.12 mm"
+   ],
+   [
+    "Modelled head diameter",
+    "25.56 mm"
+   ],
+   [
+    "Head height k (max)",
+    "7.44 mm"
+   ],
+   [
+    "Hex socket s",
+    "8 mm"
+   ],
+   [
+    "Socket depth t (min)",
+    "4.3 mm"
+   ],
+   [
+    "Thread length b",
+    "full"
+   ],
+   [
+    "Property class / finish",
+    "10.9 / black oxide"
+   ],
+   [
+    "Origin",
+    "Flat top of head (flush with part surface), shank toward −Z"
+   ]
+  ],
+  "tris": 8718,
+  "glb": "models/iso10642-m12x30.glb",
+  "thumb": "thumbs/iso10642-m12x30.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "fasten.it — DIN EN ISO 10642 dimension table",
+    "url": "https://fasten.it/norms/norm/din_en_iso_10642"
+   },
+   {
+    "label": "Westfield Fasteners — ISO 10642 countersunk socket screw dimensions (PDF)",
+    "url": "https://westfieldfasteners.co.uk/Standards/ScrewBolt-SHCsk-M.pdf"
+   }
+  ],
+  "reference": "ISO 10642:2020 table (P, b, dk theoretical max / actual min, k max, s, t min); thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "iso10642-m12x40",
+  "name": "M12 × 40 countersunk socket screw",
+  "family": "Countersunk socket screws",
+  "standard": "ISO 10642 / DIN 7991 (90° head)",
+  "category": "Hardware",
+  "key": "M12×1.75 · L 40 mm overall · Ø26.88 head · 8 mm hex key",
+  "keywords": "m12 countersunk flat head allen screw csk iso 10642 din 7991 40mm socket 90 degree black oxide",
+  "summary": "Hexagon socket countersunk (flat) head screw, M12 coarse thread, 40 mm overall length including the 90° head, fully threaded. True ISO 68-1 helical thread with chamfered tip and runout, narrow cylindrical land at the head edge, drill-point hex socket. Black-oxide alloy steel, class 10.9.",
+  "specs": [
+   [
+    "Thread",
+    "M12 × 1.75 (coarse)"
+   ],
+   [
+    "Length l (overall, incl. head)",
+    "40 mm"
+   ],
+   [
+    "Head angle",
+    "90°"
+   ],
+   [
+    "Head diameter dk (theoretical max)",
+    "26.88 mm"
+   ],
+   [
+    "Head diameter dk (actual min)",
+    "23.12 mm"
+   ],
+   [
+    "Modelled head diameter",
+    "25.56 mm"
+   ],
+   [
+    "Head height k (max)",
+    "7.44 mm"
+   ],
+   [
+    "Hex socket s",
+    "8 mm"
+   ],
+   [
+    "Socket depth t (min)",
+    "4.3 mm"
+   ],
+   [
+    "Thread length b",
+    "full"
+   ],
+   [
+    "Property class / finish",
+    "10.9 / black oxide"
+   ],
+   [
+    "Origin",
+    "Flat top of head (flush with part surface), shank toward −Z"
+   ]
+  ],
+  "tris": 12010,
+  "glb": "models/iso10642-m12x40.glb",
+  "thumb": "thumbs/iso10642-m12x40.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "fasten.it — DIN EN ISO 10642 dimension table",
+    "url": "https://fasten.it/norms/norm/din_en_iso_10642"
+   },
+   {
+    "label": "Westfield Fasteners — ISO 10642 countersunk socket screw dimensions (PDF)",
+    "url": "https://westfieldfasteners.co.uk/Standards/ScrewBolt-SHCsk-M.pdf"
+   }
+  ],
+  "reference": "ISO 10642:2020 table (P, b, dk theoretical max / actual min, k max, s, t min); thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "iso10642-m12x50",
+  "name": "M12 × 50 countersunk socket screw",
+  "family": "Countersunk socket screws",
+  "standard": "ISO 10642 / DIN 7991 (90° head)",
+  "category": "Hardware",
+  "key": "M12×1.75 · L 50 mm overall · Ø26.88 head · 8 mm hex key",
+  "keywords": "m12 countersunk flat head allen screw csk iso 10642 din 7991 50mm socket 90 degree black oxide",
+  "summary": "Hexagon socket countersunk (flat) head screw, M12 coarse thread, 50 mm overall length including the 90° head, partially threaded (36 mm thread length b). True ISO 68-1 helical thread with chamfered tip and runout, narrow cylindrical land at the head edge, drill-point hex socket. Black-oxide alloy steel, class 10.9.",
+  "specs": [
+   [
+    "Thread",
+    "M12 × 1.75 (coarse)"
+   ],
+   [
+    "Length l (overall, incl. head)",
+    "50 mm"
+   ],
+   [
+    "Head angle",
+    "90°"
+   ],
+   [
+    "Head diameter dk (theoretical max)",
+    "26.88 mm"
+   ],
+   [
+    "Head diameter dk (actual min)",
+    "23.12 mm"
+   ],
+   [
+    "Modelled head diameter",
+    "25.56 mm"
+   ],
+   [
+    "Head height k (max)",
+    "7.44 mm"
+   ],
+   [
+    "Hex socket s",
+    "8 mm"
+   ],
+   [
+    "Socket depth t (min)",
+    "4.3 mm"
+   ],
+   [
+    "Thread length b",
+    "36 mm"
+   ],
+   [
+    "Property class / finish",
+    "10.9 / black oxide"
+   ],
+   [
+    "Origin",
+    "Flat top of head (flush with part surface), shank toward −Z"
+   ]
+  ],
+  "tris": 15302,
+  "glb": "models/iso10642-m12x50.glb",
+  "thumb": "thumbs/iso10642-m12x50.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "fasten.it — DIN EN ISO 10642 dimension table",
+    "url": "https://fasten.it/norms/norm/din_en_iso_10642"
+   },
+   {
+    "label": "Westfield Fasteners — ISO 10642 countersunk socket screw dimensions (PDF)",
+    "url": "https://westfieldfasteners.co.uk/Standards/ScrewBolt-SHCsk-M.pdf"
+   }
+  ],
+  "reference": "ISO 10642:2020 table (P, b, dk theoretical max / actual min, k max, s, t min); thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "iso10642-m12x60",
+  "name": "M12 × 60 countersunk socket screw",
+  "family": "Countersunk socket screws",
+  "standard": "ISO 10642 / DIN 7991 (90° head)",
+  "category": "Hardware",
+  "key": "M12×1.75 · L 60 mm overall · Ø26.88 head · 8 mm hex key",
+  "keywords": "m12 countersunk flat head allen screw csk iso 10642 din 7991 60mm socket 90 degree black oxide",
+  "summary": "Hexagon socket countersunk (flat) head screw, M12 coarse thread, 60 mm overall length including the 90° head, partially threaded (36 mm thread length b). True ISO 68-1 helical thread with chamfered tip and runout, narrow cylindrical land at the head edge, drill-point hex socket. Black-oxide alloy steel, class 10.9.",
+  "specs": [
+   [
+    "Thread",
+    "M12 × 1.75 (coarse)"
+   ],
+   [
+    "Length l (overall, incl. head)",
+    "60 mm"
+   ],
+   [
+    "Head angle",
+    "90°"
+   ],
+   [
+    "Head diameter dk (theoretical max)",
+    "26.88 mm"
+   ],
+   [
+    "Head diameter dk (actual min)",
+    "23.12 mm"
+   ],
+   [
+    "Modelled head diameter",
+    "25.56 mm"
+   ],
+   [
+    "Head height k (max)",
+    "7.44 mm"
+   ],
+   [
+    "Hex socket s",
+    "8 mm"
+   ],
+   [
+    "Socket depth t (min)",
+    "4.3 mm"
+   ],
+   [
+    "Thread length b",
+    "36 mm"
+   ],
+   [
+    "Property class / finish",
+    "10.9 / black oxide"
+   ],
+   [
+    "Origin",
+    "Flat top of head (flush with part surface), shank toward −Z"
+   ]
+  ],
+  "tris": 18590,
+  "glb": "models/iso10642-m12x60.glb",
+  "thumb": "thumbs/iso10642-m12x60.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "fasten.it — DIN EN ISO 10642 dimension table",
+    "url": "https://fasten.it/norms/norm/din_en_iso_10642"
+   },
+   {
+    "label": "Westfield Fasteners — ISO 10642 countersunk socket screw dimensions (PDF)",
+    "url": "https://westfieldfasteners.co.uk/Standards/ScrewBolt-SHCsk-M.pdf"
+   }
+  ],
+  "reference": "ISO 10642:2020 table (P, b, dk theoretical max / actual min, k max, s, t min); thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "iso10642-m16x30",
+  "name": "M16 × 30 countersunk socket screw",
+  "family": "Countersunk socket screws",
+  "standard": "ISO 10642 / DIN 7991 (90° head)",
+  "category": "Hardware",
+  "key": "M16×2 · L 30 mm overall · Ø33.6 head · 10 mm hex key",
+  "keywords": "m16 countersunk flat head allen screw csk iso 10642 din 7991 30mm socket 90 degree black oxide",
+  "summary": "Hexagon socket countersunk (flat) head screw, M16 coarse thread, 30 mm overall length including the 90° head, fully threaded. True ISO 68-1 helical thread with chamfered tip and runout, narrow cylindrical land at the head edge, drill-point hex socket. Black-oxide alloy steel, class 10.9.",
+  "specs": [
+   [
+    "Thread",
+    "M16 × 2 (coarse)"
+   ],
+   [
+    "Length l (overall, incl. head)",
+    "30 mm"
+   ],
+   [
+    "Head angle",
+    "90°"
+   ],
+   [
+    "Head diameter dk (theoretical max)",
+    "33.6 mm"
+   ],
+   [
+    "Head diameter dk (actual min)",
+    "29.01 mm"
+   ],
+   [
+    "Modelled head diameter",
+    "31.99 mm"
+   ],
+   [
+    "Head height k (max)",
+    "8.8 mm"
+   ],
+   [
+    "Hex socket s",
+    "10 mm"
+   ],
+   [
+    "Socket depth t (min)",
+    "4.8 mm"
+   ],
+   [
+    "Thread length b",
+    "full"
+   ],
+   [
+    "Property class / finish",
+    "10.9 / black oxide"
+   ],
+   [
+    "Origin",
+    "Flat top of head (flush with part surface), shank toward −Z"
+   ]
+  ],
+  "tris": 7398,
+  "glb": "models/iso10642-m16x30.glb",
+  "thumb": "thumbs/iso10642-m16x30.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "fasten.it — DIN EN ISO 10642 dimension table",
+    "url": "https://fasten.it/norms/norm/din_en_iso_10642"
+   },
+   {
+    "label": "Westfield Fasteners — ISO 10642 countersunk socket screw dimensions (PDF)",
+    "url": "https://westfieldfasteners.co.uk/Standards/ScrewBolt-SHCsk-M.pdf"
+   }
+  ],
+  "reference": "ISO 10642:2020 table (P, b, dk theoretical max / actual min, k max, s, t min); thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "iso10642-m16x40",
+  "name": "M16 × 40 countersunk socket screw",
+  "family": "Countersunk socket screws",
+  "standard": "ISO 10642 / DIN 7991 (90° head)",
+  "category": "Hardware",
+  "key": "M16×2 · L 40 mm overall · Ø33.6 head · 10 mm hex key",
+  "keywords": "m16 countersunk flat head allen screw csk iso 10642 din 7991 40mm socket 90 degree black oxide",
+  "summary": "Hexagon socket countersunk (flat) head screw, M16 coarse thread, 40 mm overall length including the 90° head, fully threaded. True ISO 68-1 helical thread with chamfered tip and runout, narrow cylindrical land at the head edge, drill-point hex socket. Black-oxide alloy steel, class 10.9.",
+  "specs": [
+   [
+    "Thread",
+    "M16 × 2 (coarse)"
+   ],
+   [
+    "Length l (overall, incl. head)",
+    "40 mm"
+   ],
+   [
+    "Head angle",
+    "90°"
+   ],
+   [
+    "Head diameter dk (theoretical max)",
+    "33.6 mm"
+   ],
+   [
+    "Head diameter dk (actual min)",
+    "29.01 mm"
+   ],
+   [
+    "Modelled head diameter",
+    "31.99 mm"
+   ],
+   [
+    "Head height k (max)",
+    "8.8 mm"
+   ],
+   [
+    "Hex socket s",
+    "10 mm"
+   ],
+   [
+    "Socket depth t (min)",
+    "4.8 mm"
+   ],
+   [
+    "Thread length b",
+    "full"
+   ],
+   [
+    "Property class / finish",
+    "10.9 / black oxide"
+   ],
+   [
+    "Origin",
+    "Flat top of head (flush with part surface), shank toward −Z"
+   ]
+  ],
+  "tris": 10278,
+  "glb": "models/iso10642-m16x40.glb",
+  "thumb": "thumbs/iso10642-m16x40.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "fasten.it — DIN EN ISO 10642 dimension table",
+    "url": "https://fasten.it/norms/norm/din_en_iso_10642"
+   },
+   {
+    "label": "Westfield Fasteners — ISO 10642 countersunk socket screw dimensions (PDF)",
+    "url": "https://westfieldfasteners.co.uk/Standards/ScrewBolt-SHCsk-M.pdf"
+   }
+  ],
+  "reference": "ISO 10642:2020 table (P, b, dk theoretical max / actual min, k max, s, t min); thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "iso10642-m16x50",
+  "name": "M16 × 50 countersunk socket screw",
+  "family": "Countersunk socket screws",
+  "standard": "ISO 10642 / DIN 7991 (90° head)",
+  "category": "Hardware",
+  "key": "M16×2 · L 50 mm overall · Ø33.6 head · 10 mm hex key",
+  "keywords": "m16 countersunk flat head allen screw csk iso 10642 din 7991 50mm socket 90 degree black oxide",
+  "summary": "Hexagon socket countersunk (flat) head screw, M16 coarse thread, 50 mm overall length including the 90° head, fully threaded. True ISO 68-1 helical thread with chamfered tip and runout, narrow cylindrical land at the head edge, drill-point hex socket. Black-oxide alloy steel, class 10.9.",
+  "specs": [
+   [
+    "Thread",
+    "M16 × 2 (coarse)"
+   ],
+   [
+    "Length l (overall, incl. head)",
+    "50 mm"
+   ],
+   [
+    "Head angle",
+    "90°"
+   ],
+   [
+    "Head diameter dk (theoretical max)",
+    "33.6 mm"
+   ],
+   [
+    "Head diameter dk (actual min)",
+    "29.01 mm"
+   ],
+   [
+    "Modelled head diameter",
+    "31.99 mm"
+   ],
+   [
+    "Head height k (max)",
+    "8.8 mm"
+   ],
+   [
+    "Hex socket s",
+    "10 mm"
+   ],
+   [
+    "Socket depth t (min)",
+    "4.8 mm"
+   ],
+   [
+    "Thread length b",
+    "full"
+   ],
+   [
+    "Property class / finish",
+    "10.9 / black oxide"
+   ],
+   [
+    "Origin",
+    "Flat top of head (flush with part surface), shank toward −Z"
+   ]
+  ],
+  "tris": 13158,
+  "glb": "models/iso10642-m16x50.glb",
+  "thumb": "thumbs/iso10642-m16x50.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "fasten.it — DIN EN ISO 10642 dimension table",
+    "url": "https://fasten.it/norms/norm/din_en_iso_10642"
+   },
+   {
+    "label": "Westfield Fasteners — ISO 10642 countersunk socket screw dimensions (PDF)",
+    "url": "https://westfieldfasteners.co.uk/Standards/ScrewBolt-SHCsk-M.pdf"
+   }
+  ],
+  "reference": "ISO 10642:2020 table (P, b, dk theoretical max / actual min, k max, s, t min); thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "iso10642-m16x60",
+  "name": "M16 × 60 countersunk socket screw",
+  "family": "Countersunk socket screws",
+  "standard": "ISO 10642 / DIN 7991 (90° head)",
+  "category": "Hardware",
+  "key": "M16×2 · L 60 mm overall · Ø33.6 head · 10 mm hex key",
+  "keywords": "m16 countersunk flat head allen screw csk iso 10642 din 7991 60mm socket 90 degree black oxide",
+  "summary": "Hexagon socket countersunk (flat) head screw, M16 coarse thread, 60 mm overall length including the 90° head, fully threaded. True ISO 68-1 helical thread with chamfered tip and runout, narrow cylindrical land at the head edge, drill-point hex socket. Black-oxide alloy steel, class 10.9.",
+  "specs": [
+   [
+    "Thread",
+    "M16 × 2 (coarse)"
+   ],
+   [
+    "Length l (overall, incl. head)",
+    "60 mm"
+   ],
+   [
+    "Head angle",
+    "90°"
+   ],
+   [
+    "Head diameter dk (theoretical max)",
+    "33.6 mm"
+   ],
+   [
+    "Head diameter dk (actual min)",
+    "29.01 mm"
+   ],
+   [
+    "Modelled head diameter",
+    "31.99 mm"
+   ],
+   [
+    "Head height k (max)",
+    "8.8 mm"
+   ],
+   [
+    "Hex socket s",
+    "10 mm"
+   ],
+   [
+    "Socket depth t (min)",
+    "4.8 mm"
+   ],
+   [
+    "Thread length b",
+    "full"
+   ],
+   [
+    "Property class / finish",
+    "10.9 / black oxide"
+   ],
+   [
+    "Origin",
+    "Flat top of head (flush with part surface), shank toward −Z"
+   ]
+  ],
+  "tris": 16038,
+  "glb": "models/iso10642-m16x60.glb",
+  "thumb": "thumbs/iso10642-m16x60.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "fasten.it — DIN EN ISO 10642 dimension table",
+    "url": "https://fasten.it/norms/norm/din_en_iso_10642"
+   },
+   {
+    "label": "Westfield Fasteners — ISO 10642 countersunk socket screw dimensions (PDF)",
+    "url": "https://westfieldfasteners.co.uk/Standards/ScrewBolt-SHCsk-M.pdf"
+   }
+  ],
+  "reference": "ISO 10642:2020 table (P, b, dk theoretical max / actual min, k max, s, t min); thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "iso10642-m20x40",
+  "name": "M20 × 40 countersunk socket screw",
+  "family": "Countersunk socket screws",
+  "standard": "ISO 10642 / DIN 7991 (90° head)",
+  "category": "Hardware",
+  "key": "M20×2.5 · L 40 mm overall · Ø40.32 head · 12 mm hex key",
+  "keywords": "m20 countersunk flat head allen screw csk iso 10642 din 7991 40mm socket 90 degree black oxide",
+  "summary": "Hexagon socket countersunk (flat) head screw, M20 coarse thread, 40 mm overall length including the 90° head, fully threaded. True ISO 68-1 helical thread with chamfered tip and runout, narrow cylindrical land at the head edge, drill-point hex socket. Black-oxide alloy steel, class 10.9.",
+  "specs": [
+   [
+    "Thread",
+    "M20 × 2.5 (coarse)"
+   ],
+   [
+    "Length l (overall, incl. head)",
+    "40 mm"
+   ],
+   [
+    "Head angle",
+    "90°"
+   ],
+   [
+    "Head diameter dk (theoretical max)",
+    "40.32 mm"
+   ],
+   [
+    "Head diameter dk (actual min)",
+    "35.04 mm"
+   ],
+   [
+    "Modelled head diameter",
+    "38.47 mm"
+   ],
+   [
+    "Head height k (max)",
+    "10.16 mm"
+   ],
+   [
+    "Hex socket s",
+    "12 mm"
+   ],
+   [
+    "Socket depth t (min)",
+    "5.6 mm"
+   ],
+   [
+    "Thread length b",
+    "full"
+   ],
+   [
+    "Property class / finish",
+    "10.9 / black oxide"
+   ],
+   [
+    "Origin",
+    "Flat top of head (flush with part surface), shank toward −Z"
+   ]
+  ],
+  "tris": 8166,
+  "glb": "models/iso10642-m20x40.glb",
+  "thumb": "thumbs/iso10642-m20x40.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "fasten.it — DIN EN ISO 10642 dimension table",
+    "url": "https://fasten.it/norms/norm/din_en_iso_10642"
+   },
+   {
+    "label": "Westfield Fasteners — ISO 10642 countersunk socket screw dimensions (PDF)",
+    "url": "https://westfieldfasteners.co.uk/Standards/ScrewBolt-SHCsk-M.pdf"
+   }
+  ],
+  "reference": "ISO 10642:2020 table (P, b, dk theoretical max / actual min, k max, s, t min); thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "iso10642-m20x50",
+  "name": "M20 × 50 countersunk socket screw",
+  "family": "Countersunk socket screws",
+  "standard": "ISO 10642 / DIN 7991 (90° head)",
+  "category": "Hardware",
+  "key": "M20×2.5 · L 50 mm overall · Ø40.32 head · 12 mm hex key",
+  "keywords": "m20 countersunk flat head allen screw csk iso 10642 din 7991 50mm socket 90 degree black oxide",
+  "summary": "Hexagon socket countersunk (flat) head screw, M20 coarse thread, 50 mm overall length including the 90° head, fully threaded. True ISO 68-1 helical thread with chamfered tip and runout, narrow cylindrical land at the head edge, drill-point hex socket. Black-oxide alloy steel, class 10.9.",
+  "specs": [
+   [
+    "Thread",
+    "M20 × 2.5 (coarse)"
+   ],
+   [
+    "Length l (overall, incl. head)",
+    "50 mm"
+   ],
+   [
+    "Head angle",
+    "90°"
+   ],
+   [
+    "Head diameter dk (theoretical max)",
+    "40.32 mm"
+   ],
+   [
+    "Head diameter dk (actual min)",
+    "35.04 mm"
+   ],
+   [
+    "Modelled head diameter",
+    "38.47 mm"
+   ],
+   [
+    "Head height k (max)",
+    "10.16 mm"
+   ],
+   [
+    "Hex socket s",
+    "12 mm"
+   ],
+   [
+    "Socket depth t (min)",
+    "5.6 mm"
+   ],
+   [
+    "Thread length b",
+    "full"
+   ],
+   [
+    "Property class / finish",
+    "10.9 / black oxide"
+   ],
+   [
+    "Origin",
+    "Flat top of head (flush with part surface), shank toward −Z"
+   ]
+  ],
+  "tris": 10470,
+  "glb": "models/iso10642-m20x50.glb",
+  "thumb": "thumbs/iso10642-m20x50.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "fasten.it — DIN EN ISO 10642 dimension table",
+    "url": "https://fasten.it/norms/norm/din_en_iso_10642"
+   },
+   {
+    "label": "Westfield Fasteners — ISO 10642 countersunk socket screw dimensions (PDF)",
+    "url": "https://westfieldfasteners.co.uk/Standards/ScrewBolt-SHCsk-M.pdf"
+   }
+  ],
+  "reference": "ISO 10642:2020 table (P, b, dk theoretical max / actual min, k max, s, t min); thread to ISO 68-1 basic profile."
+ },
+ {
+  "slug": "iso10642-m20x60",
+  "name": "M20 × 60 countersunk socket screw",
+  "family": "Countersunk socket screws",
+  "standard": "ISO 10642 / DIN 7991 (90° head)",
+  "category": "Hardware",
+  "key": "M20×2.5 · L 60 mm overall · Ø40.32 head · 12 mm hex key",
+  "keywords": "m20 countersunk flat head allen screw csk iso 10642 din 7991 60mm socket 90 degree black oxide",
+  "summary": "Hexagon socket countersunk (flat) head screw, M20 coarse thread, 60 mm overall length including the 90° head, fully threaded. True ISO 68-1 helical thread with chamfered tip and runout, narrow cylindrical land at the head edge, drill-point hex socket. Black-oxide alloy steel, class 10.9.",
+  "specs": [
+   [
+    "Thread",
+    "M20 × 2.5 (coarse)"
+   ],
+   [
+    "Length l (overall, incl. head)",
+    "60 mm"
+   ],
+   [
+    "Head angle",
+    "90°"
+   ],
+   [
+    "Head diameter dk (theoretical max)",
+    "40.32 mm"
+   ],
+   [
+    "Head diameter dk (actual min)",
+    "35.04 mm"
+   ],
+   [
+    "Modelled head diameter",
+    "38.47 mm"
+   ],
+   [
+    "Head height k (max)",
+    "10.16 mm"
+   ],
+   [
+    "Hex socket s",
+    "12 mm"
+   ],
+   [
+    "Socket depth t (min)",
+    "5.6 mm"
+   ],
+   [
+    "Thread length b",
+    "full"
+   ],
+   [
+    "Property class / finish",
+    "10.9 / black oxide"
+   ],
+   [
+    "Origin",
+    "Flat top of head (flush with part surface), shank toward −Z"
+   ]
+  ],
+  "tris": 12774,
+  "glb": "models/iso10642-m20x60.glb",
+  "thumb": "thumbs/iso10642-m20x60.jpg",
+  "orbit": "0deg 80deg auto",
+  "sources": [
+   {
+    "label": "fasten.it — DIN EN ISO 10642 dimension table",
+    "url": "https://fasten.it/norms/norm/din_en_iso_10642"
+   },
+   {
+    "label": "Westfield Fasteners — ISO 10642 countersunk socket screw dimensions (PDF)",
+    "url": "https://westfieldfasteners.co.uk/Standards/ScrewBolt-SHCsk-M.pdf"
+   }
+  ],
+  "reference": "ISO 10642:2020 table (P, b, dk theoretical max / actual min, k max, s, t min); thread to ISO 68-1 basic profile."
+ }
+]

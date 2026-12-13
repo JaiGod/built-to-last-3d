@@ -94,7 +94,7 @@ function route(){
   const x=DATA.find(y=>y.slug===decodeURIComponent(m[1]));if(!x){location.hash='';return;}
   document.title=x.name+' — Built to Last';
   d.innerHTML=`<div class="dwrap"><div style="position:relative">
-    <model-viewer src="${esc(x.glb)}" alt="${esc(x.name)}" camera-controls touch-action="pan-y" shadow-intensity="1" shadow-softness="0.8" exposure="1.05" environment-image="neutral" ar ar-modes="webxr scene-viewer quick-look" ar-scale="fixed" ${x.orbit?`camera-orbit="${esc(x.orbit)}"`:''}>
+    <model-viewer src="${esc(x.glb)}" alt="${esc(x.name)}" camera-controls touch-action="pan-y" shadow-intensity="1" shadow-softness="0.8" exposure="1.05" environment-image="neutral" ar ar-modes="webxr scene-viewer quick-look" ar-scale="fixed" camera-orbit="${esc((x.orbit||'30deg 65deg auto').replace(/auto$/,'115%'))}" field-of-view="28deg">
       <button slot="ar-button" class="btn arbtn">View at real size (AR)</button></model-viewer></div>
     <aside class="side"><button class="back" onclick="location.hash=''">← All models</button>
       <div style="margin-top:18px" class="cat">${esc(x.category)} · ${esc(x.family)}</div><h2>${esc(x.name)}</h2>

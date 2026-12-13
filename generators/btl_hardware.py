@@ -350,3 +350,19 @@ def run_washers():
             "reference": "ISO 7089 nominal dimensions.",
         })
     return entries
+
+# ---------------- background-mode helpers (used by parallel agents) ----------------
+def gpu_setup():
+    """Call first in any `blender -b generators/studio.blend --python ...` run."""
+    sc = bpy.context.scene
+    try:
+        cp = bpy.context.preferences.addons['cycles'].preferences
+        cp.compute_device_type = 'OPTIX'; cp.get_devices()
+        for d in cp.devices: d.use = (d.type == 'OPTIX')
+    except Exception as e:
+        print("GPU setup warning:", e)
+    sc.render.engine = 'CYCLES'; sc.cycles.device = 'GPU'; sc.cycles.use_denoising = True
+
+def mark_done(name, info):
+    with open(os.path.join(ROOT, "generators", "logs", name + ".done.json"), "w", encoding="utf-8") as f:
+        json.dump(info, f)
