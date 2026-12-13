@@ -1,0 +1,1479 @@
+[
+ {
+  "slug": "copper-tube-typel-0_5in-2ft",
+  "name": "1/2 in Type L copper tube, 2 ft",
+  "family": "Copper pipe & solder fittings",
+  "standard": "ASTM B88 Type L",
+  "category": "Plumbing",
+  "key": "OD 0.625 in · wall 0.040 in · 24 in long",
+  "keywords": "copper pipe tube type l 1/2 inch astm b88 water line hard drawn sweat",
+  "summary": "1/2 in nominal ASTM B88 Type L seamless copper water tube cut to a 2 ft (609.6 mm) length with square ends. Actual OD is 1/8 in over nominal; Type L is the thicker, general-purpose wall.",
+  "specs": [
+   [
+    "Nominal size",
+    "1/2 in"
+   ],
+   [
+    "Outside diameter",
+    "0.625 in (15.9 mm)"
+   ],
+   [
+    "Wall thickness",
+    "0.040 in (1.0 mm)"
+   ],
+   [
+    "Inside diameter",
+    "0.545 in (13.8 mm)"
+   ],
+   [
+    "Length",
+    "24 in (609.6 mm)"
+   ],
+   [
+    "Temper",
+    "Drawn (hard), C12200 copper"
+   ],
+   [
+    "Origin",
+    "Centre of one end face, tube axis +Z"
+   ]
+  ],
+  "tris": 768,
+  "glb": "models/copper-tube-typel-0_5in-2ft.glb",
+  "thumb": "thumbs/copper-tube-typel-0_5in-2ft.jpg",
+  "orbit": "25deg 60deg auto",
+  "sources": [
+   {
+    "label": "Engineering ToolBox — ASTM B88 copper water tube dimensions (Types K, L, M)",
+    "url": "https://engineeringtoolbox.com/astm-copper-tubes-d_779.html"
+   },
+   {
+    "label": "Copper Development Association — Copper Tube Handbook, standard tube types",
+    "url": "https://www.copper.org/applications/plumbing/cth/standard-tubes/cth_1stand_type.php"
+   }
+  ],
+  "reference": "ASTM B88 Type L OD and nominal wall."
+ },
+ {
+  "slug": "copper-tube-typel-0_75in-2ft",
+  "name": "3/4 in Type L copper tube, 2 ft",
+  "family": "Copper pipe & solder fittings",
+  "standard": "ASTM B88 Type L",
+  "category": "Plumbing",
+  "key": "OD 0.875 in · wall 0.045 in · 24 in long",
+  "keywords": "copper pipe tube type l 3/4 inch astm b88 water line hard drawn sweat",
+  "summary": "3/4 in nominal ASTM B88 Type L seamless copper water tube cut to a 2 ft (609.6 mm) length with square ends. Actual OD is 1/8 in over nominal; Type L is the thicker, general-purpose wall.",
+  "specs": [
+   [
+    "Nominal size",
+    "3/4 in"
+   ],
+   [
+    "Outside diameter",
+    "0.875 in (22.2 mm)"
+   ],
+   [
+    "Wall thickness",
+    "0.045 in (1.1 mm)"
+   ],
+   [
+    "Inside diameter",
+    "0.785 in (19.9 mm)"
+   ],
+   [
+    "Length",
+    "24 in (609.6 mm)"
+   ],
+   [
+    "Temper",
+    "Drawn (hard), C12200 copper"
+   ],
+   [
+    "Origin",
+    "Centre of one end face, tube axis +Z"
+   ]
+  ],
+  "tris": 768,
+  "glb": "models/copper-tube-typel-0_75in-2ft.glb",
+  "thumb": "thumbs/copper-tube-typel-0_75in-2ft.jpg",
+  "orbit": "25deg 60deg auto",
+  "sources": [
+   {
+    "label": "Engineering ToolBox — ASTM B88 copper water tube dimensions (Types K, L, M)",
+    "url": "https://engineeringtoolbox.com/astm-copper-tubes-d_779.html"
+   },
+   {
+    "label": "Copper Development Association — Copper Tube Handbook, standard tube types",
+    "url": "https://www.copper.org/applications/plumbing/cth/standard-tubes/cth_1stand_type.php"
+   }
+  ],
+  "reference": "ASTM B88 Type L OD and nominal wall."
+ },
+ {
+  "slug": "copper-tube-typel-1in-2ft",
+  "name": "1 in Type L copper tube, 2 ft",
+  "family": "Copper pipe & solder fittings",
+  "standard": "ASTM B88 Type L",
+  "category": "Plumbing",
+  "key": "OD 1.125 in · wall 0.050 in · 24 in long",
+  "keywords": "copper pipe tube type l 1 inch astm b88 water line hard drawn sweat",
+  "summary": "1 in nominal ASTM B88 Type L seamless copper water tube cut to a 2 ft (609.6 mm) length with square ends. Actual OD is 1/8 in over nominal; Type L is the thicker, general-purpose wall.",
+  "specs": [
+   [
+    "Nominal size",
+    "1 in"
+   ],
+   [
+    "Outside diameter",
+    "1.125 in (28.6 mm)"
+   ],
+   [
+    "Wall thickness",
+    "0.050 in (1.3 mm)"
+   ],
+   [
+    "Inside diameter",
+    "1.025 in (26.0 mm)"
+   ],
+   [
+    "Length",
+    "24 in (609.6 mm)"
+   ],
+   [
+    "Temper",
+    "Drawn (hard), C12200 copper"
+   ],
+   [
+    "Origin",
+    "Centre of one end face, tube axis +Z"
+   ]
+  ],
+  "tris": 768,
+  "glb": "models/copper-tube-typel-1in-2ft.glb",
+  "thumb": "thumbs/copper-tube-typel-1in-2ft.jpg",
+  "orbit": "25deg 60deg auto",
+  "sources": [
+   {
+    "label": "Engineering ToolBox — ASTM B88 copper water tube dimensions (Types K, L, M)",
+    "url": "https://engineeringtoolbox.com/astm-copper-tubes-d_779.html"
+   },
+   {
+    "label": "Copper Development Association — Copper Tube Handbook, standard tube types",
+    "url": "https://www.copper.org/applications/plumbing/cth/standard-tubes/cth_1stand_type.php"
+   }
+  ],
+  "reference": "ASTM B88 Type L OD and nominal wall."
+ },
+ {
+  "slug": "copper-tube-typem-0_5in-2ft",
+  "name": "1/2 in Type M copper tube, 2 ft",
+  "family": "Copper pipe & solder fittings",
+  "standard": "ASTM B88 Type M",
+  "category": "Plumbing",
+  "key": "OD 0.625 in · wall 0.028 in · 24 in long",
+  "keywords": "copper pipe tube type m 1/2 inch astm b88 water line hard drawn sweat",
+  "summary": "1/2 in nominal ASTM B88 Type M seamless copper water tube cut to a 2 ft (609.6 mm) length with square ends. Actual OD is 1/8 in over nominal; Type M is the thinner wall used for domestic water lines.",
+  "specs": [
+   [
+    "Nominal size",
+    "1/2 in"
+   ],
+   [
+    "Outside diameter",
+    "0.625 in (15.9 mm)"
+   ],
+   [
+    "Wall thickness",
+    "0.028 in (0.7 mm)"
+   ],
+   [
+    "Inside diameter",
+    "0.569 in (14.5 mm)"
+   ],
+   [
+    "Length",
+    "24 in (609.6 mm)"
+   ],
+   [
+    "Temper",
+    "Drawn (hard), C12200 copper"
+   ],
+   [
+    "Origin",
+    "Centre of one end face, tube axis +Z"
+   ]
+  ],
+  "tris": 768,
+  "glb": "models/copper-tube-typem-0_5in-2ft.glb",
+  "thumb": "thumbs/copper-tube-typem-0_5in-2ft.jpg",
+  "orbit": "25deg 60deg auto",
+  "sources": [
+   {
+    "label": "Engineering ToolBox — ASTM B88 copper water tube dimensions (Types K, L, M)",
+    "url": "https://engineeringtoolbox.com/astm-copper-tubes-d_779.html"
+   },
+   {
+    "label": "Copper Development Association — Copper Tube Handbook, standard tube types",
+    "url": "https://www.copper.org/applications/plumbing/cth/standard-tubes/cth_1stand_type.php"
+   }
+  ],
+  "reference": "ASTM B88 Type M OD and nominal wall."
+ },
+ {
+  "slug": "copper-tube-typem-0_75in-2ft",
+  "name": "3/4 in Type M copper tube, 2 ft",
+  "family": "Copper pipe & solder fittings",
+  "standard": "ASTM B88 Type M",
+  "category": "Plumbing",
+  "key": "OD 0.875 in · wall 0.032 in · 24 in long",
+  "keywords": "copper pipe tube type m 3/4 inch astm b88 water line hard drawn sweat",
+  "summary": "3/4 in nominal ASTM B88 Type M seamless copper water tube cut to a 2 ft (609.6 mm) length with square ends. Actual OD is 1/8 in over nominal; Type M is the thinner wall used for domestic water lines.",
+  "specs": [
+   [
+    "Nominal size",
+    "3/4 in"
+   ],
+   [
+    "Outside diameter",
+    "0.875 in (22.2 mm)"
+   ],
+   [
+    "Wall thickness",
+    "0.032 in (0.8 mm)"
+   ],
+   [
+    "Inside diameter",
+    "0.811 in (20.6 mm)"
+   ],
+   [
+    "Length",
+    "24 in (609.6 mm)"
+   ],
+   [
+    "Temper",
+    "Drawn (hard), C12200 copper"
+   ],
+   [
+    "Origin",
+    "Centre of one end face, tube axis +Z"
+   ]
+  ],
+  "tris": 768,
+  "glb": "models/copper-tube-typem-0_75in-2ft.glb",
+  "thumb": "thumbs/copper-tube-typem-0_75in-2ft.jpg",
+  "orbit": "25deg 60deg auto",
+  "sources": [
+   {
+    "label": "Engineering ToolBox — ASTM B88 copper water tube dimensions (Types K, L, M)",
+    "url": "https://engineeringtoolbox.com/astm-copper-tubes-d_779.html"
+   },
+   {
+    "label": "Copper Development Association — Copper Tube Handbook, standard tube types",
+    "url": "https://www.copper.org/applications/plumbing/cth/standard-tubes/cth_1stand_type.php"
+   }
+  ],
+  "reference": "ASTM B88 Type M OD and nominal wall."
+ },
+ {
+  "slug": "copper-tube-typem-1in-2ft",
+  "name": "1 in Type M copper tube, 2 ft",
+  "family": "Copper pipe & solder fittings",
+  "standard": "ASTM B88 Type M",
+  "category": "Plumbing",
+  "key": "OD 1.125 in · wall 0.035 in · 24 in long",
+  "keywords": "copper pipe tube type m 1 inch astm b88 water line hard drawn sweat",
+  "summary": "1 in nominal ASTM B88 Type M seamless copper water tube cut to a 2 ft (609.6 mm) length with square ends. Actual OD is 1/8 in over nominal; Type M is the thinner wall used for domestic water lines.",
+  "specs": [
+   [
+    "Nominal size",
+    "1 in"
+   ],
+   [
+    "Outside diameter",
+    "1.125 in (28.6 mm)"
+   ],
+   [
+    "Wall thickness",
+    "0.035 in (0.9 mm)"
+   ],
+   [
+    "Inside diameter",
+    "1.055 in (26.8 mm)"
+   ],
+   [
+    "Length",
+    "24 in (609.6 mm)"
+   ],
+   [
+    "Temper",
+    "Drawn (hard), C12200 copper"
+   ],
+   [
+    "Origin",
+    "Centre of one end face, tube axis +Z"
+   ]
+  ],
+  "tris": 768,
+  "glb": "models/copper-tube-typem-1in-2ft.glb",
+  "thumb": "thumbs/copper-tube-typem-1in-2ft.jpg",
+  "orbit": "25deg 60deg auto",
+  "sources": [
+   {
+    "label": "Engineering ToolBox — ASTM B88 copper water tube dimensions (Types K, L, M)",
+    "url": "https://engineeringtoolbox.com/astm-copper-tubes-d_779.html"
+   },
+   {
+    "label": "Copper Development Association — Copper Tube Handbook, standard tube types",
+    "url": "https://www.copper.org/applications/plumbing/cth/standard-tubes/cth_1stand_type.php"
+   }
+  ],
+  "reference": "ASTM B88 Type M OD and nominal wall."
+ },
+ {
+  "slug": "copper-coupling-0_5in",
+  "name": "1/2 in copper coupling with stop",
+  "family": "Copper pipe & solder fittings",
+  "standard": "ASME B16.22",
+  "category": "Plumbing",
+  "key": "C × C · L 1-1/16 in · Ø 0.70 in",
+  "keywords": "copper coupling sweat solder 1/2 inch c x c rolled stop wrot b16.22",
+  "summary": "Wrought-copper sweat coupling joining two 1/2 in tubes: two solder cups separated by a rolled tube stop (the groove you can see outside is the dimple that forms the stop inside).",
+  "specs": [
+   [
+    "Overall length",
+    "1.062 in (27.0 mm)"
+   ],
+   [
+    "Body OD",
+    "0.700 in (17.8 mm)"
+   ],
+   [
+    "Tube OD accepted",
+    "0.625 in (15.9 mm)"
+   ],
+   [
+    "Cup Ø (modelled)",
+    "0.629 in (16.0 mm)"
+   ],
+   [
+    "Cup depth (modelled / B16.22 min)",
+    "0.500 in / 0.500 in"
+   ],
+   [
+    "Waterway Ø",
+    "0.545 in (13.8 mm)"
+   ],
+   [
+    "Stop",
+    "Rolled (dimpled) centre stop"
+   ],
+   [
+    "Origin",
+    "Coupling centre on axis"
+   ]
+  ],
+  "tris": 2304,
+  "glb": "models/copper-coupling-0_5in.glb",
+  "thumb": "thumbs/copper-coupling-0_5in.jpg",
+  "orbit": "25deg 60deg auto",
+  "sources": [
+   {
+    "label": "McMaster-Carr — copper solder-joint couplings with center stop (length, socket depth)",
+    "url": "https://www.mcmaster.com/products/solder-joint-tube-couplings/"
+   },
+   {
+    "label": "CDA Copper Tube Handbook Table 10 — tube OD and fitting cup depth per size",
+    "url": "https://copper.org/applications/plumbing/cth/technical-data/tables/cth_table10.php"
+   },
+   {
+    "label": "Wrot copper 1/2 C×C short-radius 90° elbow spec sheet (overall 1.24 × 1.24 × 0.70 in)",
+    "url": "https://assets.unilogcorp.com/267/ITEM/DOC/Streamline_W01622_Specification_Sheet.pdf"
+   }
+  ],
+  "reference": "Length and socket depth from distributor table; cup depth per ASME B16.22 (CDA Table 10)."
+ },
+ {
+  "slug": "copper-coupling-0_75in",
+  "name": "3/4 in copper coupling with stop",
+  "family": "Copper pipe & solder fittings",
+  "standard": "ASME B16.22",
+  "category": "Plumbing",
+  "key": "C × C · L 1-9/16 in · Ø 0.94 in",
+  "keywords": "copper coupling sweat solder 3/4 inch c x c rolled stop wrot b16.22",
+  "summary": "Wrought-copper sweat coupling joining two 3/4 in tubes: two solder cups separated by a rolled tube stop (the groove you can see outside is the dimple that forms the stop inside).",
+  "specs": [
+   [
+    "Overall length",
+    "1.562 in (39.7 mm)"
+   ],
+   [
+    "Body OD",
+    "0.940 in (23.9 mm)"
+   ],
+   [
+    "Tube OD accepted",
+    "0.875 in (22.2 mm)"
+   ],
+   [
+    "Cup Ø (modelled)",
+    "0.879 in (22.3 mm)"
+   ],
+   [
+    "Cup depth (modelled / B16.22 min)",
+    "0.750 in / 0.750 in"
+   ],
+   [
+    "Waterway Ø",
+    "0.785 in (19.9 mm)"
+   ],
+   [
+    "Stop",
+    "Rolled (dimpled) centre stop"
+   ],
+   [
+    "Origin",
+    "Coupling centre on axis"
+   ]
+  ],
+  "tris": 2304,
+  "glb": "models/copper-coupling-0_75in.glb",
+  "thumb": "thumbs/copper-coupling-0_75in.jpg",
+  "orbit": "25deg 60deg auto",
+  "sources": [
+   {
+    "label": "McMaster-Carr — copper solder-joint couplings with center stop (length, socket depth)",
+    "url": "https://www.mcmaster.com/products/solder-joint-tube-couplings/"
+   },
+   {
+    "label": "CDA Copper Tube Handbook Table 10 — tube OD and fitting cup depth per size",
+    "url": "https://copper.org/applications/plumbing/cth/technical-data/tables/cth_table10.php"
+   },
+   {
+    "label": "Wrot copper 1/2 C×C short-radius 90° elbow spec sheet (overall 1.24 × 1.24 × 0.70 in)",
+    "url": "https://assets.unilogcorp.com/267/ITEM/DOC/Streamline_W01622_Specification_Sheet.pdf"
+   }
+  ],
+  "reference": "Length and socket depth from distributor table; cup depth per ASME B16.22 (CDA Table 10)."
+ },
+ {
+  "slug": "copper-coupling-1in",
+  "name": "1 in copper coupling with stop",
+  "family": "Copper pipe & solder fittings",
+  "standard": "ASME B16.22",
+  "category": "Plumbing",
+  "key": "C × C · L 1-15/16 in · Ø 1.21 in",
+  "keywords": "copper coupling sweat solder 1 inch c x c rolled stop wrot b16.22",
+  "summary": "Wrought-copper sweat coupling joining two 1 in tubes: two solder cups separated by a rolled tube stop (the groove you can see outside is the dimple that forms the stop inside).",
+  "specs": [
+   [
+    "Overall length",
+    "1.938 in (49.2 mm)"
+   ],
+   [
+    "Body OD",
+    "1.210 in (30.7 mm)"
+   ],
+   [
+    "Tube OD accepted",
+    "1.125 in (28.6 mm)"
+   ],
+   [
+    "Cup Ø (modelled)",
+    "1.129 in (28.7 mm)"
+   ],
+   [
+    "Cup depth (modelled / B16.22 min)",
+    "0.938 in / 0.910 in"
+   ],
+   [
+    "Waterway Ø",
+    "1.025 in (26.0 mm)"
+   ],
+   [
+    "Stop",
+    "Rolled (dimpled) centre stop"
+   ],
+   [
+    "Origin",
+    "Coupling centre on axis"
+   ]
+  ],
+  "tris": 2304,
+  "glb": "models/copper-coupling-1in.glb",
+  "thumb": "thumbs/copper-coupling-1in.jpg",
+  "orbit": "25deg 60deg auto",
+  "sources": [
+   {
+    "label": "McMaster-Carr — copper solder-joint couplings with center stop (length, socket depth)",
+    "url": "https://www.mcmaster.com/products/solder-joint-tube-couplings/"
+   },
+   {
+    "label": "CDA Copper Tube Handbook Table 10 — tube OD and fitting cup depth per size",
+    "url": "https://copper.org/applications/plumbing/cth/technical-data/tables/cth_table10.php"
+   },
+   {
+    "label": "Wrot copper 1/2 C×C short-radius 90° elbow spec sheet (overall 1.24 × 1.24 × 0.70 in)",
+    "url": "https://assets.unilogcorp.com/267/ITEM/DOC/Streamline_W01622_Specification_Sheet.pdf"
+   }
+  ],
+  "reference": "Length and socket depth from distributor table; cup depth per ASME B16.22 (CDA Table 10)."
+ },
+ {
+  "slug": "copper-elbow90-0_5in",
+  "name": "1/2 in copper 90° elbow",
+  "family": "Copper pipe & solder fittings",
+  "standard": "ASME B16.22",
+  "category": "Plumbing",
+  "key": "C × C · centre-to-face 0.89 in · Ø 0.70 in",
+  "keywords": "copper 90 degree elbow ell sweat solder 1/2 inch short radius c x c wrot b16.22",
+  "summary": "Short-radius wrought-copper 90° elbow for 1/2 in tube: straight solder cups on both legs and a tight bent body.",
+  "specs": [
+   [
+    "Centre to face",
+    "0.890 in (22.6 mm)"
+   ],
+   [
+    "Laying length",
+    "0.390 in (9.9 mm)"
+   ],
+   [
+    "Body OD",
+    "0.700 in (17.8 mm)"
+   ],
+   [
+    "Bend centreline radius",
+    "0.390 in (9.9 mm)"
+   ],
+   [
+    "Tube OD accepted",
+    "0.625 in (15.9 mm)"
+   ],
+   [
+    "Cup Ø (modelled)",
+    "0.629 in (16.0 mm)"
+   ],
+   [
+    "Cup depth (modelled / B16.22 min)",
+    "0.500 in / 0.500 in"
+   ],
+   [
+    "Waterway Ø",
+    "0.545 in (13.8 mm)"
+   ],
+   [
+    "Origin",
+    "Intersection of centrelines"
+   ]
+  ],
+  "tris": 8448,
+  "glb": "models/copper-elbow90-0_5in.glb",
+  "thumb": "thumbs/copper-elbow90-0_5in.jpg",
+  "orbit": "25deg 60deg auto",
+  "sources": [
+   {
+    "label": "Wrot copper 1/2 C×C short-radius 90° elbow spec sheet (overall 1.24 × 1.24 × 0.70 in)",
+    "url": "https://assets.unilogcorp.com/267/ITEM/DOC/Streamline_W01622_Specification_Sheet.pdf"
+   },
+   {
+    "label": "CDA Copper Tube Handbook Table 10 — tube OD and fitting cup depth per size",
+    "url": "https://copper.org/applications/plumbing/cth/technical-data/tables/cth_table10.php"
+   }
+  ],
+  "reference": "Overall/centre-to-face dims from manufacturer sheet; cup depth per ASME B16.22."
+ },
+ {
+  "slug": "copper-elbow90-1in",
+  "name": "1 in copper 90° elbow",
+  "family": "Copper pipe & solder fittings",
+  "standard": "ASME B16.22",
+  "category": "Plumbing",
+  "key": "C × C · centre-to-face 1.91 in · Ø 1.21 in",
+  "keywords": "copper 90 degree elbow ell sweat solder 1 inch short radius c x c wrot b16.22",
+  "summary": "Short-radius wrought-copper 90° elbow for 1 in tube: straight solder cups on both legs and a tight bent body.",
+  "specs": [
+   [
+    "Centre to face",
+    "1.910 in (48.5 mm)"
+   ],
+   [
+    "Laying length",
+    "1.000 in (25.4 mm)"
+   ],
+   [
+    "Body OD",
+    "1.210 in (30.7 mm)"
+   ],
+   [
+    "Bend centreline radius",
+    "1.000 in (25.4 mm)"
+   ],
+   [
+    "Tube OD accepted",
+    "1.125 in (28.6 mm)"
+   ],
+   [
+    "Cup Ø (modelled)",
+    "1.129 in (28.7 mm)"
+   ],
+   [
+    "Cup depth (modelled / B16.22 min)",
+    "0.910 in / 0.910 in"
+   ],
+   [
+    "Waterway Ø",
+    "1.025 in (26.0 mm)"
+   ],
+   [
+    "Origin",
+    "Intersection of centrelines"
+   ]
+  ],
+  "tris": 8448,
+  "glb": "models/copper-elbow90-1in.glb",
+  "thumb": "thumbs/copper-elbow90-1in.jpg",
+  "orbit": "25deg 60deg auto",
+  "sources": [
+   {
+    "label": "Wrot copper 1×3/4 C×C short-radius 90° elbow CAD sheet (1-in leg centre-to-face 1.91 in)",
+    "url": "https://res.cloudinary.com/dzhpkjoqj/TradeService/MuellerIndustries-MuellerStreamlineCo_00942_1_CAD.pdf"
+   },
+   {
+    "label": "Wrot copper 1 in street 90° elbow CAD sheet (cup-leg centre-to-face 1.97 in, body Ø 1.21 in)",
+    "url": "https://res.cloudinary.com/dzhpkjoqj/TradeService/MuellerIndustries-MuellerStreamlineCo_00949_1_CAD.pdf"
+   },
+   {
+    "label": "CDA Copper Tube Handbook Table 10 — tube OD and fitting cup depth per size",
+    "url": "https://copper.org/applications/plumbing/cth/technical-data/tables/cth_table10.php"
+   }
+  ],
+  "reference": "Overall/centre-to-face dims from manufacturer sheet; cup depth per ASME B16.22. Centre-to-face taken from the 1-in leg of the matching short-radius 1×3/4 elbow sheet (the 1×1 sheet could not be retrieved); cross-checked against the 1-in street elbow's cup leg (1.97 in)."
+ },
+ {
+  "slug": "copper-tee-0_5in",
+  "name": "1/2 in copper tee",
+  "family": "Copper pipe & solder fittings",
+  "standard": "ASME B16.22",
+  "category": "Plumbing",
+  "key": "C × C × C · L 1.58 in · H 1.13 in",
+  "keywords": "copper tee sweat solder 1/2 inch equal tee c x c x c wrot b16.22",
+  "summary": "Equal wrought-copper tee for 1/2 in tube: three solder cups on a through run with a branch.",
+  "specs": [
+   [
+    "Overall length",
+    "1.580 in (40.1 mm)"
+   ],
+   [
+    "Overall height",
+    "1.130 in (28.7 mm)"
+   ],
+   [
+    "Centre to face",
+    "0.790 in (20.1 mm)"
+   ],
+   [
+    "Body OD",
+    "0.690 in (17.5 mm)"
+   ],
+   [
+    "Tube OD accepted",
+    "0.625 in (15.9 mm)"
+   ],
+   [
+    "Cup Ø (modelled)",
+    "0.629 in (16.0 mm)"
+   ],
+   [
+    "Cup depth (modelled / B16.22 min)",
+    "0.500 in / 0.500 in"
+   ],
+   [
+    "Waterway Ø",
+    "0.545 in (13.8 mm)"
+   ],
+   [
+    "Origin",
+    "Intersection of centrelines"
+   ]
+  ],
+  "tris": 2796,
+  "glb": "models/copper-tee-0_5in.glb",
+  "thumb": "thumbs/copper-tee-0_5in.jpg",
+  "orbit": "25deg 60deg auto",
+  "sources": [
+   {
+    "label": "Wrot copper 1/2 C×C×C tee CAD sheet",
+    "url": "https://res.cloudinary.com/dzhpkjoqj/TradeService/MuellerIndustries-MuellerStreamlineCo_00200_1_CAD.pdf"
+   },
+   {
+    "label": "CDA Copper Tube Handbook Table 10 — tube OD and fitting cup depth per size",
+    "url": "https://copper.org/applications/plumbing/cth/technical-data/tables/cth_table10.php"
+   }
+  ],
+  "reference": "Length/height/OD from manufacturer CAD sheet; cup depth per ASME B16.22."
+ },
+ {
+  "slug": "copper-tee-0_75in",
+  "name": "3/4 in copper tee",
+  "family": "Copper pipe & solder fittings",
+  "standard": "ASME B16.22",
+  "category": "Plumbing",
+  "key": "C × C × C · L 2.42 in · H 1.68 in",
+  "keywords": "copper tee sweat solder 3/4 inch equal tee c x c x c wrot b16.22",
+  "summary": "Equal wrought-copper tee for 3/4 in tube: three solder cups on a through run with a branch.",
+  "specs": [
+   [
+    "Overall length",
+    "2.420 in (61.5 mm)"
+   ],
+   [
+    "Overall height",
+    "1.680 in (42.7 mm)"
+   ],
+   [
+    "Centre to face",
+    "1.210 in (30.7 mm)"
+   ],
+   [
+    "Body OD",
+    "0.940 in (23.9 mm)"
+   ],
+   [
+    "Tube OD accepted",
+    "0.875 in (22.2 mm)"
+   ],
+   [
+    "Cup Ø (modelled)",
+    "0.879 in (22.3 mm)"
+   ],
+   [
+    "Cup depth (modelled / B16.22 min)",
+    "0.750 in / 0.750 in"
+   ],
+   [
+    "Waterway Ø",
+    "0.785 in (19.9 mm)"
+   ],
+   [
+    "Origin",
+    "Intersection of centrelines"
+   ]
+  ],
+  "tris": 2788,
+  "glb": "models/copper-tee-0_75in.glb",
+  "thumb": "thumbs/copper-tee-0_75in.jpg",
+  "orbit": "25deg 60deg auto",
+  "sources": [
+   {
+    "label": "Wrot copper 3/4 C×C×C tee CAD sheet",
+    "url": "https://res.cloudinary.com/dzhpkjoqj/TradeService/MuellerIndustries-MuellerStreamlineCo_00201_1_CAD.pdf"
+   },
+   {
+    "label": "CDA Copper Tube Handbook Table 10 — tube OD and fitting cup depth per size",
+    "url": "https://copper.org/applications/plumbing/cth/technical-data/tables/cth_table10.php"
+   }
+  ],
+  "reference": "Length/height/OD from manufacturer CAD sheet; cup depth per ASME B16.22."
+ },
+ {
+  "slug": "copper-tee-1in",
+  "name": "1 in copper tee",
+  "family": "Copper pipe & solder fittings",
+  "standard": "ASME B16.22",
+  "category": "Plumbing",
+  "key": "C × C × C · L 3.02 in · H 2.11 in",
+  "keywords": "copper tee sweat solder 1 inch equal tee c x c x c wrot b16.22",
+  "summary": "Equal wrought-copper tee for 1 in tube: three solder cups on a through run with a branch.",
+  "specs": [
+   [
+    "Overall length",
+    "3.020 in (76.7 mm)"
+   ],
+   [
+    "Overall height",
+    "2.110 in (53.6 mm)"
+   ],
+   [
+    "Centre to face",
+    "1.510 in (38.4 mm)"
+   ],
+   [
+    "Body OD",
+    "1.210 in (30.7 mm)"
+   ],
+   [
+    "Tube OD accepted",
+    "1.125 in (28.6 mm)"
+   ],
+   [
+    "Cup Ø (modelled)",
+    "1.129 in (28.7 mm)"
+   ],
+   [
+    "Cup depth (modelled / B16.22 min)",
+    "0.910 in / 0.910 in"
+   ],
+   [
+    "Waterway Ø",
+    "1.025 in (26.0 mm)"
+   ],
+   [
+    "Origin",
+    "Intersection of centrelines"
+   ]
+  ],
+  "tris": 2788,
+  "glb": "models/copper-tee-1in.glb",
+  "thumb": "thumbs/copper-tee-1in.jpg",
+  "orbit": "25deg 60deg auto",
+  "sources": [
+   {
+    "label": "Wrot copper 1 C×C×C tee CAD sheet",
+    "url": "https://res.cloudinary.com/dzhpkjoqj/TradeService/MuellerIndustries-MuellerStreamlineCo_00179_1_CAD.pdf"
+   },
+   {
+    "label": "CDA Copper Tube Handbook Table 10 — tube OD and fitting cup depth per size",
+    "url": "https://copper.org/applications/plumbing/cth/technical-data/tables/cth_table10.php"
+   }
+  ],
+  "reference": "Length/height/OD from manufacturer CAD sheet; cup depth per ASME B16.22."
+ },
+ {
+  "slug": "copper-cap-0_5in",
+  "name": "1/2 in copper tube cap",
+  "family": "Copper pipe & solder fittings",
+  "standard": "ASME B16.22",
+  "category": "Plumbing",
+  "key": "C · L 5/8 in · Ø 0.70 in",
+  "keywords": "copper cap end cap sweat solder 1/2 inch wrot b16.22 stub out",
+  "summary": "Wrought-copper flush end cap for 1/2 in tube: one solder cup and a flat end wall with a rounded rim.",
+  "specs": [
+   [
+    "Overall length",
+    "0.625 in (15.9 mm)"
+   ],
+   [
+    "Body OD",
+    "0.700 in (17.8 mm)"
+   ],
+   [
+    "End wall",
+    "0.125 in (3.2 mm)"
+   ],
+   [
+    "Tube OD accepted",
+    "0.625 in (15.9 mm)"
+   ],
+   [
+    "Cup Ø (modelled)",
+    "0.629 in (16.0 mm)"
+   ],
+   [
+    "Cup depth (modelled / B16.22 min)",
+    "0.500 in / 0.500 in"
+   ],
+   [
+    "Waterway Ø",
+    "0.545 in (13.8 mm)"
+   ],
+   [
+    "Origin",
+    "Cup face centre, closed end +Z"
+   ]
+  ],
+  "tris": 1728,
+  "glb": "models/copper-cap-0_5in.glb",
+  "thumb": "thumbs/copper-cap-0_5in.jpg",
+  "orbit": "25deg 60deg auto",
+  "sources": [
+   {
+    "label": "McMaster-Carr — copper solder-joint tube caps (length, socket depth)",
+    "url": "https://www.mcmaster.com/products/metal-solder-joint-tube-caps/"
+   },
+   {
+    "label": "CDA Copper Tube Handbook Table 10 — tube OD and fitting cup depth per size",
+    "url": "https://copper.org/applications/plumbing/cth/technical-data/tables/cth_table10.php"
+   }
+  ],
+  "reference": "Length and socket depth from distributor table; cup per ASME B16.22."
+ },
+ {
+  "slug": "copper-cap-0_75in",
+  "name": "3/4 in copper tube cap",
+  "family": "Copper pipe & solder fittings",
+  "standard": "ASME B16.22",
+  "category": "Plumbing",
+  "key": "C · L 7/8 in · Ø 0.94 in",
+  "keywords": "copper cap end cap sweat solder 3/4 inch wrot b16.22 stub out",
+  "summary": "Wrought-copper flush end cap for 3/4 in tube: one solder cup and a flat end wall with a rounded rim.",
+  "specs": [
+   [
+    "Overall length",
+    "0.875 in (22.2 mm)"
+   ],
+   [
+    "Body OD",
+    "0.940 in (23.9 mm)"
+   ],
+   [
+    "End wall",
+    "0.125 in (3.2 mm)"
+   ],
+   [
+    "Tube OD accepted",
+    "0.875 in (22.2 mm)"
+   ],
+   [
+    "Cup Ø (modelled)",
+    "0.879 in (22.3 mm)"
+   ],
+   [
+    "Cup depth (modelled / B16.22 min)",
+    "0.750 in / 0.750 in"
+   ],
+   [
+    "Waterway Ø",
+    "0.785 in (19.9 mm)"
+   ],
+   [
+    "Origin",
+    "Cup face centre, closed end +Z"
+   ]
+  ],
+  "tris": 1728,
+  "glb": "models/copper-cap-0_75in.glb",
+  "thumb": "thumbs/copper-cap-0_75in.jpg",
+  "orbit": "25deg 60deg auto",
+  "sources": [
+   {
+    "label": "McMaster-Carr — copper solder-joint tube caps (length, socket depth)",
+    "url": "https://www.mcmaster.com/products/metal-solder-joint-tube-caps/"
+   },
+   {
+    "label": "CDA Copper Tube Handbook Table 10 — tube OD and fitting cup depth per size",
+    "url": "https://copper.org/applications/plumbing/cth/technical-data/tables/cth_table10.php"
+   }
+  ],
+  "reference": "Length and socket depth from distributor table; cup per ASME B16.22."
+ },
+ {
+  "slug": "copper-cap-1in",
+  "name": "1 in copper tube cap",
+  "family": "Copper pipe & solder fittings",
+  "standard": "ASME B16.22",
+  "category": "Plumbing",
+  "key": "C · L 1-1/16 in · Ø 1.21 in",
+  "keywords": "copper cap end cap sweat solder 1 inch wrot b16.22 stub out",
+  "summary": "Wrought-copper flush end cap for 1 in tube: one solder cup and a flat end wall with a rounded rim.",
+  "specs": [
+   [
+    "Overall length",
+    "1.062 in (27.0 mm)"
+   ],
+   [
+    "Body OD",
+    "1.210 in (30.7 mm)"
+   ],
+   [
+    "End wall",
+    "0.156 in (4.0 mm)"
+   ],
+   [
+    "Tube OD accepted",
+    "1.125 in (28.6 mm)"
+   ],
+   [
+    "Cup Ø (modelled)",
+    "1.129 in (28.7 mm)"
+   ],
+   [
+    "Cup depth (modelled / B16.22 min)",
+    "0.906 in / 0.910 in"
+   ],
+   [
+    "Waterway Ø",
+    "1.025 in (26.0 mm)"
+   ],
+   [
+    "Origin",
+    "Cup face centre, closed end +Z"
+   ]
+  ],
+  "tris": 1728,
+  "glb": "models/copper-cap-1in.glb",
+  "thumb": "thumbs/copper-cap-1in.jpg",
+  "orbit": "25deg 60deg auto",
+  "sources": [
+   {
+    "label": "McMaster-Carr — copper solder-joint tube caps (length, socket depth)",
+    "url": "https://www.mcmaster.com/products/metal-solder-joint-tube-caps/"
+   },
+   {
+    "label": "CDA Copper Tube Handbook Table 10 — tube OD and fitting cup depth per size",
+    "url": "https://copper.org/applications/plumbing/cth/technical-data/tables/cth_table10.php"
+   }
+  ],
+  "reference": "Length and socket depth from distributor table; cup per ASME B16.22."
+ },
+ {
+  "slug": "copper-male-adapter-0_5in",
+  "name": "1/2 in copper male adapter",
+  "family": "Copper pipe & solder fittings",
+  "standard": "ASME B16.22 / ASME B1.20.1",
+  "category": "Plumbing",
+  "key": "C × 1/2-14 MNPT · L 1-3/32 in · hex 15/16 in",
+  "keywords": "copper male adapter mpt mip mnpt sweat solder 1/2 inch c x m thread",
+  "summary": "Wrought-copper adapter from a 1/2 in solder cup to a male NPT thread, with a wrench hex. The thread is a true helical 60° NPT form on a 1:16 taper (pitch Ø E0 at the tip per ASME B1.20.1).",
+  "specs": [
+   [
+    "Overall length",
+    "1.094 in (27.8 mm)"
+   ],
+   [
+    "Hex across flats",
+    "0.938 in (23.8 mm)"
+   ],
+   [
+    "Hex length",
+    "0.250 in (6.3 mm)"
+   ],
+   [
+    "Thread",
+    "1/2-14 NPT (external)"
+   ],
+   [
+    "Pitch Ø at tip E0",
+    "0.758 in (19.3 mm)"
+   ],
+   [
+    "Effective thread L2",
+    "0.534 in (13.6 mm)"
+   ],
+   [
+    "Modelled thread length",
+    "0.619 in (15.7 mm)"
+   ],
+   [
+    "Tube OD accepted",
+    "0.625 in (15.9 mm)"
+   ],
+   [
+    "Cup Ø (modelled)",
+    "0.629 in (16.0 mm)"
+   ],
+   [
+    "Cup depth (modelled / B16.22 min)",
+    "0.500 in / 0.500 in"
+   ],
+   [
+    "Waterway Ø",
+    "0.545 in (13.8 mm)"
+   ],
+   [
+    "Origin",
+    "Cup face centre, thread end +Z"
+   ]
+  ],
+  "tris": 9536,
+  "glb": "models/copper-male-adapter-0_5in.glb",
+  "thumb": "thumbs/copper-male-adapter-0_5in.jpg",
+  "orbit": "25deg 60deg auto",
+  "sources": [
+   {
+    "label": "McMaster-Carr — copper solder × NPT adapters (length, socket depth)",
+    "url": "https://www.mcmaster.com/products/solder-joint-socket-weld-tube-adapters/"
+   },
+   {
+    "label": "Wrot copper 3/4 C×MPT male adapter CAD sheet (hex 1.13 in, thread 0.63 in, hex 0.25 in)",
+    "url": "https://res.cloudinary.com/dzhpkjoqj/TradeService/MuellerIndustries-MuellerStreamlineCo_00203_1_CAD.pdf"
+   },
+   {
+    "label": "ASME B1.20.1 NPT thread dimensions table",
+    "url": "https://www.chicagotube.com/products-2/valves-fittings/asme-standard-taper-pipe-thread-dimensions/"
+   }
+  ],
+  "reference": "Length/socket from distributor table; 3/4 hex per manufacturer sheet, 1/2 and 1 hex sized with the same clearance over the pipe-thread OD; NPT per ASME B1.20.1."
+ },
+ {
+  "slug": "copper-male-adapter-0_75in",
+  "name": "3/4 in copper male adapter",
+  "family": "Copper pipe & solder fittings",
+  "standard": "ASME B16.22 / ASME B1.20.1",
+  "category": "Plumbing",
+  "key": "C × 3/4-14 MNPT · L 1-1/2 in · hex 1-1/8 in",
+  "keywords": "copper male adapter mpt mip mnpt sweat solder 3/4 inch c x m thread",
+  "summary": "Wrought-copper adapter from a 3/4 in solder cup to a male NPT thread, with a wrench hex. The thread is a true helical 60° NPT form on a 1:16 taper (pitch Ø E0 at the tip per ASME B1.20.1).",
+  "specs": [
+   [
+    "Overall length",
+    "1.500 in (38.1 mm)"
+   ],
+   [
+    "Hex across flats",
+    "1.125 in (28.6 mm)"
+   ],
+   [
+    "Hex length",
+    "0.250 in (6.3 mm)"
+   ],
+   [
+    "Thread",
+    "3/4-14 NPT (external)"
+   ],
+   [
+    "Pitch Ø at tip E0",
+    "0.968 in (24.6 mm)"
+   ],
+   [
+    "Effective thread L2",
+    "0.546 in (13.9 mm)"
+   ],
+   [
+    "Modelled thread length",
+    "0.631 in (16.0 mm)"
+   ],
+   [
+    "Tube OD accepted",
+    "0.875 in (22.2 mm)"
+   ],
+   [
+    "Cup Ø (modelled)",
+    "0.879 in (22.3 mm)"
+   ],
+   [
+    "Cup depth (modelled / B16.22 min)",
+    "0.750 in / 0.750 in"
+   ],
+   [
+    "Waterway Ø",
+    "0.785 in (19.9 mm)"
+   ],
+   [
+    "Origin",
+    "Cup face centre, thread end +Z"
+   ]
+  ],
+  "tris": 9664,
+  "glb": "models/copper-male-adapter-0_75in.glb",
+  "thumb": "thumbs/copper-male-adapter-0_75in.jpg",
+  "orbit": "25deg 60deg auto",
+  "sources": [
+   {
+    "label": "McMaster-Carr — copper solder × NPT adapters (length, socket depth)",
+    "url": "https://www.mcmaster.com/products/solder-joint-socket-weld-tube-adapters/"
+   },
+   {
+    "label": "Wrot copper 3/4 C×MPT male adapter CAD sheet (hex 1.13 in, thread 0.63 in, hex 0.25 in)",
+    "url": "https://res.cloudinary.com/dzhpkjoqj/TradeService/MuellerIndustries-MuellerStreamlineCo_00203_1_CAD.pdf"
+   },
+   {
+    "label": "ASME B1.20.1 NPT thread dimensions table",
+    "url": "https://www.chicagotube.com/products-2/valves-fittings/asme-standard-taper-pipe-thread-dimensions/"
+   }
+  ],
+  "reference": "Length/socket from distributor table; 3/4 hex per manufacturer sheet, 1/2 and 1 hex sized with the same clearance over the pipe-thread OD; NPT per ASME B1.20.1."
+ },
+ {
+  "slug": "copper-male-adapter-1in",
+  "name": "1 in copper male adapter",
+  "family": "Copper pipe & solder fittings",
+  "standard": "ASME B16.22 / ASME B1.20.1",
+  "category": "Plumbing",
+  "key": "C × 1-11-1/2 MNPT · L 1-11/16 in · hex 1-7/16 in",
+  "keywords": "copper male adapter mpt mip mnpt sweat solder 1 inch c x m thread",
+  "summary": "Wrought-copper adapter from a 1 in solder cup to a male NPT thread, with a wrench hex. The thread is a true helical 60° NPT form on a 1:16 taper (pitch Ø E0 at the tip per ASME B1.20.1).",
+  "specs": [
+   [
+    "Overall length",
+    "1.688 in (42.9 mm)"
+   ],
+   [
+    "Hex across flats",
+    "1.438 in (36.5 mm)"
+   ],
+   [
+    "Hex length",
+    "0.250 in (6.3 mm)"
+   ],
+   [
+    "Thread",
+    "1-11-1/2 NPT (external)"
+   ],
+   [
+    "Pitch Ø at tip E0",
+    "1.214 in (30.8 mm)"
+   ],
+   [
+    "Effective thread L2",
+    "0.683 in (17.3 mm)"
+   ],
+   [
+    "Modelled thread length",
+    "0.787 in (20.0 mm)"
+   ],
+   [
+    "Tube OD accepted",
+    "1.125 in (28.6 mm)"
+   ],
+   [
+    "Cup Ø (modelled)",
+    "1.129 in (28.7 mm)"
+   ],
+   [
+    "Cup depth (modelled / B16.22 min)",
+    "0.906 in / 0.910 in"
+   ],
+   [
+    "Waterway Ø",
+    "1.025 in (26.0 mm)"
+   ],
+   [
+    "Origin",
+    "Cup face centre, thread end +Z"
+   ]
+  ],
+  "tris": 9832,
+  "glb": "models/copper-male-adapter-1in.glb",
+  "thumb": "thumbs/copper-male-adapter-1in.jpg",
+  "orbit": "25deg 60deg auto",
+  "sources": [
+   {
+    "label": "McMaster-Carr — copper solder × NPT adapters (length, socket depth)",
+    "url": "https://www.mcmaster.com/products/solder-joint-socket-weld-tube-adapters/"
+   },
+   {
+    "label": "Wrot copper 3/4 C×MPT male adapter CAD sheet (hex 1.13 in, thread 0.63 in, hex 0.25 in)",
+    "url": "https://res.cloudinary.com/dzhpkjoqj/TradeService/MuellerIndustries-MuellerStreamlineCo_00203_1_CAD.pdf"
+   },
+   {
+    "label": "ASME B1.20.1 NPT thread dimensions table",
+    "url": "https://www.chicagotube.com/products-2/valves-fittings/asme-standard-taper-pipe-thread-dimensions/"
+   }
+  ],
+  "reference": "Length/socket from distributor table; 3/4 hex per manufacturer sheet, 1/2 and 1 hex sized with the same clearance over the pipe-thread OD; NPT per ASME B1.20.1."
+ },
+ {
+  "slug": "copper-female-adapter-0_5in",
+  "name": "1/2 in copper female adapter",
+  "family": "Copper pipe & solder fittings",
+  "standard": "ASME B16.22 / ASME B1.20.1",
+  "category": "Plumbing",
+  "key": "C × 1/2-14 FNPT · L 1-3/8 in · hex 1-3/16 in",
+  "keywords": "copper female adapter fpt fip fnpt sweat solder 1/2 inch c x f thread",
+  "summary": "Wrought-copper adapter from a 1/2 in solder cup to a female NPT thread inside a wrench hex. The internal thread is a true helical 60° NPT form on a 1:16 taper with pitch Ø E1 at the face.",
+  "specs": [
+   [
+    "Overall length",
+    "1.375 in (34.9 mm)"
+   ],
+   [
+    "Hex across flats",
+    "1.188 in (30.2 mm)"
+   ],
+   [
+    "Hex length",
+    "0.594 in (15.1 mm)"
+   ],
+   [
+    "Thread",
+    "1/2-14 NPT (internal)"
+   ],
+   [
+    "Pitch Ø at face E1",
+    "0.778 in (19.8 mm)"
+   ],
+   [
+    "Effective thread L2",
+    "0.534 in (13.6 mm)"
+   ],
+   [
+    "Tube OD accepted",
+    "0.625 in (15.9 mm)"
+   ],
+   [
+    "Cup Ø (modelled)",
+    "0.629 in (16.0 mm)"
+   ],
+   [
+    "Cup depth (modelled / B16.22 min)",
+    "0.500 in / 0.500 in"
+   ],
+   [
+    "Waterway Ø",
+    "0.545 in (13.8 mm)"
+   ],
+   [
+    "Origin",
+    "Cup face centre, thread end +Z"
+   ]
+  ],
+  "tris": 8424,
+  "glb": "models/copper-female-adapter-0_5in.glb",
+  "thumb": "thumbs/copper-female-adapter-0_5in.jpg",
+  "orbit": "25deg 60deg auto",
+  "sources": [
+   {
+    "label": "McMaster-Carr — copper solder × NPT adapters (length, socket depth)",
+    "url": "https://www.mcmaster.com/products/solder-joint-socket-weld-tube-adapters/"
+   },
+   {
+    "label": "Wrot copper C×FPT female adapter CAD sheet (3/4 FPT hex 1.40 in)",
+    "url": "https://res.cloudinary.com/dzhpkjoqj/TradeService/MuellerIndustries-MuellerStreamlineCo_00204_1_CAD.pdf"
+   },
+   {
+    "label": "ASME B1.20.1 NPT thread dimensions table",
+    "url": "https://www.chicagotube.com/products-2/valves-fittings/asme-standard-taper-pipe-thread-dimensions/"
+   }
+  ],
+  "reference": "Length/socket from distributor table; 3/4 hex per manufacturer sheet, 1/2 and 1 hex sized with the same clearance over the pipe-thread OD; NPT per ASME B1.20.1."
+ },
+ {
+  "slug": "copper-female-adapter-0_75in",
+  "name": "3/4 in copper female adapter",
+  "family": "Copper pipe & solder fittings",
+  "standard": "ASME B16.22 / ASME B1.20.1",
+  "category": "Plumbing",
+  "key": "C × 3/4-14 FNPT · L 1-3/4 in · hex 1.400 in",
+  "keywords": "copper female adapter fpt fip fnpt sweat solder 3/4 inch c x f thread",
+  "summary": "Wrought-copper adapter from a 3/4 in solder cup to a female NPT thread inside a wrench hex. The internal thread is a true helical 60° NPT form on a 1:16 taper with pitch Ø E1 at the face.",
+  "specs": [
+   [
+    "Overall length",
+    "1.750 in (44.4 mm)"
+   ],
+   [
+    "Hex across flats",
+    "1.400 in (35.6 mm)"
+   ],
+   [
+    "Hex length",
+    "0.606 in (15.4 mm)"
+   ],
+   [
+    "Thread",
+    "3/4-14 NPT (internal)"
+   ],
+   [
+    "Pitch Ø at face E1",
+    "0.989 in (25.1 mm)"
+   ],
+   [
+    "Effective thread L2",
+    "0.546 in (13.9 mm)"
+   ],
+   [
+    "Tube OD accepted",
+    "0.875 in (22.2 mm)"
+   ],
+   [
+    "Cup Ø (modelled)",
+    "0.879 in (22.3 mm)"
+   ],
+   [
+    "Cup depth (modelled / B16.22 min)",
+    "0.750 in / 0.750 in"
+   ],
+   [
+    "Waterway Ø",
+    "0.785 in (19.9 mm)"
+   ],
+   [
+    "Origin",
+    "Cup face centre, thread end +Z"
+   ]
+  ],
+  "tris": 8552,
+  "glb": "models/copper-female-adapter-0_75in.glb",
+  "thumb": "thumbs/copper-female-adapter-0_75in.jpg",
+  "orbit": "25deg 60deg auto",
+  "sources": [
+   {
+    "label": "McMaster-Carr — copper solder × NPT adapters (length, socket depth)",
+    "url": "https://www.mcmaster.com/products/solder-joint-socket-weld-tube-adapters/"
+   },
+   {
+    "label": "Wrot copper C×FPT female adapter CAD sheet (3/4 FPT hex 1.40 in)",
+    "url": "https://res.cloudinary.com/dzhpkjoqj/TradeService/MuellerIndustries-MuellerStreamlineCo_00204_1_CAD.pdf"
+   },
+   {
+    "label": "ASME B1.20.1 NPT thread dimensions table",
+    "url": "https://www.chicagotube.com/products-2/valves-fittings/asme-standard-taper-pipe-thread-dimensions/"
+   }
+  ],
+  "reference": "Length/socket from distributor table; 3/4 hex per manufacturer sheet, 1/2 and 1 hex sized with the same clearance over the pipe-thread OD; NPT per ASME B1.20.1."
+ },
+ {
+  "slug": "copper-female-adapter-1in",
+  "name": "1 in copper female adapter",
+  "family": "Copper pipe & solder fittings",
+  "standard": "ASME B16.22 / ASME B1.20.1",
+  "category": "Plumbing",
+  "key": "C × 1-11-1/2 FNPT · L 2 in · hex 1-11/16 in",
+  "keywords": "copper female adapter fpt fip fnpt sweat solder 1 inch c x f thread",
+  "summary": "Wrought-copper adapter from a 1 in solder cup to a female NPT thread inside a wrench hex. The internal thread is a true helical 60° NPT form on a 1:16 taper with pitch Ø E1 at the face.",
+  "specs": [
+   [
+    "Overall length",
+    "2.000 in (50.8 mm)"
+   ],
+   [
+    "Hex across flats",
+    "1.688 in (42.9 mm)"
+   ],
+   [
+    "Hex length",
+    "0.743 in (18.9 mm)"
+   ],
+   [
+    "Thread",
+    "1-11-1/2 NPT (internal)"
+   ],
+   [
+    "Pitch Ø at face E1",
+    "1.239 in (31.5 mm)"
+   ],
+   [
+    "Effective thread L2",
+    "0.683 in (17.3 mm)"
+   ],
+   [
+    "Tube OD accepted",
+    "1.125 in (28.6 mm)"
+   ],
+   [
+    "Cup Ø (modelled)",
+    "1.129 in (28.7 mm)"
+   ],
+   [
+    "Cup depth (modelled / B16.22 min)",
+    "0.906 in / 0.910 in"
+   ],
+   [
+    "Waterway Ø",
+    "1.025 in (26.0 mm)"
+   ],
+   [
+    "Origin",
+    "Cup face centre, thread end +Z"
+   ]
+  ],
+  "tris": 8716,
+  "glb": "models/copper-female-adapter-1in.glb",
+  "thumb": "thumbs/copper-female-adapter-1in.jpg",
+  "orbit": "25deg 60deg auto",
+  "sources": [
+   {
+    "label": "McMaster-Carr — copper solder × NPT adapters (length, socket depth)",
+    "url": "https://www.mcmaster.com/products/solder-joint-socket-weld-tube-adapters/"
+   },
+   {
+    "label": "Wrot copper C×FPT female adapter CAD sheet (3/4 FPT hex 1.40 in)",
+    "url": "https://res.cloudinary.com/dzhpkjoqj/TradeService/MuellerIndustries-MuellerStreamlineCo_00204_1_CAD.pdf"
+   },
+   {
+    "label": "ASME B1.20.1 NPT thread dimensions table",
+    "url": "https://www.chicagotube.com/products-2/valves-fittings/asme-standard-taper-pipe-thread-dimensions/"
+   }
+  ],
+  "reference": "Length/socket from distributor table; 3/4 hex per manufacturer sheet, 1/2 and 1 hex sized with the same clearance over the pipe-thread OD; NPT per ASME B1.20.1."
+ }
+]
