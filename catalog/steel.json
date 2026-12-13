@@ -1,0 +1,2430 @@
+[
+ {
+  "name": "W4x13 wide-flange beam (1 m section)",
+  "family": "Structural steel shapes",
+  "standard": "AISC Shapes Database v16 / ASTM A6 (W-shape)",
+  "key": "d 4.16\" × bf 4.06\" · tw 0.28\" · tf 0.345\" · 13 lb/ft",
+  "keywords": "w4x13 w beam wide flange i-beam h-beam steel aisc structural column girder",
+  "summary": "Hot-rolled W4x13 wide-flange (W) beam modelled as a 1 m (1000 mm) length to AISC v16 dimensions, including the web-to-flange root fillets (r = kdes − tf = 0.25\"). Mill-scale carbon steel; scale it along its X axis for any length.",
+  "specs": [
+   [
+    "Depth d",
+    "4.16 in (105.7 mm)"
+   ],
+   [
+    "Flange width bf",
+    "4.06 in (103.1 mm)"
+   ],
+   [
+    "Web thickness tw",
+    "0.28 in (7.11 mm)"
+   ],
+   [
+    "Flange thickness tf",
+    "0.345 in (8.76 mm)"
+   ],
+   [
+    "Root fillet r",
+    "0.25 in (6.35 mm)"
+   ],
+   [
+    "Nominal weight",
+    "13 lb/ft"
+   ],
+   [
+    "Modelled area",
+    "3.83 in² (2470 mm²)"
+   ],
+   [
+    "Modelled weight",
+    "13.0 lb/ft (19.4 kg/m)"
+   ],
+   [
+    "Model length",
+    "1 m (1000 mm) — rescale along X for any length"
+   ],
+   [
+    "Origin",
+    "One end face; X runs along the member"
+   ]
+  ],
+  "sources": [
+   {
+    "label": "beamdimensions.com — AISC W-shape dimensions (d, bf, tf, tw, fillet r)",
+    "url": "https://beamdimensions.com/database/American/AISC/W_shapes/"
+   },
+   {
+    "label": "Sugar Steel — wide flange beam dimension table",
+    "url": "https://sugarsteel.com/wp-content/uploads/WideFlangeBeamsFull.pdf"
+   }
+  ],
+  "reference": "AISC Steel Construction Manual / Shapes Database v16.0, W-shape dimensions (d, bf, tw, tf, kdes).",
+  "slug": "steel-w4x13",
+  "category": "Building",
+  "tris": 172,
+  "glb": "models/steel-w4x13.glb",
+  "thumb": "thumbs/steel-w4x13.jpg",
+  "orbit": "40deg 65deg auto"
+ },
+ {
+  "name": "W6x9 wide-flange beam (1 m section)",
+  "family": "Structural steel shapes",
+  "standard": "AISC Shapes Database v16 / ASTM A6 (W-shape)",
+  "key": "d 5.9\" × bf 3.94\" · tw 0.17\" · tf 0.215\" · 9 lb/ft",
+  "keywords": "w6x9 w beam wide flange i-beam h-beam steel aisc structural column girder",
+  "summary": "Hot-rolled W6x9 wide-flange (W) beam modelled as a 1 m (1000 mm) length to AISC v16 dimensions, including the web-to-flange root fillets (r = kdes − tf = 0.25\"). Mill-scale carbon steel; scale it along its X axis for any length.",
+  "specs": [
+   [
+    "Depth d",
+    "5.9 in (149.9 mm)"
+   ],
+   [
+    "Flange width bf",
+    "3.94 in (100.1 mm)"
+   ],
+   [
+    "Web thickness tw",
+    "0.17 in (4.32 mm)"
+   ],
+   [
+    "Flange thickness tf",
+    "0.215 in (5.46 mm)"
+   ],
+   [
+    "Root fillet r",
+    "0.25 in (6.35 mm)"
+   ],
+   [
+    "Nominal weight",
+    "9 lb/ft"
+   ],
+   [
+    "Modelled area",
+    "2.68 in² (1728 mm²)"
+   ],
+   [
+    "Modelled weight",
+    "9.1 lb/ft (13.6 kg/m)"
+   ],
+   [
+    "Model length",
+    "1 m (1000 mm) — rescale along X for any length"
+   ],
+   [
+    "Origin",
+    "One end face; X runs along the member"
+   ]
+  ],
+  "sources": [
+   {
+    "label": "beamdimensions.com — AISC W-shape dimensions (d, bf, tf, tw, fillet r)",
+    "url": "https://beamdimensions.com/database/American/AISC/W_shapes/"
+   },
+   {
+    "label": "Sugar Steel — wide flange beam dimension table",
+    "url": "https://sugarsteel.com/wp-content/uploads/WideFlangeBeamsFull.pdf"
+   }
+  ],
+  "reference": "AISC Steel Construction Manual / Shapes Database v16.0, W-shape dimensions (d, bf, tw, tf, kdes).",
+  "slug": "steel-w6x9",
+  "category": "Building",
+  "tris": 172,
+  "glb": "models/steel-w6x9.glb",
+  "thumb": "thumbs/steel-w6x9.jpg",
+  "orbit": "40deg 65deg auto"
+ },
+ {
+  "name": "W6x15 wide-flange beam (1 m section)",
+  "family": "Structural steel shapes",
+  "standard": "AISC Shapes Database v16 / ASTM A6 (W-shape)",
+  "key": "d 5.99\" × bf 5.99\" · tw 0.23\" · tf 0.26\" · 15 lb/ft",
+  "keywords": "w6x15 w beam wide flange i-beam h-beam steel aisc structural column girder",
+  "summary": "Hot-rolled W6x15 wide-flange (W) beam modelled as a 1 m (1000 mm) length to AISC v16 dimensions, including the web-to-flange root fillets (r = kdes − tf = 0.25\"). Mill-scale carbon steel; scale it along its X axis for any length.",
+  "specs": [
+   [
+    "Depth d",
+    "5.99 in (152.1 mm)"
+   ],
+   [
+    "Flange width bf",
+    "5.99 in (152.1 mm)"
+   ],
+   [
+    "Web thickness tw",
+    "0.23 in (5.84 mm)"
+   ],
+   [
+    "Flange thickness tf",
+    "0.26 in (6.60 mm)"
+   ],
+   [
+    "Root fillet r",
+    "0.25 in (6.35 mm)"
+   ],
+   [
+    "Nominal weight",
+    "15 lb/ft"
+   ],
+   [
+    "Modelled area",
+    "4.43 in² (2857 mm²)"
+   ],
+   [
+    "Modelled weight",
+    "15.1 lb/ft (22.4 kg/m)"
+   ],
+   [
+    "Model length",
+    "1 m (1000 mm) — rescale along X for any length"
+   ],
+   [
+    "Origin",
+    "One end face; X runs along the member"
+   ]
+  ],
+  "sources": [
+   {
+    "label": "beamdimensions.com — AISC W-shape dimensions (d, bf, tf, tw, fillet r)",
+    "url": "https://beamdimensions.com/database/American/AISC/W_shapes/"
+   },
+   {
+    "label": "Sugar Steel — wide flange beam dimension table",
+    "url": "https://sugarsteel.com/wp-content/uploads/WideFlangeBeamsFull.pdf"
+   }
+  ],
+  "reference": "AISC Steel Construction Manual / Shapes Database v16.0, W-shape dimensions (d, bf, tw, tf, kdes).",
+  "slug": "steel-w6x15",
+  "category": "Building",
+  "tris": 172,
+  "glb": "models/steel-w6x15.glb",
+  "thumb": "thumbs/steel-w6x15.jpg",
+  "orbit": "40deg 65deg auto"
+ },
+ {
+  "name": "W8x10 wide-flange beam (1 m section)",
+  "family": "Structural steel shapes",
+  "standard": "AISC Shapes Database v16 / ASTM A6 (W-shape)",
+  "key": "d 7.89\" × bf 3.94\" · tw 0.17\" · tf 0.205\" · 10 lb/ft",
+  "keywords": "w8x10 w beam wide flange i-beam h-beam steel aisc structural column girder",
+  "summary": "Hot-rolled W8x10 wide-flange (W) beam modelled as a 1 m (1000 mm) length to AISC v16 dimensions, including the web-to-flange root fillets (r = kdes − tf = 0.3\"). Mill-scale carbon steel; scale it along its X axis for any length.",
+  "specs": [
+   [
+    "Depth d",
+    "7.89 in (200.4 mm)"
+   ],
+   [
+    "Flange width bf",
+    "3.94 in (100.1 mm)"
+   ],
+   [
+    "Web thickness tw",
+    "0.17 in (4.32 mm)"
+   ],
+   [
+    "Flange thickness tf",
+    "0.205 in (5.21 mm)"
+   ],
+   [
+    "Root fillet r",
+    "0.3 in (7.62 mm)"
+   ],
+   [
+    "Nominal weight",
+    "10 lb/ft"
+   ],
+   [
+    "Modelled area",
+    "2.97 in² (1914 mm²)"
+   ],
+   [
+    "Modelled weight",
+    "10.1 lb/ft (15.0 kg/m)"
+   ],
+   [
+    "Model length",
+    "1 m (1000 mm) — rescale along X for any length"
+   ],
+   [
+    "Origin",
+    "One end face; X runs along the member"
+   ]
+  ],
+  "sources": [
+   {
+    "label": "beamdimensions.com — AISC W-shape dimensions (d, bf, tf, tw, fillet r)",
+    "url": "https://beamdimensions.com/database/American/AISC/W_shapes/"
+   },
+   {
+    "label": "Sugar Steel — wide flange beam dimension table",
+    "url": "https://sugarsteel.com/wp-content/uploads/WideFlangeBeamsFull.pdf"
+   }
+  ],
+  "reference": "AISC Steel Construction Manual / Shapes Database v16.0, W-shape dimensions (d, bf, tw, tf, kdes).",
+  "slug": "steel-w8x10",
+  "category": "Building",
+  "tris": 172,
+  "glb": "models/steel-w8x10.glb",
+  "thumb": "thumbs/steel-w8x10.jpg",
+  "orbit": "40deg 65deg auto"
+ },
+ {
+  "name": "W8x18 wide-flange beam (1 m section)",
+  "family": "Structural steel shapes",
+  "standard": "AISC Shapes Database v16 / ASTM A6 (W-shape)",
+  "key": "d 8.14\" × bf 5.25\" · tw 0.23\" · tf 0.33\" · 18 lb/ft",
+  "keywords": "w8x18 w beam wide flange i-beam h-beam steel aisc structural column girder",
+  "summary": "Hot-rolled W8x18 wide-flange (W) beam modelled as a 1 m (1000 mm) length to AISC v16 dimensions, including the web-to-flange root fillets (r = kdes − tf = 0.3\"). Mill-scale carbon steel; scale it along its X axis for any length.",
+  "specs": [
+   [
+    "Depth d",
+    "8.14 in (206.8 mm)"
+   ],
+   [
+    "Flange width bf",
+    "5.25 in (133.3 mm)"
+   ],
+   [
+    "Web thickness tw",
+    "0.23 in (5.84 mm)"
+   ],
+   [
+    "Flange thickness tf",
+    "0.33 in (8.38 mm)"
+   ],
+   [
+    "Root fillet r",
+    "0.3 in (7.62 mm)"
+   ],
+   [
+    "Nominal weight",
+    "18 lb/ft"
+   ],
+   [
+    "Modelled area",
+    "5.26 in² (3396 mm²)"
+   ],
+   [
+    "Modelled weight",
+    "17.9 lb/ft (26.7 kg/m)"
+   ],
+   [
+    "Model length",
+    "1 m (1000 mm) — rescale along X for any length"
+   ],
+   [
+    "Origin",
+    "One end face; X runs along the member"
+   ]
+  ],
+  "sources": [
+   {
+    "label": "beamdimensions.com — AISC W-shape dimensions (d, bf, tf, tw, fillet r)",
+    "url": "https://beamdimensions.com/database/American/AISC/W_shapes/"
+   },
+   {
+    "label": "Sugar Steel — wide flange beam dimension table",
+    "url": "https://sugarsteel.com/wp-content/uploads/WideFlangeBeamsFull.pdf"
+   }
+  ],
+  "reference": "AISC Steel Construction Manual / Shapes Database v16.0, W-shape dimensions (d, bf, tw, tf, kdes).",
+  "slug": "steel-w8x18",
+  "category": "Building",
+  "tris": 172,
+  "glb": "models/steel-w8x18.glb",
+  "thumb": "thumbs/steel-w8x18.jpg",
+  "orbit": "40deg 65deg auto"
+ },
+ {
+  "name": "W8x31 wide-flange beam (1 m section)",
+  "family": "Structural steel shapes",
+  "standard": "AISC Shapes Database v16 / ASTM A6 (W-shape)",
+  "key": "d 8\" × bf 8\" · tw 0.285\" · tf 0.435\" · 31 lb/ft",
+  "keywords": "w8x31 w beam wide flange i-beam h-beam steel aisc structural column girder",
+  "summary": "Hot-rolled W8x31 wide-flange (W) beam modelled as a 1 m (1000 mm) length to AISC v16 dimensions, including the web-to-flange root fillets (r = kdes − tf = 0.394\"). Mill-scale carbon steel; scale it along its X axis for any length.",
+  "specs": [
+   [
+    "Depth d",
+    "8 in (203.2 mm)"
+   ],
+   [
+    "Flange width bf",
+    "8 in (203.2 mm)"
+   ],
+   [
+    "Web thickness tw",
+    "0.285 in (7.24 mm)"
+   ],
+   [
+    "Flange thickness tf",
+    "0.435 in (11.05 mm)"
+   ],
+   [
+    "Root fillet r",
+    "0.394 in (10.01 mm)"
+   ],
+   [
+    "Nominal weight",
+    "31 lb/ft"
+   ],
+   [
+    "Modelled area",
+    "9.13 in² (5889 mm²)"
+   ],
+   [
+    "Modelled weight",
+    "31.1 lb/ft (46.2 kg/m)"
+   ],
+   [
+    "Model length",
+    "1 m (1000 mm) — rescale along X for any length"
+   ],
+   [
+    "Origin",
+    "One end face; X runs along the member"
+   ]
+  ],
+  "sources": [
+   {
+    "label": "beamdimensions.com — AISC W-shape dimensions (d, bf, tf, tw, fillet r)",
+    "url": "https://beamdimensions.com/database/American/AISC/W_shapes/"
+   },
+   {
+    "label": "Sugar Steel — wide flange beam dimension table",
+    "url": "https://sugarsteel.com/wp-content/uploads/WideFlangeBeamsFull.pdf"
+   }
+  ],
+  "reference": "AISC Steel Construction Manual / Shapes Database v16.0, W-shape dimensions (d, bf, tw, tf, kdes).",
+  "slug": "steel-w8x31",
+  "category": "Building",
+  "tris": 172,
+  "glb": "models/steel-w8x31.glb",
+  "thumb": "thumbs/steel-w8x31.jpg",
+  "orbit": "40deg 65deg auto"
+ },
+ {
+  "name": "W10x12 wide-flange beam (1 m section)",
+  "family": "Structural steel shapes",
+  "standard": "AISC Shapes Database v16 / ASTM A6 (W-shape)",
+  "key": "d 9.87\" × bf 3.96\" · tw 0.19\" · tf 0.21\" · 12 lb/ft",
+  "keywords": "w10x12 w beam wide flange i-beam h-beam steel aisc structural column girder",
+  "summary": "Hot-rolled W10x12 wide-flange (W) beam modelled as a 1 m (1000 mm) length to AISC v16 dimensions, including the web-to-flange root fillets (r = kdes − tf = 0.3\"). Mill-scale carbon steel; scale it along its X axis for any length.",
+  "specs": [
+   [
+    "Depth d",
+    "9.87 in (250.7 mm)"
+   ],
+   [
+    "Flange width bf",
+    "3.96 in (100.6 mm)"
+   ],
+   [
+    "Web thickness tw",
+    "0.19 in (4.83 mm)"
+   ],
+   [
+    "Flange thickness tf",
+    "0.21 in (5.33 mm)"
+   ],
+   [
+    "Root fillet r",
+    "0.3 in (7.62 mm)"
+   ],
+   [
+    "Nominal weight",
+    "12 lb/ft"
+   ],
+   [
+    "Modelled area",
+    "3.54 in² (2282 mm²)"
+   ],
+   [
+    "Modelled weight",
+    "12.0 lb/ft (17.9 kg/m)"
+   ],
+   [
+    "Model length",
+    "1 m (1000 mm) — rescale along X for any length"
+   ],
+   [
+    "Origin",
+    "One end face; X runs along the member"
+   ]
+  ],
+  "sources": [
+   {
+    "label": "beamdimensions.com — AISC W-shape dimensions (d, bf, tf, tw, fillet r)",
+    "url": "https://beamdimensions.com/database/American/AISC/W_shapes/"
+   },
+   {
+    "label": "Sugar Steel — wide flange beam dimension table",
+    "url": "https://sugarsteel.com/wp-content/uploads/WideFlangeBeamsFull.pdf"
+   }
+  ],
+  "reference": "AISC Steel Construction Manual / Shapes Database v16.0, W-shape dimensions (d, bf, tw, tf, kdes).",
+  "slug": "steel-w10x12",
+  "category": "Building",
+  "tris": 172,
+  "glb": "models/steel-w10x12.glb",
+  "thumb": "thumbs/steel-w10x12.jpg",
+  "orbit": "40deg 65deg auto"
+ },
+ {
+  "name": "W10x22 wide-flange beam (1 m section)",
+  "family": "Structural steel shapes",
+  "standard": "AISC Shapes Database v16 / ASTM A6 (W-shape)",
+  "key": "d 10.2\" × bf 5.75\" · tw 0.24\" · tf 0.36\" · 22 lb/ft",
+  "keywords": "w10x22 w beam wide flange i-beam h-beam steel aisc structural column girder",
+  "summary": "Hot-rolled W10x22 wide-flange (W) beam modelled as a 1 m (1000 mm) length to AISC v16 dimensions, including the web-to-flange root fillets (r = kdes − tf = 0.3\"). Mill-scale carbon steel; scale it along its X axis for any length.",
+  "specs": [
+   [
+    "Depth d",
+    "10.2 in (259.1 mm)"
+   ],
+   [
+    "Flange width bf",
+    "5.75 in (146.0 mm)"
+   ],
+   [
+    "Web thickness tw",
+    "0.24 in (6.10 mm)"
+   ],
+   [
+    "Flange thickness tf",
+    "0.36 in (9.14 mm)"
+   ],
+   [
+    "Root fillet r",
+    "0.3 in (7.62 mm)"
+   ],
+   [
+    "Nominal weight",
+    "22 lb/ft"
+   ],
+   [
+    "Modelled area",
+    "6.49 in² (4190 mm²)"
+   ],
+   [
+    "Modelled weight",
+    "22.1 lb/ft (32.9 kg/m)"
+   ],
+   [
+    "Model length",
+    "1 m (1000 mm) — rescale along X for any length"
+   ],
+   [
+    "Origin",
+    "One end face; X runs along the member"
+   ]
+  ],
+  "sources": [
+   {
+    "label": "beamdimensions.com — AISC W-shape dimensions (d, bf, tf, tw, fillet r)",
+    "url": "https://beamdimensions.com/database/American/AISC/W_shapes/"
+   },
+   {
+    "label": "Sugar Steel — wide flange beam dimension table",
+    "url": "https://sugarsteel.com/wp-content/uploads/WideFlangeBeamsFull.pdf"
+   }
+  ],
+  "reference": "AISC Steel Construction Manual / Shapes Database v16.0, W-shape dimensions (d, bf, tw, tf, kdes).",
+  "slug": "steel-w10x22",
+  "category": "Building",
+  "tris": 172,
+  "glb": "models/steel-w10x22.glb",
+  "thumb": "thumbs/steel-w10x22.jpg",
+  "orbit": "40deg 65deg auto"
+ },
+ {
+  "name": "W10x33 wide-flange beam (1 m section)",
+  "family": "Structural steel shapes",
+  "standard": "AISC Shapes Database v16 / ASTM A6 (W-shape)",
+  "key": "d 9.73\" × bf 7.96\" · tw 0.29\" · tf 0.435\" · 33 lb/ft",
+  "keywords": "w10x33 w beam wide flange i-beam h-beam steel aisc structural column girder",
+  "summary": "Hot-rolled W10x33 wide-flange (W) beam modelled as a 1 m (1000 mm) length to AISC v16 dimensions, including the web-to-flange root fillets (r = kdes − tf = 0.5\"). Mill-scale carbon steel; scale it along its X axis for any length.",
+  "specs": [
+   [
+    "Depth d",
+    "9.73 in (247.1 mm)"
+   ],
+   [
+    "Flange width bf",
+    "7.96 in (202.2 mm)"
+   ],
+   [
+    "Web thickness tw",
+    "0.29 in (7.37 mm)"
+   ],
+   [
+    "Flange thickness tf",
+    "0.435 in (11.05 mm)"
+   ],
+   [
+    "Root fillet r",
+    "0.5 in (12.70 mm)"
+   ],
+   [
+    "Nominal weight",
+    "33 lb/ft"
+   ],
+   [
+    "Modelled area",
+    "9.71 in² (6267 mm²)"
+   ],
+   [
+    "Modelled weight",
+    "33.1 lb/ft (49.2 kg/m)"
+   ],
+   [
+    "Model length",
+    "1 m (1000 mm) — rescale along X for any length"
+   ],
+   [
+    "Origin",
+    "One end face; X runs along the member"
+   ]
+  ],
+  "sources": [
+   {
+    "label": "beamdimensions.com — AISC W-shape dimensions (d, bf, tf, tw, fillet r)",
+    "url": "https://beamdimensions.com/database/American/AISC/W_shapes/"
+   },
+   {
+    "label": "Sugar Steel — wide flange beam dimension table",
+    "url": "https://sugarsteel.com/wp-content/uploads/WideFlangeBeamsFull.pdf"
+   }
+  ],
+  "reference": "AISC Steel Construction Manual / Shapes Database v16.0, W-shape dimensions (d, bf, tw, tf, kdes).",
+  "slug": "steel-w10x33",
+  "category": "Building",
+  "tris": 172,
+  "glb": "models/steel-w10x33.glb",
+  "thumb": "thumbs/steel-w10x33.jpg",
+  "orbit": "40deg 65deg auto"
+ },
+ {
+  "name": "W12x14 wide-flange beam (1 m section)",
+  "family": "Structural steel shapes",
+  "standard": "AISC Shapes Database v16 / ASTM A6 (W-shape)",
+  "key": "d 11.9\" × bf 3.97\" · tw 0.2\" · tf 0.225\" · 14 lb/ft",
+  "keywords": "w12x14 w beam wide flange i-beam h-beam steel aisc structural column girder",
+  "summary": "Hot-rolled W12x14 wide-flange (W) beam modelled as a 1 m (1000 mm) length to AISC v16 dimensions, including the web-to-flange root fillets (r = kdes − tf = 0.3\"). Mill-scale carbon steel; scale it along its X axis for any length.",
+  "specs": [
+   [
+    "Depth d",
+    "11.9 in (302.3 mm)"
+   ],
+   [
+    "Flange width bf",
+    "3.97 in (100.8 mm)"
+   ],
+   [
+    "Web thickness tw",
+    "0.2 in (5.08 mm)"
+   ],
+   [
+    "Flange thickness tf",
+    "0.225 in (5.71 mm)"
+   ],
+   [
+    "Root fillet r",
+    "0.3 in (7.62 mm)"
+   ],
+   [
+    "Nominal weight",
+    "14 lb/ft"
+   ],
+   [
+    "Modelled area",
+    "4.16 in² (2681 mm²)"
+   ],
+   [
+    "Modelled weight",
+    "14.1 lb/ft (21.0 kg/m)"
+   ],
+   [
+    "Model length",
+    "1 m (1000 mm) — rescale along X for any length"
+   ],
+   [
+    "Origin",
+    "One end face; X runs along the member"
+   ]
+  ],
+  "sources": [
+   {
+    "label": "beamdimensions.com — AISC W-shape dimensions (d, bf, tf, tw, fillet r)",
+    "url": "https://beamdimensions.com/database/American/AISC/W_shapes/"
+   },
+   {
+    "label": "Sugar Steel — wide flange beam dimension table",
+    "url": "https://sugarsteel.com/wp-content/uploads/WideFlangeBeamsFull.pdf"
+   }
+  ],
+  "reference": "AISC Steel Construction Manual / Shapes Database v16.0, W-shape dimensions (d, bf, tw, tf, kdes).",
+  "slug": "steel-w12x14",
+  "category": "Building",
+  "tris": 172,
+  "glb": "models/steel-w12x14.glb",
+  "thumb": "thumbs/steel-w12x14.jpg",
+  "orbit": "40deg 65deg auto"
+ },
+ {
+  "name": "W12x26 wide-flange beam (1 m section)",
+  "family": "Structural steel shapes",
+  "standard": "AISC Shapes Database v16 / ASTM A6 (W-shape)",
+  "key": "d 12.2\" × bf 6.49\" · tw 0.23\" · tf 0.38\" · 26 lb/ft",
+  "keywords": "w12x26 w beam wide flange i-beam h-beam steel aisc structural column girder",
+  "summary": "Hot-rolled W12x26 wide-flange (W) beam modelled as a 1 m (1000 mm) length to AISC v16 dimensions, including the web-to-flange root fillets (r = kdes − tf = 0.3\"). Mill-scale carbon steel; scale it along its X axis for any length.",
+  "specs": [
+   [
+    "Depth d",
+    "12.2 in (309.9 mm)"
+   ],
+   [
+    "Flange width bf",
+    "6.49 in (164.8 mm)"
+   ],
+   [
+    "Web thickness tw",
+    "0.23 in (5.84 mm)"
+   ],
+   [
+    "Flange thickness tf",
+    "0.38 in (9.65 mm)"
+   ],
+   [
+    "Root fillet r",
+    "0.3 in (7.62 mm)"
+   ],
+   [
+    "Nominal weight",
+    "26 lb/ft"
+   ],
+   [
+    "Modelled area",
+    "7.64 in² (4931 mm²)"
+   ],
+   [
+    "Modelled weight",
+    "26.0 lb/ft (38.7 kg/m)"
+   ],
+   [
+    "Model length",
+    "1 m (1000 mm) — rescale along X for any length"
+   ],
+   [
+    "Origin",
+    "One end face; X runs along the member"
+   ]
+  ],
+  "sources": [
+   {
+    "label": "beamdimensions.com — AISC W-shape dimensions (d, bf, tf, tw, fillet r)",
+    "url": "https://beamdimensions.com/database/American/AISC/W_shapes/"
+   },
+   {
+    "label": "Sugar Steel — wide flange beam dimension table",
+    "url": "https://sugarsteel.com/wp-content/uploads/WideFlangeBeamsFull.pdf"
+   }
+  ],
+  "reference": "AISC Steel Construction Manual / Shapes Database v16.0, W-shape dimensions (d, bf, tw, tf, kdes).",
+  "slug": "steel-w12x26",
+  "category": "Building",
+  "tris": 172,
+  "glb": "models/steel-w12x26.glb",
+  "thumb": "thumbs/steel-w12x26.jpg",
+  "orbit": "40deg 65deg auto"
+ },
+ {
+  "name": "W12x40 wide-flange beam (1 m section)",
+  "family": "Structural steel shapes",
+  "standard": "AISC Shapes Database v16 / ASTM A6 (W-shape)",
+  "key": "d 11.9\" × bf 8.01\" · tw 0.295\" · tf 0.515\" · 40 lb/ft",
+  "keywords": "w12x40 w beam wide flange i-beam h-beam steel aisc structural column girder",
+  "summary": "Hot-rolled W12x40 wide-flange (W) beam modelled as a 1 m (1000 mm) length to AISC v16 dimensions, including the web-to-flange root fillets (r = kdes − tf = 0.505\"). Mill-scale carbon steel; scale it along its X axis for any length.",
+  "specs": [
+   [
+    "Depth d",
+    "11.9 in (302.3 mm)"
+   ],
+   [
+    "Flange width bf",
+    "8.01 in (203.5 mm)"
+   ],
+   [
+    "Web thickness tw",
+    "0.295 in (7.49 mm)"
+   ],
+   [
+    "Flange thickness tf",
+    "0.515 in (13.08 mm)"
+   ],
+   [
+    "Root fillet r",
+    "0.505 in (12.83 mm)"
+   ],
+   [
+    "Nominal weight",
+    "40 lb/ft"
+   ],
+   [
+    "Modelled area",
+    "11.68 in² (7536 mm²)"
+   ],
+   [
+    "Modelled weight",
+    "39.7 lb/ft (59.2 kg/m)"
+   ],
+   [
+    "Model length",
+    "1 m (1000 mm) — rescale along X for any length"
+   ],
+   [
+    "Origin",
+    "One end face; X runs along the member"
+   ]
+  ],
+  "sources": [
+   {
+    "label": "beamdimensions.com — AISC W-shape dimensions (d, bf, tf, tw, fillet r)",
+    "url": "https://beamdimensions.com/database/American/AISC/W_shapes/"
+   },
+   {
+    "label": "Sugar Steel — wide flange beam dimension table",
+    "url": "https://sugarsteel.com/wp-content/uploads/WideFlangeBeamsFull.pdf"
+   }
+  ],
+  "reference": "AISC Steel Construction Manual / Shapes Database v16.0, W-shape dimensions (d, bf, tw, tf, kdes).",
+  "slug": "steel-w12x40",
+  "category": "Building",
+  "tris": 172,
+  "glb": "models/steel-w12x40.glb",
+  "thumb": "thumbs/steel-w12x40.jpg",
+  "orbit": "40deg 65deg auto"
+ },
+ {
+  "name": "W14x22 wide-flange beam (1 m section)",
+  "family": "Structural steel shapes",
+  "standard": "AISC Shapes Database v16 / ASTM A6 (W-shape)",
+  "key": "d 13.7\" × bf 5\" · tw 0.23\" · tf 0.335\" · 22 lb/ft",
+  "keywords": "w14x22 w beam wide flange i-beam h-beam steel aisc structural column girder",
+  "summary": "Hot-rolled W14x22 wide-flange (W) beam modelled as a 1 m (1000 mm) length to AISC v16 dimensions, including the web-to-flange root fillets (r = kdes − tf = 0.4\"). Mill-scale carbon steel; scale it along its X axis for any length.",
+  "specs": [
+   [
+    "Depth d",
+    "13.7 in (348.0 mm)"
+   ],
+   [
+    "Flange width bf",
+    "5 in (127.0 mm)"
+   ],
+   [
+    "Web thickness tw",
+    "0.23 in (5.84 mm)"
+   ],
+   [
+    "Flange thickness tf",
+    "0.335 in (8.51 mm)"
+   ],
+   [
+    "Root fillet r",
+    "0.4 in (10.16 mm)"
+   ],
+   [
+    "Nominal weight",
+    "22 lb/ft"
+   ],
+   [
+    "Modelled area",
+    "6.49 in² (4185 mm²)"
+   ],
+   [
+    "Modelled weight",
+    "22.1 lb/ft (32.9 kg/m)"
+   ],
+   [
+    "Model length",
+    "1 m (1000 mm) — rescale along X for any length"
+   ],
+   [
+    "Origin",
+    "One end face; X runs along the member"
+   ]
+  ],
+  "sources": [
+   {
+    "label": "beamdimensions.com — AISC W-shape dimensions (d, bf, tf, tw, fillet r)",
+    "url": "https://beamdimensions.com/database/American/AISC/W_shapes/"
+   },
+   {
+    "label": "Sugar Steel — wide flange beam dimension table",
+    "url": "https://sugarsteel.com/wp-content/uploads/WideFlangeBeamsFull.pdf"
+   }
+  ],
+  "reference": "AISC Steel Construction Manual / Shapes Database v16.0, W-shape dimensions (d, bf, tw, tf, kdes).",
+  "slug": "steel-w14x22",
+  "category": "Building",
+  "tris": 172,
+  "glb": "models/steel-w14x22.glb",
+  "thumb": "thumbs/steel-w14x22.jpg",
+  "orbit": "40deg 65deg auto"
+ },
+ {
+  "name": "W14x30 wide-flange beam (1 m section)",
+  "family": "Structural steel shapes",
+  "standard": "AISC Shapes Database v16 / ASTM A6 (W-shape)",
+  "key": "d 13.8\" × bf 6.73\" · tw 0.27\" · tf 0.385\" · 30 lb/ft",
+  "keywords": "w14x30 w beam wide flange i-beam h-beam steel aisc structural column girder",
+  "summary": "Hot-rolled W14x30 wide-flange (W) beam modelled as a 1 m (1000 mm) length to AISC v16 dimensions, including the web-to-flange root fillets (r = kdes − tf = 0.4\"). Mill-scale carbon steel; scale it along its X axis for any length.",
+  "specs": [
+   [
+    "Depth d",
+    "13.8 in (350.5 mm)"
+   ],
+   [
+    "Flange width bf",
+    "6.73 in (170.9 mm)"
+   ],
+   [
+    "Web thickness tw",
+    "0.27 in (6.86 mm)"
+   ],
+   [
+    "Flange thickness tf",
+    "0.385 in (9.78 mm)"
+   ],
+   [
+    "Root fillet r",
+    "0.4 in (10.16 mm)"
+   ],
+   [
+    "Nominal weight",
+    "30 lb/ft"
+   ],
+   [
+    "Modelled area",
+    "8.84 in² (5704 mm²)"
+   ],
+   [
+    "Modelled weight",
+    "30.1 lb/ft (44.8 kg/m)"
+   ],
+   [
+    "Model length",
+    "1 m (1000 mm) — rescale along X for any length"
+   ],
+   [
+    "Origin",
+    "One end face; X runs along the member"
+   ]
+  ],
+  "sources": [
+   {
+    "label": "beamdimensions.com — AISC W-shape dimensions (d, bf, tf, tw, fillet r)",
+    "url": "https://beamdimensions.com/database/American/AISC/W_shapes/"
+   },
+   {
+    "label": "Sugar Steel — wide flange beam dimension table",
+    "url": "https://sugarsteel.com/wp-content/uploads/WideFlangeBeamsFull.pdf"
+   }
+  ],
+  "reference": "AISC Steel Construction Manual / Shapes Database v16.0, W-shape dimensions (d, bf, tw, tf, kdes).",
+  "slug": "steel-w14x30",
+  "category": "Building",
+  "tris": 172,
+  "glb": "models/steel-w14x30.glb",
+  "thumb": "thumbs/steel-w14x30.jpg",
+  "orbit": "40deg 65deg auto"
+ },
+ {
+  "name": "W14x48 wide-flange beam (1 m section)",
+  "family": "Structural steel shapes",
+  "standard": "AISC Shapes Database v16 / ASTM A6 (W-shape)",
+  "key": "d 13.8\" × bf 8.03\" · tw 0.34\" · tf 0.595\" · 48 lb/ft",
+  "keywords": "w14x48 w beam wide flange i-beam h-beam steel aisc structural column girder",
+  "summary": "Hot-rolled W14x48 wide-flange (W) beam modelled as a 1 m (1000 mm) length to AISC v16 dimensions, including the web-to-flange root fillets (r = kdes − tf = 0.595\"). Mill-scale carbon steel; scale it along its X axis for any length.",
+  "specs": [
+   [
+    "Depth d",
+    "13.8 in (350.5 mm)"
+   ],
+   [
+    "Flange width bf",
+    "8.03 in (204.0 mm)"
+   ],
+   [
+    "Web thickness tw",
+    "0.34 in (8.64 mm)"
+   ],
+   [
+    "Flange thickness tf",
+    "0.595 in (15.11 mm)"
+   ],
+   [
+    "Root fillet r",
+    "0.595 in (15.11 mm)"
+   ],
+   [
+    "Nominal weight",
+    "48 lb/ft"
+   ],
+   [
+    "Modelled area",
+    "14.15 in² (9132 mm²)"
+   ],
+   [
+    "Modelled weight",
+    "48.2 lb/ft (71.7 kg/m)"
+   ],
+   [
+    "Model length",
+    "1 m (1000 mm) — rescale along X for any length"
+   ],
+   [
+    "Origin",
+    "One end face; X runs along the member"
+   ]
+  ],
+  "sources": [
+   {
+    "label": "beamdimensions.com — AISC W-shape dimensions (d, bf, tf, tw, fillet r)",
+    "url": "https://beamdimensions.com/database/American/AISC/W_shapes/"
+   },
+   {
+    "label": "Sugar Steel — wide flange beam dimension table",
+    "url": "https://sugarsteel.com/wp-content/uploads/WideFlangeBeamsFull.pdf"
+   }
+  ],
+  "reference": "AISC Steel Construction Manual / Shapes Database v16.0, W-shape dimensions (d, bf, tw, tf, kdes).",
+  "slug": "steel-w14x48",
+  "category": "Building",
+  "tris": 172,
+  "glb": "models/steel-w14x48.glb",
+  "thumb": "thumbs/steel-w14x48.jpg",
+  "orbit": "40deg 65deg auto"
+ },
+ {
+  "name": "W16x26 wide-flange beam (1 m section)",
+  "family": "Structural steel shapes",
+  "standard": "AISC Shapes Database v16 / ASTM A6 (W-shape)",
+  "key": "d 15.7\" × bf 5.5\" · tw 0.25\" · tf 0.345\" · 26 lb/ft",
+  "keywords": "w16x26 w beam wide flange i-beam h-beam steel aisc structural column girder",
+  "summary": "Hot-rolled W16x26 wide-flange (W) beam modelled as a 1 m (1000 mm) length to AISC v16 dimensions, including the web-to-flange root fillets (r = kdes − tf = 0.402\"). Mill-scale carbon steel; scale it along its X axis for any length.",
+  "specs": [
+   [
+    "Depth d",
+    "15.7 in (398.8 mm)"
+   ],
+   [
+    "Flange width bf",
+    "5.5 in (139.7 mm)"
+   ],
+   [
+    "Web thickness tw",
+    "0.25 in (6.35 mm)"
+   ],
+   [
+    "Flange thickness tf",
+    "0.345 in (8.76 mm)"
+   ],
+   [
+    "Root fillet r",
+    "0.402 in (10.21 mm)"
+   ],
+   [
+    "Nominal weight",
+    "26 lb/ft"
+   ],
+   [
+    "Modelled area",
+    "7.69 in² (4961 mm²)"
+   ],
+   [
+    "Modelled weight",
+    "26.2 lb/ft (38.9 kg/m)"
+   ],
+   [
+    "Model length",
+    "1 m (1000 mm) — rescale along X for any length"
+   ],
+   [
+    "Origin",
+    "One end face; X runs along the member"
+   ]
+  ],
+  "sources": [
+   {
+    "label": "beamdimensions.com — AISC W-shape dimensions (d, bf, tf, tw, fillet r)",
+    "url": "https://beamdimensions.com/database/American/AISC/W_shapes/"
+   },
+   {
+    "label": "Sugar Steel — wide flange beam dimension table",
+    "url": "https://sugarsteel.com/wp-content/uploads/WideFlangeBeamsFull.pdf"
+   }
+  ],
+  "reference": "AISC Steel Construction Manual / Shapes Database v16.0, W-shape dimensions (d, bf, tw, tf, kdes).",
+  "slug": "steel-w16x26",
+  "category": "Building",
+  "tris": 172,
+  "glb": "models/steel-w16x26.glb",
+  "thumb": "thumbs/steel-w16x26.jpg",
+  "orbit": "40deg 65deg auto"
+ },
+ {
+  "name": "W16x40 wide-flange beam (1 m section)",
+  "family": "Structural steel shapes",
+  "standard": "AISC Shapes Database v16 / ASTM A6 (W-shape)",
+  "key": "d 16\" × bf 7\" · tw 0.305\" · tf 0.505\" · 40 lb/ft",
+  "keywords": "w16x40 w beam wide flange i-beam h-beam steel aisc structural column girder",
+  "summary": "Hot-rolled W16x40 wide-flange (W) beam modelled as a 1 m (1000 mm) length to AISC v16 dimensions, including the web-to-flange root fillets (r = kdes − tf = 0.402\"). Mill-scale carbon steel; scale it along its X axis for any length.",
+  "specs": [
+   [
+    "Depth d",
+    "16 in (406.4 mm)"
+   ],
+   [
+    "Flange width bf",
+    "7 in (177.8 mm)"
+   ],
+   [
+    "Web thickness tw",
+    "0.305 in (7.75 mm)"
+   ],
+   [
+    "Flange thickness tf",
+    "0.505 in (12.83 mm)"
+   ],
+   [
+    "Root fillet r",
+    "0.402 in (10.21 mm)"
+   ],
+   [
+    "Nominal weight",
+    "40 lb/ft"
+   ],
+   [
+    "Modelled area",
+    "11.78 in² (7603 mm²)"
+   ],
+   [
+    "Modelled weight",
+    "40.1 lb/ft (59.7 kg/m)"
+   ],
+   [
+    "Model length",
+    "1 m (1000 mm) — rescale along X for any length"
+   ],
+   [
+    "Origin",
+    "One end face; X runs along the member"
+   ]
+  ],
+  "sources": [
+   {
+    "label": "beamdimensions.com — AISC W-shape dimensions (d, bf, tf, tw, fillet r)",
+    "url": "https://beamdimensions.com/database/American/AISC/W_shapes/"
+   },
+   {
+    "label": "Sugar Steel — wide flange beam dimension table",
+    "url": "https://sugarsteel.com/wp-content/uploads/WideFlangeBeamsFull.pdf"
+   }
+  ],
+  "reference": "AISC Steel Construction Manual / Shapes Database v16.0, W-shape dimensions (d, bf, tw, tf, kdes).",
+  "slug": "steel-w16x40",
+  "category": "Building",
+  "tris": 172,
+  "glb": "models/steel-w16x40.glb",
+  "thumb": "thumbs/steel-w16x40.jpg",
+  "orbit": "40deg 65deg auto"
+ },
+ {
+  "name": "W18x35 wide-flange beam (1 m section)",
+  "family": "Structural steel shapes",
+  "standard": "AISC Shapes Database v16 / ASTM A6 (W-shape)",
+  "key": "d 17.7\" × bf 6\" · tw 0.3\" · tf 0.425\" · 35 lb/ft",
+  "keywords": "w18x35 w beam wide flange i-beam h-beam steel aisc structural column girder",
+  "summary": "Hot-rolled W18x35 wide-flange (W) beam modelled as a 1 m (1000 mm) length to AISC v16 dimensions, including the web-to-flange root fillets (r = kdes − tf = 0.402\"). Mill-scale carbon steel; scale it along its X axis for any length.",
+  "specs": [
+   [
+    "Depth d",
+    "17.7 in (449.6 mm)"
+   ],
+   [
+    "Flange width bf",
+    "6 in (152.4 mm)"
+   ],
+   [
+    "Web thickness tw",
+    "0.3 in (7.62 mm)"
+   ],
+   [
+    "Flange thickness tf",
+    "0.425 in (10.79 mm)"
+   ],
+   [
+    "Root fillet r",
+    "0.402 in (10.21 mm)"
+   ],
+   [
+    "Nominal weight",
+    "35 lb/ft"
+   ],
+   [
+    "Modelled area",
+    "10.30 in² (6643 mm²)"
+   ],
+   [
+    "Modelled weight",
+    "35.0 lb/ft (52.1 kg/m)"
+   ],
+   [
+    "Model length",
+    "1 m (1000 mm) — rescale along X for any length"
+   ],
+   [
+    "Origin",
+    "One end face; X runs along the member"
+   ]
+  ],
+  "sources": [
+   {
+    "label": "beamdimensions.com — AISC W-shape dimensions (d, bf, tf, tw, fillet r)",
+    "url": "https://beamdimensions.com/database/American/AISC/W_shapes/"
+   },
+   {
+    "label": "Sugar Steel — wide flange beam dimension table",
+    "url": "https://sugarsteel.com/wp-content/uploads/WideFlangeBeamsFull.pdf"
+   }
+  ],
+  "reference": "AISC Steel Construction Manual / Shapes Database v16.0, W-shape dimensions (d, bf, tw, tf, kdes).",
+  "slug": "steel-w18x35",
+  "category": "Building",
+  "tris": 172,
+  "glb": "models/steel-w18x35.glb",
+  "thumb": "thumbs/steel-w18x35.jpg",
+  "orbit": "40deg 65deg auto"
+ },
+ {
+  "name": "W18x50 wide-flange beam (1 m section)",
+  "family": "Structural steel shapes",
+  "standard": "AISC Shapes Database v16 / ASTM A6 (W-shape)",
+  "key": "d 18\" × bf 7.5\" · tw 0.355\" · tf 0.57\" · 50 lb/ft",
+  "keywords": "w18x50 w beam wide flange i-beam h-beam steel aisc structural column girder",
+  "summary": "Hot-rolled W18x50 wide-flange (W) beam modelled as a 1 m (1000 mm) length to AISC v16 dimensions, including the web-to-flange root fillets (r = kdes − tf = 0.402\"). Mill-scale carbon steel; scale it along its X axis for any length.",
+  "specs": [
+   [
+    "Depth d",
+    "18 in (457.2 mm)"
+   ],
+   [
+    "Flange width bf",
+    "7.5 in (190.5 mm)"
+   ],
+   [
+    "Web thickness tw",
+    "0.355 in (9.02 mm)"
+   ],
+   [
+    "Flange thickness tf",
+    "0.57 in (14.48 mm)"
+   ],
+   [
+    "Root fillet r",
+    "0.402 in (10.21 mm)"
+   ],
+   [
+    "Nominal weight",
+    "50 lb/ft"
+   ],
+   [
+    "Modelled area",
+    "14.68 in² (9469 mm²)"
+   ],
+   [
+    "Modelled weight",
+    "49.9 lb/ft (74.3 kg/m)"
+   ],
+   [
+    "Model length",
+    "1 m (1000 mm) — rescale along X for any length"
+   ],
+   [
+    "Origin",
+    "One end face; X runs along the member"
+   ]
+  ],
+  "sources": [
+   {
+    "label": "beamdimensions.com — AISC W-shape dimensions (d, bf, tf, tw, fillet r)",
+    "url": "https://beamdimensions.com/database/American/AISC/W_shapes/"
+   },
+   {
+    "label": "Sugar Steel — wide flange beam dimension table",
+    "url": "https://sugarsteel.com/wp-content/uploads/WideFlangeBeamsFull.pdf"
+   }
+  ],
+  "reference": "AISC Steel Construction Manual / Shapes Database v16.0, W-shape dimensions (d, bf, tw, tf, kdes).",
+  "slug": "steel-w18x50",
+  "category": "Building",
+  "tris": 172,
+  "glb": "models/steel-w18x50.glb",
+  "thumb": "thumbs/steel-w18x50.jpg",
+  "orbit": "40deg 65deg auto"
+ },
+ {
+  "name": "W21x44 wide-flange beam (1 m section)",
+  "family": "Structural steel shapes",
+  "standard": "AISC Shapes Database v16 / ASTM A6 (W-shape)",
+  "key": "d 20.7\" × bf 6.5\" · tw 0.35\" · tf 0.45\" · 44 lb/ft",
+  "keywords": "w21x44 w beam wide flange i-beam h-beam steel aisc structural column girder",
+  "summary": "Hot-rolled W21x44 wide-flange (W) beam modelled as a 1 m (1000 mm) length to AISC v16 dimensions, including the web-to-flange root fillets (r = kdes − tf = 0.5\"). Mill-scale carbon steel; scale it along its X axis for any length.",
+  "specs": [
+   [
+    "Depth d",
+    "20.7 in (525.8 mm)"
+   ],
+   [
+    "Flange width bf",
+    "6.5 in (165.1 mm)"
+   ],
+   [
+    "Web thickness tw",
+    "0.35 in (8.89 mm)"
+   ],
+   [
+    "Flange thickness tf",
+    "0.45 in (11.43 mm)"
+   ],
+   [
+    "Root fillet r",
+    "0.5 in (12.70 mm)"
+   ],
+   [
+    "Nominal weight",
+    "44 lb/ft"
+   ],
+   [
+    "Modelled area",
+    "13.00 in² (8387 mm²)"
+   ],
+   [
+    "Modelled weight",
+    "44.2 lb/ft (65.8 kg/m)"
+   ],
+   [
+    "Model length",
+    "1 m (1000 mm) — rescale along X for any length"
+   ],
+   [
+    "Origin",
+    "One end face; X runs along the member"
+   ]
+  ],
+  "sources": [
+   {
+    "label": "beamdimensions.com — AISC W-shape dimensions (d, bf, tf, tw, fillet r)",
+    "url": "https://beamdimensions.com/database/American/AISC/W_shapes/"
+   },
+   {
+    "label": "Sugar Steel — wide flange beam dimension table",
+    "url": "https://sugarsteel.com/wp-content/uploads/WideFlangeBeamsFull.pdf"
+   }
+  ],
+  "reference": "AISC Steel Construction Manual / Shapes Database v16.0, W-shape dimensions (d, bf, tw, tf, kdes).",
+  "slug": "steel-w21x44",
+  "category": "Building",
+  "tris": 172,
+  "glb": "models/steel-w21x44.glb",
+  "thumb": "thumbs/steel-w21x44.jpg",
+  "orbit": "40deg 65deg auto"
+ },
+ {
+  "name": "W24x55 wide-flange beam (1 m section)",
+  "family": "Structural steel shapes",
+  "standard": "AISC Shapes Database v16 / ASTM A6 (W-shape)",
+  "key": "d 23.6\" × bf 7.01\" · tw 0.395\" · tf 0.505\" · 55 lb/ft",
+  "keywords": "w24x55 w beam wide flange i-beam h-beam steel aisc structural column girder",
+  "summary": "Hot-rolled W24x55 wide-flange (W) beam modelled as a 1 m (1000 mm) length to AISC v16 dimensions, including the web-to-flange root fillets (r = kdes − tf = 0.505\"). Mill-scale carbon steel; scale it along its X axis for any length.",
+  "specs": [
+   [
+    "Depth d",
+    "23.6 in (599.4 mm)"
+   ],
+   [
+    "Flange width bf",
+    "7.01 in (178.1 mm)"
+   ],
+   [
+    "Web thickness tw",
+    "0.395 in (10.03 mm)"
+   ],
+   [
+    "Flange thickness tf",
+    "0.505 in (12.83 mm)"
+   ],
+   [
+    "Root fillet r",
+    "0.505 in (12.83 mm)"
+   ],
+   [
+    "Nominal weight",
+    "55 lb/ft"
+   ],
+   [
+    "Modelled area",
+    "16.23 in² (10469 mm²)"
+   ],
+   [
+    "Modelled weight",
+    "55.2 lb/ft (82.2 kg/m)"
+   ],
+   [
+    "Model length",
+    "1 m (1000 mm) — rescale along X for any length"
+   ],
+   [
+    "Origin",
+    "One end face; X runs along the member"
+   ]
+  ],
+  "sources": [
+   {
+    "label": "beamdimensions.com — AISC W-shape dimensions (d, bf, tf, tw, fillet r)",
+    "url": "https://beamdimensions.com/database/American/AISC/W_shapes/"
+   },
+   {
+    "label": "Sugar Steel — wide flange beam dimension table",
+    "url": "https://sugarsteel.com/wp-content/uploads/WideFlangeBeamsFull.pdf"
+   }
+  ],
+  "reference": "AISC Steel Construction Manual / Shapes Database v16.0, W-shape dimensions (d, bf, tw, tf, kdes).",
+  "slug": "steel-w24x55",
+  "category": "Building",
+  "tris": 172,
+  "glb": "models/steel-w24x55.glb",
+  "thumb": "thumbs/steel-w24x55.jpg",
+  "orbit": "40deg 65deg auto"
+ },
+ {
+  "name": "C3x4.1 American standard channel (1 m section)",
+  "family": "Structural steel shapes",
+  "standard": "AISC Shapes Database v16 / ASTM A6 (C-shape)",
+  "key": "d 3\" × bf 1.41\" · tw 0.17\" · tf 0.273\" avg · 4.1 lb/ft",
+  "keywords": "c3x4.1 c channel american standard channel steel aisc structural sloped flange",
+  "summary": "Hot-rolled C3x4.1 American standard channel, 1 m (1000 mm) long, with the 2:12 (16.7%) tapered inner flange faces and web root fillets sized so the fillet ends at the AISC k distance (0.688\"). Mill-scale carbon steel; rescale along X for length.",
+  "specs": [
+   [
+    "Depth d",
+    "3 in (76.2 mm)"
+   ],
+   [
+    "Flange width bf",
+    "1.41 in (35.8 mm)"
+   ],
+   [
+    "Web thickness tw",
+    "0.17 in (4.32 mm)"
+   ],
+   [
+    "Avg. flange thickness tf",
+    "0.273 in (6.93 mm)"
+   ],
+   [
+    "Flange slope",
+    "2 in 12 (16.67%)"
+   ],
+   [
+    "k (design)",
+    "0.688 in"
+   ],
+   [
+    "Modelled root fillet",
+    "0.385 in"
+   ],
+   [
+    "Flange thickness at toe",
+    "0.156 in"
+   ],
+   [
+    "Nominal weight",
+    "4.1 lb/ft"
+   ],
+   [
+    "Modelled area",
+    "1.20 in² (772 mm²)"
+   ],
+   [
+    "Modelled weight",
+    "4.1 lb/ft (6.1 kg/m)"
+   ],
+   [
+    "Model length",
+    "1 m (1000 mm) — rescale along X for any length"
+   ],
+   [
+    "Origin",
+    "One end face; X runs along the member"
+   ]
+  ],
+  "sources": [
+   {
+    "label": "beamdimensions.com — AISC American standard channels",
+    "url": "https://beamdimensions.com/database/American/AISC/American_standard_channels/"
+   },
+   {
+    "label": "AMES — Steel C channel sizes",
+    "url": "https://amesweb.info/Profiles/Steel-C-Channel-Sizes.aspx"
+   }
+  ],
+  "reference": "AISC Shapes Database v16.0, C-shape dimensions (d, bf, tw, tf, kdes); tf is the average flange thickness at bf/2 with a 16.67% taper.",
+  "slug": "steel-c3x4_1",
+  "category": "Building",
+  "tris": 84,
+  "glb": "models/steel-c3x4_1.glb",
+  "thumb": "thumbs/steel-c3x4_1.jpg",
+  "orbit": "40deg 65deg auto"
+ },
+ {
+  "name": "C4x5.4 American standard channel (1 m section)",
+  "family": "Structural steel shapes",
+  "standard": "AISC Shapes Database v16 / ASTM A6 (C-shape)",
+  "key": "d 4\" × bf 1.58\" · tw 0.184\" · tf 0.296\" avg · 5.4 lb/ft",
+  "keywords": "c4x5.4 c channel american standard channel steel aisc structural sloped flange",
+  "summary": "Hot-rolled C4x5.4 American standard channel, 1 m (1000 mm) long, with the 2:12 (16.7%) tapered inner flange faces and web root fillets sized so the fillet ends at the AISC k distance (0.75\"). Mill-scale carbon steel; rescale along X for length.",
+  "specs": [
+   [
+    "Depth d",
+    "4 in (101.6 mm)"
+   ],
+   [
+    "Flange width bf",
+    "1.58 in (40.1 mm)"
+   ],
+   [
+    "Web thickness tw",
+    "0.184 in (4.67 mm)"
+   ],
+   [
+    "Avg. flange thickness tf",
+    "0.296 in (7.52 mm)"
+   ],
+   [
+    "Flange slope",
+    "2 in 12 (16.67%)"
+   ],
+   [
+    "k (design)",
+    "0.75 in"
+   ],
+   [
+    "Modelled root fillet",
+    "0.417 in"
+   ],
+   [
+    "Flange thickness at toe",
+    "0.164 in"
+   ],
+   [
+    "Nominal weight",
+    "5.4 lb/ft"
+   ],
+   [
+    "Modelled area",
+    "1.57 in² (1014 mm²)"
+   ],
+   [
+    "Modelled weight",
+    "5.3 lb/ft (8.0 kg/m)"
+   ],
+   [
+    "Model length",
+    "1 m (1000 mm) — rescale along X for any length"
+   ],
+   [
+    "Origin",
+    "One end face; X runs along the member"
+   ]
+  ],
+  "sources": [
+   {
+    "label": "beamdimensions.com — AISC American standard channels",
+    "url": "https://beamdimensions.com/database/American/AISC/American_standard_channels/"
+   },
+   {
+    "label": "AMES — Steel C channel sizes",
+    "url": "https://amesweb.info/Profiles/Steel-C-Channel-Sizes.aspx"
+   }
+  ],
+  "reference": "AISC Shapes Database v16.0, C-shape dimensions (d, bf, tw, tf, kdes); tf is the average flange thickness at bf/2 with a 16.67% taper.",
+  "slug": "steel-c4x5_4",
+  "category": "Building",
+  "tris": 84,
+  "glb": "models/steel-c4x5_4.glb",
+  "thumb": "thumbs/steel-c4x5_4.jpg",
+  "orbit": "40deg 65deg auto"
+ },
+ {
+  "name": "C6x8.2 American standard channel (1 m section)",
+  "family": "Structural steel shapes",
+  "standard": "AISC Shapes Database v16 / ASTM A6 (C-shape)",
+  "key": "d 6\" × bf 1.92\" · tw 0.2\" · tf 0.343\" avg · 8.2 lb/ft",
+  "keywords": "c6x8.2 c channel american standard channel steel aisc structural sloped flange",
+  "summary": "Hot-rolled C6x8.2 American standard channel, 1 m (1000 mm) long, with the 2:12 (16.7%) tapered inner flange faces and web root fillets sized so the fillet ends at the AISC k distance (0.813\"). Mill-scale carbon steel; rescale along X for length.",
+  "specs": [
+   [
+    "Depth d",
+    "6 in (152.4 mm)"
+   ],
+   [
+    "Flange width bf",
+    "1.92 in (48.8 mm)"
+   ],
+   [
+    "Web thickness tw",
+    "0.2 in (5.08 mm)"
+   ],
+   [
+    "Avg. flange thickness tf",
+    "0.343 in (8.71 mm)"
+   ],
+   [
+    "Flange slope",
+    "2 in 12 (16.67%)"
+   ],
+   [
+    "k (design)",
+    "0.813 in"
+   ],
+   [
+    "Modelled root fillet",
+    "0.405 in"
+   ],
+   [
+    "Flange thickness at toe",
+    "0.183 in"
+   ],
+   [
+    "Nominal weight",
+    "8.2 lb/ft"
+   ],
+   [
+    "Modelled area",
+    "2.37 in² (1530 mm²)"
+   ],
+   [
+    "Modelled weight",
+    "8.1 lb/ft (12.0 kg/m)"
+   ],
+   [
+    "Model length",
+    "1 m (1000 mm) — rescale along X for any length"
+   ],
+   [
+    "Origin",
+    "One end face; X runs along the member"
+   ]
+  ],
+  "sources": [
+   {
+    "label": "beamdimensions.com — AISC American standard channels",
+    "url": "https://beamdimensions.com/database/American/AISC/American_standard_channels/"
+   },
+   {
+    "label": "AMES — Steel C channel sizes",
+    "url": "https://amesweb.info/Profiles/Steel-C-Channel-Sizes.aspx"
+   }
+  ],
+  "reference": "AISC Shapes Database v16.0, C-shape dimensions (d, bf, tw, tf, kdes); tf is the average flange thickness at bf/2 with a 16.67% taper.",
+  "slug": "steel-c6x8_2",
+  "category": "Building",
+  "tris": 84,
+  "glb": "models/steel-c6x8_2.glb",
+  "thumb": "thumbs/steel-c6x8_2.jpg",
+  "orbit": "40deg 65deg auto"
+ },
+ {
+  "name": "C8x11.5 American standard channel (1 m section)",
+  "family": "Structural steel shapes",
+  "standard": "AISC Shapes Database v16 / ASTM A6 (C-shape)",
+  "key": "d 8\" × bf 2.26\" · tw 0.22\" · tf 0.39\" avg · 11.5 lb/ft",
+  "keywords": "c8x11.5 c channel american standard channel steel aisc structural sloped flange",
+  "summary": "Hot-rolled C8x11.5 American standard channel, 1 m (1000 mm) long, with the 2:12 (16.7%) tapered inner flange faces and web root fillets sized so the fillet ends at the AISC k distance (0.938\"). Mill-scale carbon steel; rescale along X for length.",
+  "specs": [
+   [
+    "Depth d",
+    "8 in (203.2 mm)"
+   ],
+   [
+    "Flange width bf",
+    "2.26 in (57.4 mm)"
+   ],
+   [
+    "Web thickness tw",
+    "0.22 in (5.59 mm)"
+   ],
+   [
+    "Avg. flange thickness tf",
+    "0.39 in (9.91 mm)"
+   ],
+   [
+    "Flange slope",
+    "2 in 12 (16.67%)"
+   ],
+   [
+    "k (design)",
+    "0.938 in"
+   ],
+   [
+    "Modelled root fillet",
+    "0.468 in"
+   ],
+   [
+    "Flange thickness at toe",
+    "0.202 in"
+   ],
+   [
+    "Nominal weight",
+    "11.5 lb/ft"
+   ],
+   [
+    "Modelled area",
+    "3.34 in² (2156 mm²)"
+   ],
+   [
+    "Modelled weight",
+    "11.4 lb/ft (16.9 kg/m)"
+   ],
+   [
+    "Model length",
+    "1 m (1000 mm) — rescale along X for any length"
+   ],
+   [
+    "Origin",
+    "One end face; X runs along the member"
+   ]
+  ],
+  "sources": [
+   {
+    "label": "beamdimensions.com — AISC American standard channels",
+    "url": "https://beamdimensions.com/database/American/AISC/American_standard_channels/"
+   },
+   {
+    "label": "AMES — Steel C channel sizes",
+    "url": "https://amesweb.info/Profiles/Steel-C-Channel-Sizes.aspx"
+   }
+  ],
+  "reference": "AISC Shapes Database v16.0, C-shape dimensions (d, bf, tw, tf, kdes); tf is the average flange thickness at bf/2 with a 16.67% taper.",
+  "slug": "steel-c8x11_5",
+  "category": "Building",
+  "tris": 84,
+  "glb": "models/steel-c8x11_5.glb",
+  "thumb": "thumbs/steel-c8x11_5.jpg",
+  "orbit": "40deg 65deg auto"
+ },
+ {
+  "name": "C10x15.3 American standard channel (1 m section)",
+  "family": "Structural steel shapes",
+  "standard": "AISC Shapes Database v16 / ASTM A6 (C-shape)",
+  "key": "d 10\" × bf 2.6\" · tw 0.24\" · tf 0.436\" avg · 15.3 lb/ft",
+  "keywords": "c10x15.3 c channel american standard channel steel aisc structural sloped flange",
+  "summary": "Hot-rolled C10x15.3 American standard channel, 1 m (1000 mm) long, with the 2:12 (16.7%) tapered inner flange faces and web root fillets sized so the fillet ends at the AISC k distance (1\"). Mill-scale carbon steel; rescale along X for length.",
+  "specs": [
+   [
+    "Depth d",
+    "10 in (254.0 mm)"
+   ],
+   [
+    "Flange width bf",
+    "2.6 in (66.0 mm)"
+   ],
+   [
+    "Web thickness tw",
+    "0.24 in (6.10 mm)"
+   ],
+   [
+    "Avg. flange thickness tf",
+    "0.436 in (11.07 mm)"
+   ],
+   [
+    "Flange slope",
+    "2 in 12 (16.67%)"
+   ],
+   [
+    "k (design)",
+    "1 in"
+   ],
+   [
+    "Modelled root fillet",
+    "0.457 in"
+   ],
+   [
+    "Flange thickness at toe",
+    "0.219 in"
+   ],
+   [
+    "Nominal weight",
+    "15.3 lb/ft"
+   ],
+   [
+    "Modelled area",
+    "4.43 in² (2855 mm²)"
+   ],
+   [
+    "Modelled weight",
+    "15.1 lb/ft (22.4 kg/m)"
+   ],
+   [
+    "Model length",
+    "1 m (1000 mm) — rescale along X for any length"
+   ],
+   [
+    "Origin",
+    "One end face; X runs along the member"
+   ]
+  ],
+  "sources": [
+   {
+    "label": "beamdimensions.com — AISC American standard channels",
+    "url": "https://beamdimensions.com/database/American/AISC/American_standard_channels/"
+   },
+   {
+    "label": "AMES — Steel C channel sizes",
+    "url": "https://amesweb.info/Profiles/Steel-C-Channel-Sizes.aspx"
+   }
+  ],
+  "reference": "AISC Shapes Database v16.0, C-shape dimensions (d, bf, tw, tf, kdes); tf is the average flange thickness at bf/2 with a 16.67% taper.",
+  "slug": "steel-c10x15_3",
+  "category": "Building",
+  "tris": 84,
+  "glb": "models/steel-c10x15_3.glb",
+  "thumb": "thumbs/steel-c10x15_3.jpg",
+  "orbit": "40deg 65deg auto"
+ },
+ {
+  "name": "C12x20.7 American standard channel (1 m section)",
+  "family": "Structural steel shapes",
+  "standard": "AISC Shapes Database v16 / ASTM A6 (C-shape)",
+  "key": "d 12\" × bf 2.94\" · tw 0.282\" · tf 0.501\" avg · 20.7 lb/ft",
+  "keywords": "c12x20.7 c channel american standard channel steel aisc structural sloped flange",
+  "summary": "Hot-rolled C12x20.7 American standard channel, 1 m (1000 mm) long, with the 2:12 (16.7%) tapered inner flange faces and web root fillets sized so the fillet ends at the AISC k distance (1.13\"). Mill-scale carbon steel; rescale along X for length.",
+  "specs": [
+   [
+    "Depth d",
+    "12 in (304.8 mm)"
+   ],
+   [
+    "Flange width bf",
+    "2.94 in (74.7 mm)"
+   ],
+   [
+    "Web thickness tw",
+    "0.282 in (7.16 mm)"
+   ],
+   [
+    "Avg. flange thickness tf",
+    "0.501 in (12.73 mm)"
+   ],
+   [
+    "Flange slope",
+    "2 in 12 (16.67%)"
+   ],
+   [
+    "k (design)",
+    "1.13 in"
+   ],
+   [
+    "Modelled root fillet",
+    "0.509 in"
+   ],
+   [
+    "Flange thickness at toe",
+    "0.256 in"
+   ],
+   [
+    "Nominal weight",
+    "20.7 lb/ft"
+   ],
+   [
+    "Modelled area",
+    "6.00 in² (3871 mm²)"
+   ],
+   [
+    "Modelled weight",
+    "20.4 lb/ft (30.4 kg/m)"
+   ],
+   [
+    "Model length",
+    "1 m (1000 mm) — rescale along X for any length"
+   ],
+   [
+    "Origin",
+    "One end face; X runs along the member"
+   ]
+  ],
+  "sources": [
+   {
+    "label": "beamdimensions.com — AISC American standard channels",
+    "url": "https://beamdimensions.com/database/American/AISC/American_standard_channels/"
+   },
+   {
+    "label": "AMES — Steel C channel sizes",
+    "url": "https://amesweb.info/Profiles/Steel-C-Channel-Sizes.aspx"
+   }
+  ],
+  "reference": "AISC Shapes Database v16.0, C-shape dimensions (d, bf, tw, tf, kdes); tf is the average flange thickness at bf/2 with a 16.67% taper.",
+  "slug": "steel-c12x20_7",
+  "category": "Building",
+  "tris": 84,
+  "glb": "models/steel-c12x20_7.glb",
+  "thumb": "thumbs/steel-c12x20_7.jpg",
+  "orbit": "40deg 65deg auto"
+ },
+ {
+  "name": "2\" × 2\" × 1/4\" equal-leg angle (1 m section)",
+  "family": "Structural steel shapes",
+  "standard": "AISC Shapes Database v16 / ASTM A6 (L-shape)",
+  "key": "2\" × 2\" legs · 1/4\" thick · 3.19 lb/ft",
+  "keywords": "l2x2x1/4 angle iron equal leg angle steel aisc structural l-shape lintel bracket",
+  "summary": "Hot-rolled L2x2x1/4 equal-leg angle, 1 m (1000 mm) long, with the inside root fillet (r = k − t = 0.25\"). Mill-scale carbon steel; rescale along X for length.",
+  "specs": [
+   [
+    "Leg length",
+    "2 in (50.8 mm)"
+   ],
+   [
+    "Thickness t",
+    "1/4 in (6.35 mm)"
+   ],
+   [
+    "Root fillet r",
+    "0.25 in (6.35 mm)"
+   ],
+   [
+    "Nominal weight",
+    "3.19 lb/ft"
+   ],
+   [
+    "Modelled area",
+    "0.95 in² (614 mm²)"
+   ],
+   [
+    "Modelled weight",
+    "3.2 lb/ft (4.8 kg/m)"
+   ],
+   [
+    "Model length",
+    "1 m (1000 mm) — rescale along X for any length"
+   ],
+   [
+    "Origin",
+    "One end face; X runs along the member"
+   ]
+  ],
+  "sources": [
+   {
+    "label": "beamdimensions.com — AISC equal-leg angles",
+    "url": "https://beamdimensions.com/database/American/AISC/Equal_angles/"
+   },
+   {
+    "label": "Engineering ToolBox — steel angles, equal legs",
+    "url": "https://engineeringtoolbox.com/steel-angles-d_1322.html"
+   }
+  ],
+  "reference": "AISC Shapes Database v16.0, L-shape dimensions (b, t, kdes).",
+  "slug": "steel-l2x2x1_4",
+  "category": "Building",
+  "tris": 52,
+  "glb": "models/steel-l2x2x1_4.glb",
+  "thumb": "thumbs/steel-l2x2x1_4.jpg",
+  "orbit": "40deg 65deg auto"
+ },
+ {
+  "name": "3\" × 3\" × 1/4\" equal-leg angle (1 m section)",
+  "family": "Structural steel shapes",
+  "standard": "AISC Shapes Database v16 / ASTM A6 (L-shape)",
+  "key": "3\" × 3\" legs · 1/4\" thick · 4.9 lb/ft",
+  "keywords": "l3x3x1/4 angle iron equal leg angle steel aisc structural l-shape lintel bracket",
+  "summary": "Hot-rolled L3x3x1/4 equal-leg angle, 1 m (1000 mm) long, with the inside root fillet (r = k − t = 0.375\"). Mill-scale carbon steel; rescale along X for length.",
+  "specs": [
+   [
+    "Leg length",
+    "3 in (76.2 mm)"
+   ],
+   [
+    "Thickness t",
+    "1/4 in (6.35 mm)"
+   ],
+   [
+    "Root fillet r",
+    "0.375 in (9.52 mm)"
+   ],
+   [
+    "Nominal weight",
+    "4.9 lb/ft"
+   ],
+   [
+    "Modelled area",
+    "1.47 in² (947 mm²)"
+   ],
+   [
+    "Modelled weight",
+    "5.0 lb/ft (7.4 kg/m)"
+   ],
+   [
+    "Model length",
+    "1 m (1000 mm) — rescale along X for any length"
+   ],
+   [
+    "Origin",
+    "One end face; X runs along the member"
+   ]
+  ],
+  "sources": [
+   {
+    "label": "beamdimensions.com — AISC equal-leg angles",
+    "url": "https://beamdimensions.com/database/American/AISC/Equal_angles/"
+   },
+   {
+    "label": "Engineering ToolBox — steel angles, equal legs",
+    "url": "https://engineeringtoolbox.com/steel-angles-d_1322.html"
+   }
+  ],
+  "reference": "AISC Shapes Database v16.0, L-shape dimensions (b, t, kdes).",
+  "slug": "steel-l3x3x1_4",
+  "category": "Building",
+  "tris": 52,
+  "glb": "models/steel-l3x3x1_4.glb",
+  "thumb": "thumbs/steel-l3x3x1_4.jpg",
+  "orbit": "40deg 65deg auto"
+ },
+ {
+  "name": "4\" × 4\" × 3/8\" equal-leg angle (1 m section)",
+  "family": "Structural steel shapes",
+  "standard": "AISC Shapes Database v16 / ASTM A6 (L-shape)",
+  "key": "4\" × 4\" legs · 3/8\" thick · 9.8 lb/ft",
+  "keywords": "l4x4x3/8 angle iron equal leg angle steel aisc structural l-shape lintel bracket",
+  "summary": "Hot-rolled L4x4x3/8 equal-leg angle, 1 m (1000 mm) long, with the inside root fillet (r = k − t = 0.375\"). Mill-scale carbon steel; rescale along X for length.",
+  "specs": [
+   [
+    "Leg length",
+    "4 in (101.6 mm)"
+   ],
+   [
+    "Thickness t",
+    "3/8 in (9.52 mm)"
+   ],
+   [
+    "Root fillet r",
+    "0.375 in (9.52 mm)"
+   ],
+   [
+    "Nominal weight",
+    "9.8 lb/ft"
+   ],
+   [
+    "Modelled area",
+    "2.89 in² (1865 mm²)"
+   ],
+   [
+    "Modelled weight",
+    "9.8 lb/ft (14.6 kg/m)"
+   ],
+   [
+    "Model length",
+    "1 m (1000 mm) — rescale along X for any length"
+   ],
+   [
+    "Origin",
+    "One end face; X runs along the member"
+   ]
+  ],
+  "sources": [
+   {
+    "label": "beamdimensions.com — AISC equal-leg angles",
+    "url": "https://beamdimensions.com/database/American/AISC/Equal_angles/"
+   },
+   {
+    "label": "Engineering ToolBox — steel angles, equal legs",
+    "url": "https://engineeringtoolbox.com/steel-angles-d_1322.html"
+   }
+  ],
+  "reference": "AISC Shapes Database v16.0, L-shape dimensions (b, t, kdes).",
+  "slug": "steel-l4x4x3_8",
+  "category": "Building",
+  "tris": 52,
+  "glb": "models/steel-l4x4x3_8.glb",
+  "thumb": "thumbs/steel-l4x4x3_8.jpg",
+  "orbit": "40deg 65deg auto"
+ },
+ {
+  "name": "6\" × 6\" × 1/2\" equal-leg angle (1 m section)",
+  "family": "Structural steel shapes",
+  "standard": "AISC Shapes Database v16 / ASTM A6 (L-shape)",
+  "key": "6\" × 6\" legs · 1/2\" thick · 19.6 lb/ft",
+  "keywords": "l6x6x1/2 angle iron equal leg angle steel aisc structural l-shape lintel bracket",
+  "summary": "Hot-rolled L6x6x1/2 equal-leg angle, 1 m (1000 mm) long, with the inside root fillet (r = k − t = 0.5\"). Mill-scale carbon steel; rescale along X for length.",
+  "specs": [
+   [
+    "Leg length",
+    "6 in (152.4 mm)"
+   ],
+   [
+    "Thickness t",
+    "1/2 in (12.70 mm)"
+   ],
+   [
+    "Root fillet r",
+    "0.5 in (12.70 mm)"
+   ],
+   [
+    "Nominal weight",
+    "19.6 lb/ft"
+   ],
+   [
+    "Modelled area",
+    "5.80 in² (3745 mm²)"
+   ],
+   [
+    "Modelled weight",
+    "19.8 lb/ft (29.4 kg/m)"
+   ],
+   [
+    "Model length",
+    "1 m (1000 mm) — rescale along X for any length"
+   ],
+   [
+    "Origin",
+    "One end face; X runs along the member"
+   ]
+  ],
+  "sources": [
+   {
+    "label": "beamdimensions.com — AISC equal-leg angles",
+    "url": "https://beamdimensions.com/database/American/AISC/Equal_angles/"
+   },
+   {
+    "label": "Engineering ToolBox — steel angles, equal legs",
+    "url": "https://engineeringtoolbox.com/steel-angles-d_1322.html"
+   }
+  ],
+  "reference": "AISC Shapes Database v16.0, L-shape dimensions (b, t, kdes).",
+  "slug": "steel-l6x6x1_2",
+  "category": "Building",
+  "tris": 52,
+  "glb": "models/steel-l6x6x1_2.glb",
+  "thumb": "thumbs/steel-l6x6x1_2.jpg",
+  "orbit": "40deg 65deg auto"
+ },
+ {
+  "name": "HSS 2×2×1/4 square tube (1 m section)",
+  "family": "Structural steel shapes",
+  "standard": "AISC Shapes Database v16 / ASTM A500 (square HSS)",
+  "key": "2\" × 2\" · 1/4\" nominal wall (0.233\" design) · 5.41 lb/ft",
+  "keywords": "hss2x2x1/4 hss square tube structural tubing steel aisc a500 hollow section",
+  "summary": "Cold-formed square hollow structural section 2×2×1/4, 1 m (1000 mm) long, modelled with the AISC design wall thickness (0.93 × nominal = 0.233\") and outside corner radius 2t (0.466\"). Mill-finish carbon steel; rescale along X for length.",
+  "specs": [
+   [
+    "Outside size",
+    "2 × 2 in (50.8 mm)"
+   ],
+   [
+    "Nominal wall",
+    "1/4 in"
+   ],
+   [
+    "Design wall t (0.93 × nominal)",
+    "0.233 in (5.92 mm)"
+   ],
+   [
+    "Outside corner radius",
+    "0.466 in (2t)"
+   ],
+   [
+    "Inside corner radius",
+    "0.233 in (1t)"
+   ],
+   [
+    "Nominal weight",
+    "5.41 lb/ft"
+   ],
+   [
+    "Modelled area",
+    "1.49 in² (964 mm²)"
+   ],
+   [
+    "Modelled weight",
+    "5.1 lb/ft (7.6 kg/m)"
+   ],
+   [
+    "Model length",
+    "1 m (1000 mm) — rescale along X for any length"
+   ],
+   [
+    "Origin",
+    "One end face; X runs along the member"
+   ]
+  ],
+  "sources": [
+   {
+    "label": "AISC Modern Steel — HSS design wall thickness = 0.93 × nominal",
+    "url": "https://www.aisc.org/globalassets/modern-steel/archives/2005/07/2005v07_spec_hss.pdf"
+   },
+   {
+    "label": "Engineering ToolBox — square HSS",
+    "url": "https://www.engineeringtoolbox.com/square-hollow-structural-sections-hss-d_1478.html"
+   }
+  ],
+  "reference": "AISC Shapes Database v16.0 square HSS; design wall = 0.93 t (AISC 360 B4.2); corner radius 2t.",
+  "slug": "steel-hss2x2x1_4",
+  "category": "Building",
+  "tris": 256,
+  "glb": "models/steel-hss2x2x1_4.glb",
+  "thumb": "thumbs/steel-hss2x2x1_4.jpg",
+  "orbit": "40deg 65deg auto"
+ },
+ {
+  "name": "HSS 4×4×1/4 square tube (1 m section)",
+  "family": "Structural steel shapes",
+  "standard": "AISC Shapes Database v16 / ASTM A500 (square HSS)",
+  "key": "4\" × 4\" · 1/4\" nominal wall (0.233\" design) · 12.21 lb/ft",
+  "keywords": "hss4x4x1/4 hss square tube structural tubing steel aisc a500 hollow section",
+  "summary": "Cold-formed square hollow structural section 4×4×1/4, 1 m (1000 mm) long, modelled with the AISC design wall thickness (0.93 × nominal = 0.233\") and outside corner radius 2t (0.466\"). Mill-finish carbon steel; rescale along X for length.",
+  "specs": [
+   [
+    "Outside size",
+    "4 × 4 in (101.6 mm)"
+   ],
+   [
+    "Nominal wall",
+    "1/4 in"
+   ],
+   [
+    "Design wall t (0.93 × nominal)",
+    "0.233 in (5.92 mm)"
+   ],
+   [
+    "Outside corner radius",
+    "0.466 in (2t)"
+   ],
+   [
+    "Inside corner radius",
+    "0.233 in (1t)"
+   ],
+   [
+    "Nominal weight",
+    "12.21 lb/ft"
+   ],
+   [
+    "Modelled area",
+    "3.34 in² (2155 mm²)"
+   ],
+   [
+    "Modelled weight",
+    "11.4 lb/ft (16.9 kg/m)"
+   ],
+   [
+    "Model length",
+    "1 m (1000 mm) — rescale along X for any length"
+   ],
+   [
+    "Origin",
+    "One end face; X runs along the member"
+   ]
+  ],
+  "sources": [
+   {
+    "label": "AISC Modern Steel — HSS design wall thickness = 0.93 × nominal",
+    "url": "https://www.aisc.org/globalassets/modern-steel/archives/2005/07/2005v07_spec_hss.pdf"
+   },
+   {
+    "label": "Engineering ToolBox — square HSS",
+    "url": "https://www.engineeringtoolbox.com/square-hollow-structural-sections-hss-d_1478.html"
+   }
+  ],
+  "reference": "AISC Shapes Database v16.0 square HSS; design wall = 0.93 t (AISC 360 B4.2); corner radius 2t.",
+  "slug": "steel-hss4x4x1_4",
+  "category": "Building",
+  "tris": 256,
+  "glb": "models/steel-hss4x4x1_4.glb",
+  "thumb": "thumbs/steel-hss4x4x1_4.jpg",
+  "orbit": "40deg 65deg auto"
+ },
+ {
+  "name": "HSS 6×6×3/8 square tube (1 m section)",
+  "family": "Structural steel shapes",
+  "standard": "AISC Shapes Database v16 / ASTM A500 (square HSS)",
+  "key": "6\" × 6\" · 3/8\" nominal wall (0.349\" design) · 27.48 lb/ft",
+  "keywords": "hss6x6x3/8 hss square tube structural tubing steel aisc a500 hollow section",
+  "summary": "Cold-formed square hollow structural section 6×6×3/8, 1 m (1000 mm) long, modelled with the AISC design wall thickness (0.93 × nominal = 0.349\") and outside corner radius 2t (0.698\"). Mill-finish carbon steel; rescale along X for length.",
+  "specs": [
+   [
+    "Outside size",
+    "6 × 6 in (152.4 mm)"
+   ],
+   [
+    "Nominal wall",
+    "3/8 in"
+   ],
+   [
+    "Design wall t (0.93 × nominal)",
+    "0.349 in (8.86 mm)"
+   ],
+   [
+    "Outside corner radius",
+    "0.698 in (2t)"
+   ],
+   [
+    "Inside corner radius",
+    "0.349 in (1t)"
+   ],
+   [
+    "Nominal weight",
+    "27.48 lb/ft"
+   ],
+   [
+    "Modelled area",
+    "7.51 in² (4843 mm²)"
+   ],
+   [
+    "Modelled weight",
+    "25.5 lb/ft (38.0 kg/m)"
+   ],
+   [
+    "Model length",
+    "1 m (1000 mm) — rescale along X for any length"
+   ],
+   [
+    "Origin",
+    "One end face; X runs along the member"
+   ]
+  ],
+  "sources": [
+   {
+    "label": "AISC Modern Steel — HSS design wall thickness = 0.93 × nominal",
+    "url": "https://www.aisc.org/globalassets/modern-steel/archives/2005/07/2005v07_spec_hss.pdf"
+   },
+   {
+    "label": "Engineering ToolBox — square HSS",
+    "url": "https://www.engineeringtoolbox.com/square-hollow-structural-sections-hss-d_1478.html"
+   }
+  ],
+  "reference": "AISC Shapes Database v16.0 square HSS; design wall = 0.93 t (AISC 360 B4.2); corner radius 2t.",
+  "slug": "steel-hss6x6x3_8",
+  "category": "Building",
+  "tris": 256,
+  "glb": "models/steel-hss6x6x3_8.glb",
+  "thumb": "thumbs/steel-hss6x6x3_8.jpg",
+  "orbit": "40deg 65deg auto"
+ },
+ {
+  "name": "Pipe 2-1/2 STD round structural pipe (1 m section)",
+  "family": "Structural steel shapes",
+  "standard": "AISC Shapes Database v16 (Pipe STD) / ASTM A53 Gr. B, ASME B36.10 Sch 40",
+  "key": "NPS 2-1/2 · OD 2.875\" · wall 0.203\" (STD / Sch 40) · 5.79 lb/ft",
+  "keywords": "pipe 2-1/2 std schedule 40 round hss steel pipe column bollard a53 aisc",
+  "summary": "NPS 2-1/2 standard-weight (Schedule 40) steel pipe used as a structural round section, 1 m (1000 mm) long, plain square-cut ends. Black mill-finish carbon steel; rescale along X for length.",
+  "specs": [
+   [
+    "Outside diameter",
+    "2.875 in (73.0 mm)"
+   ],
+   [
+    "Wall (nominal)",
+    "0.203 in (5.16 mm)"
+   ],
+   [
+    "Inside diameter",
+    "2.469 in"
+   ],
+   [
+    "Nominal weight",
+    "5.79 lb/ft"
+   ],
+   [
+    "Modelled area",
+    "1.70 in² (1099 mm²)"
+   ],
+   [
+    "Modelled weight",
+    "5.8 lb/ft (8.6 kg/m)"
+   ],
+   [
+    "Model length",
+    "1 m (1000 mm) — rescale along X for any length"
+   ],
+   [
+    "Origin",
+    "One end face; X runs along the member"
+   ]
+  ],
+  "sources": [
+   {
+    "label": "Engineering ToolBox — ASME B36.10 steel pipe dimensions",
+    "url": "https://engineeringtoolbox.com/steel-pipes-dimensions-d_43.html"
+   }
+  ],
+  "reference": "ASME B36.10M standard-weight wall; AISC Shapes Database v16.0 Pipe STD.",
+  "slug": "steel-pipe2_1_2-std",
+  "category": "Building",
+  "tris": 576,
+  "glb": "models/steel-pipe2_1_2-std.glb",
+  "thumb": "thumbs/steel-pipe2_1_2-std.jpg",
+  "orbit": "40deg 65deg auto"
+ },
+ {
+  "name": "Pipe 4 STD round structural pipe (1 m section)",
+  "family": "Structural steel shapes",
+  "standard": "AISC Shapes Database v16 (Pipe STD) / ASTM A53 Gr. B, ASME B36.10 Sch 40",
+  "key": "NPS 4 · OD 4.5\" · wall 0.237\" (STD / Sch 40) · 10.79 lb/ft",
+  "keywords": "pipe 4 std schedule 40 round hss steel pipe column bollard a53 aisc",
+  "summary": "NPS 4 standard-weight (Schedule 40) steel pipe used as a structural round section, 1 m (1000 mm) long, plain square-cut ends. Black mill-finish carbon steel; rescale along X for length.",
+  "specs": [
+   [
+    "Outside diameter",
+    "4.5 in (114.3 mm)"
+   ],
+   [
+    "Wall (nominal)",
+    "0.237 in (6.02 mm)"
+   ],
+   [
+    "Inside diameter",
+    "4.026 in"
+   ],
+   [
+    "Nominal weight",
+    "10.79 lb/ft"
+   ],
+   [
+    "Modelled area",
+    "3.17 in² (2048 mm²)"
+   ],
+   [
+    "Modelled weight",
+    "10.8 lb/ft (16.1 kg/m)"
+   ],
+   [
+    "Model length",
+    "1 m (1000 mm) — rescale along X for any length"
+   ],
+   [
+    "Origin",
+    "One end face; X runs along the member"
+   ]
+  ],
+  "sources": [
+   {
+    "label": "Engineering ToolBox — ASME B36.10 steel pipe dimensions",
+    "url": "https://engineeringtoolbox.com/steel-pipes-dimensions-d_43.html"
+   }
+  ],
+  "reference": "ASME B36.10M standard-weight wall; AISC Shapes Database v16.0 Pipe STD.",
+  "slug": "steel-pipe4-std",
+  "category": "Building",
+  "tris": 576,
+  "glb": "models/steel-pipe4-std.glb",
+  "thumb": "thumbs/steel-pipe4-std.jpg",
+  "orbit": "40deg 65deg auto"
+ }
+]
