@@ -1,0 +1,1926 @@
+[
+ {
+  "slug": "build-lumber-1x2-8ft",
+  "name": "1×2 × 8 ft softwood lumber",
+  "family": "Dimensional lumber (US softwood)",
+  "standard": "DOC PS 20 American Softwood Lumber Standard (dry dressed sizes)",
+  "category": "Building",
+  "key": "1×2 nominal · actual 3/4 × 1-1/2 in · 96 in long",
+  "keywords": "1x2 1×2 lumber board stud timber wood spf framing 8ft 96in dimensional lumber",
+  "summary": "Nominal 1×2 spruce-pine-fir board at its real dressed size (3/4 × 1-1/2 in), 96 in long, with 1/8 in eased edges and visible end grain. Wood surface is a procedural SPF growth-ring texture baked to JPEG.",
+  "specs": [
+   [
+    "Nominal size",
+    "1×2 in"
+   ],
+   [
+    "Actual (dressed) size",
+    "3/4 × 1-1/2 in"
+   ],
+   [
+    "Actual (mm)",
+    "19.0 × 38.1 mm"
+   ],
+   [
+    "Length",
+    "96 in (2438 mm)"
+   ],
+   [
+    "Edges",
+    "Eased, 1/8 in radius"
+   ],
+   [
+    "Species group",
+    "Spruce-pine-fir (SPF), kiln dried"
+   ],
+   [
+    "Origin",
+    "Bottom corner, lying flat; X = length"
+   ]
+  ],
+  "tris": 76,
+  "glb": "models/build-lumber-1x2-8ft.glb",
+  "thumb": "thumbs/build-lumber-1x2-8ft.jpg",
+  "orbit": "30deg 70deg auto",
+  "sources": [
+   {
+    "label": "Engineering ToolBox — softwood lumber nominal vs actual sizes",
+    "url": "https://engineeringtoolbox.com/softwood-lumber-dimensions-d_1452.html"
+   },
+   {
+    "label": "NIST — DOC PS 20 American Softwood Lumber Standard",
+    "url": "https://www.nist.gov/document/doc-ps-20-20-american-softwood-lumber-standard"
+   }
+  ],
+  "reference": "PS 20 dressed dry sizes (3/4, 1-1/2, 2-1/2, 3-1/2, 5-1/2, 7-1/4, 9-1/4, 11-1/4 in)."
+ },
+ {
+  "slug": "build-lumber-1x3-8ft",
+  "name": "1×3 × 8 ft softwood lumber",
+  "family": "Dimensional lumber (US softwood)",
+  "standard": "DOC PS 20 American Softwood Lumber Standard (dry dressed sizes)",
+  "category": "Building",
+  "key": "1×3 nominal · actual 3/4 × 2-1/2 in · 96 in long",
+  "keywords": "1x3 1×3 lumber board stud timber wood spf framing 8ft 96in dimensional lumber",
+  "summary": "Nominal 1×3 spruce-pine-fir board at its real dressed size (3/4 × 2-1/2 in), 96 in long, with 1/8 in eased edges and visible end grain. Wood surface is a procedural SPF growth-ring texture baked to JPEG.",
+  "specs": [
+   [
+    "Nominal size",
+    "1×3 in"
+   ],
+   [
+    "Actual (dressed) size",
+    "3/4 × 2-1/2 in"
+   ],
+   [
+    "Actual (mm)",
+    "19.0 × 63.5 mm"
+   ],
+   [
+    "Length",
+    "96 in (2438 mm)"
+   ],
+   [
+    "Edges",
+    "Eased, 1/8 in radius"
+   ],
+   [
+    "Species group",
+    "Spruce-pine-fir (SPF), kiln dried"
+   ],
+   [
+    "Origin",
+    "Bottom corner, lying flat; X = length"
+   ]
+  ],
+  "tris": 76,
+  "glb": "models/build-lumber-1x3-8ft.glb",
+  "thumb": "thumbs/build-lumber-1x3-8ft.jpg",
+  "orbit": "30deg 70deg auto",
+  "sources": [
+   {
+    "label": "Engineering ToolBox — softwood lumber nominal vs actual sizes",
+    "url": "https://engineeringtoolbox.com/softwood-lumber-dimensions-d_1452.html"
+   },
+   {
+    "label": "NIST — DOC PS 20 American Softwood Lumber Standard",
+    "url": "https://www.nist.gov/document/doc-ps-20-20-american-softwood-lumber-standard"
+   }
+  ],
+  "reference": "PS 20 dressed dry sizes (3/4, 1-1/2, 2-1/2, 3-1/2, 5-1/2, 7-1/4, 9-1/4, 11-1/4 in)."
+ },
+ {
+  "slug": "build-lumber-1x4-8ft",
+  "name": "1×4 × 8 ft softwood lumber",
+  "family": "Dimensional lumber (US softwood)",
+  "standard": "DOC PS 20 American Softwood Lumber Standard (dry dressed sizes)",
+  "category": "Building",
+  "key": "1×4 nominal · actual 3/4 × 3-1/2 in · 96 in long",
+  "keywords": "1x4 1×4 lumber board stud timber wood spf framing 8ft 96in dimensional lumber",
+  "summary": "Nominal 1×4 spruce-pine-fir board at its real dressed size (3/4 × 3-1/2 in), 96 in long, with 1/8 in eased edges and visible end grain. Wood surface is a procedural SPF growth-ring texture baked to JPEG.",
+  "specs": [
+   [
+    "Nominal size",
+    "1×4 in"
+   ],
+   [
+    "Actual (dressed) size",
+    "3/4 × 3-1/2 in"
+   ],
+   [
+    "Actual (mm)",
+    "19.0 × 88.9 mm"
+   ],
+   [
+    "Length",
+    "96 in (2438 mm)"
+   ],
+   [
+    "Edges",
+    "Eased, 1/8 in radius"
+   ],
+   [
+    "Species group",
+    "Spruce-pine-fir (SPF), kiln dried"
+   ],
+   [
+    "Origin",
+    "Bottom corner, lying flat; X = length"
+   ]
+  ],
+  "tris": 76,
+  "glb": "models/build-lumber-1x4-8ft.glb",
+  "thumb": "thumbs/build-lumber-1x4-8ft.jpg",
+  "orbit": "30deg 70deg auto",
+  "sources": [
+   {
+    "label": "Engineering ToolBox — softwood lumber nominal vs actual sizes",
+    "url": "https://engineeringtoolbox.com/softwood-lumber-dimensions-d_1452.html"
+   },
+   {
+    "label": "NIST — DOC PS 20 American Softwood Lumber Standard",
+    "url": "https://www.nist.gov/document/doc-ps-20-20-american-softwood-lumber-standard"
+   }
+  ],
+  "reference": "PS 20 dressed dry sizes (3/4, 1-1/2, 2-1/2, 3-1/2, 5-1/2, 7-1/4, 9-1/4, 11-1/4 in)."
+ },
+ {
+  "slug": "build-lumber-1x6-8ft",
+  "name": "1×6 × 8 ft softwood lumber",
+  "family": "Dimensional lumber (US softwood)",
+  "standard": "DOC PS 20 American Softwood Lumber Standard (dry dressed sizes)",
+  "category": "Building",
+  "key": "1×6 nominal · actual 3/4 × 5-1/2 in · 96 in long",
+  "keywords": "1x6 1×6 lumber board stud timber wood spf framing 8ft 96in dimensional lumber",
+  "summary": "Nominal 1×6 spruce-pine-fir board at its real dressed size (3/4 × 5-1/2 in), 96 in long, with 1/8 in eased edges and visible end grain. Wood surface is a procedural SPF growth-ring texture baked to JPEG.",
+  "specs": [
+   [
+    "Nominal size",
+    "1×6 in"
+   ],
+   [
+    "Actual (dressed) size",
+    "3/4 × 5-1/2 in"
+   ],
+   [
+    "Actual (mm)",
+    "19.0 × 139.7 mm"
+   ],
+   [
+    "Length",
+    "96 in (2438 mm)"
+   ],
+   [
+    "Edges",
+    "Eased, 1/8 in radius"
+   ],
+   [
+    "Species group",
+    "Spruce-pine-fir (SPF), kiln dried"
+   ],
+   [
+    "Origin",
+    "Bottom corner, lying flat; X = length"
+   ]
+  ],
+  "tris": 76,
+  "glb": "models/build-lumber-1x6-8ft.glb",
+  "thumb": "thumbs/build-lumber-1x6-8ft.jpg",
+  "orbit": "30deg 70deg auto",
+  "sources": [
+   {
+    "label": "Engineering ToolBox — softwood lumber nominal vs actual sizes",
+    "url": "https://engineeringtoolbox.com/softwood-lumber-dimensions-d_1452.html"
+   },
+   {
+    "label": "NIST — DOC PS 20 American Softwood Lumber Standard",
+    "url": "https://www.nist.gov/document/doc-ps-20-20-american-softwood-lumber-standard"
+   }
+  ],
+  "reference": "PS 20 dressed dry sizes (3/4, 1-1/2, 2-1/2, 3-1/2, 5-1/2, 7-1/4, 9-1/4, 11-1/4 in)."
+ },
+ {
+  "slug": "build-lumber-1x8-8ft",
+  "name": "1×8 × 8 ft softwood lumber",
+  "family": "Dimensional lumber (US softwood)",
+  "standard": "DOC PS 20 American Softwood Lumber Standard (dry dressed sizes)",
+  "category": "Building",
+  "key": "1×8 nominal · actual 3/4 × 7-1/4 in · 96 in long",
+  "keywords": "1x8 1×8 lumber board stud timber wood spf framing 8ft 96in dimensional lumber",
+  "summary": "Nominal 1×8 spruce-pine-fir board at its real dressed size (3/4 × 7-1/4 in), 96 in long, with 1/8 in eased edges and visible end grain. Wood surface is a procedural SPF growth-ring texture baked to JPEG.",
+  "specs": [
+   [
+    "Nominal size",
+    "1×8 in"
+   ],
+   [
+    "Actual (dressed) size",
+    "3/4 × 7-1/4 in"
+   ],
+   [
+    "Actual (mm)",
+    "19.0 × 184.1 mm"
+   ],
+   [
+    "Length",
+    "96 in (2438 mm)"
+   ],
+   [
+    "Edges",
+    "Eased, 1/8 in radius"
+   ],
+   [
+    "Species group",
+    "Spruce-pine-fir (SPF), kiln dried"
+   ],
+   [
+    "Origin",
+    "Bottom corner, lying flat; X = length"
+   ]
+  ],
+  "tris": 76,
+  "glb": "models/build-lumber-1x8-8ft.glb",
+  "thumb": "thumbs/build-lumber-1x8-8ft.jpg",
+  "orbit": "30deg 70deg auto",
+  "sources": [
+   {
+    "label": "Engineering ToolBox — softwood lumber nominal vs actual sizes",
+    "url": "https://engineeringtoolbox.com/softwood-lumber-dimensions-d_1452.html"
+   },
+   {
+    "label": "NIST — DOC PS 20 American Softwood Lumber Standard",
+    "url": "https://www.nist.gov/document/doc-ps-20-20-american-softwood-lumber-standard"
+   }
+  ],
+  "reference": "PS 20 dressed dry sizes (3/4, 1-1/2, 2-1/2, 3-1/2, 5-1/2, 7-1/4, 9-1/4, 11-1/4 in)."
+ },
+ {
+  "slug": "build-lumber-1x10-8ft",
+  "name": "1×10 × 8 ft softwood lumber",
+  "family": "Dimensional lumber (US softwood)",
+  "standard": "DOC PS 20 American Softwood Lumber Standard (dry dressed sizes)",
+  "category": "Building",
+  "key": "1×10 nominal · actual 3/4 × 9-1/4 in · 96 in long",
+  "keywords": "1x10 1×10 lumber board stud timber wood spf framing 8ft 96in dimensional lumber",
+  "summary": "Nominal 1×10 spruce-pine-fir board at its real dressed size (3/4 × 9-1/4 in), 96 in long, with 1/8 in eased edges and visible end grain. Wood surface is a procedural SPF growth-ring texture baked to JPEG.",
+  "specs": [
+   [
+    "Nominal size",
+    "1×10 in"
+   ],
+   [
+    "Actual (dressed) size",
+    "3/4 × 9-1/4 in"
+   ],
+   [
+    "Actual (mm)",
+    "19.0 × 234.9 mm"
+   ],
+   [
+    "Length",
+    "96 in (2438 mm)"
+   ],
+   [
+    "Edges",
+    "Eased, 1/8 in radius"
+   ],
+   [
+    "Species group",
+    "Spruce-pine-fir (SPF), kiln dried"
+   ],
+   [
+    "Origin",
+    "Bottom corner, lying flat; X = length"
+   ]
+  ],
+  "tris": 76,
+  "glb": "models/build-lumber-1x10-8ft.glb",
+  "thumb": "thumbs/build-lumber-1x10-8ft.jpg",
+  "orbit": "30deg 70deg auto",
+  "sources": [
+   {
+    "label": "Engineering ToolBox — softwood lumber nominal vs actual sizes",
+    "url": "https://engineeringtoolbox.com/softwood-lumber-dimensions-d_1452.html"
+   },
+   {
+    "label": "NIST — DOC PS 20 American Softwood Lumber Standard",
+    "url": "https://www.nist.gov/document/doc-ps-20-20-american-softwood-lumber-standard"
+   }
+  ],
+  "reference": "PS 20 dressed dry sizes (3/4, 1-1/2, 2-1/2, 3-1/2, 5-1/2, 7-1/4, 9-1/4, 11-1/4 in)."
+ },
+ {
+  "slug": "build-lumber-1x12-8ft",
+  "name": "1×12 × 8 ft softwood lumber",
+  "family": "Dimensional lumber (US softwood)",
+  "standard": "DOC PS 20 American Softwood Lumber Standard (dry dressed sizes)",
+  "category": "Building",
+  "key": "1×12 nominal · actual 3/4 × 11-1/4 in · 96 in long",
+  "keywords": "1x12 1×12 lumber board stud timber wood spf framing 8ft 96in dimensional lumber",
+  "summary": "Nominal 1×12 spruce-pine-fir board at its real dressed size (3/4 × 11-1/4 in), 96 in long, with 1/8 in eased edges and visible end grain. Wood surface is a procedural SPF growth-ring texture baked to JPEG.",
+  "specs": [
+   [
+    "Nominal size",
+    "1×12 in"
+   ],
+   [
+    "Actual (dressed) size",
+    "3/4 × 11-1/4 in"
+   ],
+   [
+    "Actual (mm)",
+    "19.0 × 285.8 mm"
+   ],
+   [
+    "Length",
+    "96 in (2438 mm)"
+   ],
+   [
+    "Edges",
+    "Eased, 1/8 in radius"
+   ],
+   [
+    "Species group",
+    "Spruce-pine-fir (SPF), kiln dried"
+   ],
+   [
+    "Origin",
+    "Bottom corner, lying flat; X = length"
+   ]
+  ],
+  "tris": 76,
+  "glb": "models/build-lumber-1x12-8ft.glb",
+  "thumb": "thumbs/build-lumber-1x12-8ft.jpg",
+  "orbit": "30deg 70deg auto",
+  "sources": [
+   {
+    "label": "Engineering ToolBox — softwood lumber nominal vs actual sizes",
+    "url": "https://engineeringtoolbox.com/softwood-lumber-dimensions-d_1452.html"
+   },
+   {
+    "label": "NIST — DOC PS 20 American Softwood Lumber Standard",
+    "url": "https://www.nist.gov/document/doc-ps-20-20-american-softwood-lumber-standard"
+   }
+  ],
+  "reference": "PS 20 dressed dry sizes (3/4, 1-1/2, 2-1/2, 3-1/2, 5-1/2, 7-1/4, 9-1/4, 11-1/4 in)."
+ },
+ {
+  "slug": "build-lumber-2x2-8ft",
+  "name": "2×2 × 8 ft softwood lumber",
+  "family": "Dimensional lumber (US softwood)",
+  "standard": "DOC PS 20 American Softwood Lumber Standard (dry dressed sizes)",
+  "category": "Building",
+  "key": "2×2 nominal · actual 1-1/2 × 1-1/2 in · 96 in long",
+  "keywords": "2x2 2×2 lumber board stud timber wood spf framing 8ft 96in dimensional lumber",
+  "summary": "Nominal 2×2 spruce-pine-fir board at its real dressed size (1-1/2 × 1-1/2 in), 96 in long, with 1/8 in eased edges and visible end grain. Wood surface is a procedural SPF growth-ring texture baked to JPEG.",
+  "specs": [
+   [
+    "Nominal size",
+    "2×2 in"
+   ],
+   [
+    "Actual (dressed) size",
+    "1-1/2 × 1-1/2 in"
+   ],
+   [
+    "Actual (mm)",
+    "38.1 × 38.1 mm"
+   ],
+   [
+    "Length",
+    "96 in (2438 mm)"
+   ],
+   [
+    "Edges",
+    "Eased, 1/8 in radius"
+   ],
+   [
+    "Species group",
+    "Spruce-pine-fir (SPF), kiln dried"
+   ],
+   [
+    "Origin",
+    "Bottom corner, lying flat; X = length"
+   ]
+  ],
+  "tris": 76,
+  "glb": "models/build-lumber-2x2-8ft.glb",
+  "thumb": "thumbs/build-lumber-2x2-8ft.jpg",
+  "orbit": "30deg 70deg auto",
+  "sources": [
+   {
+    "label": "Engineering ToolBox — softwood lumber nominal vs actual sizes",
+    "url": "https://engineeringtoolbox.com/softwood-lumber-dimensions-d_1452.html"
+   },
+   {
+    "label": "NIST — DOC PS 20 American Softwood Lumber Standard",
+    "url": "https://www.nist.gov/document/doc-ps-20-20-american-softwood-lumber-standard"
+   }
+  ],
+  "reference": "PS 20 dressed dry sizes (3/4, 1-1/2, 2-1/2, 3-1/2, 5-1/2, 7-1/4, 9-1/4, 11-1/4 in)."
+ },
+ {
+  "slug": "build-lumber-2x3-8ft",
+  "name": "2×3 × 8 ft softwood lumber",
+  "family": "Dimensional lumber (US softwood)",
+  "standard": "DOC PS 20 American Softwood Lumber Standard (dry dressed sizes)",
+  "category": "Building",
+  "key": "2×3 nominal · actual 1-1/2 × 2-1/2 in · 96 in long",
+  "keywords": "2x3 2×3 lumber board stud timber wood spf framing 8ft 96in dimensional lumber",
+  "summary": "Nominal 2×3 spruce-pine-fir board at its real dressed size (1-1/2 × 2-1/2 in), 96 in long, with 1/8 in eased edges and visible end grain. Wood surface is a procedural SPF growth-ring texture baked to JPEG.",
+  "specs": [
+   [
+    "Nominal size",
+    "2×3 in"
+   ],
+   [
+    "Actual (dressed) size",
+    "1-1/2 × 2-1/2 in"
+   ],
+   [
+    "Actual (mm)",
+    "38.1 × 63.5 mm"
+   ],
+   [
+    "Length",
+    "96 in (2438 mm)"
+   ],
+   [
+    "Edges",
+    "Eased, 1/8 in radius"
+   ],
+   [
+    "Species group",
+    "Spruce-pine-fir (SPF), kiln dried"
+   ],
+   [
+    "Origin",
+    "Bottom corner, lying flat; X = length"
+   ]
+  ],
+  "tris": 76,
+  "glb": "models/build-lumber-2x3-8ft.glb",
+  "thumb": "thumbs/build-lumber-2x3-8ft.jpg",
+  "orbit": "30deg 70deg auto",
+  "sources": [
+   {
+    "label": "Engineering ToolBox — softwood lumber nominal vs actual sizes",
+    "url": "https://engineeringtoolbox.com/softwood-lumber-dimensions-d_1452.html"
+   },
+   {
+    "label": "NIST — DOC PS 20 American Softwood Lumber Standard",
+    "url": "https://www.nist.gov/document/doc-ps-20-20-american-softwood-lumber-standard"
+   }
+  ],
+  "reference": "PS 20 dressed dry sizes (3/4, 1-1/2, 2-1/2, 3-1/2, 5-1/2, 7-1/4, 9-1/4, 11-1/4 in)."
+ },
+ {
+  "slug": "build-lumber-2x4-8ft",
+  "name": "2×4 × 8 ft softwood lumber",
+  "family": "Dimensional lumber (US softwood)",
+  "standard": "DOC PS 20 American Softwood Lumber Standard (dry dressed sizes)",
+  "category": "Building",
+  "key": "2×4 nominal · actual 1-1/2 × 3-1/2 in · 96 in long",
+  "keywords": "2x4 2×4 lumber board stud timber wood spf framing 8ft 96in dimensional lumber",
+  "summary": "Nominal 2×4 spruce-pine-fir board at its real dressed size (1-1/2 × 3-1/2 in), 96 in long, with 1/8 in eased edges and visible end grain. Wood surface is a procedural SPF growth-ring texture baked to JPEG.",
+  "specs": [
+   [
+    "Nominal size",
+    "2×4 in"
+   ],
+   [
+    "Actual (dressed) size",
+    "1-1/2 × 3-1/2 in"
+   ],
+   [
+    "Actual (mm)",
+    "38.1 × 88.9 mm"
+   ],
+   [
+    "Length",
+    "96 in (2438 mm)"
+   ],
+   [
+    "Edges",
+    "Eased, 1/8 in radius"
+   ],
+   [
+    "Species group",
+    "Spruce-pine-fir (SPF), kiln dried"
+   ],
+   [
+    "Origin",
+    "Bottom corner, lying flat; X = length"
+   ]
+  ],
+  "tris": 76,
+  "glb": "models/build-lumber-2x4-8ft.glb",
+  "thumb": "thumbs/build-lumber-2x4-8ft.jpg",
+  "orbit": "30deg 70deg auto",
+  "sources": [
+   {
+    "label": "Engineering ToolBox — softwood lumber nominal vs actual sizes",
+    "url": "https://engineeringtoolbox.com/softwood-lumber-dimensions-d_1452.html"
+   },
+   {
+    "label": "NIST — DOC PS 20 American Softwood Lumber Standard",
+    "url": "https://www.nist.gov/document/doc-ps-20-20-american-softwood-lumber-standard"
+   }
+  ],
+  "reference": "PS 20 dressed dry sizes (3/4, 1-1/2, 2-1/2, 3-1/2, 5-1/2, 7-1/4, 9-1/4, 11-1/4 in)."
+ },
+ {
+  "slug": "build-lumber-2x6-8ft",
+  "name": "2×6 × 8 ft softwood lumber",
+  "family": "Dimensional lumber (US softwood)",
+  "standard": "DOC PS 20 American Softwood Lumber Standard (dry dressed sizes)",
+  "category": "Building",
+  "key": "2×6 nominal · actual 1-1/2 × 5-1/2 in · 96 in long",
+  "keywords": "2x6 2×6 lumber board stud timber wood spf framing 8ft 96in dimensional lumber",
+  "summary": "Nominal 2×6 spruce-pine-fir board at its real dressed size (1-1/2 × 5-1/2 in), 96 in long, with 1/8 in eased edges and visible end grain. Wood surface is a procedural SPF growth-ring texture baked to JPEG.",
+  "specs": [
+   [
+    "Nominal size",
+    "2×6 in"
+   ],
+   [
+    "Actual (dressed) size",
+    "1-1/2 × 5-1/2 in"
+   ],
+   [
+    "Actual (mm)",
+    "38.1 × 139.7 mm"
+   ],
+   [
+    "Length",
+    "96 in (2438 mm)"
+   ],
+   [
+    "Edges",
+    "Eased, 1/8 in radius"
+   ],
+   [
+    "Species group",
+    "Spruce-pine-fir (SPF), kiln dried"
+   ],
+   [
+    "Origin",
+    "Bottom corner, lying flat; X = length"
+   ]
+  ],
+  "tris": 76,
+  "glb": "models/build-lumber-2x6-8ft.glb",
+  "thumb": "thumbs/build-lumber-2x6-8ft.jpg",
+  "orbit": "30deg 70deg auto",
+  "sources": [
+   {
+    "label": "Engineering ToolBox — softwood lumber nominal vs actual sizes",
+    "url": "https://engineeringtoolbox.com/softwood-lumber-dimensions-d_1452.html"
+   },
+   {
+    "label": "NIST — DOC PS 20 American Softwood Lumber Standard",
+    "url": "https://www.nist.gov/document/doc-ps-20-20-american-softwood-lumber-standard"
+   }
+  ],
+  "reference": "PS 20 dressed dry sizes (3/4, 1-1/2, 2-1/2, 3-1/2, 5-1/2, 7-1/4, 9-1/4, 11-1/4 in)."
+ },
+ {
+  "slug": "build-lumber-2x8-8ft",
+  "name": "2×8 × 8 ft softwood lumber",
+  "family": "Dimensional lumber (US softwood)",
+  "standard": "DOC PS 20 American Softwood Lumber Standard (dry dressed sizes)",
+  "category": "Building",
+  "key": "2×8 nominal · actual 1-1/2 × 7-1/4 in · 96 in long",
+  "keywords": "2x8 2×8 lumber board stud timber wood spf framing 8ft 96in dimensional lumber",
+  "summary": "Nominal 2×8 spruce-pine-fir board at its real dressed size (1-1/2 × 7-1/4 in), 96 in long, with 1/8 in eased edges and visible end grain. Wood surface is a procedural SPF growth-ring texture baked to JPEG.",
+  "specs": [
+   [
+    "Nominal size",
+    "2×8 in"
+   ],
+   [
+    "Actual (dressed) size",
+    "1-1/2 × 7-1/4 in"
+   ],
+   [
+    "Actual (mm)",
+    "38.1 × 184.1 mm"
+   ],
+   [
+    "Length",
+    "96 in (2438 mm)"
+   ],
+   [
+    "Edges",
+    "Eased, 1/8 in radius"
+   ],
+   [
+    "Species group",
+    "Spruce-pine-fir (SPF), kiln dried"
+   ],
+   [
+    "Origin",
+    "Bottom corner, lying flat; X = length"
+   ]
+  ],
+  "tris": 76,
+  "glb": "models/build-lumber-2x8-8ft.glb",
+  "thumb": "thumbs/build-lumber-2x8-8ft.jpg",
+  "orbit": "30deg 70deg auto",
+  "sources": [
+   {
+    "label": "Engineering ToolBox — softwood lumber nominal vs actual sizes",
+    "url": "https://engineeringtoolbox.com/softwood-lumber-dimensions-d_1452.html"
+   },
+   {
+    "label": "NIST — DOC PS 20 American Softwood Lumber Standard",
+    "url": "https://www.nist.gov/document/doc-ps-20-20-american-softwood-lumber-standard"
+   }
+  ],
+  "reference": "PS 20 dressed dry sizes (3/4, 1-1/2, 2-1/2, 3-1/2, 5-1/2, 7-1/4, 9-1/4, 11-1/4 in)."
+ },
+ {
+  "slug": "build-lumber-2x10-8ft",
+  "name": "2×10 × 8 ft softwood lumber",
+  "family": "Dimensional lumber (US softwood)",
+  "standard": "DOC PS 20 American Softwood Lumber Standard (dry dressed sizes)",
+  "category": "Building",
+  "key": "2×10 nominal · actual 1-1/2 × 9-1/4 in · 96 in long",
+  "keywords": "2x10 2×10 lumber board stud timber wood spf framing 8ft 96in dimensional lumber",
+  "summary": "Nominal 2×10 spruce-pine-fir board at its real dressed size (1-1/2 × 9-1/4 in), 96 in long, with 1/8 in eased edges and visible end grain. Wood surface is a procedural SPF growth-ring texture baked to JPEG.",
+  "specs": [
+   [
+    "Nominal size",
+    "2×10 in"
+   ],
+   [
+    "Actual (dressed) size",
+    "1-1/2 × 9-1/4 in"
+   ],
+   [
+    "Actual (mm)",
+    "38.1 × 234.9 mm"
+   ],
+   [
+    "Length",
+    "96 in (2438 mm)"
+   ],
+   [
+    "Edges",
+    "Eased, 1/8 in radius"
+   ],
+   [
+    "Species group",
+    "Spruce-pine-fir (SPF), kiln dried"
+   ],
+   [
+    "Origin",
+    "Bottom corner, lying flat; X = length"
+   ]
+  ],
+  "tris": 76,
+  "glb": "models/build-lumber-2x10-8ft.glb",
+  "thumb": "thumbs/build-lumber-2x10-8ft.jpg",
+  "orbit": "30deg 70deg auto",
+  "sources": [
+   {
+    "label": "Engineering ToolBox — softwood lumber nominal vs actual sizes",
+    "url": "https://engineeringtoolbox.com/softwood-lumber-dimensions-d_1452.html"
+   },
+   {
+    "label": "NIST — DOC PS 20 American Softwood Lumber Standard",
+    "url": "https://www.nist.gov/document/doc-ps-20-20-american-softwood-lumber-standard"
+   }
+  ],
+  "reference": "PS 20 dressed dry sizes (3/4, 1-1/2, 2-1/2, 3-1/2, 5-1/2, 7-1/4, 9-1/4, 11-1/4 in)."
+ },
+ {
+  "slug": "build-lumber-2x12-8ft",
+  "name": "2×12 × 8 ft softwood lumber",
+  "family": "Dimensional lumber (US softwood)",
+  "standard": "DOC PS 20 American Softwood Lumber Standard (dry dressed sizes)",
+  "category": "Building",
+  "key": "2×12 nominal · actual 1-1/2 × 11-1/4 in · 96 in long",
+  "keywords": "2x12 2×12 lumber board stud timber wood spf framing 8ft 96in dimensional lumber",
+  "summary": "Nominal 2×12 spruce-pine-fir board at its real dressed size (1-1/2 × 11-1/4 in), 96 in long, with 1/8 in eased edges and visible end grain. Wood surface is a procedural SPF growth-ring texture baked to JPEG.",
+  "specs": [
+   [
+    "Nominal size",
+    "2×12 in"
+   ],
+   [
+    "Actual (dressed) size",
+    "1-1/2 × 11-1/4 in"
+   ],
+   [
+    "Actual (mm)",
+    "38.1 × 285.8 mm"
+   ],
+   [
+    "Length",
+    "96 in (2438 mm)"
+   ],
+   [
+    "Edges",
+    "Eased, 1/8 in radius"
+   ],
+   [
+    "Species group",
+    "Spruce-pine-fir (SPF), kiln dried"
+   ],
+   [
+    "Origin",
+    "Bottom corner, lying flat; X = length"
+   ]
+  ],
+  "tris": 76,
+  "glb": "models/build-lumber-2x12-8ft.glb",
+  "thumb": "thumbs/build-lumber-2x12-8ft.jpg",
+  "orbit": "30deg 70deg auto",
+  "sources": [
+   {
+    "label": "Engineering ToolBox — softwood lumber nominal vs actual sizes",
+    "url": "https://engineeringtoolbox.com/softwood-lumber-dimensions-d_1452.html"
+   },
+   {
+    "label": "NIST — DOC PS 20 American Softwood Lumber Standard",
+    "url": "https://www.nist.gov/document/doc-ps-20-20-american-softwood-lumber-standard"
+   }
+  ],
+  "reference": "PS 20 dressed dry sizes (3/4, 1-1/2, 2-1/2, 3-1/2, 5-1/2, 7-1/4, 9-1/4, 11-1/4 in)."
+ },
+ {
+  "slug": "build-lumber-4x4-8ft",
+  "name": "4×4 × 8 ft softwood lumber",
+  "family": "Dimensional lumber (US softwood)",
+  "standard": "DOC PS 20 American Softwood Lumber Standard (dry dressed sizes)",
+  "category": "Building",
+  "key": "4×4 nominal · actual 3-1/2 × 3-1/2 in · 96 in long",
+  "keywords": "4x4 4×4 lumber board stud timber wood spf framing 8ft 96in dimensional lumber",
+  "summary": "Nominal 4×4 spruce-pine-fir board at its real dressed size (3-1/2 × 3-1/2 in), 96 in long, with 1/8 in eased edges and visible end grain. Wood surface is a procedural SPF growth-ring texture baked to JPEG.",
+  "specs": [
+   [
+    "Nominal size",
+    "4×4 in"
+   ],
+   [
+    "Actual (dressed) size",
+    "3-1/2 × 3-1/2 in"
+   ],
+   [
+    "Actual (mm)",
+    "88.9 × 88.9 mm"
+   ],
+   [
+    "Length",
+    "96 in (2438 mm)"
+   ],
+   [
+    "Edges",
+    "Eased, 1/8 in radius"
+   ],
+   [
+    "Species group",
+    "Spruce-pine-fir (SPF), kiln dried"
+   ],
+   [
+    "Origin",
+    "Bottom corner, lying flat; X = length"
+   ]
+  ],
+  "tris": 76,
+  "glb": "models/build-lumber-4x4-8ft.glb",
+  "thumb": "thumbs/build-lumber-4x4-8ft.jpg",
+  "orbit": "30deg 70deg auto",
+  "sources": [
+   {
+    "label": "Engineering ToolBox — softwood lumber nominal vs actual sizes",
+    "url": "https://engineeringtoolbox.com/softwood-lumber-dimensions-d_1452.html"
+   },
+   {
+    "label": "NIST — DOC PS 20 American Softwood Lumber Standard",
+    "url": "https://www.nist.gov/document/doc-ps-20-20-american-softwood-lumber-standard"
+   }
+  ],
+  "reference": "PS 20 dressed dry sizes (3/4, 1-1/2, 2-1/2, 3-1/2, 5-1/2, 7-1/4, 9-1/4, 11-1/4 in)."
+ },
+ {
+  "slug": "build-lumber-6x6-8ft",
+  "name": "6×6 × 8 ft softwood lumber",
+  "family": "Dimensional lumber (US softwood)",
+  "standard": "DOC PS 20 American Softwood Lumber Standard (green size, ≥5 in)",
+  "category": "Building",
+  "key": "6×6 nominal · actual 5-1/2 × 5-1/2 in · 96 in long",
+  "keywords": "6x6 6×6 lumber board stud timber wood spf framing 8ft 96in dimensional lumber",
+  "summary": "Nominal 6×6 spruce-pine-fir board at its real dressed size (5-1/2 × 5-1/2 in), 96 in long, with 1/8 in eased edges and visible end grain. Wood surface is a procedural SPF growth-ring texture baked to JPEG.",
+  "specs": [
+   [
+    "Nominal size",
+    "6×6 in"
+   ],
+   [
+    "Actual (dressed) size",
+    "5-1/2 × 5-1/2 in"
+   ],
+   [
+    "Actual (mm)",
+    "139.7 × 139.7 mm"
+   ],
+   [
+    "Length",
+    "96 in (2438 mm)"
+   ],
+   [
+    "Edges",
+    "Eased, 1/8 in radius"
+   ],
+   [
+    "Species group",
+    "Spruce-pine-fir (SPF), kiln dried"
+   ],
+   [
+    "Origin",
+    "Bottom corner, lying flat; X = length"
+   ]
+  ],
+  "tris": 76,
+  "glb": "models/build-lumber-6x6-8ft.glb",
+  "thumb": "thumbs/build-lumber-6x6-8ft.jpg",
+  "orbit": "30deg 70deg auto",
+  "sources": [
+   {
+    "label": "Engineering ToolBox — softwood lumber nominal vs actual sizes",
+    "url": "https://engineeringtoolbox.com/softwood-lumber-dimensions-d_1452.html"
+   },
+   {
+    "label": "NIST — DOC PS 20 American Softwood Lumber Standard",
+    "url": "https://www.nist.gov/document/doc-ps-20-20-american-softwood-lumber-standard"
+   }
+  ],
+  "reference": "PS 20 dressed dry sizes (3/4, 1-1/2, 2-1/2, 3-1/2, 5-1/2, 7-1/4, 9-1/4, 11-1/4 in); 6×6 is sold at the 5-1/2 in dressed size."
+ },
+ {
+  "slug": "build-lumber-2x4-10ft",
+  "name": "2×4 × 10 ft softwood lumber",
+  "family": "Dimensional lumber (US softwood)",
+  "standard": "DOC PS 20 American Softwood Lumber Standard (dry dressed sizes)",
+  "category": "Building",
+  "key": "2×4 nominal · actual 1-1/2 × 3-1/2 in · 120 in long",
+  "keywords": "2x4 2×4 lumber board stud timber wood spf framing 10ft 120in dimensional lumber",
+  "summary": "Nominal 2×4 spruce-pine-fir board at its real dressed size (1-1/2 × 3-1/2 in), 120 in long, with 1/8 in eased edges and visible end grain. Wood surface is a procedural SPF growth-ring texture baked to JPEG.",
+  "specs": [
+   [
+    "Nominal size",
+    "2×4 in"
+   ],
+   [
+    "Actual (dressed) size",
+    "1-1/2 × 3-1/2 in"
+   ],
+   [
+    "Actual (mm)",
+    "38.1 × 88.9 mm"
+   ],
+   [
+    "Length",
+    "120 in (3048 mm)"
+   ],
+   [
+    "Edges",
+    "Eased, 1/8 in radius"
+   ],
+   [
+    "Species group",
+    "Spruce-pine-fir (SPF), kiln dried"
+   ],
+   [
+    "Origin",
+    "Bottom corner, lying flat; X = length"
+   ]
+  ],
+  "tris": 76,
+  "glb": "models/build-lumber-2x4-10ft.glb",
+  "thumb": "thumbs/build-lumber-2x4-10ft.jpg",
+  "orbit": "30deg 70deg auto",
+  "sources": [
+   {
+    "label": "Engineering ToolBox — softwood lumber nominal vs actual sizes",
+    "url": "https://engineeringtoolbox.com/softwood-lumber-dimensions-d_1452.html"
+   },
+   {
+    "label": "NIST — DOC PS 20 American Softwood Lumber Standard",
+    "url": "https://www.nist.gov/document/doc-ps-20-20-american-softwood-lumber-standard"
+   }
+  ],
+  "reference": "PS 20 dressed dry sizes (3/4, 1-1/2, 2-1/2, 3-1/2, 5-1/2, 7-1/4, 9-1/4, 11-1/4 in)."
+ },
+ {
+  "slug": "build-lumber-2x4-12ft",
+  "name": "2×4 × 12 ft softwood lumber",
+  "family": "Dimensional lumber (US softwood)",
+  "standard": "DOC PS 20 American Softwood Lumber Standard (dry dressed sizes)",
+  "category": "Building",
+  "key": "2×4 nominal · actual 1-1/2 × 3-1/2 in · 144 in long",
+  "keywords": "2x4 2×4 lumber board stud timber wood spf framing 12ft 144in dimensional lumber",
+  "summary": "Nominal 2×4 spruce-pine-fir board at its real dressed size (1-1/2 × 3-1/2 in), 144 in long, with 1/8 in eased edges and visible end grain. Wood surface is a procedural SPF growth-ring texture baked to JPEG.",
+  "specs": [
+   [
+    "Nominal size",
+    "2×4 in"
+   ],
+   [
+    "Actual (dressed) size",
+    "1-1/2 × 3-1/2 in"
+   ],
+   [
+    "Actual (mm)",
+    "38.1 × 88.9 mm"
+   ],
+   [
+    "Length",
+    "144 in (3658 mm)"
+   ],
+   [
+    "Edges",
+    "Eased, 1/8 in radius"
+   ],
+   [
+    "Species group",
+    "Spruce-pine-fir (SPF), kiln dried"
+   ],
+   [
+    "Origin",
+    "Bottom corner, lying flat; X = length"
+   ]
+  ],
+  "tris": 76,
+  "glb": "models/build-lumber-2x4-12ft.glb",
+  "thumb": "thumbs/build-lumber-2x4-12ft.jpg",
+  "orbit": "30deg 70deg auto",
+  "sources": [
+   {
+    "label": "Engineering ToolBox — softwood lumber nominal vs actual sizes",
+    "url": "https://engineeringtoolbox.com/softwood-lumber-dimensions-d_1452.html"
+   },
+   {
+    "label": "NIST — DOC PS 20 American Softwood Lumber Standard",
+    "url": "https://www.nist.gov/document/doc-ps-20-20-american-softwood-lumber-standard"
+   }
+  ],
+  "reference": "PS 20 dressed dry sizes (3/4, 1-1/2, 2-1/2, 3-1/2, 5-1/2, 7-1/4, 9-1/4, 11-1/4 in)."
+ },
+ {
+  "slug": "build-lumber-2x4-stud-92-5-8",
+  "name": "2×4 precut stud, 92-5/8 in softwood lumber",
+  "family": "Dimensional lumber (US softwood)",
+  "standard": "DOC PS 20 American Softwood Lumber Standard (dry dressed sizes)",
+  "category": "Building",
+  "key": "2×4 nominal · actual 1-1/2 × 3-1/2 in · 92-5/8 in long",
+  "keywords": "2x4 2×4 lumber board stud timber wood spf framing 7ft 92-5/8in dimensional lumber",
+  "summary": "Nominal 2×4 spruce-pine-fir precut wall stud at its real dressed size (1-1/2 × 3-1/2 in), 92-5/8 in long, with 1/8 in eased edges and visible end grain. Wood surface is a procedural SPF growth-ring texture baked to JPEG.",
+  "specs": [
+   [
+    "Nominal size",
+    "2×4 in"
+   ],
+   [
+    "Actual (dressed) size",
+    "1-1/2 × 3-1/2 in"
+   ],
+   [
+    "Actual (mm)",
+    "38.1 × 88.9 mm"
+   ],
+   [
+    "Length",
+    "92-5/8 in (2353 mm)"
+   ],
+   [
+    "Edges",
+    "Eased, 1/8 in radius"
+   ],
+   [
+    "Species group",
+    "Spruce-pine-fir (SPF), kiln dried"
+   ],
+   [
+    "Origin",
+    "Bottom corner, lying flat; X = length"
+   ]
+  ],
+  "tris": 76,
+  "glb": "models/build-lumber-2x4-stud-92-5-8.glb",
+  "thumb": "thumbs/build-lumber-2x4-stud-92-5-8.jpg",
+  "orbit": "30deg 70deg auto",
+  "sources": [
+   {
+    "label": "Lowe's — 2 in x 4 in x 92-5/8 in kiln-dried stud",
+    "url": "https://www.lowes.com/pd/2-in-x-4-in-x-92-5-8-in-Hemlock-fir-Kiln-dried-Stud/5015878893"
+   },
+   {
+    "label": "JLC — Precut stud lengths",
+    "url": "https://www.jlconline.com/how-to/framing/precut-stud-lengths_o"
+   },
+   {
+    "label": "Engineering ToolBox — softwood lumber nominal vs actual sizes",
+    "url": "https://engineeringtoolbox.com/softwood-lumber-dimensions-d_1452.html"
+   }
+  ],
+  "reference": "PS 20 dressed dry sizes (3/4, 1-1/2, 2-1/2, 3-1/2, 5-1/2, 7-1/4, 9-1/4, 11-1/4 in); 92-5/8 in precut stud length for an 8 ft wall with three 1-1/2 in plates."
+ },
+ {
+  "slug": "build-lumber-2x6-10ft",
+  "name": "2×6 × 10 ft softwood lumber",
+  "family": "Dimensional lumber (US softwood)",
+  "standard": "DOC PS 20 American Softwood Lumber Standard (dry dressed sizes)",
+  "category": "Building",
+  "key": "2×6 nominal · actual 1-1/2 × 5-1/2 in · 120 in long",
+  "keywords": "2x6 2×6 lumber board stud timber wood spf framing 10ft 120in dimensional lumber",
+  "summary": "Nominal 2×6 spruce-pine-fir board at its real dressed size (1-1/2 × 5-1/2 in), 120 in long, with 1/8 in eased edges and visible end grain. Wood surface is a procedural SPF growth-ring texture baked to JPEG.",
+  "specs": [
+   [
+    "Nominal size",
+    "2×6 in"
+   ],
+   [
+    "Actual (dressed) size",
+    "1-1/2 × 5-1/2 in"
+   ],
+   [
+    "Actual (mm)",
+    "38.1 × 139.7 mm"
+   ],
+   [
+    "Length",
+    "120 in (3048 mm)"
+   ],
+   [
+    "Edges",
+    "Eased, 1/8 in radius"
+   ],
+   [
+    "Species group",
+    "Spruce-pine-fir (SPF), kiln dried"
+   ],
+   [
+    "Origin",
+    "Bottom corner, lying flat; X = length"
+   ]
+  ],
+  "tris": 76,
+  "glb": "models/build-lumber-2x6-10ft.glb",
+  "thumb": "thumbs/build-lumber-2x6-10ft.jpg",
+  "orbit": "30deg 70deg auto",
+  "sources": [
+   {
+    "label": "Engineering ToolBox — softwood lumber nominal vs actual sizes",
+    "url": "https://engineeringtoolbox.com/softwood-lumber-dimensions-d_1452.html"
+   },
+   {
+    "label": "NIST — DOC PS 20 American Softwood Lumber Standard",
+    "url": "https://www.nist.gov/document/doc-ps-20-20-american-softwood-lumber-standard"
+   }
+  ],
+  "reference": "PS 20 dressed dry sizes (3/4, 1-1/2, 2-1/2, 3-1/2, 5-1/2, 7-1/4, 9-1/4, 11-1/4 in)."
+ },
+ {
+  "slug": "build-lumber-2x6-12ft",
+  "name": "2×6 × 12 ft softwood lumber",
+  "family": "Dimensional lumber (US softwood)",
+  "standard": "DOC PS 20 American Softwood Lumber Standard (dry dressed sizes)",
+  "category": "Building",
+  "key": "2×6 nominal · actual 1-1/2 × 5-1/2 in · 144 in long",
+  "keywords": "2x6 2×6 lumber board stud timber wood spf framing 12ft 144in dimensional lumber",
+  "summary": "Nominal 2×6 spruce-pine-fir board at its real dressed size (1-1/2 × 5-1/2 in), 144 in long, with 1/8 in eased edges and visible end grain. Wood surface is a procedural SPF growth-ring texture baked to JPEG.",
+  "specs": [
+   [
+    "Nominal size",
+    "2×6 in"
+   ],
+   [
+    "Actual (dressed) size",
+    "1-1/2 × 5-1/2 in"
+   ],
+   [
+    "Actual (mm)",
+    "38.1 × 139.7 mm"
+   ],
+   [
+    "Length",
+    "144 in (3658 mm)"
+   ],
+   [
+    "Edges",
+    "Eased, 1/8 in radius"
+   ],
+   [
+    "Species group",
+    "Spruce-pine-fir (SPF), kiln dried"
+   ],
+   [
+    "Origin",
+    "Bottom corner, lying flat; X = length"
+   ]
+  ],
+  "tris": 76,
+  "glb": "models/build-lumber-2x6-12ft.glb",
+  "thumb": "thumbs/build-lumber-2x6-12ft.jpg",
+  "orbit": "30deg 70deg auto",
+  "sources": [
+   {
+    "label": "Engineering ToolBox — softwood lumber nominal vs actual sizes",
+    "url": "https://engineeringtoolbox.com/softwood-lumber-dimensions-d_1452.html"
+   },
+   {
+    "label": "NIST — DOC PS 20 American Softwood Lumber Standard",
+    "url": "https://www.nist.gov/document/doc-ps-20-20-american-softwood-lumber-standard"
+   }
+  ],
+  "reference": "PS 20 dressed dry sizes (3/4, 1-1/2, 2-1/2, 3-1/2, 5-1/2, 7-1/4, 9-1/4, 11-1/4 in)."
+ },
+ {
+  "slug": "build-lumber-2x8-12ft",
+  "name": "2×8 × 12 ft softwood lumber",
+  "family": "Dimensional lumber (US softwood)",
+  "standard": "DOC PS 20 American Softwood Lumber Standard (dry dressed sizes)",
+  "category": "Building",
+  "key": "2×8 nominal · actual 1-1/2 × 7-1/4 in · 144 in long",
+  "keywords": "2x8 2×8 lumber board stud timber wood spf framing 12ft 144in dimensional lumber",
+  "summary": "Nominal 2×8 spruce-pine-fir board at its real dressed size (1-1/2 × 7-1/4 in), 144 in long, with 1/8 in eased edges and visible end grain. Wood surface is a procedural SPF growth-ring texture baked to JPEG.",
+  "specs": [
+   [
+    "Nominal size",
+    "2×8 in"
+   ],
+   [
+    "Actual (dressed) size",
+    "1-1/2 × 7-1/4 in"
+   ],
+   [
+    "Actual (mm)",
+    "38.1 × 184.1 mm"
+   ],
+   [
+    "Length",
+    "144 in (3658 mm)"
+   ],
+   [
+    "Edges",
+    "Eased, 1/8 in radius"
+   ],
+   [
+    "Species group",
+    "Spruce-pine-fir (SPF), kiln dried"
+   ],
+   [
+    "Origin",
+    "Bottom corner, lying flat; X = length"
+   ]
+  ],
+  "tris": 76,
+  "glb": "models/build-lumber-2x8-12ft.glb",
+  "thumb": "thumbs/build-lumber-2x8-12ft.jpg",
+  "orbit": "30deg 70deg auto",
+  "sources": [
+   {
+    "label": "Engineering ToolBox — softwood lumber nominal vs actual sizes",
+    "url": "https://engineeringtoolbox.com/softwood-lumber-dimensions-d_1452.html"
+   },
+   {
+    "label": "NIST — DOC PS 20 American Softwood Lumber Standard",
+    "url": "https://www.nist.gov/document/doc-ps-20-20-american-softwood-lumber-standard"
+   }
+  ],
+  "reference": "PS 20 dressed dry sizes (3/4, 1-1/2, 2-1/2, 3-1/2, 5-1/2, 7-1/4, 9-1/4, 11-1/4 in)."
+ },
+ {
+  "slug": "build-lumber-2x10-12ft",
+  "name": "2×10 × 12 ft softwood lumber",
+  "family": "Dimensional lumber (US softwood)",
+  "standard": "DOC PS 20 American Softwood Lumber Standard (dry dressed sizes)",
+  "category": "Building",
+  "key": "2×10 nominal · actual 1-1/2 × 9-1/4 in · 144 in long",
+  "keywords": "2x10 2×10 lumber board stud timber wood spf framing 12ft 144in dimensional lumber",
+  "summary": "Nominal 2×10 spruce-pine-fir board at its real dressed size (1-1/2 × 9-1/4 in), 144 in long, with 1/8 in eased edges and visible end grain. Wood surface is a procedural SPF growth-ring texture baked to JPEG.",
+  "specs": [
+   [
+    "Nominal size",
+    "2×10 in"
+   ],
+   [
+    "Actual (dressed) size",
+    "1-1/2 × 9-1/4 in"
+   ],
+   [
+    "Actual (mm)",
+    "38.1 × 234.9 mm"
+   ],
+   [
+    "Length",
+    "144 in (3658 mm)"
+   ],
+   [
+    "Edges",
+    "Eased, 1/8 in radius"
+   ],
+   [
+    "Species group",
+    "Spruce-pine-fir (SPF), kiln dried"
+   ],
+   [
+    "Origin",
+    "Bottom corner, lying flat; X = length"
+   ]
+  ],
+  "tris": 76,
+  "glb": "models/build-lumber-2x10-12ft.glb",
+  "thumb": "thumbs/build-lumber-2x10-12ft.jpg",
+  "orbit": "30deg 70deg auto",
+  "sources": [
+   {
+    "label": "Engineering ToolBox — softwood lumber nominal vs actual sizes",
+    "url": "https://engineeringtoolbox.com/softwood-lumber-dimensions-d_1452.html"
+   },
+   {
+    "label": "NIST — DOC PS 20 American Softwood Lumber Standard",
+    "url": "https://www.nist.gov/document/doc-ps-20-20-american-softwood-lumber-standard"
+   }
+  ],
+  "reference": "PS 20 dressed dry sizes (3/4, 1-1/2, 2-1/2, 3-1/2, 5-1/2, 7-1/4, 9-1/4, 11-1/4 in)."
+ },
+ {
+  "slug": "build-lumber-2x12-12ft",
+  "name": "2×12 × 12 ft softwood lumber",
+  "family": "Dimensional lumber (US softwood)",
+  "standard": "DOC PS 20 American Softwood Lumber Standard (dry dressed sizes)",
+  "category": "Building",
+  "key": "2×12 nominal · actual 1-1/2 × 11-1/4 in · 144 in long",
+  "keywords": "2x12 2×12 lumber board stud timber wood spf framing 12ft 144in dimensional lumber",
+  "summary": "Nominal 2×12 spruce-pine-fir board at its real dressed size (1-1/2 × 11-1/4 in), 144 in long, with 1/8 in eased edges and visible end grain. Wood surface is a procedural SPF growth-ring texture baked to JPEG.",
+  "specs": [
+   [
+    "Nominal size",
+    "2×12 in"
+   ],
+   [
+    "Actual (dressed) size",
+    "1-1/2 × 11-1/4 in"
+   ],
+   [
+    "Actual (mm)",
+    "38.1 × 285.8 mm"
+   ],
+   [
+    "Length",
+    "144 in (3658 mm)"
+   ],
+   [
+    "Edges",
+    "Eased, 1/8 in radius"
+   ],
+   [
+    "Species group",
+    "Spruce-pine-fir (SPF), kiln dried"
+   ],
+   [
+    "Origin",
+    "Bottom corner, lying flat; X = length"
+   ]
+  ],
+  "tris": 76,
+  "glb": "models/build-lumber-2x12-12ft.glb",
+  "thumb": "thumbs/build-lumber-2x12-12ft.jpg",
+  "orbit": "30deg 70deg auto",
+  "sources": [
+   {
+    "label": "Engineering ToolBox — softwood lumber nominal vs actual sizes",
+    "url": "https://engineeringtoolbox.com/softwood-lumber-dimensions-d_1452.html"
+   },
+   {
+    "label": "NIST — DOC PS 20 American Softwood Lumber Standard",
+    "url": "https://www.nist.gov/document/doc-ps-20-20-american-softwood-lumber-standard"
+   }
+  ],
+  "reference": "PS 20 dressed dry sizes (3/4, 1-1/2, 2-1/2, 3-1/2, 5-1/2, 7-1/4, 9-1/4, 11-1/4 in)."
+ },
+ {
+  "slug": "build-lumber-4x4-10ft",
+  "name": "4×4 × 10 ft softwood lumber",
+  "family": "Dimensional lumber (US softwood)",
+  "standard": "DOC PS 20 American Softwood Lumber Standard (dry dressed sizes)",
+  "category": "Building",
+  "key": "4×4 nominal · actual 3-1/2 × 3-1/2 in · 120 in long",
+  "keywords": "4x4 4×4 lumber board stud timber wood spf framing 10ft 120in dimensional lumber",
+  "summary": "Nominal 4×4 spruce-pine-fir board at its real dressed size (3-1/2 × 3-1/2 in), 120 in long, with 1/8 in eased edges and visible end grain. Wood surface is a procedural SPF growth-ring texture baked to JPEG.",
+  "specs": [
+   [
+    "Nominal size",
+    "4×4 in"
+   ],
+   [
+    "Actual (dressed) size",
+    "3-1/2 × 3-1/2 in"
+   ],
+   [
+    "Actual (mm)",
+    "88.9 × 88.9 mm"
+   ],
+   [
+    "Length",
+    "120 in (3048 mm)"
+   ],
+   [
+    "Edges",
+    "Eased, 1/8 in radius"
+   ],
+   [
+    "Species group",
+    "Spruce-pine-fir (SPF), kiln dried"
+   ],
+   [
+    "Origin",
+    "Bottom corner, lying flat; X = length"
+   ]
+  ],
+  "tris": 76,
+  "glb": "models/build-lumber-4x4-10ft.glb",
+  "thumb": "thumbs/build-lumber-4x4-10ft.jpg",
+  "orbit": "30deg 70deg auto",
+  "sources": [
+   {
+    "label": "Engineering ToolBox — softwood lumber nominal vs actual sizes",
+    "url": "https://engineeringtoolbox.com/softwood-lumber-dimensions-d_1452.html"
+   },
+   {
+    "label": "NIST — DOC PS 20 American Softwood Lumber Standard",
+    "url": "https://www.nist.gov/document/doc-ps-20-20-american-softwood-lumber-standard"
+   }
+  ],
+  "reference": "PS 20 dressed dry sizes (3/4, 1-1/2, 2-1/2, 3-1/2, 5-1/2, 7-1/4, 9-1/4, 11-1/4 in)."
+ },
+ {
+  "slug": "build-plywood-1-4",
+  "name": "1/4 in plywood sheet, 4 × 8 ft",
+  "family": "Sheet goods",
+  "standard": "PS 1 softwood plywood (actual thickness)",
+  "category": "Building",
+  "key": "48 × 96 in · actual 7/32 in (5.6 mm) · 3-ply",
+  "keywords": "plywood 1/4 inch sheet 4x8 sheathing cdx panel 7/32",
+  "summary": "Full 4 × 8 ft softwood plywood panel sold as 1/4 in, modelled at its real 7/32 in thickness. Rotary-cut veneer face and a 3-ply edge with alternating grain and glue lines (procedural, baked to JPEG).",
+  "specs": [
+   [
+    "Sold as",
+    "1/4 in"
+   ],
+   [
+    "Actual thickness",
+    "7/32 in (5.56 mm)"
+   ],
+   [
+    "Panel",
+    "48 × 96 in (1219.2 × 2438.4 mm)"
+   ],
+   [
+    "Construction",
+    "3-ply, face grain along 8 ft"
+   ],
+   [
+    "Origin",
+    "Bottom corner, lying flat"
+   ]
+  ],
+  "tris": 12,
+  "glb": "models/build-plywood-1-4.glb",
+  "thumb": "thumbs/build-plywood-1-4.jpg",
+  "orbit": "25deg 60deg auto",
+  "sources": [
+   {
+    "label": "Inch Calculator — actual plywood thickness and size",
+    "url": "https://www.inchcalculator.com/actual-plywood-thickness-size/"
+   },
+   {
+    "label": "Home Depot — 15/32 in 3-ply sheathing listing",
+    "url": "https://www.homedepot.com:443/p/15-32-in-x-4-ft-x-8-ft-3-Ply-RTD-Sheathing-132411/100067329"
+   }
+  ],
+  "reference": "Nominal-to-actual plywood thickness table; 4 × 8 ft panel size."
+ },
+ {
+  "slug": "build-plywood-1-2",
+  "name": "1/2 in plywood sheet, 4 × 8 ft",
+  "family": "Sheet goods",
+  "standard": "PS 1 softwood plywood (actual thickness)",
+  "category": "Building",
+  "key": "48 × 96 in · actual 15/32 in (11.9 mm) · 3-ply",
+  "keywords": "plywood 1/2 inch sheet 4x8 sheathing cdx panel 15/32",
+  "summary": "Full 4 × 8 ft softwood plywood panel sold as 1/2 in, modelled at its real 15/32 in thickness. Rotary-cut veneer face and a 3-ply edge with alternating grain and glue lines (procedural, baked to JPEG).",
+  "specs": [
+   [
+    "Sold as",
+    "1/2 in"
+   ],
+   [
+    "Actual thickness",
+    "15/32 in (11.91 mm)"
+   ],
+   [
+    "Panel",
+    "48 × 96 in (1219.2 × 2438.4 mm)"
+   ],
+   [
+    "Construction",
+    "3-ply, face grain along 8 ft"
+   ],
+   [
+    "Origin",
+    "Bottom corner, lying flat"
+   ]
+  ],
+  "tris": 12,
+  "glb": "models/build-plywood-1-2.glb",
+  "thumb": "thumbs/build-plywood-1-2.jpg",
+  "orbit": "25deg 60deg auto",
+  "sources": [
+   {
+    "label": "Inch Calculator — actual plywood thickness and size",
+    "url": "https://www.inchcalculator.com/actual-plywood-thickness-size/"
+   },
+   {
+    "label": "Home Depot — 15/32 in 3-ply sheathing listing",
+    "url": "https://www.homedepot.com:443/p/15-32-in-x-4-ft-x-8-ft-3-Ply-RTD-Sheathing-132411/100067329"
+   }
+  ],
+  "reference": "Nominal-to-actual plywood thickness table; 4 × 8 ft panel size."
+ },
+ {
+  "slug": "build-plywood-3-4",
+  "name": "3/4 in plywood sheet, 4 × 8 ft",
+  "family": "Sheet goods",
+  "standard": "PS 1 softwood plywood (actual thickness)",
+  "category": "Building",
+  "key": "48 × 96 in · actual 23/32 in (18.3 mm) · 5-ply",
+  "keywords": "plywood 3/4 inch sheet 4x8 sheathing cdx panel 23/32",
+  "summary": "Full 4 × 8 ft softwood plywood panel sold as 3/4 in, modelled at its real 23/32 in thickness. Rotary-cut veneer face and a 5-ply edge with alternating grain and glue lines (procedural, baked to JPEG).",
+  "specs": [
+   [
+    "Sold as",
+    "3/4 in"
+   ],
+   [
+    "Actual thickness",
+    "23/32 in (18.26 mm)"
+   ],
+   [
+    "Panel",
+    "48 × 96 in (1219.2 × 2438.4 mm)"
+   ],
+   [
+    "Construction",
+    "5-ply, face grain along 8 ft"
+   ],
+   [
+    "Origin",
+    "Bottom corner, lying flat"
+   ]
+  ],
+  "tris": 12,
+  "glb": "models/build-plywood-3-4.glb",
+  "thumb": "thumbs/build-plywood-3-4.jpg",
+  "orbit": "25deg 60deg auto",
+  "sources": [
+   {
+    "label": "Inch Calculator — actual plywood thickness and size",
+    "url": "https://www.inchcalculator.com/actual-plywood-thickness-size/"
+   },
+   {
+    "label": "Home Depot — 15/32 in 3-ply sheathing listing",
+    "url": "https://www.homedepot.com:443/p/15-32-in-x-4-ft-x-8-ft-3-Ply-RTD-Sheathing-132411/100067329"
+   }
+  ],
+  "reference": "Nominal-to-actual plywood thickness table; 4 × 8 ft panel size."
+ },
+ {
+  "slug": "build-osb-7-16",
+  "name": "7/16 in OSB sheathing, 4 × 8 ft",
+  "family": "Sheet goods",
+  "standard": "PS 2 performance category 7/16 (oriented strand board)",
+  "category": "Building",
+  "key": "48 × 96 in · 7/16 in (11.1 mm)",
+  "keywords": "osb oriented strand board 7/16 sheathing 4x8 panel wafer board",
+  "summary": "Oriented strand board wall/roof sheathing panel, 4 × 8 ft × 7/16 in, square edges. Face strands run mostly along the 8 ft axis (procedural strand texture baked to JPEG).",
+  "specs": [
+   [
+    "Thickness",
+    "7/16 in (11.11 mm)"
+   ],
+   [
+    "Panel",
+    "48 × 96 in (1219.2 × 2438.4 mm)"
+   ],
+   [
+    "Edges",
+    "Square"
+   ],
+   [
+    "Strength axis",
+    "Along 8 ft"
+   ],
+   [
+    "Origin",
+    "Bottom corner, lying flat"
+   ]
+  ],
+  "tris": 12,
+  "glb": "models/build-osb-7-16.glb",
+  "thumb": "thumbs/build-osb-7-16.jpg",
+  "orbit": "25deg 60deg auto",
+  "sources": [
+   {
+    "label": "Do it Best — 7/16 in x 4 ft x 8 ft OSB sheathing",
+    "url": "https://doitbest.com/product/KH71EV/7-16-in-x-4-ft-x-8-ft-osb-sheathing-kh71ev"
+   },
+   {
+    "label": "Lowe's — 7/16 Cat PS2-10 OSB sheathing",
+    "url": "https://www.lowes.com/pd/7-16-CAT-PS2-10-OSB-Sheathing-Application-as-4-x-10/1000069183"
+   }
+  ],
+  "reference": "7/16 Cat PS2-10 OSB 4 × 8 retail sheathing listings."
+ },
+ {
+  "slug": "build-drywall-1-2",
+  "name": "1/2 in drywall (gypsum board), 4 × 8 ft",
+  "family": "Sheet goods",
+  "standard": "ASTM C1396 gypsum board (dimensions per manufacturer data)",
+  "category": "Building",
+  "key": "48 × 96 in · 1/2 in (12.7 mm) · tapered long edges",
+  "keywords": "drywall gypsum board sheetrock wallboard 1/2 inch 4x8 tapered edge",
+  "summary": "1/2 in gypsum wallboard panel, 4 × 8 ft, with the long edges tapered 0.050 in deep for tape and joint compound, face paper wrapped round the long edges, grey back paper and exposed gypsum core at the cut ends.",
+  "specs": [
+   [
+    "Thickness",
+    "1/2 in (12.7 mm)"
+   ],
+   [
+    "Panel",
+    "48 × 96 in (1219.2 × 2438.4 mm)"
+   ],
+   [
+    "Long edges",
+    "Tapered, 0.050 in deep × approx. 2 in wide"
+   ],
+   [
+    "Ends",
+    "Square cut, core exposed"
+   ],
+   [
+    "Origin",
+    "Bottom corner, face up"
+   ]
+  ],
+  "tris": 92,
+  "glb": "models/build-drywall-1-2.glb",
+  "thumb": "thumbs/build-drywall-1-2.jpg",
+  "orbit": "25deg 60deg auto",
+  "sources": [
+   {
+    "label": "USG/CGC Construction Handbook ch.1 — gypsum panel sizes, 0.050 in tapered edge",
+    "url": "https://www.usg.com/content/dam/USG_Marketing_Communications/canada/product_promotional_materials/finished_assets/cgc-construction-handbook-ch01-drywall-and-veneer-plaster-products-can-en.pdf"
+   },
+   {
+    "label": "National Gypsum — drywall terms (tapered edge)",
+    "url": "https://www.nationalgypsum.com/ngconnects/blog/building-knowledge/drywall-terms-to-know"
+   }
+  ],
+  "reference": "USG/CGC handbook: 1/2 and 5/8 in panels, 8 ft length, nom. 0.050 in taper depth; taper width approximate."
+ },
+ {
+  "slug": "build-drywall-5-8",
+  "name": "5/8 in drywall (gypsum board), 4 × 8 ft",
+  "family": "Sheet goods",
+  "standard": "ASTM C1396 gypsum board (dimensions per manufacturer data)",
+  "category": "Building",
+  "key": "48 × 96 in · 5/8 in (15.9 mm) · tapered long edges",
+  "keywords": "drywall gypsum board sheetrock wallboard 5/8 inch 4x8 tapered edge type x fire",
+  "summary": "5/8 in gypsum wallboard panel, 4 × 8 ft, with the long edges tapered 0.050 in deep for tape and joint compound, face paper wrapped round the long edges, grey back paper and exposed gypsum core at the cut ends.",
+  "specs": [
+   [
+    "Thickness",
+    "5/8 in (15.9 mm)"
+   ],
+   [
+    "Panel",
+    "48 × 96 in (1219.2 × 2438.4 mm)"
+   ],
+   [
+    "Long edges",
+    "Tapered, 0.050 in deep × approx. 2 in wide"
+   ],
+   [
+    "Ends",
+    "Square cut, core exposed"
+   ],
+   [
+    "Origin",
+    "Bottom corner, face up"
+   ]
+  ],
+  "tris": 92,
+  "glb": "models/build-drywall-5-8.glb",
+  "thumb": "thumbs/build-drywall-5-8.jpg",
+  "orbit": "25deg 60deg auto",
+  "sources": [
+   {
+    "label": "USG/CGC Construction Handbook ch.1 — gypsum panel sizes, 0.050 in tapered edge",
+    "url": "https://www.usg.com/content/dam/USG_Marketing_Communications/canada/product_promotional_materials/finished_assets/cgc-construction-handbook-ch01-drywall-and-veneer-plaster-products-can-en.pdf"
+   },
+   {
+    "label": "National Gypsum — drywall terms (tapered edge)",
+    "url": "https://www.nationalgypsum.com/ngconnects/blog/building-knowledge/drywall-terms-to-know"
+   }
+  ],
+  "reference": "USG/CGC handbook: 1/2 and 5/8 in panels, 8 ft length, nom. 0.050 in taper depth; taper width approximate."
+ },
+ {
+  "slug": "build-brick-modular-solid",
+  "name": "US modular brick (solid)",
+  "family": "Masonry",
+  "standard": "BIA modular size, ASTM C216",
+  "category": "Building",
+  "key": "7-5/8 × 3-5/8 × 2-1/4 in (194 × 92 × 57 mm)",
+  "keywords": "brick modular red clay face brick masonry solid",
+  "summary": "US modular clay face brick at its specified size (7-5/8 × 3-5/8 × 2-1/4 in); with a 3/8 in mortar joint it lays to an 8 × 4 × 2-2/3 in module. Fired-clay texture baked to JPEG.",
+  "specs": [
+   [
+    "Specified size",
+    "7-5/8 × 3-5/8 × 2-1/4 in"
+   ],
+   [
+    "Metric",
+    "194 × 92 × 57 mm"
+   ],
+   [
+    "Coursing",
+    "3 courses = 8 in with 3/8 in joints"
+   ],
+   [
+    "Cores",
+    "None (solid)"
+   ],
+   [
+    "Origin",
+    "Bottom corner"
+   ]
+  ],
+  "tris": 108,
+  "glb": "models/build-brick-modular-solid.glb",
+  "thumb": "thumbs/build-brick-modular-solid.jpg",
+  "orbit": "25deg 65deg auto",
+  "sources": [
+   {
+    "label": "Brick Industry Association TN 10 — modular brick 3-5/8 x 2-1/4 x 7-5/8 in",
+    "url": "https://gobrick.com/media/file/10-dimensioning-and-estimating-brick-masonry.pdf"
+   },
+   {
+    "label": "Brick Industry Association TN 41 — solid brick voids ≤ 25 % of bed area",
+    "url": "https://gobrick.com/media/file/41-hollow-brick-masonry.pdf"
+   }
+  ],
+  "reference": "BIA Technical Note 10 modular brick specified dimensions; TN 41 void limit for solid brick."
+ },
+ {
+  "slug": "build-brick-modular-cored",
+  "name": "US modular brick (3-core)",
+  "family": "Masonry",
+  "standard": "BIA modular size, ASTM C216",
+  "category": "Building",
+  "key": "7-5/8 × 3-5/8 × 2-1/4 in (194 × 92 × 57 mm)",
+  "keywords": "brick modular red clay face brick masonry cored 3 hole",
+  "summary": "US modular clay face brick at its specified size (7-5/8 × 3-5/8 × 2-1/4 in); with a 3/8 in mortar joint it lays to an 8 × 4 × 2-2/3 in module. Three Ø1-1/4 in cores (about 13 % of bed area, within the 25 % limit for solid brick). Fired-clay texture baked to JPEG.",
+  "specs": [
+   [
+    "Specified size",
+    "7-5/8 × 3-5/8 × 2-1/4 in"
+   ],
+   [
+    "Metric",
+    "194 × 92 × 57 mm"
+   ],
+   [
+    "Coursing",
+    "3 courses = 8 in with 3/8 in joints"
+   ],
+   [
+    "Cores",
+    "3 × Ø1-1/4 in (≈13 % of bed area)"
+   ],
+   [
+    "Origin",
+    "Bottom corner"
+   ]
+  ],
+  "tris": 520,
+  "glb": "models/build-brick-modular-cored.glb",
+  "thumb": "thumbs/build-brick-modular-cored.jpg",
+  "orbit": "25deg 65deg auto",
+  "sources": [
+   {
+    "label": "Brick Industry Association TN 10 — modular brick 3-5/8 x 2-1/4 x 7-5/8 in",
+    "url": "https://gobrick.com/media/file/10-dimensioning-and-estimating-brick-masonry.pdf"
+   },
+   {
+    "label": "Brick Industry Association TN 41 — solid brick voids ≤ 25 % of bed area",
+    "url": "https://gobrick.com/media/file/41-hollow-brick-masonry.pdf"
+   }
+  ],
+  "reference": "BIA Technical Note 10 modular brick specified dimensions; TN 41 void limit for solid brick."
+ },
+ {
+  "slug": "build-cmu-8x8x16",
+  "name": "8 × 8 × 16 in concrete block (CMU)",
+  "family": "Masonry",
+  "standard": "ASTM C90 hollow load-bearing CMU",
+  "category": "Building",
+  "key": "actual 7-5/8 × 7-5/8 × 15-5/8 in · 2 cores",
+  "keywords": "cmu concrete block cinder block 8x8x16 masonry unit hollow two core stretcher",
+  "summary": "Standard two-cell, three-web hollow concrete masonry unit at its specified size (7-5/8 × 7-5/8 × 15-5/8 in). Face shells 1-1/4 in at the bottom flaring to 1-1/2 in at the bedding top, webs 1-1/8 to 1-1/4 in, rounded tapered cores — meeting ASTM C90 minimum face-shell and web thickness.",
+  "specs": [
+   [
+    "Nominal",
+    "8 × 8 × 16 in"
+   ],
+   [
+    "Specified size",
+    "7-5/8 × 7-5/8 × 15-5/8 in"
+   ],
+   [
+    "Face shell",
+    "1-1/4 in (bottom) → 1-1/2 in (top)"
+   ],
+   [
+    "Webs",
+    "End 1-1/8 in, centre 1-1/4 in (+1/4 in at top)"
+   ],
+   [
+    "Cores",
+    "2"
+   ],
+   [
+    "Origin",
+    "Bottom corner"
+   ]
+  ],
+  "tris": 280,
+  "glb": "models/build-cmu-8x8x16.glb",
+  "thumb": "thumbs/build-cmu-8x8x16.jpg",
+  "orbit": "30deg 55deg auto",
+  "sources": [
+   {
+    "label": "ASTM C90-08 (sample) — Table 1 min. face shell 1-1/4 in, web 1 in for 8 in units",
+    "url": "https://cdn.standards.iteh.ai/samples/64905/7bfff0b22cbc4300a32a9ae3dfeea408/ASTM-C90-08.pdf"
+   },
+   {
+    "label": "Angelus Block — CMU dimensions and sizes (7-5/8 x 7-5/8 x 15-5/8 in)",
+    "url": "https://angelusblock.com/resources/cmu-basics/dimensions-and-sizes/"
+   },
+   {
+    "label": "CMHA TEC-001 — two-cell, three-web hollow unit is most common",
+    "url": "https://www.cmha.org/resource/cmu-tec-001/"
+   }
+  ],
+  "reference": "Specified dims = nominal − 3/8 in; ASTM C90 Table 1 minimums for 8 in units (face shell 1-1/4 in, web 1 in, equivalent web 2-1/4 in/ft). Core radius and flare are typical, not standardised."
+ },
+ {
+  "slug": "build-cmu-8x8x8-half",
+  "name": "8 × 8 × 8 in half concrete block (CMU)",
+  "family": "Masonry",
+  "standard": "ASTM C90 hollow load-bearing CMU",
+  "category": "Building",
+  "key": "actual 7-5/8 × 7-5/8 × 7-5/8 in · 1 core",
+  "keywords": "cmu concrete block cinder block 8x8x16 masonry unit hollow half block 8x8x8",
+  "summary": "Half-length hollow concrete masonry unit at its specified size (7-5/8 × 7-5/8 × 7-5/8 in). Face shells 1-1/4 in at the bottom flaring to 1-1/2 in at the bedding top, webs 1-1/8 to 1-1/4 in, rounded tapered cores — meeting ASTM C90 minimum face-shell and web thickness.",
+  "specs": [
+   [
+    "Nominal",
+    "8 × 8 × 8 in"
+   ],
+   [
+    "Specified size",
+    "7-5/8 × 7-5/8 × 7-5/8 in"
+   ],
+   [
+    "Face shell",
+    "1-1/4 in (bottom) → 1-1/2 in (top)"
+   ],
+   [
+    "Webs",
+    "End 1-1/8 in (+1/4 in at top)"
+   ],
+   [
+    "Cores",
+    "1 (half unit)"
+   ],
+   [
+    "Origin",
+    "Bottom corner"
+   ]
+  ],
+  "tris": 192,
+  "glb": "models/build-cmu-8x8x8-half.glb",
+  "thumb": "thumbs/build-cmu-8x8x8-half.jpg",
+  "orbit": "30deg 55deg auto",
+  "sources": [
+   {
+    "label": "ASTM C90-08 (sample) — Table 1 min. face shell 1-1/4 in, web 1 in for 8 in units",
+    "url": "https://cdn.standards.iteh.ai/samples/64905/7bfff0b22cbc4300a32a9ae3dfeea408/ASTM-C90-08.pdf"
+   },
+   {
+    "label": "Angelus Block — CMU dimensions and sizes (7-5/8 x 7-5/8 x 15-5/8 in)",
+    "url": "https://angelusblock.com/resources/cmu-basics/dimensions-and-sizes/"
+   },
+   {
+    "label": "CMHA TEC-001 — two-cell, three-web hollow unit is most common",
+    "url": "https://www.cmha.org/resource/cmu-tec-001/"
+   }
+  ],
+  "reference": "Specified dims = nominal − 3/8 in; ASTM C90 Table 1 minimums for 8 in units (face shell 1-1/4 in, web 1 in, equivalent web 2-1/4 in/ft). Core radius and flare are typical, not standardised."
+ },
+ {
+  "slug": "build-pallet-eur-1200x800",
+  "name": "EUR pallet 1200 × 800 mm (EPAL construction)",
+  "family": "Pallets",
+  "standard": "EN 13698-1 (EPAL / EUR 1)",
+  "category": "Building",
+  "key": "1200 × 800 × 144 mm · 11 boards · 9 blocks",
+  "keywords": "euro pallet epal eur 1200x800 wooden pallet skid four way",
+  "summary": "Four-way entry block pallet to the EUR 1 / EN 13698-1 layout: 5 top deck boards (145/100/145/100/145 mm), 3 stringer boards, 9 blocks and 3 bottom boards, all boards 22 mm thick, blocks 78 mm. Outer bottom boards carry the 17 mm × 45° fork-entry chamfers between blocks. No EPAL/EUR marks (trademarks) and no nail heads.",
+  "specs": [
+   [
+    "Overall",
+    "1200 × 800 × 144 mm"
+   ],
+   [
+    "Top deck",
+    "3 × 145 + 2 × 100 × 22 mm, gaps 41.25 mm"
+   ],
+   [
+    "Stringer boards",
+    "3 × 800 × 145 × 22 mm"
+   ],
+   [
+    "Blocks",
+    "6 × 145 × 100 × 78 mm, 3 × 145 × 145 × 78 mm"
+   ],
+   [
+    "Bottom boards",
+    "2 × 1200 × 100 × 22 (chamfered), 1 × 1200 × 145 × 22 mm"
+   ],
+   [
+    "Fork entry",
+    "4-way"
+   ],
+   [
+    "Origin",
+    "Bottom corner"
+   ]
+  ],
+  "tris": 600,
+  "glb": "models/build-pallet-eur-1200x800.glb",
+  "thumb": "thumbs/build-pallet-eur-1200x800.jpg",
+  "orbit": "30deg 60deg auto",
+  "sources": [
+   {
+    "label": "Mecalux — Euro pallet EPAL components (22 mm boards, 145/100 mm widths, 78 mm blocks)",
+    "url": "https://www.mecalux.com/warehouse-manual/pallet/euro-pallet"
+   },
+   {
+    "label": "EPAL Euro pallet data sheet (11 boards, 9 blocks, 78 nails, 17 mm × 45° bottom chamfers)",
+    "url": "https://www.qimarox.com/wp-content/uploads/2020/12/EPAL1_Produktdatenblatt_GB.pdf"
+   },
+   {
+    "label": "Pfeifer — 145 × 145 × 78 mm EUR pallet block",
+    "url": "https://www.pfeifergroup.com/en/products/pallet-blocks-and-packaging-timber/pallet-blocks/product-range-and-data/"
+   }
+  ],
+  "reference": "EPAL Euro pallet component dimensions (Mecalux table, EPAL data sheet, Pfeifer block range). Corner chamfer size (10 mm) is approximate."
+ }
+]
