@@ -1,0 +1,2528 @@
+[
+ {
+  "slug": "maker-extrusion-2020-100mm",
+  "name": "2020 T-slot aluminium extrusion, 100 mm",
+  "family": "T-slot aluminium extrusions",
+  "standard": "20-series T-slot, 6 mm slot (B-type / MISUMI-style profile)",
+  "category": "Maker",
+  "key": "20×20 mm · 6 mm slot · 1 × Ø4.2 M5 tap bore · L 100 mm",
+  "keywords": "2020 20x20 aluminium aluminum extrusion t-slot tslot profile 3d printer cnc frame 6mm slot 100mm v-slot alternative",
+  "summary": "20×20 mm 6063-T5/T6 anodised aluminium T-slot extrusion cut to 100 mm, with 4 open 6 mm slots, 1 centre bore sized as the M5 tapping drill. The cross-section is a true 2D profile extruded to length (no slot threads or cut burrs).",
+  "specs": [
+   [
+    "Section",
+    "20 × 20 mm"
+   ],
+   [
+    "Slot opening",
+    "6 mm"
+   ],
+   [
+    "Slot lip thickness",
+    "1.8 mm"
+   ],
+   [
+    "T-chamber width",
+    "11 mm"
+   ],
+   [
+    "Slot depth (face to core)",
+    "6.1 mm"
+   ],
+   [
+    "Diagonal web",
+    "1.5 mm"
+   ],
+   [
+    "Centre bore",
+    "Ø4.2 mm (M5 tap drill) × 1"
+   ],
+   [
+    "Length",
+    "100 mm"
+   ],
+   [
+    "Modelled section area",
+    "182 mm²"
+   ],
+   [
+    "Mass (6063, 2.70 g/cm³)",
+    "0.49 kg/m · 49 g"
+   ],
+   [
+    "Material",
+    "6063 aluminium, clear anodised"
+   ],
+   [
+    "Origin",
+    "Centre of one end face, length along +Z"
+   ]
+  ],
+  "tris": 432,
+  "glb": "models/maker-extrusion-2020-100mm.glb",
+  "thumb": "thumbs/maker-extrusion-2020-100mm.jpg",
+  "orbit": "35deg 65deg auto",
+  "sources": [
+   {
+    "label": "2020 T-slot profile datasheet (slot 6.2, T-slot height 6.1, 1.5 mm webs, 0.50 kg/m)",
+    "url": "https://fabacademy.org/2021/labs/agrilab/students/antonio-anaya/files/week10/profile_alum_2020_datasheet.pdf"
+   },
+   {
+    "label": "MISUMI 5 Series / slot width 6 / 20x20",
+    "url": "https://uk.misumi-ec.com/vona2/detail/110302684010"
+   },
+   {
+    "label": "Rat Rig — 20x20x17 cast bracket / 20-series slot hardware",
+    "url": "https://us.ratrig.com/parts/nuts/drop-in-tee-nut.html"
+   }
+  ],
+  "reference": "Slot opening, slot depth, web thickness and bore from the cited profile datasheets; T-chamber walls at 45° parallel to the diagonal webs. Section mass checked against published kg/m."
+ },
+ {
+  "slug": "maker-extrusion-2020-200mm",
+  "name": "2020 T-slot aluminium extrusion, 200 mm",
+  "family": "T-slot aluminium extrusions",
+  "standard": "20-series T-slot, 6 mm slot (B-type / MISUMI-style profile)",
+  "category": "Maker",
+  "key": "20×20 mm · 6 mm slot · 1 × Ø4.2 M5 tap bore · L 200 mm",
+  "keywords": "2020 20x20 aluminium aluminum extrusion t-slot tslot profile 3d printer cnc frame 6mm slot 200mm v-slot alternative",
+  "summary": "20×20 mm 6063-T5/T6 anodised aluminium T-slot extrusion cut to 200 mm, with 4 open 6 mm slots, 1 centre bore sized as the M5 tapping drill. The cross-section is a true 2D profile extruded to length (no slot threads or cut burrs).",
+  "specs": [
+   [
+    "Section",
+    "20 × 20 mm"
+   ],
+   [
+    "Slot opening",
+    "6 mm"
+   ],
+   [
+    "Slot lip thickness",
+    "1.8 mm"
+   ],
+   [
+    "T-chamber width",
+    "11 mm"
+   ],
+   [
+    "Slot depth (face to core)",
+    "6.1 mm"
+   ],
+   [
+    "Diagonal web",
+    "1.5 mm"
+   ],
+   [
+    "Centre bore",
+    "Ø4.2 mm (M5 tap drill) × 1"
+   ],
+   [
+    "Length",
+    "200 mm"
+   ],
+   [
+    "Modelled section area",
+    "182 mm²"
+   ],
+   [
+    "Mass (6063, 2.70 g/cm³)",
+    "0.49 kg/m · 98 g"
+   ],
+   [
+    "Material",
+    "6063 aluminium, clear anodised"
+   ],
+   [
+    "Origin",
+    "Centre of one end face, length along +Z"
+   ]
+  ],
+  "tris": 432,
+  "glb": "models/maker-extrusion-2020-200mm.glb",
+  "thumb": "thumbs/maker-extrusion-2020-200mm.jpg",
+  "orbit": "35deg 65deg auto",
+  "sources": [
+   {
+    "label": "2020 T-slot profile datasheet (slot 6.2, T-slot height 6.1, 1.5 mm webs, 0.50 kg/m)",
+    "url": "https://fabacademy.org/2021/labs/agrilab/students/antonio-anaya/files/week10/profile_alum_2020_datasheet.pdf"
+   },
+   {
+    "label": "MISUMI 5 Series / slot width 6 / 20x20",
+    "url": "https://uk.misumi-ec.com/vona2/detail/110302684010"
+   },
+   {
+    "label": "Rat Rig — 20x20x17 cast bracket / 20-series slot hardware",
+    "url": "https://us.ratrig.com/parts/nuts/drop-in-tee-nut.html"
+   }
+  ],
+  "reference": "Slot opening, slot depth, web thickness and bore from the cited profile datasheets; T-chamber walls at 45° parallel to the diagonal webs. Section mass checked against published kg/m."
+ },
+ {
+  "slug": "maker-extrusion-2020-300mm",
+  "name": "2020 T-slot aluminium extrusion, 300 mm",
+  "family": "T-slot aluminium extrusions",
+  "standard": "20-series T-slot, 6 mm slot (B-type / MISUMI-style profile)",
+  "category": "Maker",
+  "key": "20×20 mm · 6 mm slot · 1 × Ø4.2 M5 tap bore · L 300 mm",
+  "keywords": "2020 20x20 aluminium aluminum extrusion t-slot tslot profile 3d printer cnc frame 6mm slot 300mm v-slot alternative",
+  "summary": "20×20 mm 6063-T5/T6 anodised aluminium T-slot extrusion cut to 300 mm, with 4 open 6 mm slots, 1 centre bore sized as the M5 tapping drill. The cross-section is a true 2D profile extruded to length (no slot threads or cut burrs).",
+  "specs": [
+   [
+    "Section",
+    "20 × 20 mm"
+   ],
+   [
+    "Slot opening",
+    "6 mm"
+   ],
+   [
+    "Slot lip thickness",
+    "1.8 mm"
+   ],
+   [
+    "T-chamber width",
+    "11 mm"
+   ],
+   [
+    "Slot depth (face to core)",
+    "6.1 mm"
+   ],
+   [
+    "Diagonal web",
+    "1.5 mm"
+   ],
+   [
+    "Centre bore",
+    "Ø4.2 mm (M5 tap drill) × 1"
+   ],
+   [
+    "Length",
+    "300 mm"
+   ],
+   [
+    "Modelled section area",
+    "182 mm²"
+   ],
+   [
+    "Mass (6063, 2.70 g/cm³)",
+    "0.49 kg/m · 147 g"
+   ],
+   [
+    "Material",
+    "6063 aluminium, clear anodised"
+   ],
+   [
+    "Origin",
+    "Centre of one end face, length along +Z"
+   ]
+  ],
+  "tris": 432,
+  "glb": "models/maker-extrusion-2020-300mm.glb",
+  "thumb": "thumbs/maker-extrusion-2020-300mm.jpg",
+  "orbit": "35deg 65deg auto",
+  "sources": [
+   {
+    "label": "2020 T-slot profile datasheet (slot 6.2, T-slot height 6.1, 1.5 mm webs, 0.50 kg/m)",
+    "url": "https://fabacademy.org/2021/labs/agrilab/students/antonio-anaya/files/week10/profile_alum_2020_datasheet.pdf"
+   },
+   {
+    "label": "MISUMI 5 Series / slot width 6 / 20x20",
+    "url": "https://uk.misumi-ec.com/vona2/detail/110302684010"
+   },
+   {
+    "label": "Rat Rig — 20x20x17 cast bracket / 20-series slot hardware",
+    "url": "https://us.ratrig.com/parts/nuts/drop-in-tee-nut.html"
+   }
+  ],
+  "reference": "Slot opening, slot depth, web thickness and bore from the cited profile datasheets; T-chamber walls at 45° parallel to the diagonal webs. Section mass checked against published kg/m."
+ },
+ {
+  "slug": "maker-extrusion-2020-500mm",
+  "name": "2020 T-slot aluminium extrusion, 500 mm",
+  "family": "T-slot aluminium extrusions",
+  "standard": "20-series T-slot, 6 mm slot (B-type / MISUMI-style profile)",
+  "category": "Maker",
+  "key": "20×20 mm · 6 mm slot · 1 × Ø4.2 M5 tap bore · L 500 mm",
+  "keywords": "2020 20x20 aluminium aluminum extrusion t-slot tslot profile 3d printer cnc frame 6mm slot 500mm v-slot alternative",
+  "summary": "20×20 mm 6063-T5/T6 anodised aluminium T-slot extrusion cut to 500 mm, with 4 open 6 mm slots, 1 centre bore sized as the M5 tapping drill. The cross-section is a true 2D profile extruded to length (no slot threads or cut burrs).",
+  "specs": [
+   [
+    "Section",
+    "20 × 20 mm"
+   ],
+   [
+    "Slot opening",
+    "6 mm"
+   ],
+   [
+    "Slot lip thickness",
+    "1.8 mm"
+   ],
+   [
+    "T-chamber width",
+    "11 mm"
+   ],
+   [
+    "Slot depth (face to core)",
+    "6.1 mm"
+   ],
+   [
+    "Diagonal web",
+    "1.5 mm"
+   ],
+   [
+    "Centre bore",
+    "Ø4.2 mm (M5 tap drill) × 1"
+   ],
+   [
+    "Length",
+    "500 mm"
+   ],
+   [
+    "Modelled section area",
+    "182 mm²"
+   ],
+   [
+    "Mass (6063, 2.70 g/cm³)",
+    "0.49 kg/m · 245 g"
+   ],
+   [
+    "Material",
+    "6063 aluminium, clear anodised"
+   ],
+   [
+    "Origin",
+    "Centre of one end face, length along +Z"
+   ]
+  ],
+  "tris": 432,
+  "glb": "models/maker-extrusion-2020-500mm.glb",
+  "thumb": "thumbs/maker-extrusion-2020-500mm.jpg",
+  "orbit": "35deg 65deg auto",
+  "sources": [
+   {
+    "label": "2020 T-slot profile datasheet (slot 6.2, T-slot height 6.1, 1.5 mm webs, 0.50 kg/m)",
+    "url": "https://fabacademy.org/2021/labs/agrilab/students/antonio-anaya/files/week10/profile_alum_2020_datasheet.pdf"
+   },
+   {
+    "label": "MISUMI 5 Series / slot width 6 / 20x20",
+    "url": "https://uk.misumi-ec.com/vona2/detail/110302684010"
+   },
+   {
+    "label": "Rat Rig — 20x20x17 cast bracket / 20-series slot hardware",
+    "url": "https://us.ratrig.com/parts/nuts/drop-in-tee-nut.html"
+   }
+  ],
+  "reference": "Slot opening, slot depth, web thickness and bore from the cited profile datasheets; T-chamber walls at 45° parallel to the diagonal webs. Section mass checked against published kg/m."
+ },
+ {
+  "slug": "maker-extrusion-2020-1000mm",
+  "name": "2020 T-slot aluminium extrusion, 1000 mm",
+  "family": "T-slot aluminium extrusions",
+  "standard": "20-series T-slot, 6 mm slot (B-type / MISUMI-style profile)",
+  "category": "Maker",
+  "key": "20×20 mm · 6 mm slot · 1 × Ø4.2 M5 tap bore · L 1000 mm",
+  "keywords": "2020 20x20 aluminium aluminum extrusion t-slot tslot profile 3d printer cnc frame 6mm slot 1000mm v-slot alternative",
+  "summary": "20×20 mm 6063-T5/T6 anodised aluminium T-slot extrusion cut to 1000 mm, with 4 open 6 mm slots, 1 centre bore sized as the M5 tapping drill. The cross-section is a true 2D profile extruded to length (no slot threads or cut burrs).",
+  "specs": [
+   [
+    "Section",
+    "20 × 20 mm"
+   ],
+   [
+    "Slot opening",
+    "6 mm"
+   ],
+   [
+    "Slot lip thickness",
+    "1.8 mm"
+   ],
+   [
+    "T-chamber width",
+    "11 mm"
+   ],
+   [
+    "Slot depth (face to core)",
+    "6.1 mm"
+   ],
+   [
+    "Diagonal web",
+    "1.5 mm"
+   ],
+   [
+    "Centre bore",
+    "Ø4.2 mm (M5 tap drill) × 1"
+   ],
+   [
+    "Length",
+    "1000 mm"
+   ],
+   [
+    "Modelled section area",
+    "182 mm²"
+   ],
+   [
+    "Mass (6063, 2.70 g/cm³)",
+    "0.49 kg/m · 490 g"
+   ],
+   [
+    "Material",
+    "6063 aluminium, clear anodised"
+   ],
+   [
+    "Origin",
+    "Centre of one end face, length along +Z"
+   ]
+  ],
+  "tris": 432,
+  "glb": "models/maker-extrusion-2020-1000mm.glb",
+  "thumb": "thumbs/maker-extrusion-2020-1000mm.jpg",
+  "orbit": "35deg 65deg auto",
+  "sources": [
+   {
+    "label": "2020 T-slot profile datasheet (slot 6.2, T-slot height 6.1, 1.5 mm webs, 0.50 kg/m)",
+    "url": "https://fabacademy.org/2021/labs/agrilab/students/antonio-anaya/files/week10/profile_alum_2020_datasheet.pdf"
+   },
+   {
+    "label": "MISUMI 5 Series / slot width 6 / 20x20",
+    "url": "https://uk.misumi-ec.com/vona2/detail/110302684010"
+   },
+   {
+    "label": "Rat Rig — 20x20x17 cast bracket / 20-series slot hardware",
+    "url": "https://us.ratrig.com/parts/nuts/drop-in-tee-nut.html"
+   }
+  ],
+  "reference": "Slot opening, slot depth, web thickness and bore from the cited profile datasheets; T-chamber walls at 45° parallel to the diagonal webs. Section mass checked against published kg/m."
+ },
+ {
+  "slug": "maker-extrusion-2040-100mm",
+  "name": "2040 T-slot aluminium extrusion, 100 mm",
+  "family": "T-slot aluminium extrusions",
+  "standard": "20-series T-slot, 6 mm slot (B-type / MISUMI-style profile)",
+  "category": "Maker",
+  "key": "40×20 mm · 6 mm slot · 2 × Ø4.2 M5 tap bore · L 100 mm",
+  "keywords": "2040 20x40 aluminium aluminum extrusion t-slot tslot profile 3d printer cnc frame 6mm slot 100mm v-slot alternative",
+  "summary": "40×20 mm 6063-T5/T6 anodised aluminium T-slot extrusion cut to 100 mm, with 6 open 6 mm slots, 2 centre bores sized as the M5 tapping drill, closed inner cavities between cores. The cross-section is a true 2D profile extruded to length (no slot threads or cut burrs).",
+  "specs": [
+   [
+    "Section",
+    "40 × 20 mm"
+   ],
+   [
+    "Slot opening",
+    "6 mm"
+   ],
+   [
+    "Slot lip thickness",
+    "1.8 mm"
+   ],
+   [
+    "T-chamber width",
+    "11 mm"
+   ],
+   [
+    "Slot depth (face to core)",
+    "6.1 mm"
+   ],
+   [
+    "Diagonal web",
+    "1.5 mm"
+   ],
+   [
+    "Centre bore",
+    "Ø4.2 mm (M5 tap drill) × 2"
+   ],
+   [
+    "Length",
+    "100 mm"
+   ],
+   [
+    "Modelled section area",
+    "346 mm²"
+   ],
+   [
+    "Mass (6063, 2.70 g/cm³)",
+    "0.93 kg/m · 93 g"
+   ],
+   [
+    "Material",
+    "6063 aluminium, clear anodised"
+   ],
+   [
+    "Origin",
+    "Centre of one end face, length along +Z"
+   ]
+  ],
+  "tris": 696,
+  "glb": "models/maker-extrusion-2040-100mm.glb",
+  "thumb": "thumbs/maker-extrusion-2040-100mm.jpg",
+  "orbit": "35deg 65deg auto",
+  "sources": [
+   {
+    "label": "2020 T-slot profile datasheet (slot 6.2, T-slot height 6.1, 1.5 mm webs, 0.50 kg/m)",
+    "url": "https://fabacademy.org/2021/labs/agrilab/students/antonio-anaya/files/week10/profile_alum_2020_datasheet.pdf"
+   },
+   {
+    "label": "MISUMI 5 Series / slot width 6 / 20x20",
+    "url": "https://uk.misumi-ec.com/vona2/detail/110302684010"
+   },
+   {
+    "label": "Rat Rig — 20x20x17 cast bracket / 20-series slot hardware",
+    "url": "https://us.ratrig.com/parts/nuts/drop-in-tee-nut.html"
+   }
+  ],
+  "reference": "Slot opening, slot depth, web thickness and bore from the cited profile datasheets; T-chamber walls at 45° parallel to the diagonal webs. Section mass checked against published kg/m."
+ },
+ {
+  "slug": "maker-extrusion-2040-200mm",
+  "name": "2040 T-slot aluminium extrusion, 200 mm",
+  "family": "T-slot aluminium extrusions",
+  "standard": "20-series T-slot, 6 mm slot (B-type / MISUMI-style profile)",
+  "category": "Maker",
+  "key": "40×20 mm · 6 mm slot · 2 × Ø4.2 M5 tap bore · L 200 mm",
+  "keywords": "2040 20x40 aluminium aluminum extrusion t-slot tslot profile 3d printer cnc frame 6mm slot 200mm v-slot alternative",
+  "summary": "40×20 mm 6063-T5/T6 anodised aluminium T-slot extrusion cut to 200 mm, with 6 open 6 mm slots, 2 centre bores sized as the M5 tapping drill, closed inner cavities between cores. The cross-section is a true 2D profile extruded to length (no slot threads or cut burrs).",
+  "specs": [
+   [
+    "Section",
+    "40 × 20 mm"
+   ],
+   [
+    "Slot opening",
+    "6 mm"
+   ],
+   [
+    "Slot lip thickness",
+    "1.8 mm"
+   ],
+   [
+    "T-chamber width",
+    "11 mm"
+   ],
+   [
+    "Slot depth (face to core)",
+    "6.1 mm"
+   ],
+   [
+    "Diagonal web",
+    "1.5 mm"
+   ],
+   [
+    "Centre bore",
+    "Ø4.2 mm (M5 tap drill) × 2"
+   ],
+   [
+    "Length",
+    "200 mm"
+   ],
+   [
+    "Modelled section area",
+    "346 mm²"
+   ],
+   [
+    "Mass (6063, 2.70 g/cm³)",
+    "0.93 kg/m · 187 g"
+   ],
+   [
+    "Material",
+    "6063 aluminium, clear anodised"
+   ],
+   [
+    "Origin",
+    "Centre of one end face, length along +Z"
+   ]
+  ],
+  "tris": 696,
+  "glb": "models/maker-extrusion-2040-200mm.glb",
+  "thumb": "thumbs/maker-extrusion-2040-200mm.jpg",
+  "orbit": "35deg 65deg auto",
+  "sources": [
+   {
+    "label": "2020 T-slot profile datasheet (slot 6.2, T-slot height 6.1, 1.5 mm webs, 0.50 kg/m)",
+    "url": "https://fabacademy.org/2021/labs/agrilab/students/antonio-anaya/files/week10/profile_alum_2020_datasheet.pdf"
+   },
+   {
+    "label": "MISUMI 5 Series / slot width 6 / 20x20",
+    "url": "https://uk.misumi-ec.com/vona2/detail/110302684010"
+   },
+   {
+    "label": "Rat Rig — 20x20x17 cast bracket / 20-series slot hardware",
+    "url": "https://us.ratrig.com/parts/nuts/drop-in-tee-nut.html"
+   }
+  ],
+  "reference": "Slot opening, slot depth, web thickness and bore from the cited profile datasheets; T-chamber walls at 45° parallel to the diagonal webs. Section mass checked against published kg/m."
+ },
+ {
+  "slug": "maker-extrusion-2040-300mm",
+  "name": "2040 T-slot aluminium extrusion, 300 mm",
+  "family": "T-slot aluminium extrusions",
+  "standard": "20-series T-slot, 6 mm slot (B-type / MISUMI-style profile)",
+  "category": "Maker",
+  "key": "40×20 mm · 6 mm slot · 2 × Ø4.2 M5 tap bore · L 300 mm",
+  "keywords": "2040 20x40 aluminium aluminum extrusion t-slot tslot profile 3d printer cnc frame 6mm slot 300mm v-slot alternative",
+  "summary": "40×20 mm 6063-T5/T6 anodised aluminium T-slot extrusion cut to 300 mm, with 6 open 6 mm slots, 2 centre bores sized as the M5 tapping drill, closed inner cavities between cores. The cross-section is a true 2D profile extruded to length (no slot threads or cut burrs).",
+  "specs": [
+   [
+    "Section",
+    "40 × 20 mm"
+   ],
+   [
+    "Slot opening",
+    "6 mm"
+   ],
+   [
+    "Slot lip thickness",
+    "1.8 mm"
+   ],
+   [
+    "T-chamber width",
+    "11 mm"
+   ],
+   [
+    "Slot depth (face to core)",
+    "6.1 mm"
+   ],
+   [
+    "Diagonal web",
+    "1.5 mm"
+   ],
+   [
+    "Centre bore",
+    "Ø4.2 mm (M5 tap drill) × 2"
+   ],
+   [
+    "Length",
+    "300 mm"
+   ],
+   [
+    "Modelled section area",
+    "346 mm²"
+   ],
+   [
+    "Mass (6063, 2.70 g/cm³)",
+    "0.93 kg/m · 280 g"
+   ],
+   [
+    "Material",
+    "6063 aluminium, clear anodised"
+   ],
+   [
+    "Origin",
+    "Centre of one end face, length along +Z"
+   ]
+  ],
+  "tris": 696,
+  "glb": "models/maker-extrusion-2040-300mm.glb",
+  "thumb": "thumbs/maker-extrusion-2040-300mm.jpg",
+  "orbit": "35deg 65deg auto",
+  "sources": [
+   {
+    "label": "2020 T-slot profile datasheet (slot 6.2, T-slot height 6.1, 1.5 mm webs, 0.50 kg/m)",
+    "url": "https://fabacademy.org/2021/labs/agrilab/students/antonio-anaya/files/week10/profile_alum_2020_datasheet.pdf"
+   },
+   {
+    "label": "MISUMI 5 Series / slot width 6 / 20x20",
+    "url": "https://uk.misumi-ec.com/vona2/detail/110302684010"
+   },
+   {
+    "label": "Rat Rig — 20x20x17 cast bracket / 20-series slot hardware",
+    "url": "https://us.ratrig.com/parts/nuts/drop-in-tee-nut.html"
+   }
+  ],
+  "reference": "Slot opening, slot depth, web thickness and bore from the cited profile datasheets; T-chamber walls at 45° parallel to the diagonal webs. Section mass checked against published kg/m."
+ },
+ {
+  "slug": "maker-extrusion-2040-500mm",
+  "name": "2040 T-slot aluminium extrusion, 500 mm",
+  "family": "T-slot aluminium extrusions",
+  "standard": "20-series T-slot, 6 mm slot (B-type / MISUMI-style profile)",
+  "category": "Maker",
+  "key": "40×20 mm · 6 mm slot · 2 × Ø4.2 M5 tap bore · L 500 mm",
+  "keywords": "2040 20x40 aluminium aluminum extrusion t-slot tslot profile 3d printer cnc frame 6mm slot 500mm v-slot alternative",
+  "summary": "40×20 mm 6063-T5/T6 anodised aluminium T-slot extrusion cut to 500 mm, with 6 open 6 mm slots, 2 centre bores sized as the M5 tapping drill, closed inner cavities between cores. The cross-section is a true 2D profile extruded to length (no slot threads or cut burrs).",
+  "specs": [
+   [
+    "Section",
+    "40 × 20 mm"
+   ],
+   [
+    "Slot opening",
+    "6 mm"
+   ],
+   [
+    "Slot lip thickness",
+    "1.8 mm"
+   ],
+   [
+    "T-chamber width",
+    "11 mm"
+   ],
+   [
+    "Slot depth (face to core)",
+    "6.1 mm"
+   ],
+   [
+    "Diagonal web",
+    "1.5 mm"
+   ],
+   [
+    "Centre bore",
+    "Ø4.2 mm (M5 tap drill) × 2"
+   ],
+   [
+    "Length",
+    "500 mm"
+   ],
+   [
+    "Modelled section area",
+    "346 mm²"
+   ],
+   [
+    "Mass (6063, 2.70 g/cm³)",
+    "0.93 kg/m · 466 g"
+   ],
+   [
+    "Material",
+    "6063 aluminium, clear anodised"
+   ],
+   [
+    "Origin",
+    "Centre of one end face, length along +Z"
+   ]
+  ],
+  "tris": 696,
+  "glb": "models/maker-extrusion-2040-500mm.glb",
+  "thumb": "thumbs/maker-extrusion-2040-500mm.jpg",
+  "orbit": "35deg 65deg auto",
+  "sources": [
+   {
+    "label": "2020 T-slot profile datasheet (slot 6.2, T-slot height 6.1, 1.5 mm webs, 0.50 kg/m)",
+    "url": "https://fabacademy.org/2021/labs/agrilab/students/antonio-anaya/files/week10/profile_alum_2020_datasheet.pdf"
+   },
+   {
+    "label": "MISUMI 5 Series / slot width 6 / 20x20",
+    "url": "https://uk.misumi-ec.com/vona2/detail/110302684010"
+   },
+   {
+    "label": "Rat Rig — 20x20x17 cast bracket / 20-series slot hardware",
+    "url": "https://us.ratrig.com/parts/nuts/drop-in-tee-nut.html"
+   }
+  ],
+  "reference": "Slot opening, slot depth, web thickness and bore from the cited profile datasheets; T-chamber walls at 45° parallel to the diagonal webs. Section mass checked against published kg/m."
+ },
+ {
+  "slug": "maker-extrusion-2040-1000mm",
+  "name": "2040 T-slot aluminium extrusion, 1000 mm",
+  "family": "T-slot aluminium extrusions",
+  "standard": "20-series T-slot, 6 mm slot (B-type / MISUMI-style profile)",
+  "category": "Maker",
+  "key": "40×20 mm · 6 mm slot · 2 × Ø4.2 M5 tap bore · L 1000 mm",
+  "keywords": "2040 20x40 aluminium aluminum extrusion t-slot tslot profile 3d printer cnc frame 6mm slot 1000mm v-slot alternative",
+  "summary": "40×20 mm 6063-T5/T6 anodised aluminium T-slot extrusion cut to 1000 mm, with 6 open 6 mm slots, 2 centre bores sized as the M5 tapping drill, closed inner cavities between cores. The cross-section is a true 2D profile extruded to length (no slot threads or cut burrs).",
+  "specs": [
+   [
+    "Section",
+    "40 × 20 mm"
+   ],
+   [
+    "Slot opening",
+    "6 mm"
+   ],
+   [
+    "Slot lip thickness",
+    "1.8 mm"
+   ],
+   [
+    "T-chamber width",
+    "11 mm"
+   ],
+   [
+    "Slot depth (face to core)",
+    "6.1 mm"
+   ],
+   [
+    "Diagonal web",
+    "1.5 mm"
+   ],
+   [
+    "Centre bore",
+    "Ø4.2 mm (M5 tap drill) × 2"
+   ],
+   [
+    "Length",
+    "1000 mm"
+   ],
+   [
+    "Modelled section area",
+    "346 mm²"
+   ],
+   [
+    "Mass (6063, 2.70 g/cm³)",
+    "0.93 kg/m · 933 g"
+   ],
+   [
+    "Material",
+    "6063 aluminium, clear anodised"
+   ],
+   [
+    "Origin",
+    "Centre of one end face, length along +Z"
+   ]
+  ],
+  "tris": 696,
+  "glb": "models/maker-extrusion-2040-1000mm.glb",
+  "thumb": "thumbs/maker-extrusion-2040-1000mm.jpg",
+  "orbit": "35deg 65deg auto",
+  "sources": [
+   {
+    "label": "2020 T-slot profile datasheet (slot 6.2, T-slot height 6.1, 1.5 mm webs, 0.50 kg/m)",
+    "url": "https://fabacademy.org/2021/labs/agrilab/students/antonio-anaya/files/week10/profile_alum_2020_datasheet.pdf"
+   },
+   {
+    "label": "MISUMI 5 Series / slot width 6 / 20x20",
+    "url": "https://uk.misumi-ec.com/vona2/detail/110302684010"
+   },
+   {
+    "label": "Rat Rig — 20x20x17 cast bracket / 20-series slot hardware",
+    "url": "https://us.ratrig.com/parts/nuts/drop-in-tee-nut.html"
+   }
+  ],
+  "reference": "Slot opening, slot depth, web thickness and bore from the cited profile datasheets; T-chamber walls at 45° parallel to the diagonal webs. Section mass checked against published kg/m."
+ },
+ {
+  "slug": "maker-extrusion-2060-300mm",
+  "name": "2060 T-slot aluminium extrusion, 300 mm",
+  "family": "T-slot aluminium extrusions",
+  "standard": "20-series T-slot, 6 mm slot (B-type / MISUMI-style profile)",
+  "category": "Maker",
+  "key": "60×20 mm · 6 mm slot · 3 × Ø4.2 M5 tap bore · L 300 mm",
+  "keywords": "2060 20x60 aluminium aluminum extrusion t-slot tslot profile 3d printer cnc frame 6mm slot 300mm v-slot alternative",
+  "summary": "60×20 mm 6063-T5/T6 anodised aluminium T-slot extrusion cut to 300 mm, with 8 open 6 mm slots, 3 centre bores sized as the M5 tapping drill, closed inner cavities between cores. The cross-section is a true 2D profile extruded to length (no slot threads or cut burrs).",
+  "specs": [
+   [
+    "Section",
+    "60 × 20 mm"
+   ],
+   [
+    "Slot opening",
+    "6 mm"
+   ],
+   [
+    "Slot lip thickness",
+    "1.8 mm"
+   ],
+   [
+    "T-chamber width",
+    "11 mm"
+   ],
+   [
+    "Slot depth (face to core)",
+    "6.1 mm"
+   ],
+   [
+    "Diagonal web",
+    "1.5 mm"
+   ],
+   [
+    "Centre bore",
+    "Ø4.2 mm (M5 tap drill) × 3"
+   ],
+   [
+    "Length",
+    "300 mm"
+   ],
+   [
+    "Modelled section area",
+    "510 mm²"
+   ],
+   [
+    "Mass (6063, 2.70 g/cm³)",
+    "1.38 kg/m · 413 g"
+   ],
+   [
+    "Material",
+    "6063 aluminium, clear anodised"
+   ],
+   [
+    "Origin",
+    "Centre of one end face, length along +Z"
+   ]
+  ],
+  "tris": 960,
+  "glb": "models/maker-extrusion-2060-300mm.glb",
+  "thumb": "thumbs/maker-extrusion-2060-300mm.jpg",
+  "orbit": "35deg 65deg auto",
+  "sources": [
+   {
+    "label": "2020 T-slot profile datasheet (slot 6.2, T-slot height 6.1, 1.5 mm webs, 0.50 kg/m)",
+    "url": "https://fabacademy.org/2021/labs/agrilab/students/antonio-anaya/files/week10/profile_alum_2020_datasheet.pdf"
+   },
+   {
+    "label": "MISUMI 5 Series / slot width 6 / 20x20",
+    "url": "https://uk.misumi-ec.com/vona2/detail/110302684010"
+   },
+   {
+    "label": "Rat Rig — 20x20x17 cast bracket / 20-series slot hardware",
+    "url": "https://us.ratrig.com/parts/nuts/drop-in-tee-nut.html"
+   }
+  ],
+  "reference": "Slot opening, slot depth, web thickness and bore from the cited profile datasheets; T-chamber walls at 45° parallel to the diagonal webs. Section mass checked against published kg/m."
+ },
+ {
+  "slug": "maker-extrusion-2060-500mm",
+  "name": "2060 T-slot aluminium extrusion, 500 mm",
+  "family": "T-slot aluminium extrusions",
+  "standard": "20-series T-slot, 6 mm slot (B-type / MISUMI-style profile)",
+  "category": "Maker",
+  "key": "60×20 mm · 6 mm slot · 3 × Ø4.2 M5 tap bore · L 500 mm",
+  "keywords": "2060 20x60 aluminium aluminum extrusion t-slot tslot profile 3d printer cnc frame 6mm slot 500mm v-slot alternative",
+  "summary": "60×20 mm 6063-T5/T6 anodised aluminium T-slot extrusion cut to 500 mm, with 8 open 6 mm slots, 3 centre bores sized as the M5 tapping drill, closed inner cavities between cores. The cross-section is a true 2D profile extruded to length (no slot threads or cut burrs).",
+  "specs": [
+   [
+    "Section",
+    "60 × 20 mm"
+   ],
+   [
+    "Slot opening",
+    "6 mm"
+   ],
+   [
+    "Slot lip thickness",
+    "1.8 mm"
+   ],
+   [
+    "T-chamber width",
+    "11 mm"
+   ],
+   [
+    "Slot depth (face to core)",
+    "6.1 mm"
+   ],
+   [
+    "Diagonal web",
+    "1.5 mm"
+   ],
+   [
+    "Centre bore",
+    "Ø4.2 mm (M5 tap drill) × 3"
+   ],
+   [
+    "Length",
+    "500 mm"
+   ],
+   [
+    "Modelled section area",
+    "510 mm²"
+   ],
+   [
+    "Mass (6063, 2.70 g/cm³)",
+    "1.38 kg/m · 688 g"
+   ],
+   [
+    "Material",
+    "6063 aluminium, clear anodised"
+   ],
+   [
+    "Origin",
+    "Centre of one end face, length along +Z"
+   ]
+  ],
+  "tris": 960,
+  "glb": "models/maker-extrusion-2060-500mm.glb",
+  "thumb": "thumbs/maker-extrusion-2060-500mm.jpg",
+  "orbit": "35deg 65deg auto",
+  "sources": [
+   {
+    "label": "2020 T-slot profile datasheet (slot 6.2, T-slot height 6.1, 1.5 mm webs, 0.50 kg/m)",
+    "url": "https://fabacademy.org/2021/labs/agrilab/students/antonio-anaya/files/week10/profile_alum_2020_datasheet.pdf"
+   },
+   {
+    "label": "MISUMI 5 Series / slot width 6 / 20x20",
+    "url": "https://uk.misumi-ec.com/vona2/detail/110302684010"
+   },
+   {
+    "label": "Rat Rig — 20x20x17 cast bracket / 20-series slot hardware",
+    "url": "https://us.ratrig.com/parts/nuts/drop-in-tee-nut.html"
+   }
+  ],
+  "reference": "Slot opening, slot depth, web thickness and bore from the cited profile datasheets; T-chamber walls at 45° parallel to the diagonal webs. Section mass checked against published kg/m."
+ },
+ {
+  "slug": "maker-extrusion-2060-1000mm",
+  "name": "2060 T-slot aluminium extrusion, 1000 mm",
+  "family": "T-slot aluminium extrusions",
+  "standard": "20-series T-slot, 6 mm slot (B-type / MISUMI-style profile)",
+  "category": "Maker",
+  "key": "60×20 mm · 6 mm slot · 3 × Ø4.2 M5 tap bore · L 1000 mm",
+  "keywords": "2060 20x60 aluminium aluminum extrusion t-slot tslot profile 3d printer cnc frame 6mm slot 1000mm v-slot alternative",
+  "summary": "60×20 mm 6063-T5/T6 anodised aluminium T-slot extrusion cut to 1000 mm, with 8 open 6 mm slots, 3 centre bores sized as the M5 tapping drill, closed inner cavities between cores. The cross-section is a true 2D profile extruded to length (no slot threads or cut burrs).",
+  "specs": [
+   [
+    "Section",
+    "60 × 20 mm"
+   ],
+   [
+    "Slot opening",
+    "6 mm"
+   ],
+   [
+    "Slot lip thickness",
+    "1.8 mm"
+   ],
+   [
+    "T-chamber width",
+    "11 mm"
+   ],
+   [
+    "Slot depth (face to core)",
+    "6.1 mm"
+   ],
+   [
+    "Diagonal web",
+    "1.5 mm"
+   ],
+   [
+    "Centre bore",
+    "Ø4.2 mm (M5 tap drill) × 3"
+   ],
+   [
+    "Length",
+    "1000 mm"
+   ],
+   [
+    "Modelled section area",
+    "510 mm²"
+   ],
+   [
+    "Mass (6063, 2.70 g/cm³)",
+    "1.38 kg/m · 1376 g"
+   ],
+   [
+    "Material",
+    "6063 aluminium, clear anodised"
+   ],
+   [
+    "Origin",
+    "Centre of one end face, length along +Z"
+   ]
+  ],
+  "tris": 960,
+  "glb": "models/maker-extrusion-2060-1000mm.glb",
+  "thumb": "thumbs/maker-extrusion-2060-1000mm.jpg",
+  "orbit": "35deg 65deg auto",
+  "sources": [
+   {
+    "label": "2020 T-slot profile datasheet (slot 6.2, T-slot height 6.1, 1.5 mm webs, 0.50 kg/m)",
+    "url": "https://fabacademy.org/2021/labs/agrilab/students/antonio-anaya/files/week10/profile_alum_2020_datasheet.pdf"
+   },
+   {
+    "label": "MISUMI 5 Series / slot width 6 / 20x20",
+    "url": "https://uk.misumi-ec.com/vona2/detail/110302684010"
+   },
+   {
+    "label": "Rat Rig — 20x20x17 cast bracket / 20-series slot hardware",
+    "url": "https://us.ratrig.com/parts/nuts/drop-in-tee-nut.html"
+   }
+  ],
+  "reference": "Slot opening, slot depth, web thickness and bore from the cited profile datasheets; T-chamber walls at 45° parallel to the diagonal webs. Section mass checked against published kg/m."
+ },
+ {
+  "slug": "maker-extrusion-2080-300mm",
+  "name": "2080 T-slot aluminium extrusion, 300 mm",
+  "family": "T-slot aluminium extrusions",
+  "standard": "20-series T-slot, 6 mm slot (B-type / MISUMI-style profile)",
+  "category": "Maker",
+  "key": "80×20 mm · 6 mm slot · 4 × Ø4.2 M5 tap bore · L 300 mm",
+  "keywords": "2080 20x80 aluminium aluminum extrusion t-slot tslot profile 3d printer cnc frame 6mm slot 300mm v-slot alternative",
+  "summary": "80×20 mm 6063-T5/T6 anodised aluminium T-slot extrusion cut to 300 mm, with 10 open 6 mm slots, 4 centre bores sized as the M5 tapping drill, closed inner cavities between cores. The cross-section is a true 2D profile extruded to length (no slot threads or cut burrs).",
+  "specs": [
+   [
+    "Section",
+    "80 × 20 mm"
+   ],
+   [
+    "Slot opening",
+    "6 mm"
+   ],
+   [
+    "Slot lip thickness",
+    "1.8 mm"
+   ],
+   [
+    "T-chamber width",
+    "11 mm"
+   ],
+   [
+    "Slot depth (face to core)",
+    "6.1 mm"
+   ],
+   [
+    "Diagonal web",
+    "1.5 mm"
+   ],
+   [
+    "Centre bore",
+    "Ø4.2 mm (M5 tap drill) × 4"
+   ],
+   [
+    "Length",
+    "300 mm"
+   ],
+   [
+    "Modelled section area",
+    "673 mm²"
+   ],
+   [
+    "Mass (6063, 2.70 g/cm³)",
+    "1.82 kg/m · 546 g"
+   ],
+   [
+    "Material",
+    "6063 aluminium, clear anodised"
+   ],
+   [
+    "Origin",
+    "Centre of one end face, length along +Z"
+   ]
+  ],
+  "tris": 1224,
+  "glb": "models/maker-extrusion-2080-300mm.glb",
+  "thumb": "thumbs/maker-extrusion-2080-300mm.jpg",
+  "orbit": "35deg 65deg auto",
+  "sources": [
+   {
+    "label": "2020 T-slot profile datasheet (slot 6.2, T-slot height 6.1, 1.5 mm webs, 0.50 kg/m)",
+    "url": "https://fabacademy.org/2021/labs/agrilab/students/antonio-anaya/files/week10/profile_alum_2020_datasheet.pdf"
+   },
+   {
+    "label": "MISUMI 5 Series / slot width 6 / 20x20",
+    "url": "https://uk.misumi-ec.com/vona2/detail/110302684010"
+   },
+   {
+    "label": "Rat Rig — 20x20x17 cast bracket / 20-series slot hardware",
+    "url": "https://us.ratrig.com/parts/nuts/drop-in-tee-nut.html"
+   }
+  ],
+  "reference": "Slot opening, slot depth, web thickness and bore from the cited profile datasheets; T-chamber walls at 45° parallel to the diagonal webs. Section mass checked against published kg/m."
+ },
+ {
+  "slug": "maker-extrusion-2080-500mm",
+  "name": "2080 T-slot aluminium extrusion, 500 mm",
+  "family": "T-slot aluminium extrusions",
+  "standard": "20-series T-slot, 6 mm slot (B-type / MISUMI-style profile)",
+  "category": "Maker",
+  "key": "80×20 mm · 6 mm slot · 4 × Ø4.2 M5 tap bore · L 500 mm",
+  "keywords": "2080 20x80 aluminium aluminum extrusion t-slot tslot profile 3d printer cnc frame 6mm slot 500mm v-slot alternative",
+  "summary": "80×20 mm 6063-T5/T6 anodised aluminium T-slot extrusion cut to 500 mm, with 10 open 6 mm slots, 4 centre bores sized as the M5 tapping drill, closed inner cavities between cores. The cross-section is a true 2D profile extruded to length (no slot threads or cut burrs).",
+  "specs": [
+   [
+    "Section",
+    "80 × 20 mm"
+   ],
+   [
+    "Slot opening",
+    "6 mm"
+   ],
+   [
+    "Slot lip thickness",
+    "1.8 mm"
+   ],
+   [
+    "T-chamber width",
+    "11 mm"
+   ],
+   [
+    "Slot depth (face to core)",
+    "6.1 mm"
+   ],
+   [
+    "Diagonal web",
+    "1.5 mm"
+   ],
+   [
+    "Centre bore",
+    "Ø4.2 mm (M5 tap drill) × 4"
+   ],
+   [
+    "Length",
+    "500 mm"
+   ],
+   [
+    "Modelled section area",
+    "673 mm²"
+   ],
+   [
+    "Mass (6063, 2.70 g/cm³)",
+    "1.82 kg/m · 909 g"
+   ],
+   [
+    "Material",
+    "6063 aluminium, clear anodised"
+   ],
+   [
+    "Origin",
+    "Centre of one end face, length along +Z"
+   ]
+  ],
+  "tris": 1224,
+  "glb": "models/maker-extrusion-2080-500mm.glb",
+  "thumb": "thumbs/maker-extrusion-2080-500mm.jpg",
+  "orbit": "35deg 65deg auto",
+  "sources": [
+   {
+    "label": "2020 T-slot profile datasheet (slot 6.2, T-slot height 6.1, 1.5 mm webs, 0.50 kg/m)",
+    "url": "https://fabacademy.org/2021/labs/agrilab/students/antonio-anaya/files/week10/profile_alum_2020_datasheet.pdf"
+   },
+   {
+    "label": "MISUMI 5 Series / slot width 6 / 20x20",
+    "url": "https://uk.misumi-ec.com/vona2/detail/110302684010"
+   },
+   {
+    "label": "Rat Rig — 20x20x17 cast bracket / 20-series slot hardware",
+    "url": "https://us.ratrig.com/parts/nuts/drop-in-tee-nut.html"
+   }
+  ],
+  "reference": "Slot opening, slot depth, web thickness and bore from the cited profile datasheets; T-chamber walls at 45° parallel to the diagonal webs. Section mass checked against published kg/m."
+ },
+ {
+  "slug": "maker-extrusion-2080-1000mm",
+  "name": "2080 T-slot aluminium extrusion, 1000 mm",
+  "family": "T-slot aluminium extrusions",
+  "standard": "20-series T-slot, 6 mm slot (B-type / MISUMI-style profile)",
+  "category": "Maker",
+  "key": "80×20 mm · 6 mm slot · 4 × Ø4.2 M5 tap bore · L 1000 mm",
+  "keywords": "2080 20x80 aluminium aluminum extrusion t-slot tslot profile 3d printer cnc frame 6mm slot 1000mm v-slot alternative",
+  "summary": "80×20 mm 6063-T5/T6 anodised aluminium T-slot extrusion cut to 1000 mm, with 10 open 6 mm slots, 4 centre bores sized as the M5 tapping drill, closed inner cavities between cores. The cross-section is a true 2D profile extruded to length (no slot threads or cut burrs).",
+  "specs": [
+   [
+    "Section",
+    "80 × 20 mm"
+   ],
+   [
+    "Slot opening",
+    "6 mm"
+   ],
+   [
+    "Slot lip thickness",
+    "1.8 mm"
+   ],
+   [
+    "T-chamber width",
+    "11 mm"
+   ],
+   [
+    "Slot depth (face to core)",
+    "6.1 mm"
+   ],
+   [
+    "Diagonal web",
+    "1.5 mm"
+   ],
+   [
+    "Centre bore",
+    "Ø4.2 mm (M5 tap drill) × 4"
+   ],
+   [
+    "Length",
+    "1000 mm"
+   ],
+   [
+    "Modelled section area",
+    "673 mm²"
+   ],
+   [
+    "Mass (6063, 2.70 g/cm³)",
+    "1.82 kg/m · 1818 g"
+   ],
+   [
+    "Material",
+    "6063 aluminium, clear anodised"
+   ],
+   [
+    "Origin",
+    "Centre of one end face, length along +Z"
+   ]
+  ],
+  "tris": 1224,
+  "glb": "models/maker-extrusion-2080-1000mm.glb",
+  "thumb": "thumbs/maker-extrusion-2080-1000mm.jpg",
+  "orbit": "35deg 65deg auto",
+  "sources": [
+   {
+    "label": "2020 T-slot profile datasheet (slot 6.2, T-slot height 6.1, 1.5 mm webs, 0.50 kg/m)",
+    "url": "https://fabacademy.org/2021/labs/agrilab/students/antonio-anaya/files/week10/profile_alum_2020_datasheet.pdf"
+   },
+   {
+    "label": "MISUMI 5 Series / slot width 6 / 20x20",
+    "url": "https://uk.misumi-ec.com/vona2/detail/110302684010"
+   },
+   {
+    "label": "Rat Rig — 20x20x17 cast bracket / 20-series slot hardware",
+    "url": "https://us.ratrig.com/parts/nuts/drop-in-tee-nut.html"
+   }
+  ],
+  "reference": "Slot opening, slot depth, web thickness and bore from the cited profile datasheets; T-chamber walls at 45° parallel to the diagonal webs. Section mass checked against published kg/m."
+ },
+ {
+  "slug": "maker-extrusion-3030-300mm",
+  "name": "3030 T-slot aluminium extrusion, 300 mm",
+  "family": "T-slot aluminium extrusions",
+  "standard": "30-series T-slot, 8 mm slot (B-type / MISUMI-style profile)",
+  "category": "Maker",
+  "key": "30×30 mm · 8 mm slot · 1 × Ø6.8 M8 tap bore · L 300 mm",
+  "keywords": "3030 30x30 aluminium aluminum extrusion t-slot tslot profile 3d printer cnc frame 8mm slot 300mm ",
+  "summary": "30×30 mm 6063-T5/T6 anodised aluminium T-slot extrusion cut to 300 mm, with 4 open 8 mm slots, 1 centre bore sized as the M8 tapping drill, and four corner cavities. The cross-section is a true 2D profile extruded to length (no slot threads or cut burrs).",
+  "specs": [
+   [
+    "Section",
+    "30 × 30 mm"
+   ],
+   [
+    "Slot opening",
+    "8 mm"
+   ],
+   [
+    "Slot lip thickness",
+    "2.2 mm"
+   ],
+   [
+    "T-chamber width",
+    "16.5 mm"
+   ],
+   [
+    "Slot depth (face to core)",
+    "9 mm"
+   ],
+   [
+    "Diagonal web",
+    "2.2 mm"
+   ],
+   [
+    "Centre bore",
+    "Ø6.8 mm (M8 tap drill) × 1"
+   ],
+   [
+    "Length",
+    "300 mm"
+   ],
+   [
+    "Modelled section area",
+    "347 mm²"
+   ],
+   [
+    "Mass (6063, 2.70 g/cm³)",
+    "0.94 kg/m · 281 g"
+   ],
+   [
+    "Material",
+    "6063 aluminium, clear anodised"
+   ],
+   [
+    "Origin",
+    "Centre of one end face, length along +Z"
+   ]
+  ],
+  "tris": 832,
+  "glb": "models/maker-extrusion-3030-300mm.glb",
+  "thumb": "thumbs/maker-extrusion-3030-300mm.jpg",
+  "orbit": "35deg 65deg auto",
+  "sources": [
+   {
+    "label": "MISUMI 6 Series / slot width 8 / 30x30 (0.92 kg/m, 338 mm²)",
+    "url": "https://api.uk.misumi-ec.com/vona2/detail/110302686540"
+   },
+   {
+    "label": "MISUMI aluminium extrusion catalogue (HFS6-3030: slot 8, inner 16.5, Ø6.8, R2)",
+    "url": "https://hu.misumi-ec.com/files/images/products/docs/aluminiumextrusions.pdf"
+   },
+   {
+    "label": "3030 extrusion dimensions (8 mm slot, 2.2 mm webs, Ø6.8 centre hole)",
+    "url": "https://hugh-aluminum.com/what-are-the-dimensions-of-the-3030-aluminum-extrusion"
+   }
+  ],
+  "reference": "Slot opening, slot depth, web thickness and bore from the cited profile datasheets; T-chamber walls at 45° parallel to the diagonal webs. Section mass checked against published kg/m."
+ },
+ {
+  "slug": "maker-extrusion-3030-500mm",
+  "name": "3030 T-slot aluminium extrusion, 500 mm",
+  "family": "T-slot aluminium extrusions",
+  "standard": "30-series T-slot, 8 mm slot (B-type / MISUMI-style profile)",
+  "category": "Maker",
+  "key": "30×30 mm · 8 mm slot · 1 × Ø6.8 M8 tap bore · L 500 mm",
+  "keywords": "3030 30x30 aluminium aluminum extrusion t-slot tslot profile 3d printer cnc frame 8mm slot 500mm ",
+  "summary": "30×30 mm 6063-T5/T6 anodised aluminium T-slot extrusion cut to 500 mm, with 4 open 8 mm slots, 1 centre bore sized as the M8 tapping drill, and four corner cavities. The cross-section is a true 2D profile extruded to length (no slot threads or cut burrs).",
+  "specs": [
+   [
+    "Section",
+    "30 × 30 mm"
+   ],
+   [
+    "Slot opening",
+    "8 mm"
+   ],
+   [
+    "Slot lip thickness",
+    "2.2 mm"
+   ],
+   [
+    "T-chamber width",
+    "16.5 mm"
+   ],
+   [
+    "Slot depth (face to core)",
+    "9 mm"
+   ],
+   [
+    "Diagonal web",
+    "2.2 mm"
+   ],
+   [
+    "Centre bore",
+    "Ø6.8 mm (M8 tap drill) × 1"
+   ],
+   [
+    "Length",
+    "500 mm"
+   ],
+   [
+    "Modelled section area",
+    "347 mm²"
+   ],
+   [
+    "Mass (6063, 2.70 g/cm³)",
+    "0.94 kg/m · 469 g"
+   ],
+   [
+    "Material",
+    "6063 aluminium, clear anodised"
+   ],
+   [
+    "Origin",
+    "Centre of one end face, length along +Z"
+   ]
+  ],
+  "tris": 832,
+  "glb": "models/maker-extrusion-3030-500mm.glb",
+  "thumb": "thumbs/maker-extrusion-3030-500mm.jpg",
+  "orbit": "35deg 65deg auto",
+  "sources": [
+   {
+    "label": "MISUMI 6 Series / slot width 8 / 30x30 (0.92 kg/m, 338 mm²)",
+    "url": "https://api.uk.misumi-ec.com/vona2/detail/110302686540"
+   },
+   {
+    "label": "MISUMI aluminium extrusion catalogue (HFS6-3030: slot 8, inner 16.5, Ø6.8, R2)",
+    "url": "https://hu.misumi-ec.com/files/images/products/docs/aluminiumextrusions.pdf"
+   },
+   {
+    "label": "3030 extrusion dimensions (8 mm slot, 2.2 mm webs, Ø6.8 centre hole)",
+    "url": "https://hugh-aluminum.com/what-are-the-dimensions-of-the-3030-aluminum-extrusion"
+   }
+  ],
+  "reference": "Slot opening, slot depth, web thickness and bore from the cited profile datasheets; T-chamber walls at 45° parallel to the diagonal webs. Section mass checked against published kg/m."
+ },
+ {
+  "slug": "maker-extrusion-3030-1000mm",
+  "name": "3030 T-slot aluminium extrusion, 1000 mm",
+  "family": "T-slot aluminium extrusions",
+  "standard": "30-series T-slot, 8 mm slot (B-type / MISUMI-style profile)",
+  "category": "Maker",
+  "key": "30×30 mm · 8 mm slot · 1 × Ø6.8 M8 tap bore · L 1000 mm",
+  "keywords": "3030 30x30 aluminium aluminum extrusion t-slot tslot profile 3d printer cnc frame 8mm slot 1000mm ",
+  "summary": "30×30 mm 6063-T5/T6 anodised aluminium T-slot extrusion cut to 1000 mm, with 4 open 8 mm slots, 1 centre bore sized as the M8 tapping drill, and four corner cavities. The cross-section is a true 2D profile extruded to length (no slot threads or cut burrs).",
+  "specs": [
+   [
+    "Section",
+    "30 × 30 mm"
+   ],
+   [
+    "Slot opening",
+    "8 mm"
+   ],
+   [
+    "Slot lip thickness",
+    "2.2 mm"
+   ],
+   [
+    "T-chamber width",
+    "16.5 mm"
+   ],
+   [
+    "Slot depth (face to core)",
+    "9 mm"
+   ],
+   [
+    "Diagonal web",
+    "2.2 mm"
+   ],
+   [
+    "Centre bore",
+    "Ø6.8 mm (M8 tap drill) × 1"
+   ],
+   [
+    "Length",
+    "1000 mm"
+   ],
+   [
+    "Modelled section area",
+    "347 mm²"
+   ],
+   [
+    "Mass (6063, 2.70 g/cm³)",
+    "0.94 kg/m · 938 g"
+   ],
+   [
+    "Material",
+    "6063 aluminium, clear anodised"
+   ],
+   [
+    "Origin",
+    "Centre of one end face, length along +Z"
+   ]
+  ],
+  "tris": 832,
+  "glb": "models/maker-extrusion-3030-1000mm.glb",
+  "thumb": "thumbs/maker-extrusion-3030-1000mm.jpg",
+  "orbit": "35deg 65deg auto",
+  "sources": [
+   {
+    "label": "MISUMI 6 Series / slot width 8 / 30x30 (0.92 kg/m, 338 mm²)",
+    "url": "https://api.uk.misumi-ec.com/vona2/detail/110302686540"
+   },
+   {
+    "label": "MISUMI aluminium extrusion catalogue (HFS6-3030: slot 8, inner 16.5, Ø6.8, R2)",
+    "url": "https://hu.misumi-ec.com/files/images/products/docs/aluminiumextrusions.pdf"
+   },
+   {
+    "label": "3030 extrusion dimensions (8 mm slot, 2.2 mm webs, Ø6.8 centre hole)",
+    "url": "https://hugh-aluminum.com/what-are-the-dimensions-of-the-3030-aluminum-extrusion"
+   }
+  ],
+  "reference": "Slot opening, slot depth, web thickness and bore from the cited profile datasheets; T-chamber walls at 45° parallel to the diagonal webs. Section mass checked against published kg/m."
+ },
+ {
+  "slug": "maker-extrusion-4040-300mm",
+  "name": "4040 T-slot aluminium extrusion, 300 mm",
+  "family": "T-slot aluminium extrusions",
+  "standard": "40-series T-slot, 8 mm slot (B-type / MISUMI-style profile)",
+  "category": "Maker",
+  "key": "40×40 mm · 8 mm slot · 1 × Ø6.8 M8 tap bore · L 300 mm",
+  "keywords": "4040 40x40 aluminium aluminum extrusion t-slot tslot profile 3d printer cnc frame 8mm slot 300mm ",
+  "summary": "40×40 mm 6063-T5/T6 anodised aluminium T-slot extrusion cut to 300 mm, with 4 open 8 mm slots, 1 centre bore sized as the M8 tapping drill, and four corner cavities. The cross-section is a true 2D profile extruded to length (no slot threads or cut burrs).",
+  "specs": [
+   [
+    "Section",
+    "40 × 40 mm"
+   ],
+   [
+    "Slot opening",
+    "8 mm"
+   ],
+   [
+    "Slot lip thickness",
+    "4.3 mm"
+   ],
+   [
+    "T-chamber width",
+    "20 mm"
+   ],
+   [
+    "Slot depth (face to core)",
+    "12 mm"
+   ],
+   [
+    "Diagonal web",
+    "2.2 mm"
+   ],
+   [
+    "Centre bore",
+    "Ø6.8 mm (M8 tap drill) × 1"
+   ],
+   [
+    "Length",
+    "300 mm"
+   ],
+   [
+    "Modelled section area",
+    "708 mm²"
+   ],
+   [
+    "Mass (6063, 2.70 g/cm³)",
+    "1.91 kg/m · 574 g"
+   ],
+   [
+    "Material",
+    "6063 aluminium, clear anodised"
+   ],
+   [
+    "Origin",
+    "Centre of one end face, length along +Z"
+   ]
+  ],
+  "tris": 832,
+  "glb": "models/maker-extrusion-4040-300mm.glb",
+  "thumb": "thumbs/maker-extrusion-4040-300mm.jpg",
+  "orbit": "35deg 65deg auto",
+  "sources": [
+   {
+    "label": "Profile 40x40 slot 8 (slot depth 12 mm)",
+    "url": "https://www.motedis.es/en/Profile-40x40L-I-Type-slot-8"
+   },
+   {
+    "label": "FramingTech 40x40-08 (8 mm slots, M8 centre bore, 6.49 cm², 1.75 kg/m)",
+    "url": "https://www.framingtech.com/40-x-40-08"
+   }
+  ],
+  "reference": "Slot opening, slot depth, web thickness and bore from the cited profile datasheets; T-chamber walls at 45° parallel to the diagonal webs. Section mass checked against published kg/m."
+ },
+ {
+  "slug": "maker-extrusion-4040-500mm",
+  "name": "4040 T-slot aluminium extrusion, 500 mm",
+  "family": "T-slot aluminium extrusions",
+  "standard": "40-series T-slot, 8 mm slot (B-type / MISUMI-style profile)",
+  "category": "Maker",
+  "key": "40×40 mm · 8 mm slot · 1 × Ø6.8 M8 tap bore · L 500 mm",
+  "keywords": "4040 40x40 aluminium aluminum extrusion t-slot tslot profile 3d printer cnc frame 8mm slot 500mm ",
+  "summary": "40×40 mm 6063-T5/T6 anodised aluminium T-slot extrusion cut to 500 mm, with 4 open 8 mm slots, 1 centre bore sized as the M8 tapping drill, and four corner cavities. The cross-section is a true 2D profile extruded to length (no slot threads or cut burrs).",
+  "specs": [
+   [
+    "Section",
+    "40 × 40 mm"
+   ],
+   [
+    "Slot opening",
+    "8 mm"
+   ],
+   [
+    "Slot lip thickness",
+    "4.3 mm"
+   ],
+   [
+    "T-chamber width",
+    "20 mm"
+   ],
+   [
+    "Slot depth (face to core)",
+    "12 mm"
+   ],
+   [
+    "Diagonal web",
+    "2.2 mm"
+   ],
+   [
+    "Centre bore",
+    "Ø6.8 mm (M8 tap drill) × 1"
+   ],
+   [
+    "Length",
+    "500 mm"
+   ],
+   [
+    "Modelled section area",
+    "708 mm²"
+   ],
+   [
+    "Mass (6063, 2.70 g/cm³)",
+    "1.91 kg/m · 956 g"
+   ],
+   [
+    "Material",
+    "6063 aluminium, clear anodised"
+   ],
+   [
+    "Origin",
+    "Centre of one end face, length along +Z"
+   ]
+  ],
+  "tris": 832,
+  "glb": "models/maker-extrusion-4040-500mm.glb",
+  "thumb": "thumbs/maker-extrusion-4040-500mm.jpg",
+  "orbit": "35deg 65deg auto",
+  "sources": [
+   {
+    "label": "Profile 40x40 slot 8 (slot depth 12 mm)",
+    "url": "https://www.motedis.es/en/Profile-40x40L-I-Type-slot-8"
+   },
+   {
+    "label": "FramingTech 40x40-08 (8 mm slots, M8 centre bore, 6.49 cm², 1.75 kg/m)",
+    "url": "https://www.framingtech.com/40-x-40-08"
+   }
+  ],
+  "reference": "Slot opening, slot depth, web thickness and bore from the cited profile datasheets; T-chamber walls at 45° parallel to the diagonal webs. Section mass checked against published kg/m."
+ },
+ {
+  "slug": "maker-extrusion-4040-1000mm",
+  "name": "4040 T-slot aluminium extrusion, 1000 mm",
+  "family": "T-slot aluminium extrusions",
+  "standard": "40-series T-slot, 8 mm slot (B-type / MISUMI-style profile)",
+  "category": "Maker",
+  "key": "40×40 mm · 8 mm slot · 1 × Ø6.8 M8 tap bore · L 1000 mm",
+  "keywords": "4040 40x40 aluminium aluminum extrusion t-slot tslot profile 3d printer cnc frame 8mm slot 1000mm ",
+  "summary": "40×40 mm 6063-T5/T6 anodised aluminium T-slot extrusion cut to 1000 mm, with 4 open 8 mm slots, 1 centre bore sized as the M8 tapping drill, and four corner cavities. The cross-section is a true 2D profile extruded to length (no slot threads or cut burrs).",
+  "specs": [
+   [
+    "Section",
+    "40 × 40 mm"
+   ],
+   [
+    "Slot opening",
+    "8 mm"
+   ],
+   [
+    "Slot lip thickness",
+    "4.3 mm"
+   ],
+   [
+    "T-chamber width",
+    "20 mm"
+   ],
+   [
+    "Slot depth (face to core)",
+    "12 mm"
+   ],
+   [
+    "Diagonal web",
+    "2.2 mm"
+   ],
+   [
+    "Centre bore",
+    "Ø6.8 mm (M8 tap drill) × 1"
+   ],
+   [
+    "Length",
+    "1000 mm"
+   ],
+   [
+    "Modelled section area",
+    "708 mm²"
+   ],
+   [
+    "Mass (6063, 2.70 g/cm³)",
+    "1.91 kg/m · 1912 g"
+   ],
+   [
+    "Material",
+    "6063 aluminium, clear anodised"
+   ],
+   [
+    "Origin",
+    "Centre of one end face, length along +Z"
+   ]
+  ],
+  "tris": 832,
+  "glb": "models/maker-extrusion-4040-1000mm.glb",
+  "thumb": "thumbs/maker-extrusion-4040-1000mm.jpg",
+  "orbit": "35deg 65deg auto",
+  "sources": [
+   {
+    "label": "Profile 40x40 slot 8 (slot depth 12 mm)",
+    "url": "https://www.motedis.es/en/Profile-40x40L-I-Type-slot-8"
+   },
+   {
+    "label": "FramingTech 40x40-08 (8 mm slots, M8 centre bore, 6.49 cm², 1.75 kg/m)",
+    "url": "https://www.framingtech.com/40-x-40-08"
+   }
+  ],
+  "reference": "Slot opening, slot depth, web thickness and bore from the cited profile datasheets; T-chamber walls at 45° parallel to the diagonal webs. Section mass checked against published kg/m."
+ },
+ {
+  "slug": "maker-stepper-nema14-28mm",
+  "name": "NEMA 14 stepper motor, 28 mm body",
+  "family": "Hybrid stepper motors",
+  "standard": "NEMA ICS 16 frame size 14 (flange, pilot, shaft per maker datasheets)",
+  "category": "Maker",
+  "key": "35.2 mm square · 26 mm hole spacing · Ø22 pilot · Ø5 D-shaft · body 28 mm",
+  "keywords": "nema14 nema 14 stepper motor 1.8 degree hybrid bipolar 28mm 3d printer cnc 35mm 14hs",
+  "summary": "Two-phase hybrid stepper in a NEMA 14 frame with a 28 mm body: aluminium front and rear end caps around a black laminated stator stack, Ø22 mm pilot boss, Ø5 mm shaft with a 16.5 mm D-flat, 4 × M3 tapped (Ø2.5 tap drill shown) 3.5 mm deep, and 4 colour-coded leads through a grommet (cut short at 60 mm).",
+  "specs": [
+   [
+    "Frame",
+    "NEMA 14 (35.2 × 35.2 mm)"
+   ],
+   [
+    "Body length",
+    "28 mm"
+   ],
+   [
+    "Mounting holes",
+    "26 mm square spacing, 4 × M3 tapped (Ø2.5 tap drill shown) 3.5 mm deep"
+   ],
+   [
+    "Pilot boss",
+    "Ø22 × 2 mm"
+   ],
+   [
+    "Shaft",
+    "Ø5 mm × 24 mm from flange face"
+   ],
+   [
+    "D-flat",
+    "16.5 mm long, 0.5 mm deep (4.5 mm across flat)"
+   ],
+   [
+    "Electrical",
+    "2-phase, 200 steps/rev (1.8°) bipolar"
+   ],
+   [
+    "Lead exit",
+    "4 colour-coded leads through a grommet (cut short at 60 mm)"
+   ],
+   [
+    "Origin",
+    "Centre of the mounting face, shaft along +Z"
+   ]
+  ],
+  "tris": 3484,
+  "glb": "models/maker-stepper-nema14-28mm.glb",
+  "thumb": "thumbs/maker-stepper-nema14-28mm.jpg",
+  "orbit": "30deg 65deg auto",
+  "sources": [
+   {
+    "label": "STEPPERONLINE NEMA 14 35×35×34 mm (Ø5 × 24 mm shaft, 16.5 mm D-cut)",
+    "url": "https://www.omc-stepperonline.com/nema-14-bipolar-1-8deg-18ncm-25-5oz-in-0-8a-5-4v-35x35x34mm-4-wires-14hs13-0804s"
+   },
+   {
+    "label": "NEMA frame chart (NEMA 14: 26 mm hole spacing, Ø22 boss, Ø5 shaft)",
+    "url": "https://jlcmc.com/blog/nema-stepper-motor-sizes"
+   },
+   {
+    "label": "Pololu 35×28 mm NEMA 14 stepper",
+    "url": "https://www.pololu.com/product-info-merged/1208"
+   }
+  ],
+  "reference": "Flange square, hole spacing, threads, pilot and shaft from the cited datasheets. End-cap/stack split, corner chamfers and connector housing are proportioned from typical motors (not standardised); mounting threads shown as tap-drill holes."
+ },
+ {
+  "slug": "maker-stepper-nema14-34mm",
+  "name": "NEMA 14 stepper motor, 34 mm body",
+  "family": "Hybrid stepper motors",
+  "standard": "NEMA ICS 16 frame size 14 (flange, pilot, shaft per maker datasheets)",
+  "category": "Maker",
+  "key": "35.2 mm square · 26 mm hole spacing · Ø22 pilot · Ø5 D-shaft · body 34 mm",
+  "keywords": "nema14 nema 14 stepper motor 1.8 degree hybrid bipolar 34mm 3d printer cnc 35mm 14hs",
+  "summary": "Two-phase hybrid stepper in a NEMA 14 frame with a 34 mm body: aluminium front and rear end caps around a black laminated stator stack, Ø22 mm pilot boss, Ø5 mm shaft with a 16.5 mm D-flat, 4 × M3 tapped (Ø2.5 tap drill shown) 3.5 mm deep, and 4 colour-coded leads through a grommet (cut short at 60 mm).",
+  "specs": [
+   [
+    "Frame",
+    "NEMA 14 (35.2 × 35.2 mm)"
+   ],
+   [
+    "Body length",
+    "34 mm"
+   ],
+   [
+    "Mounting holes",
+    "26 mm square spacing, 4 × M3 tapped (Ø2.5 tap drill shown) 3.5 mm deep"
+   ],
+   [
+    "Pilot boss",
+    "Ø22 × 2 mm"
+   ],
+   [
+    "Shaft",
+    "Ø5 mm × 24 mm from flange face"
+   ],
+   [
+    "D-flat",
+    "16.5 mm long, 0.5 mm deep (4.5 mm across flat)"
+   ],
+   [
+    "Electrical",
+    "2-phase, 200 steps/rev (1.8°) bipolar"
+   ],
+   [
+    "Lead exit",
+    "4 colour-coded leads through a grommet (cut short at 60 mm)"
+   ],
+   [
+    "Origin",
+    "Centre of the mounting face, shaft along +Z"
+   ]
+  ],
+  "tris": 3484,
+  "glb": "models/maker-stepper-nema14-34mm.glb",
+  "thumb": "thumbs/maker-stepper-nema14-34mm.jpg",
+  "orbit": "30deg 65deg auto",
+  "sources": [
+   {
+    "label": "STEPPERONLINE NEMA 14 35×35×34 mm (Ø5 × 24 mm shaft, 16.5 mm D-cut)",
+    "url": "https://www.omc-stepperonline.com/nema-14-bipolar-1-8deg-18ncm-25-5oz-in-0-8a-5-4v-35x35x34mm-4-wires-14hs13-0804s"
+   },
+   {
+    "label": "NEMA frame chart (NEMA 14: 26 mm hole spacing, Ø22 boss, Ø5 shaft)",
+    "url": "https://jlcmc.com/blog/nema-stepper-motor-sizes"
+   },
+   {
+    "label": "Pololu 35×28 mm NEMA 14 stepper",
+    "url": "https://www.pololu.com/product-info-merged/1208"
+   }
+  ],
+  "reference": "Flange square, hole spacing, threads, pilot and shaft from the cited datasheets. End-cap/stack split, corner chamfers and connector housing are proportioned from typical motors (not standardised); mounting threads shown as tap-drill holes."
+ },
+ {
+  "slug": "maker-stepper-nema17-34mm",
+  "name": "NEMA 17 stepper motor, 34 mm body",
+  "family": "Hybrid stepper motors",
+  "standard": "NEMA ICS 16 frame size 17 (flange, pilot, shaft per maker datasheets)",
+  "category": "Maker",
+  "key": "42.3 mm square · 31 mm hole spacing · Ø22 pilot · Ø5 D-shaft · body 34 mm",
+  "keywords": "nema17 nema 17 stepper motor 1.8 degree hybrid bipolar 34mm 3d printer cnc 42mm 17hs",
+  "summary": "Two-phase hybrid stepper in a NEMA 17 frame with a 34 mm body: aluminium front and rear end caps around a black laminated stator stack, Ø22 mm pilot boss, Ø5 mm shaft with a 15 mm D-flat, 4 × M3 tapped (Ø2.5 tap drill shown) 4.5 mm deep, and 6-way 2.0 mm-pitch side-entry socket on the rear cap.",
+  "specs": [
+   [
+    "Frame",
+    "NEMA 17 (42.3 × 42.3 mm)"
+   ],
+   [
+    "Body length",
+    "34 mm"
+   ],
+   [
+    "Mounting holes",
+    "31 mm square spacing, 4 × M3 tapped (Ø2.5 tap drill shown) 4.5 mm deep"
+   ],
+   [
+    "Pilot boss",
+    "Ø22 × 2 mm"
+   ],
+   [
+    "Shaft",
+    "Ø5 mm × 24 mm from flange face"
+   ],
+   [
+    "D-flat",
+    "15 mm long, 0.5 mm deep (4.5 mm across flat)"
+   ],
+   [
+    "Electrical",
+    "2-phase, 200 steps/rev (1.8°) bipolar"
+   ],
+   [
+    "Lead exit",
+    "6-way 2.0 mm-pitch side-entry socket on the rear cap"
+   ],
+   [
+    "Origin",
+    "Centre of the mounting face, shaft along +Z"
+   ]
+  ],
+  "tris": 3168,
+  "glb": "models/maker-stepper-nema17-34mm.glb",
+  "thumb": "thumbs/maker-stepper-nema17-34mm.jpg",
+  "orbit": "30deg 65deg auto",
+  "sources": [
+   {
+    "label": "17HS19-2004S1 full datasheet (42.3 sq, 31±0.2, 4×M3 4.5 deep, Ø22 boss, Ø5×24 shaft, 15 mm flat, 4.5 across flat)",
+    "url": "https://static.maritex.eu/file/display/5sXxpHH1SP-JwnhJEZ0lhfX-xdYKZRi3/17HS19-2004S1_Full_Datasheet.pdf"
+   },
+   {
+    "label": "NEMA frame chart (NEMA 17 31 mm spacing, Ø22 boss)",
+    "url": "https://jlcmc.com/blog/nema-stepper-motor-sizes"
+   },
+   {
+    "label": "17HS4401 40 mm body length",
+    "url": "https://www.datasheetcafe.com/17hs4401-datasheet-stepper-motor/"
+   }
+  ],
+  "reference": "Flange square, hole spacing, threads, pilot and shaft from the cited datasheets. End-cap/stack split, corner chamfers and connector housing are proportioned from typical motors (not standardised); mounting threads shown as tap-drill holes."
+ },
+ {
+  "slug": "maker-stepper-nema17-40mm",
+  "name": "NEMA 17 stepper motor, 40 mm body",
+  "family": "Hybrid stepper motors",
+  "standard": "NEMA ICS 16 frame size 17 (flange, pilot, shaft per maker datasheets)",
+  "category": "Maker",
+  "key": "42.3 mm square · 31 mm hole spacing · Ø22 pilot · Ø5 D-shaft · body 40 mm",
+  "keywords": "nema17 nema 17 stepper motor 1.8 degree hybrid bipolar 40mm 3d printer cnc 42mm 17hs",
+  "summary": "Two-phase hybrid stepper in a NEMA 17 frame with a 40 mm body: aluminium front and rear end caps around a black laminated stator stack, Ø22 mm pilot boss, Ø5 mm shaft with a 15 mm D-flat, 4 × M3 tapped (Ø2.5 tap drill shown) 4.5 mm deep, and 6-way 2.0 mm-pitch side-entry socket on the rear cap.",
+  "specs": [
+   [
+    "Frame",
+    "NEMA 17 (42.3 × 42.3 mm)"
+   ],
+   [
+    "Body length",
+    "40 mm"
+   ],
+   [
+    "Mounting holes",
+    "31 mm square spacing, 4 × M3 tapped (Ø2.5 tap drill shown) 4.5 mm deep"
+   ],
+   [
+    "Pilot boss",
+    "Ø22 × 2 mm"
+   ],
+   [
+    "Shaft",
+    "Ø5 mm × 24 mm from flange face"
+   ],
+   [
+    "D-flat",
+    "15 mm long, 0.5 mm deep (4.5 mm across flat)"
+   ],
+   [
+    "Electrical",
+    "2-phase, 200 steps/rev (1.8°) bipolar"
+   ],
+   [
+    "Lead exit",
+    "6-way 2.0 mm-pitch side-entry socket on the rear cap"
+   ],
+   [
+    "Origin",
+    "Centre of the mounting face, shaft along +Z"
+   ]
+  ],
+  "tris": 3168,
+  "glb": "models/maker-stepper-nema17-40mm.glb",
+  "thumb": "thumbs/maker-stepper-nema17-40mm.jpg",
+  "orbit": "30deg 65deg auto",
+  "sources": [
+   {
+    "label": "17HS19-2004S1 full datasheet (42.3 sq, 31±0.2, 4×M3 4.5 deep, Ø22 boss, Ø5×24 shaft, 15 mm flat, 4.5 across flat)",
+    "url": "https://static.maritex.eu/file/display/5sXxpHH1SP-JwnhJEZ0lhfX-xdYKZRi3/17HS19-2004S1_Full_Datasheet.pdf"
+   },
+   {
+    "label": "NEMA frame chart (NEMA 17 31 mm spacing, Ø22 boss)",
+    "url": "https://jlcmc.com/blog/nema-stepper-motor-sizes"
+   },
+   {
+    "label": "17HS4401 40 mm body length",
+    "url": "https://www.datasheetcafe.com/17hs4401-datasheet-stepper-motor/"
+   }
+  ],
+  "reference": "Flange square, hole spacing, threads, pilot and shaft from the cited datasheets. End-cap/stack split, corner chamfers and connector housing are proportioned from typical motors (not standardised); mounting threads shown as tap-drill holes."
+ },
+ {
+  "slug": "maker-stepper-nema17-48mm",
+  "name": "NEMA 17 stepper motor, 48 mm body",
+  "family": "Hybrid stepper motors",
+  "standard": "NEMA ICS 16 frame size 17 (flange, pilot, shaft per maker datasheets)",
+  "category": "Maker",
+  "key": "42.3 mm square · 31 mm hole spacing · Ø22 pilot · Ø5 D-shaft · body 48 mm",
+  "keywords": "nema17 nema 17 stepper motor 1.8 degree hybrid bipolar 48mm 3d printer cnc 42mm 17hs",
+  "summary": "Two-phase hybrid stepper in a NEMA 17 frame with a 48 mm body: aluminium front and rear end caps around a black laminated stator stack, Ø22 mm pilot boss, Ø5 mm shaft with a 15 mm D-flat, 4 × M3 tapped (Ø2.5 tap drill shown) 4.5 mm deep, and 6-way 2.0 mm-pitch side-entry socket on the rear cap.",
+  "specs": [
+   [
+    "Frame",
+    "NEMA 17 (42.3 × 42.3 mm)"
+   ],
+   [
+    "Body length",
+    "48 mm"
+   ],
+   [
+    "Mounting holes",
+    "31 mm square spacing, 4 × M3 tapped (Ø2.5 tap drill shown) 4.5 mm deep"
+   ],
+   [
+    "Pilot boss",
+    "Ø22 × 2 mm"
+   ],
+   [
+    "Shaft",
+    "Ø5 mm × 24 mm from flange face"
+   ],
+   [
+    "D-flat",
+    "15 mm long, 0.5 mm deep (4.5 mm across flat)"
+   ],
+   [
+    "Electrical",
+    "2-phase, 200 steps/rev (1.8°) bipolar"
+   ],
+   [
+    "Lead exit",
+    "6-way 2.0 mm-pitch side-entry socket on the rear cap"
+   ],
+   [
+    "Origin",
+    "Centre of the mounting face, shaft along +Z"
+   ]
+  ],
+  "tris": 3168,
+  "glb": "models/maker-stepper-nema17-48mm.glb",
+  "thumb": "thumbs/maker-stepper-nema17-48mm.jpg",
+  "orbit": "30deg 65deg auto",
+  "sources": [
+   {
+    "label": "17HS19-2004S1 full datasheet (42.3 sq, 31±0.2, 4×M3 4.5 deep, Ø22 boss, Ø5×24 shaft, 15 mm flat, 4.5 across flat)",
+    "url": "https://static.maritex.eu/file/display/5sXxpHH1SP-JwnhJEZ0lhfX-xdYKZRi3/17HS19-2004S1_Full_Datasheet.pdf"
+   },
+   {
+    "label": "NEMA frame chart (NEMA 17 31 mm spacing, Ø22 boss)",
+    "url": "https://jlcmc.com/blog/nema-stepper-motor-sizes"
+   },
+   {
+    "label": "17HS4401 40 mm body length",
+    "url": "https://www.datasheetcafe.com/17hs4401-datasheet-stepper-motor/"
+   }
+  ],
+  "reference": "Flange square, hole spacing, threads, pilot and shaft from the cited datasheets. End-cap/stack split, corner chamfers and connector housing are proportioned from typical motors (not standardised); mounting threads shown as tap-drill holes."
+ },
+ {
+  "slug": "maker-stepper-nema23-56mm",
+  "name": "NEMA 23 stepper motor, 56 mm body",
+  "family": "Hybrid stepper motors",
+  "standard": "NEMA ICS 16 frame size 23 (flange, pilot, shaft per maker datasheets)",
+  "category": "Maker",
+  "key": "56.4 mm square · 47.14 mm hole spacing · Ø38.1 pilot · Ø6.35 D-shaft · body 56 mm",
+  "keywords": "nema23 nema 23 stepper motor 1.8 degree hybrid bipolar 56mm 3d printer cnc 57mm 23hs",
+  "summary": "Two-phase hybrid stepper in a NEMA 23 frame with a 56 mm body: aluminium front and rear end caps around a black laminated stator stack, Ø38.1 mm pilot boss, Ø6.35 mm shaft with a 15 mm D-flat, 4 × Ø5 mm through-holes in a 5 mm flange, and 4 colour-coded leads through a grommet (cut short at 60 mm).",
+  "specs": [
+   [
+    "Frame",
+    "NEMA 23 (56.4 × 56.4 mm)"
+   ],
+   [
+    "Body length",
+    "56 mm"
+   ],
+   [
+    "Mounting holes",
+    "47.14 mm square spacing, 4 × Ø5 mm through-holes in a 5 mm flange"
+   ],
+   [
+    "Pilot boss",
+    "Ø38.1 × 1.6 mm"
+   ],
+   [
+    "Shaft",
+    "Ø6.35 mm × 21 mm from flange face"
+   ],
+   [
+    "D-flat",
+    "15 mm long, 0.5 mm deep (5.85 mm across flat)"
+   ],
+   [
+    "Electrical",
+    "2-phase, 200 steps/rev (1.8°) bipolar"
+   ],
+   [
+    "Lead exit",
+    "4 colour-coded leads through a grommet (cut short at 60 mm)"
+   ],
+   [
+    "Origin",
+    "Centre of the mounting face, shaft along +Z"
+   ]
+  ],
+  "tris": 2768,
+  "glb": "models/maker-stepper-nema23-56mm.glb",
+  "thumb": "thumbs/maker-stepper-nema23-56mm.jpg",
+  "orbit": "30deg 65deg auto",
+  "sources": [
+   {
+    "label": "NEMA 23 drawing (56.4 sq, 47.1±0.2 spacing, Ø5.0 holes, Ø38.1 pilot, Ø6.35 shaft)",
+    "url": "https://www.mouser.com/datasheet/3/229/1/HT23_553_RevK.PDF"
+   },
+   {
+    "label": "Pololu 57×76 mm NEMA 23 (6.35 mm D-shaft, 0.5 mm flat, 4 leads)",
+    "url": "https://pololu.com/product-info-merged/1478"
+   },
+   {
+    "label": "STEPPERONLINE 57×57×76 mm (21 mm shaft, 15 mm D-cut)",
+    "url": "https://www.omc-stepperonline.com/dual-shaft-nema-23-bipolar-1-9nm-269oz-in-2-8a-3-2v-57x57x76mm-4-wires-23hs30-2804d"
+   }
+  ],
+  "reference": "Flange square, hole spacing, threads, pilot and shaft from the cited datasheets. End-cap/stack split, corner chamfers and connector housing are proportioned from typical motors (not standardised); mounting threads shown as tap-drill holes."
+ },
+ {
+  "slug": "maker-stepper-nema23-76mm",
+  "name": "NEMA 23 stepper motor, 76 mm body",
+  "family": "Hybrid stepper motors",
+  "standard": "NEMA ICS 16 frame size 23 (flange, pilot, shaft per maker datasheets)",
+  "category": "Maker",
+  "key": "56.4 mm square · 47.14 mm hole spacing · Ø38.1 pilot · Ø6.35 D-shaft · body 76 mm",
+  "keywords": "nema23 nema 23 stepper motor 1.8 degree hybrid bipolar 76mm 3d printer cnc 57mm 23hs",
+  "summary": "Two-phase hybrid stepper in a NEMA 23 frame with a 76 mm body: aluminium front and rear end caps around a black laminated stator stack, Ø38.1 mm pilot boss, Ø6.35 mm shaft with a 15 mm D-flat, 4 × Ø5 mm through-holes in a 5 mm flange, and 4 colour-coded leads through a grommet (cut short at 60 mm).",
+  "specs": [
+   [
+    "Frame",
+    "NEMA 23 (56.4 × 56.4 mm)"
+   ],
+   [
+    "Body length",
+    "76 mm"
+   ],
+   [
+    "Mounting holes",
+    "47.14 mm square spacing, 4 × Ø5 mm through-holes in a 5 mm flange"
+   ],
+   [
+    "Pilot boss",
+    "Ø38.1 × 1.6 mm"
+   ],
+   [
+    "Shaft",
+    "Ø6.35 mm × 21 mm from flange face"
+   ],
+   [
+    "D-flat",
+    "15 mm long, 0.5 mm deep (5.85 mm across flat)"
+   ],
+   [
+    "Electrical",
+    "2-phase, 200 steps/rev (1.8°) bipolar"
+   ],
+   [
+    "Lead exit",
+    "4 colour-coded leads through a grommet (cut short at 60 mm)"
+   ],
+   [
+    "Origin",
+    "Centre of the mounting face, shaft along +Z"
+   ]
+  ],
+  "tris": 2768,
+  "glb": "models/maker-stepper-nema23-76mm.glb",
+  "thumb": "thumbs/maker-stepper-nema23-76mm.jpg",
+  "orbit": "30deg 65deg auto",
+  "sources": [
+   {
+    "label": "NEMA 23 drawing (56.4 sq, 47.1±0.2 spacing, Ø5.0 holes, Ø38.1 pilot, Ø6.35 shaft)",
+    "url": "https://www.mouser.com/datasheet/3/229/1/HT23_553_RevK.PDF"
+   },
+   {
+    "label": "Pololu 57×76 mm NEMA 23 (6.35 mm D-shaft, 0.5 mm flat, 4 leads)",
+    "url": "https://pololu.com/product-info-merged/1478"
+   },
+   {
+    "label": "STEPPERONLINE 57×57×76 mm (21 mm shaft, 15 mm D-cut)",
+    "url": "https://www.omc-stepperonline.com/dual-shaft-nema-23-bipolar-1-9nm-269oz-in-2-8a-3-2v-57x57x76mm-4-wires-23hs30-2804d"
+   }
+  ],
+  "reference": "Flange square, hole spacing, threads, pilot and shaft from the cited datasheets. End-cap/stack split, corner chamfers and connector housing are proportioned from typical motors (not standardised); mounting threads shown as tap-drill holes."
+ },
+ {
+  "name": "Drop-in T-nut M5 for 20-series slot",
+  "family": "Extrusion hardware",
+  "standard": "20-series 6 mm slot, M5 × 0.8 (ISO 68-1 thread)",
+  "key": "10.3 × 6 × 4.4 mm · M5×0.8 · fits 6 mm slot",
+  "keywords": "t-nut tee nut drop in m5 2020 slot 6 20 series extrusion nut post-assembly",
+  "summary": "Drop-in (post-assembly) tee nut for 20-series 6 mm slots: a 10.3 × 6 × 4.4 mm zinc-plated steel block with two rounded diagonal corners so it drops through the slot opening and turns 90° under the lips, and a true helical M5 × 0.8 thread.",
+  "specs": [
+   [
+    "Thread",
+    "M5 × 0.8"
+   ],
+   [
+    "Length (across slot)",
+    "10.3 mm"
+   ],
+   [
+    "Width",
+    "6.0 mm"
+   ],
+   [
+    "Height",
+    "4.4 mm"
+   ],
+   [
+    "Turn-in corners",
+    "R2.5 on one diagonal"
+   ],
+   [
+    "Material",
+    "Zinc-plated steel"
+   ],
+   [
+    "Origin",
+    "Thread axis, bottom face"
+   ]
+  ],
+  "orbit": "25deg 50deg auto",
+  "sources": [
+   {
+    "label": "Rat Rig drop-in tee nut M5, 20-series (6 × 10.3 × 4.4 mm)",
+    "url": "https://us.ratrig.com/parts/nuts/drop-in-tee-nut.html"
+   },
+   {
+    "label": "MISUMI 5 Series slot width 6",
+    "url": "https://uk.misumi-ec.com/vona2/detail/110302684010"
+   }
+  ],
+  "reference": "Overall 6 × 10.3 × 4.4 mm from the cited listing; thread to ISO 68-1; corner radius chosen so the half-diagonal (5.2 mm) clears the 11 mm T-chamber.",
+  "slug": "maker-tnut-dropin-m5-20series",
+  "tris": 3832,
+  "glb": "models/maker-tnut-dropin-m5-20series.glb",
+  "thumb": "thumbs/maker-tnut-dropin-m5-20series.jpg",
+  "category": "Maker"
+ },
+ {
+  "name": "2020 cast 90° corner bracket",
+  "family": "Extrusion hardware",
+  "standard": "20-series (6 mm slot) cast angle bracket",
+  "key": "20 × 20 × 17 mm · 2 × Ø5.5 holes · 4 mm slot tabs",
+  "keywords": "2020 corner bracket angle cast aluminium 90 degree l bracket 20 series extrusion connector",
+  "summary": "Die-cast aluminium 90° corner bracket for 20-series extrusion: two 3 mm legs 20 mm long, 17 mm wide, joined by two triangular side webs, with Ø5.5 mm M5 clearance holes and 4 mm keying tabs that sit in the slot.",
+  "specs": [
+   [
+    "Size",
+    "20 × 20 × 17 mm (+1.5 mm tabs)"
+   ],
+   [
+    "Leg thickness",
+    "3 mm"
+   ],
+   [
+    "Side webs",
+    "2 mm"
+   ],
+   [
+    "Holes",
+    "2 × Ø5.5 mm (M5)"
+   ],
+   [
+    "Slot tab",
+    "4 mm wide × 1.5 mm"
+   ],
+   [
+    "Material",
+    "Die-cast aluminium"
+   ],
+   [
+    "Origin",
+    "Outer corner of the L"
+   ]
+  ],
+  "orbit": "30deg 60deg auto",
+  "sources": [
+   {
+    "label": "Rat Rig / OpenBuilds cast 90° corner bracket, 20 × 20 × 17 mm, 4 mm slot tab",
+    "url": "https://us.ratrig.com/parts/brackets/openbuilds-cast-90-degree-corner-bracket.html"
+   },
+   {
+    "label": "MISUMI HFS5 bracket catalogue (cast corner brackets, Ø5.5 holes)",
+    "url": "https://mx.misumi-ec.com/en/pdf/fa/2019/2019_US_2702.pdf"
+   },
+   {
+    "label": "80/20 14054 connection angle 2020 × 20 × 17 die cast slot 6",
+    "url": "https://www.steinerelectric.com/Product/80-20-14054-CONNECTION-ANGLE-2020-X-20-X17-DIE-CAST-SLOT-6-ALU-FINISH-661202"
+   }
+  ],
+  "reference": "Overall 20 × 20 × 17 mm and 4 mm tab from the cited listing; Ø5.5 holes per MISUMI 20-series brackets; wall thicknesses proportioned (not published).",
+  "slug": "maker-corner-bracket-2020-cast",
+  "tris": 408,
+  "glb": "models/maker-corner-bracket-2020-cast.glb",
+  "thumb": "thumbs/maker-corner-bracket-2020-cast.jpg",
+  "category": "Maker"
+ },
+ {
+  "name": "GT2 16-tooth timing pulley, 5 mm bore",
+  "family": "Timing pulleys",
+  "standard": "GT2 / 2GT 2 mm pitch, 6 mm belt",
+  "key": "16T · P.D. 10.19 · O.D. 9.68 · Ø5 bore · 2 × M3 grub screws",
+  "keywords": "gt2 2gt pulley 16 tooth 16t 5mm bore timing belt 6mm 3d printer stepper",
+  "summary": "Aluminium GT2 timing pulley with 16 grooves at 2 mm pitch (pitch Ø10.19, outside Ø9.68 mm), 7 mm tooth width between two 1 mm flanges, Ø14 mm hub with two M3 grub screws at 90°, 5 mm bore.",
+  "specs": [
+   [
+    "Teeth",
+    "16"
+   ],
+   [
+    "Pitch",
+    "2 mm (GT2)"
+   ],
+   [
+    "Pitch diameter",
+    "10.19 mm"
+   ],
+   [
+    "Outside diameter",
+    "9.68 mm"
+   ],
+   [
+    "Groove",
+    "1.30 mm wide × 0.76 mm deep"
+   ],
+   [
+    "Tooth width",
+    "7 mm (6 mm belt)"
+   ],
+   [
+    "Flanges",
+    "Ø14 × 1.0 mm"
+   ],
+   [
+    "Hub",
+    "Ø14 × 7 mm"
+   ],
+   [
+    "Overall length",
+    "16 mm"
+   ],
+   [
+    "Bore",
+    "Ø5 mm"
+   ],
+   [
+    "Set screws",
+    "2 × M3 at 90°"
+   ],
+   [
+    "Origin",
+    "Bore axis, hub end face"
+   ]
+  ],
+  "orbit": "30deg 55deg auto",
+  "sources": [
+   {
+    "label": "MISUMI 2GT pulley table (P.D./O.D. 10.19/9.68 for 16T, 12.73/12.22 for 20T; A 7.0 for 6 mm belt; flange t1.0)",
+    "url": "https://mx.misumi-ec.com/en/pdf/fa/2019/2019_MX_1340.pdf"
+   },
+   {
+    "label": "GT2 20T 5 mm bore pulley (Ø16 hub, 17 mm long, 2 × M3 grub screws at 90°)",
+    "url": "https://amberspyglass.co.uk/store/timing-belt-pulley-20-tooth-6mm-wide-gt2-5mm-bore.html"
+   },
+   {
+    "label": "GT2 16T 5 mm bore pulley (~16 mm overall length, double flange, 2 set screws)",
+    "url": "https://ifuturetech.org/product/16-teeth-5mm-bore-gt2-timing-pulley-for-6mm-belt/"
+   }
+  ],
+  "reference": "P.D., O.D., 7.0 mm tooth width, 1.0 mm flange and groove width/depth from the MISUMI 2GT table; hub and overall length from common 5 mm-bore printer pulleys.",
+  "slug": "maker-gt2-pulley-16t-5mm",
+  "tris": 7564,
+  "glb": "models/maker-gt2-pulley-16t-5mm.glb",
+  "thumb": "thumbs/maker-gt2-pulley-16t-5mm.jpg",
+  "category": "Maker"
+ },
+ {
+  "name": "GT2 20-tooth timing pulley, 5 mm bore",
+  "family": "Timing pulleys",
+  "standard": "GT2 / 2GT 2 mm pitch, 6 mm belt",
+  "key": "20T · P.D. 12.73 · O.D. 12.22 · Ø5 bore · 2 × M3 grub screws",
+  "keywords": "gt2 2gt pulley 20 tooth 20t 5mm bore timing belt 6mm 3d printer stepper",
+  "summary": "Aluminium GT2 timing pulley with 20 grooves at 2 mm pitch (pitch Ø12.73, outside Ø12.22 mm), 7 mm tooth width between two 1 mm flanges, Ø16 mm hub with two M3 grub screws at 90°, 5 mm bore.",
+  "specs": [
+   [
+    "Teeth",
+    "20"
+   ],
+   [
+    "Pitch",
+    "2 mm (GT2)"
+   ],
+   [
+    "Pitch diameter",
+    "12.73 mm"
+   ],
+   [
+    "Outside diameter",
+    "12.22 mm"
+   ],
+   [
+    "Groove",
+    "1.30 mm wide × 0.76 mm deep"
+   ],
+   [
+    "Tooth width",
+    "7 mm (6 mm belt)"
+   ],
+   [
+    "Flanges",
+    "Ø16 × 1.0 mm"
+   ],
+   [
+    "Hub",
+    "Ø16 × 7 mm"
+   ],
+   [
+    "Overall length",
+    "16 mm"
+   ],
+   [
+    "Bore",
+    "Ø5 mm"
+   ],
+   [
+    "Set screws",
+    "2 × M3 at 90°"
+   ],
+   [
+    "Origin",
+    "Bore axis, hub end face"
+   ]
+  ],
+  "orbit": "30deg 55deg auto",
+  "sources": [
+   {
+    "label": "MISUMI 2GT pulley table (P.D./O.D. 10.19/9.68 for 16T, 12.73/12.22 for 20T; A 7.0 for 6 mm belt; flange t1.0)",
+    "url": "https://mx.misumi-ec.com/en/pdf/fa/2019/2019_MX_1340.pdf"
+   },
+   {
+    "label": "GT2 20T 5 mm bore pulley (Ø16 hub, 17 mm long, 2 × M3 grub screws at 90°)",
+    "url": "https://amberspyglass.co.uk/store/timing-belt-pulley-20-tooth-6mm-wide-gt2-5mm-bore.html"
+   },
+   {
+    "label": "GT2 16T 5 mm bore pulley (~16 mm overall length, double flange, 2 set screws)",
+    "url": "https://ifuturetech.org/product/16-teeth-5mm-bore-gt2-timing-pulley-for-6mm-belt/"
+   }
+  ],
+  "reference": "P.D., O.D., 7.0 mm tooth width, 1.0 mm flange and groove width/depth from the MISUMI 2GT table; hub and overall length from common 5 mm-bore printer pulleys.",
+  "slug": "maker-gt2-pulley-20t-5mm",
+  "tris": 9340,
+  "glb": "models/maker-gt2-pulley-20t-5mm.glb",
+  "thumb": "thumbs/maker-gt2-pulley-20t-5mm.jpg",
+  "category": "Maker"
+ },
+ {
+  "name": "LM8UU linear ball bushing",
+  "family": "Linear bearings",
+  "standard": "LM-UU series (JIS-style linear bushing), size 8",
+  "key": "Ø8 × Ø15 × 24 mm · ring grooves 17.5 mm apart · 4 ball rows",
+  "keywords": "lm8uu linear bearing bushing 8mm rod 3d printer ball bushing lm8",
+  "summary": "Linear ball bushing for an 8 mm shaft: hardened steel sleeve Ø15 × 24 mm with two retaining-ring grooves (17.5 mm over the grooves), black polymer ball retainer and four rows of loaded balls visible at the bore.",
+  "specs": [
+   [
+    "Shaft (inscribed)",
+    "Ø8 mm"
+   ],
+   [
+    "Outer diameter",
+    "Ø15 mm"
+   ],
+   [
+    "Length",
+    "24 mm"
+   ],
+   [
+    "Groove spacing B",
+    "17.5 mm"
+   ],
+   [
+    "Groove width",
+    "1.1 mm"
+   ],
+   [
+    "Groove diameter",
+    "Ø14.3 mm"
+   ],
+   [
+    "Ball rows",
+    "4"
+   ],
+   [
+    "Origin",
+    "Bearing centre, axis along Z"
+   ]
+  ],
+  "orbit": "60deg 70deg auto",
+  "sources": [
+   {
+    "label": "THK linear bushing LM 8 (d 8, D 15, L 24, L1 17.5, 4 ball rows)",
+    "url": "https://tech.thk.com/en/products/pdf/en_a04_044.pdf"
+   },
+   {
+    "label": "LM8UU 8 × 15 × 24 mm, 4 ball circuits",
+    "url": "https://www.ato.com/lm8uu-metric-size-linear-ball-bearings"
+   }
+  ],
+  "reference": "d, D, L, groove spacing and ball rows from THK LM 8 / LM8UU tables; groove width and diameter from the standard LM-UU table; recirculating return rows are hidden inside the sleeve and not modelled.",
+  "slug": "maker-lm8uu-linear-bearing",
+  "tris": 9776,
+  "glb": "models/maker-lm8uu-linear-bearing.glb",
+  "thumb": "thumbs/maker-lm8uu-linear-bearing.jpg",
+  "category": "Maker"
+ }
+]
