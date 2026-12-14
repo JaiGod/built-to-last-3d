@@ -575,7 +575,7 @@
   "category": "Sports",
   "key": "Ø42.67 mm (minimum) · 336 dimples · ≤45.93 g",
   "keywords": "golf ball dimples 336 42.67mm usga r&a",
-  "summary": "Golf ball at the minimum legal diameter with 336 real geometric dimples (3.52 mm across, 0.25 mm deep) in latitude rings on each half and a plain mould parting line at the equator. Dimple pattern is representative - the Rules fix size, weight and symmetry, not the pattern.",
+  "summary": "Golf ball at the minimum legal diameter with 336 real geometric dimples (3.60 mm across, 0.25 mm deep) in latitude rings on each half and a plain mould parting line at the equator. Dimple pattern is representative - the Rules fix size, weight and symmetry, not the pattern.",
   "specs": [
    [
     "Diameter",
@@ -587,11 +587,11 @@
    ],
    [
     "Dimples",
-    "336 (rings per half: [1, 6, 12, 18, 23, 27, 31, 33, 17])"
+    "336 (rings per half: [1, 6, 11, 16, 21, 24, 28, 30, 31])"
    ],
    [
     "Dimple diameter",
-    "3.52 mm"
+    "3.60 mm"
    ],
    [
     "Dimple depth",

@@ -1,0 +1,1243 @@
+[
+ {
+  "slug": "bike-tyre-700x25c",
+  "name": "700x25c road tyre on 17C rim",
+  "family": "Bicycle tyres on rims",
+  "standard": "ISO 5775 / ETRTO 25-622",
+  "category": "Bicycle",
+  "key": "ETRTO 25-622 · BSD 622 mm · rim 17 mm inner · ~672 mm OD",
+  "keywords": "bicycle tire tyre rim wheel etrto 25-622 622 bsd 700C / 29\" slick road clincher",
+  "summary": "700x25c road tyre on 17C rim: a clincher tyre seated on a hooked double-wall aluminium rim. Bead seat diameter 622 mm per ISO 5775; inner rim width 17 mm keeps the tyre within the 1.45-2x width guideline. Rim has 32 drilled spoke holes and a Presta valve hole; spokes, hub and tube are not modelled. Generic slick (no tread pattern, as on most road tyres) tread, no branding.",
+  "specs": [
+   [
+    "ISO / ETRTO size",
+    "25-622 (700C / 29\")"
+   ],
+   [
+    "Bead seat diameter (BSD)",
+    "622 mm"
+   ],
+   [
+    "Tyre section width",
+    "25 mm"
+   ],
+   [
+    "Approx. outside diameter",
+    "672 mm (BSD + 2 x width, nominal)"
+   ],
+   [
+    "Rim inner width",
+    "17 mm hooked"
+   ],
+   [
+    "Rim",
+    "double-wall box section, 6.0 mm hook flange (typical)"
+   ],
+   [
+    "Spoke holes",
+    "32 x Ø4.5 mm"
+   ],
+   [
+    "Valve hole",
+    "Ø6.5 mm (Presta)"
+   ],
+   [
+    "Tread",
+    "slick (no tread pattern, as on most road tyres)"
+   ],
+   [
+    "Origin",
+    "Wheel centre, axle along X"
+   ]
+  ],
+  "tris": 34420,
+  "glb": "models/bike-tyre-700x25c.glb",
+  "thumb": "thumbs/bike-tyre-700x25c.jpg",
+  "orbit": "-35deg 75deg auto",
+  "sources": [
+   {
+    "label": "Sheldon Brown - Tire sizing (ISO/ETRTO bead seat diameters)",
+    "url": "https://www.sheldonbrown.com/tire-sizing.html"
+   },
+   {
+    "label": "Park Tool - Tire, wheel and inner tube fit standards",
+    "url": "https://www.parktool.com/en-us/blog/repair-help/tire-wheel-and-inner-tube-fit-standards"
+   },
+   {
+    "label": "Continental - Tire/rim combinations per ETRTO",
+    "url": "https://www.continental-tires.com/tire-knowledge/tire-rim-combinations-etrto-standards/"
+   }
+  ],
+  "reference": "BSD from ISO 5775 (Sheldon Brown table); outside radius = rim radius + tyre width (Sheldon Brown); rim width from the 1.45-2.0 x guideline; valve bores 6.5 / 8.5 mm. Hook height, wall thickness and tread layout are typical, not standardised."
+ },
+ {
+  "slug": "bike-tyre-700x28c",
+  "name": "700x28c road tyre on 19C rim",
+  "family": "Bicycle tyres on rims",
+  "standard": "ISO 5775 / ETRTO 28-622",
+  "category": "Bicycle",
+  "key": "ETRTO 28-622 · BSD 622 mm · rim 19 mm inner · ~678 mm OD",
+  "keywords": "bicycle tire tyre rim wheel etrto 28-622 622 bsd 700C / 29\" slick road clincher",
+  "summary": "700x28c road tyre on 19C rim: a clincher tyre seated on a hooked double-wall aluminium rim. Bead seat diameter 622 mm per ISO 5775; inner rim width 19 mm keeps the tyre within the 1.45-2x width guideline. Rim has 32 drilled spoke holes and a Presta valve hole; spokes, hub and tube are not modelled. Generic slick (no tread pattern, as on most road tyres) tread, no branding.",
+  "specs": [
+   [
+    "ISO / ETRTO size",
+    "28-622 (700C / 29\")"
+   ],
+   [
+    "Bead seat diameter (BSD)",
+    "622 mm"
+   ],
+   [
+    "Tyre section width",
+    "28 mm"
+   ],
+   [
+    "Approx. outside diameter",
+    "678 mm (BSD + 2 x width, nominal)"
+   ],
+   [
+    "Rim inner width",
+    "19 mm hooked"
+   ],
+   [
+    "Rim",
+    "double-wall box section, 6.0 mm hook flange (typical)"
+   ],
+   [
+    "Spoke holes",
+    "32 x Ø4.5 mm"
+   ],
+   [
+    "Valve hole",
+    "Ø6.5 mm (Presta)"
+   ],
+   [
+    "Tread",
+    "slick (no tread pattern, as on most road tyres)"
+   ],
+   [
+    "Origin",
+    "Wheel centre, axle along X"
+   ]
+  ],
+  "tris": 34420,
+  "glb": "models/bike-tyre-700x28c.glb",
+  "thumb": "thumbs/bike-tyre-700x28c.jpg",
+  "orbit": "-35deg 75deg auto",
+  "sources": [
+   {
+    "label": "Sheldon Brown - Tire sizing (ISO/ETRTO bead seat diameters)",
+    "url": "https://www.sheldonbrown.com/tire-sizing.html"
+   },
+   {
+    "label": "Park Tool - Tire, wheel and inner tube fit standards",
+    "url": "https://www.parktool.com/en-us/blog/repair-help/tire-wheel-and-inner-tube-fit-standards"
+   },
+   {
+    "label": "Continental - Tire/rim combinations per ETRTO",
+    "url": "https://www.continental-tires.com/tire-knowledge/tire-rim-combinations-etrto-standards/"
+   }
+  ],
+  "reference": "BSD from ISO 5775 (Sheldon Brown table); outside radius = rim radius + tyre width (Sheldon Brown); rim width from the 1.45-2.0 x guideline; valve bores 6.5 / 8.5 mm. Hook height, wall thickness and tread layout are typical, not standardised."
+ },
+ {
+  "slug": "bike-tyre-700x32c",
+  "name": "700x32c road/touring tyre on 19C rim",
+  "family": "Bicycle tyres on rims",
+  "standard": "ISO 5775 / ETRTO 32-622",
+  "category": "Bicycle",
+  "key": "ETRTO 32-622 · BSD 622 mm · rim 19 mm inner · ~686 mm OD",
+  "keywords": "bicycle tire tyre rim wheel etrto 32-622 622 bsd 700C / 29\" slick road clincher",
+  "summary": "700x32c road/touring tyre on 19C rim: a clincher tyre seated on a hooked double-wall aluminium rim. Bead seat diameter 622 mm per ISO 5775; inner rim width 19 mm keeps the tyre within the 1.45-2x width guideline. Rim has 32 drilled spoke holes and a Presta valve hole; spokes, hub and tube are not modelled. Generic slick (no tread pattern, as on most road tyres) tread, no branding.",
+  "specs": [
+   [
+    "ISO / ETRTO size",
+    "32-622 (700C / 29\")"
+   ],
+   [
+    "Bead seat diameter (BSD)",
+    "622 mm"
+   ],
+   [
+    "Tyre section width",
+    "32 mm"
+   ],
+   [
+    "Approx. outside diameter",
+    "686 mm (BSD + 2 x width, nominal)"
+   ],
+   [
+    "Rim inner width",
+    "19 mm hooked"
+   ],
+   [
+    "Rim",
+    "double-wall box section, 6.0 mm hook flange (typical)"
+   ],
+   [
+    "Spoke holes",
+    "32 x Ø4.5 mm"
+   ],
+   [
+    "Valve hole",
+    "Ø6.5 mm (Presta)"
+   ],
+   [
+    "Tread",
+    "slick (no tread pattern, as on most road tyres)"
+   ],
+   [
+    "Origin",
+    "Wheel centre, axle along X"
+   ]
+  ],
+  "tris": 34420,
+  "glb": "models/bike-tyre-700x32c.glb",
+  "thumb": "thumbs/bike-tyre-700x32c.jpg",
+  "orbit": "-35deg 75deg auto",
+  "sources": [
+   {
+    "label": "Sheldon Brown - Tire sizing (ISO/ETRTO bead seat diameters)",
+    "url": "https://www.sheldonbrown.com/tire-sizing.html"
+   },
+   {
+    "label": "Park Tool - Tire, wheel and inner tube fit standards",
+    "url": "https://www.parktool.com/en-us/blog/repair-help/tire-wheel-and-inner-tube-fit-standards"
+   },
+   {
+    "label": "Continental - Tire/rim combinations per ETRTO",
+    "url": "https://www.continental-tires.com/tire-knowledge/tire-rim-combinations-etrto-standards/"
+   }
+  ],
+  "reference": "BSD from ISO 5775 (Sheldon Brown table); outside radius = rim radius + tyre width (Sheldon Brown); rim width from the 1.45-2.0 x guideline; valve bores 6.5 / 8.5 mm. Hook height, wall thickness and tread layout are typical, not standardised."
+ },
+ {
+  "slug": "bike-tyre-700x40c",
+  "name": "700x40c gravel tyre on 21C rim",
+  "family": "Bicycle tyres on rims",
+  "standard": "ISO 5775 / ETRTO 40-622",
+  "category": "Bicycle",
+  "key": "ETRTO 40-622 · BSD 622 mm · rim 21 mm inner · ~703 mm OD",
+  "keywords": "bicycle tire tyre rim wheel etrto 40-622 622 bsd 700C / 29\" gravel road clincher",
+  "summary": "700x40c gravel tyre on 21C rim: a clincher tyre seated on a hooked double-wall aluminium rim. Bead seat diameter 622 mm per ISO 5775; inner rim width 21 mm keeps the tyre within the 1.45-2x width guideline. Rim has 32 drilled spoke holes and a Presta valve hole; spokes, hub and tube are not modelled. Generic low, closely spaced gravel knobs tread, no branding.",
+  "specs": [
+   [
+    "ISO / ETRTO size",
+    "40-622 (700C / 29\")"
+   ],
+   [
+    "Bead seat diameter (BSD)",
+    "622 mm"
+   ],
+   [
+    "Tyre section width",
+    "40 mm"
+   ],
+   [
+    "Approx. outside diameter",
+    "703 mm (BSD + 2 x width, nominal)"
+   ],
+   [
+    "Rim inner width",
+    "21 mm hooked"
+   ],
+   [
+    "Rim",
+    "double-wall box section, 6.0 mm hook flange (typical)"
+   ],
+   [
+    "Spoke holes",
+    "32 x Ø4.5 mm"
+   ],
+   [
+    "Valve hole",
+    "Ø6.5 mm (Presta)"
+   ],
+   [
+    "Tread",
+    "low, closely spaced gravel knobs, 1.2 mm knobs"
+   ],
+   [
+    "Origin",
+    "Wheel centre, axle along X"
+   ]
+  ],
+  "tris": 50660,
+  "glb": "models/bike-tyre-700x40c.glb",
+  "thumb": "thumbs/bike-tyre-700x40c.jpg",
+  "orbit": "-35deg 75deg auto",
+  "sources": [
+   {
+    "label": "Sheldon Brown - Tire sizing (ISO/ETRTO bead seat diameters)",
+    "url": "https://www.sheldonbrown.com/tire-sizing.html"
+   },
+   {
+    "label": "Park Tool - Tire, wheel and inner tube fit standards",
+    "url": "https://www.parktool.com/en-us/blog/repair-help/tire-wheel-and-inner-tube-fit-standards"
+   },
+   {
+    "label": "Continental - Tire/rim combinations per ETRTO",
+    "url": "https://www.continental-tires.com/tire-knowledge/tire-rim-combinations-etrto-standards/"
+   }
+  ],
+  "reference": "BSD from ISO 5775 (Sheldon Brown table); outside radius = rim radius + tyre width (Sheldon Brown); rim width from the 1.45-2.0 x guideline; valve bores 6.5 / 8.5 mm. Hook height, wall thickness and tread layout are typical, not standardised."
+ },
+ {
+  "slug": "bike-tyre-29x2_3",
+  "name": "29 x 2.3 MTB tyre on 30 mm rim",
+  "family": "Bicycle tyres on rims",
+  "standard": "ISO 5775 / ETRTO 58-622",
+  "category": "Bicycle",
+  "key": "ETRTO 58-622 · BSD 622 mm · rim 30 mm inner · ~741 mm OD",
+  "keywords": "bicycle tire tyre rim wheel etrto 58-622 622 bsd 700C / 29\" mtb mtb clincher",
+  "summary": "29 x 2.3 MTB tyre on 30 mm rim: a clincher tyre seated on a hooked double-wall aluminium rim. Bead seat diameter 622 mm per ISO 5775; inner rim width 30 mm keeps the tyre within the 1.45-2x width guideline. Rim has 32 drilled spoke holes and a Presta valve hole; spokes, hub and tube are not modelled. Generic alternating centre / transition / shoulder knobs tread, no branding.",
+  "specs": [
+   [
+    "ISO / ETRTO size",
+    "58-622 (700C / 29\")"
+   ],
+   [
+    "Bead seat diameter (BSD)",
+    "622 mm"
+   ],
+   [
+    "Tyre section width",
+    "58 mm"
+   ],
+   [
+    "Approx. outside diameter",
+    "741 mm (BSD + 2 x width, nominal)"
+   ],
+   [
+    "Rim inner width",
+    "30 mm hooked"
+   ],
+   [
+    "Rim",
+    "double-wall box section, 6.0 mm hook flange (typical)"
+   ],
+   [
+    "Spoke holes",
+    "32 x Ø4.5 mm"
+   ],
+   [
+    "Valve hole",
+    "Ø6.5 mm (Presta)"
+   ],
+   [
+    "Tread",
+    "alternating centre / transition / shoulder knobs, 3.2 mm knobs"
+   ],
+   [
+    "Origin",
+    "Wheel centre, axle along X"
+   ]
+  ],
+  "tris": 54928,
+  "glb": "models/bike-tyre-29x2_3.glb",
+  "thumb": "thumbs/bike-tyre-29x2_3.jpg",
+  "orbit": "-35deg 75deg auto",
+  "sources": [
+   {
+    "label": "Sheldon Brown - Tire sizing (ISO/ETRTO bead seat diameters)",
+    "url": "https://www.sheldonbrown.com/tire-sizing.html"
+   },
+   {
+    "label": "Park Tool - Tire, wheel and inner tube fit standards",
+    "url": "https://www.parktool.com/en-us/blog/repair-help/tire-wheel-and-inner-tube-fit-standards"
+   },
+   {
+    "label": "Continental - Tire/rim combinations per ETRTO",
+    "url": "https://www.continental-tires.com/tire-knowledge/tire-rim-combinations-etrto-standards/"
+   }
+  ],
+  "reference": "BSD from ISO 5775 (Sheldon Brown table); outside radius = rim radius + tyre width (Sheldon Brown); rim width from the 1.45-2.0 x guideline; valve bores 6.5 / 8.5 mm. Hook height, wall thickness and tread layout are typical, not standardised."
+ },
+ {
+  "slug": "bike-tyre-27_5x2_25",
+  "name": "27.5 x 2.25 MTB tyre on 30 mm rim",
+  "family": "Bicycle tyres on rims",
+  "standard": "ISO 5775 / ETRTO 57-584",
+  "category": "Bicycle",
+  "key": "ETRTO 57-584 · BSD 584 mm · rim 30 mm inner · ~700 mm OD",
+  "keywords": "bicycle tire tyre rim wheel etrto 57-584 584 bsd 27.5\" / 650B mtb mtb clincher",
+  "summary": "27.5 x 2.25 MTB tyre on 30 mm rim: a clincher tyre seated on a hooked double-wall aluminium rim. Bead seat diameter 584 mm per ISO 5775; inner rim width 30 mm keeps the tyre within the 1.45-2x width guideline. Rim has 32 drilled spoke holes and a Presta valve hole; spokes, hub and tube are not modelled. Generic alternating centre / transition / shoulder knobs tread, no branding.",
+  "specs": [
+   [
+    "ISO / ETRTO size",
+    "57-584 (27.5\" / 650B)"
+   ],
+   [
+    "Bead seat diameter (BSD)",
+    "584 mm"
+   ],
+   [
+    "Tyre section width",
+    "57 mm"
+   ],
+   [
+    "Approx. outside diameter",
+    "700 mm (BSD + 2 x width, nominal)"
+   ],
+   [
+    "Rim inner width",
+    "30 mm hooked"
+   ],
+   [
+    "Rim",
+    "double-wall box section, 6.0 mm hook flange (typical)"
+   ],
+   [
+    "Spoke holes",
+    "32 x Ø4.5 mm"
+   ],
+   [
+    "Valve hole",
+    "Ø6.5 mm (Presta)"
+   ],
+   [
+    "Tread",
+    "alternating centre / transition / shoulder knobs, 3.0 mm knobs"
+   ],
+   [
+    "Origin",
+    "Wheel centre, axle along X"
+   ]
+  ],
+  "tris": 52456,
+  "glb": "models/bike-tyre-27_5x2_25.glb",
+  "thumb": "thumbs/bike-tyre-27_5x2_25.jpg",
+  "orbit": "-35deg 75deg auto",
+  "sources": [
+   {
+    "label": "Sheldon Brown - Tire sizing (ISO/ETRTO bead seat diameters)",
+    "url": "https://www.sheldonbrown.com/tire-sizing.html"
+   },
+   {
+    "label": "Park Tool - Tire, wheel and inner tube fit standards",
+    "url": "https://www.parktool.com/en-us/blog/repair-help/tire-wheel-and-inner-tube-fit-standards"
+   },
+   {
+    "label": "Continental - Tire/rim combinations per ETRTO",
+    "url": "https://www.continental-tires.com/tire-knowledge/tire-rim-combinations-etrto-standards/"
+   }
+  ],
+  "reference": "BSD from ISO 5775 (Sheldon Brown table); outside radius = rim radius + tyre width (Sheldon Brown); rim width from the 1.45-2.0 x guideline; valve bores 6.5 / 8.5 mm. Hook height, wall thickness and tread layout are typical, not standardised."
+ },
+ {
+  "slug": "bike-tyre-26x2_1",
+  "name": "26 x 2.1 MTB tyre on 28 mm rim",
+  "family": "Bicycle tyres on rims",
+  "standard": "ISO 5775 / ETRTO 54-559",
+  "category": "Bicycle",
+  "key": "ETRTO 54-559 · BSD 559 mm · rim 28 mm inner · ~669 mm OD",
+  "keywords": "bicycle tire tyre rim wheel etrto 54-559 559 bsd 26\" MTB mtb mtb clincher",
+  "summary": "26 x 2.1 MTB tyre on 28 mm rim: a clincher tyre seated on a hooked double-wall aluminium rim. Bead seat diameter 559 mm per ISO 5775; inner rim width 28 mm keeps the tyre within the 1.45-2x width guideline. Rim has 32 drilled spoke holes and a Schrader valve hole; spokes, hub and tube are not modelled. Generic alternating centre / transition / shoulder knobs tread, no branding.",
+  "specs": [
+   [
+    "ISO / ETRTO size",
+    "54-559 (26\" MTB)"
+   ],
+   [
+    "Bead seat diameter (BSD)",
+    "559 mm"
+   ],
+   [
+    "Tyre section width",
+    "54 mm"
+   ],
+   [
+    "Approx. outside diameter",
+    "669 mm (BSD + 2 x width, nominal)"
+   ],
+   [
+    "Rim inner width",
+    "28 mm hooked"
+   ],
+   [
+    "Rim",
+    "double-wall box section, 6.0 mm hook flange (typical)"
+   ],
+   [
+    "Spoke holes",
+    "32 x Ø4.5 mm"
+   ],
+   [
+    "Valve hole",
+    "Ø8.5 mm (Schrader)"
+   ],
+   [
+    "Tread",
+    "alternating centre / transition / shoulder knobs, 3.0 mm knobs"
+   ],
+   [
+    "Origin",
+    "Wheel centre, axle along X"
+   ]
+  ],
+  "tris": 50808,
+  "glb": "models/bike-tyre-26x2_1.glb",
+  "thumb": "thumbs/bike-tyre-26x2_1.jpg",
+  "orbit": "-35deg 75deg auto",
+  "sources": [
+   {
+    "label": "Sheldon Brown - Tire sizing (ISO/ETRTO bead seat diameters)",
+    "url": "https://www.sheldonbrown.com/tire-sizing.html"
+   },
+   {
+    "label": "Park Tool - Tire, wheel and inner tube fit standards",
+    "url": "https://www.parktool.com/en-us/blog/repair-help/tire-wheel-and-inner-tube-fit-standards"
+   },
+   {
+    "label": "Continental - Tire/rim combinations per ETRTO",
+    "url": "https://www.continental-tires.com/tire-knowledge/tire-rim-combinations-etrto-standards/"
+   }
+  ],
+  "reference": "BSD from ISO 5775 (Sheldon Brown table); outside radius = rim radius + tyre width (Sheldon Brown); rim width from the 1.45-2.0 x guideline; valve bores 6.5 / 8.5 mm. Hook height, wall thickness and tread layout are typical, not standardised."
+ },
+ {
+  "slug": "bike-tyre-20x1_75",
+  "name": "20 x 1.75 BMX/kids tyre on 25 mm rim",
+  "family": "Bicycle tyres on rims",
+  "standard": "ISO 5775 / ETRTO 47-406",
+  "category": "Bicycle",
+  "key": "ETRTO 47-406 · BSD 406 mm · rim 25 mm inner · ~502 mm OD",
+  "keywords": "bicycle tire tyre rim wheel etrto 47-406 406 bsd 20\" kid kid clincher",
+  "summary": "20 x 1.75 BMX/kids tyre on 25 mm rim: a clincher tyre seated on a hooked single-wall aluminium rim. Bead seat diameter 406 mm per ISO 5775; inner rim width 25 mm keeps the tyre within the 1.45-2x width guideline. Rim has 36 drilled spoke holes and a Schrader valve hole; spokes, hub and tube are not modelled. Generic block knobs tread, no branding.",
+  "specs": [
+   [
+    "ISO / ETRTO size",
+    "47-406 (20\")"
+   ],
+   [
+    "Bead seat diameter (BSD)",
+    "406 mm"
+   ],
+   [
+    "Tyre section width",
+    "47 mm"
+   ],
+   [
+    "Approx. outside diameter",
+    "502 mm (BSD + 2 x width, nominal)"
+   ],
+   [
+    "Rim inner width",
+    "25 mm hooked"
+   ],
+   [
+    "Rim",
+    "single-wall, 5.5 mm hook flange (typical)"
+   ],
+   [
+    "Spoke holes",
+    "36 x Ø4.5 mm"
+   ],
+   [
+    "Valve hole",
+    "Ø8.5 mm (Schrader)"
+   ],
+   [
+    "Tread",
+    "block knobs, 2.2 mm knobs"
+   ],
+   [
+    "Origin",
+    "Wheel centre, axle along X"
+   ]
+  ],
+  "tris": 32728,
+  "glb": "models/bike-tyre-20x1_75.glb",
+  "thumb": "thumbs/bike-tyre-20x1_75.jpg",
+  "orbit": "-35deg 75deg auto",
+  "sources": [
+   {
+    "label": "Sheldon Brown - Tire sizing (ISO/ETRTO bead seat diameters)",
+    "url": "https://www.sheldonbrown.com/tire-sizing.html"
+   },
+   {
+    "label": "Park Tool - Tire, wheel and inner tube fit standards",
+    "url": "https://www.parktool.com/en-us/blog/repair-help/tire-wheel-and-inner-tube-fit-standards"
+   },
+   {
+    "label": "Continental - Tire/rim combinations per ETRTO",
+    "url": "https://www.continental-tires.com/tire-knowledge/tire-rim-combinations-etrto-standards/"
+   }
+  ],
+  "reference": "BSD from ISO 5775 (Sheldon Brown table); outside radius = rim radius + tyre width (Sheldon Brown); rim width from the 1.45-2.0 x guideline; valve bores 6.5 / 8.5 mm. Hook height, wall thickness and tread layout are typical, not standardised."
+ },
+ {
+  "slug": "bike-tyre-16x1_95",
+  "name": "16 x 1.95 kids tyre on 25 mm rim",
+  "family": "Bicycle tyres on rims",
+  "standard": "ISO 5775 / ETRTO 50-305",
+  "category": "Bicycle",
+  "key": "ETRTO 50-305 · BSD 305 mm · rim 25 mm inner · ~407 mm OD",
+  "keywords": "bicycle tire tyre rim wheel etrto 50-305 305 bsd 16\" kid kid clincher",
+  "summary": "16 x 1.95 kids tyre on 25 mm rim: a clincher tyre seated on a hooked single-wall aluminium rim. Bead seat diameter 305 mm per ISO 5775; inner rim width 25 mm keeps the tyre within the 1.45-2x width guideline. Rim has 28 drilled spoke holes and a Schrader valve hole; spokes, hub and tube are not modelled. Generic block knobs tread, no branding.",
+  "specs": [
+   [
+    "ISO / ETRTO size",
+    "50-305 (16\")"
+   ],
+   [
+    "Bead seat diameter (BSD)",
+    "305 mm"
+   ],
+   [
+    "Tyre section width",
+    "50 mm"
+   ],
+   [
+    "Approx. outside diameter",
+    "407 mm (BSD + 2 x width, nominal)"
+   ],
+   [
+    "Rim inner width",
+    "25 mm hooked"
+   ],
+   [
+    "Rim",
+    "single-wall, 5.5 mm hook flange (typical)"
+   ],
+   [
+    "Spoke holes",
+    "28 x Ø4.5 mm"
+   ],
+   [
+    "Valve hole",
+    "Ø8.5 mm (Schrader)"
+   ],
+   [
+    "Tread",
+    "block knobs, 2.2 mm knobs"
+   ],
+   [
+    "Origin",
+    "Wheel centre, axle along X"
+   ]
+  ],
+  "tris": 27916,
+  "glb": "models/bike-tyre-16x1_95.glb",
+  "thumb": "thumbs/bike-tyre-16x1_95.jpg",
+  "orbit": "-35deg 75deg auto",
+  "sources": [
+   {
+    "label": "Sheldon Brown - Tire sizing (ISO/ETRTO bead seat diameters)",
+    "url": "https://www.sheldonbrown.com/tire-sizing.html"
+   },
+   {
+    "label": "Park Tool - Tire, wheel and inner tube fit standards",
+    "url": "https://www.parktool.com/en-us/blog/repair-help/tire-wheel-and-inner-tube-fit-standards"
+   },
+   {
+    "label": "Continental - Tire/rim combinations per ETRTO",
+    "url": "https://www.continental-tires.com/tire-knowledge/tire-rim-combinations-etrto-standards/"
+   }
+  ],
+  "reference": "BSD from ISO 5775 (Sheldon Brown table); outside radius = rim radius + tyre width (Sheldon Brown); rim width from the 1.45-2.0 x guideline; valve bores 6.5 / 8.5 mm. Hook height, wall thickness and tread layout are typical, not standardised."
+ },
+ {
+  "slug": "bike-valve-presta",
+  "name": "Presta valve stem (inner-tube valve)",
+  "family": "Bicycle valves",
+  "standard": "Presta / Sclaverand (6V1 body, 5V2 tip)",
+  "category": "Bicycle",
+  "key": "Ø6 mm stem · 6V1 (6 x 0.8) body thread · 5V2 tip · 6.5 mm rim bore",
+  "keywords": "presta valve stem french sclaverand inner tube 6mm road bike valve lock nut",
+  "summary": "Presta valve as it sits on an inner tube: rubber tube patch, Ø6 mm stem with the 6V1 (6 x 0.8 mm) body thread, the 5V2 tip thread the dust cap screws onto, the thin plunger with its knurled lock nut, and a knurled rim nut. Cap removed. Fits a 6.5 mm rim hole.",
+  "specs": [
+   [
+    "Stem diameter",
+    "6 mm"
+   ],
+   [
+    "Body thread",
+    "6V1 - 6 x 0.80 mm (helical, modelled)"
+   ],
+   [
+    "Tip thread",
+    "5V2 - 5.2 x 1.058 mm (12-24 tpi)"
+   ],
+   [
+    "Rim hole",
+    "6.5 mm"
+   ],
+   [
+    "Height above tube",
+    "58 mm (typical 40 mm class stem)"
+   ],
+   [
+    "Nuts",
+    "Knurled rim nut and plunger lock nut, typical sizes"
+   ],
+   [
+    "Origin",
+    "Base of the tube patch, stem along +Z"
+   ]
+  ],
+  "tris": 21204,
+  "glb": "models/bike-valve-presta.glb",
+  "thumb": "thumbs/bike-valve-presta.jpg",
+  "orbit": "20deg 70deg auto",
+  "sources": [
+   {
+    "label": "Wikipedia - Presta valve (6 mm stem, 6V1 body, 5V2 tip)",
+    "url": "https://en.wikipedia.org/wiki/Presta_valve"
+   },
+   {
+    "label": "Threading Tools Guide - bicycle valve threads (Schrader 7.7 mm x 32, Presta rim bore 6.5 mm)",
+    "url": "https://threadingtoolsguide.com/en/?p=8799"
+   },
+   {
+    "label": "Park Tool - Tire, wheel and inner tube fit standards",
+    "url": "https://www.parktool.com/en-us/blog/repair-help/tire-wheel-and-inner-tube-fit-standards"
+   }
+  ],
+  "reference": "Wikipedia Presta valve: 6 mm stem, 6V1 body 6 x 0.80 mm, 5V2 tip 5.2 x 1.058 mm; Presta rim bore 6.5 mm. Nut and plunger shapes typical."
+ },
+ {
+  "slug": "bike-valve-schrader",
+  "name": "Schrader valve stem (inner-tube valve)",
+  "family": "Bicycle valves",
+  "standard": "Schrader / American valve (8V1)",
+  "category": "Bicycle",
+  "key": "Ø8 mm class stem · 7.7 mm x 32 tpi thread · 8.5 mm rim bore",
+  "keywords": "schrader valve stem american car valve inner tube 8mm mtb bmx kids bike valve",
+  "summary": "Schrader valve as moulded into an inner tube: rubber tube patch and collar, brass stem with the 7.7 mm x 32 tpi external thread (same as car valves) and the spring-loaded core pin recessed in the mouth. Cap removed. Fits an 8.5 mm rim hole.",
+  "specs": [
+   [
+    "Stem diameter",
+    "8 mm class (7.7 mm thread major)"
+   ],
+   [
+    "Thread",
+    "7.7 mm x 32 tpi (8V1), helical, modelled"
+   ],
+   [
+    "Rim hole",
+    "8.5 mm"
+   ],
+   [
+    "Height above tube",
+    "35 mm"
+   ],
+   [
+    "Core",
+    "Recessed centre pin"
+   ],
+   [
+    "Origin",
+    "Base of the tube patch, stem along +Z"
+   ]
+  ],
+  "tris": 17302,
+  "glb": "models/bike-valve-schrader.glb",
+  "thumb": "thumbs/bike-valve-schrader.jpg",
+  "orbit": "20deg 70deg auto",
+  "sources": [
+   {
+    "label": "Wikipedia - Schrader valve (8 mm stem)",
+    "url": "https://en.wikipedia.org/wiki/Schrader_valve"
+   },
+   {
+    "label": "Threading Tools Guide - bicycle valve threads (Schrader 7.7 mm x 32, Presta rim bore 6.5 mm)",
+    "url": "https://threadingtoolsguide.com/en/?p=8799"
+   },
+   {
+    "label": "Park Tool - Tire, wheel and inner tube fit standards",
+    "url": "https://www.parktool.com/en-us/blog/repair-help/tire-wheel-and-inner-tube-fit-standards"
+   }
+  ],
+  "reference": "Wikipedia Schrader valve: 8 mm stem; Threading Tools Guide: external thread 7.7 mm x 32; Park Tool: 8.5 mm (11/32\") rim hole."
+ },
+ {
+  "slug": "bike-chain-half-x-eighth-20l",
+  "name": "Single-speed chain 1/2\" x 1/8\" (20 links)",
+  "family": "Bicycle chains",
+  "standard": "ISO 9633 081 C (ISO 606 081) - 1/2\" x 1/8\"",
+  "category": "Bicycle",
+  "key": "p 12.7 · b1 3.3 · roller 7.75 · pin 3.66 · 8.5 mm wide",
+  "keywords": "bicycle chain single speed 1/2 x 1/8 bmx fixie track coaster brake 081 iso 9633",
+  "summary": "Twenty-link straight run of single-speed bicycle chain (10 inner + 10 outer links): figure-8 plates, rollers, bushings and riveted pins at ISO 9633 081 C dimensions. Ends at an outer link (bare pin). The industrial ISO 606 08B-1 chain is a different, wider chain; 1/2\" x 1/8\" cycle chain is ISO 9633 081.",
+  "specs": [
+   [
+    "Pitch",
+    "12.7 mm (1/2\")"
+   ],
+   [
+    "Inner width b1",
+    "3.3 mm min"
+   ],
+   [
+    "Roller diameter d1",
+    "7.75 mm"
+   ],
+   [
+    "Pin diameter d2",
+    "3.66 mm"
+   ],
+   [
+    "Plate height",
+    "9.9 mm"
+   ],
+   [
+    "Plate thickness",
+    "1.0 mm"
+   ],
+   [
+    "Width over pins",
+    "8.5 mm (ISO max 10.2 mm)"
+   ],
+   [
+    "Segment",
+    "20 links = 254 mm"
+   ],
+   [
+    "Origin",
+    "Centre of first roller, chain along +X, pins along Y"
+   ]
+  ],
+  "tris": 30880,
+  "glb": "models/bike-chain-half-x-eighth-20l.glb",
+  "thumb": "thumbs/bike-chain-half-x-eighth-20l.jpg",
+  "orbit": "15deg 60deg auto",
+  "sources": [
+   {
+    "label": "ISO 9633:2001 Cycle chains - Table 1 (081 C / 082 C)",
+    "url": "https://cdn.standards.iteh.ai/samples/23532/453a19f1116949d1932b9444b8c54516/ISO-9633-2001.pdf"
+   },
+   {
+    "label": "iwis - roller chain 081 data sheet",
+    "url": "https://iwis.com/en-en/print-product/3349"
+   },
+   {
+    "label": "BikeGremlin - Bicycle drive chain dimension standards",
+    "url": "https://bike.bikegremlin.com/3555/bicycle-drive-chain-dimension-standards/"
+   }
+  ],
+  "reference": "ISO 9633:2001 Table 1, chain 081 C: pitch 12.7, roller 7.75, pin 3.66, bush bore 3.69, plate depth 9.9, width over pins max 10.2; plate thickness 1.0 mm (iwis 081)."
+ },
+ {
+  "slug": "bike-chain-half-x-3-32-20l",
+  "name": "Derailleur chain 1/2\" x 3/32\" (20 links)",
+  "family": "Bicycle chains",
+  "standard": "ISO 9633 082 C type II - 1/2\" x 3/32\"",
+  "category": "Bicycle",
+  "key": "p 12.7 · b1 2.38 · roller 7.75 · pin 3.66 · 7.28 mm wide",
+  "keywords": "bicycle chain derailleur 3/32 6 7 8 speed 082 iso 9633 narrow",
+  "summary": "Twenty-link straight run of 3/32\" derailleur chain (6/7/8-speed class) at ISO 9633 082 C type II dimensions: 8.7 mm plates, 2.38 mm inner width, 7.75 mm rollers, 3.66 mm pins. Nickel outer plates, grey inner links; shift ramps not modelled.",
+  "specs": [
+   [
+    "Pitch",
+    "12.7 mm (1/2\")"
+   ],
+   [
+    "Inner width b1",
+    "2.38 mm min"
+   ],
+   [
+    "Roller diameter d1",
+    "7.75 mm"
+   ],
+   [
+    "Pin diameter d2",
+    "3.66 mm"
+   ],
+   [
+    "Plate height",
+    "8.7 mm"
+   ],
+   [
+    "Plate thickness",
+    "1.0 mm"
+   ],
+   [
+    "Width over pins",
+    "7.28 mm (ISO max 7.4 mm)"
+   ],
+   [
+    "Segment",
+    "20 links = 254 mm"
+   ],
+   [
+    "Origin",
+    "Centre of first roller, chain along +X, pins along Y"
+   ]
+  ],
+  "tris": 30880,
+  "glb": "models/bike-chain-half-x-3-32-20l.glb",
+  "thumb": "thumbs/bike-chain-half-x-3-32-20l.jpg",
+  "orbit": "15deg 60deg auto",
+  "sources": [
+   {
+    "label": "ISO 9633:2001 Cycle chains - Table 1 (081 C / 082 C)",
+    "url": "https://cdn.standards.iteh.ai/samples/23532/453a19f1116949d1932b9444b8c54516/ISO-9633-2001.pdf"
+   },
+   {
+    "label": "BikeGremlin - Bicycle drive chain dimension standards",
+    "url": "https://bike.bikegremlin.com/3555/bicycle-drive-chain-dimension-standards/"
+   },
+   {
+    "label": "ISO 9633:2001 Cycle chains - Table 1 (081 C / 082 C)",
+    "url": "https://cdn.standards.iteh.ai/samples/23532/453a19f1116949d1932b9444b8c54516/ISO-9633-2001.pdf"
+   }
+  ],
+  "reference": "ISO 9633:2001 Table 1, chain 082 C: pitch 12.7, roller 7.75, pin 3.66, bush bore 3.69, plate depth 8.7, width over pins max 7.4; plate thickness 1.0 mm (iwis 081)."
+ },
+ {
+  "slug": "bike-bb-cup-bsa68-drive",
+  "name": "BSA 68 mm bottom bracket cup (drive side, 24 mm spindle)",
+  "family": "Bicycle bottom brackets",
+  "standard": "BSA / English / ISO 1.370\" x 24 TPI, 68 mm shell",
+  "category": "Bicycle",
+  "key": "1.370\" x 24 TPI left-hand · 16 notches 44.5/42.7 mm · 24x37x7 bearing",
+  "keywords": "bottom bracket cup bsa english threaded 68mm 1.370 x 24 tpi external bearing hollowtech 24mm drive side left hand",
+  "summary": "Drive-side external-bearing cup for a BSA (English) threaded 68 mm shell: 1.370\" x 24 TPI left-hand helical thread (modelled), 16-notch wrench flats for the standard external-cup tool, and a 24 x 37 x 7 mm sealed bearing. Black anodised aluminium, no branding.",
+  "specs": [
+   [
+    "Thread",
+    "1.370\" (34.80 mm) x 24 TPI, left-hand (drive side)"
+   ],
+   [
+    "Shell",
+    "68 mm BSA"
+   ],
+   [
+    "Thread length",
+    "12.5 mm (typical)"
+   ],
+   [
+    "Tool interface",
+    "16 notches, Ø44.5 mm over / Ø42.7 mm in notch"
+   ],
+   [
+    "Bearing",
+    "24 x 37 x 7 mm (MR2437 class)"
+   ],
+   [
+    "Spindle",
+    "24 mm"
+   ],
+   [
+    "Origin",
+    "Shell face (flange underside), thread toward -Z"
+   ]
+  ],
+  "tris": 21192,
+  "glb": "models/bike-bb-cup-bsa68-drive.glb",
+  "thumb": "thumbs/bike-bb-cup-bsa68-drive.jpg",
+  "orbit": "25deg 60deg auto",
+  "sources": [
+   {
+    "label": "Sheldon Brown - Threaded bottom bracket crib sheet (BSA 1.370\" x 24 tpi)",
+    "url": "https://www.sheldonbrown.com/cribsheet-bottombrackets.html"
+   },
+   {
+    "label": "Park Tool BBT-9 - 16-notch external cups, 44-45 mm / 42.7 mm",
+    "url": "https://www.parktool.com/en-us/product/bottom-bracket-tool-bbt-9"
+   },
+   {
+    "label": "Enduro MR 2437 external BB bearing 24 x 37 x 7 mm",
+    "url": "https://99bikes.com.au/products/enduro-mr-2437-llu-llb-a5-abec-5-radial-bb-brng-24-x-37-x-7mm"
+   }
+  ],
+  "reference": "Sheldon Brown: BSA 1.370\" x 24 tpi (34.8 x 1.06 mm), 68 mm shell, fixed (drive) cup left-threaded; Park BBT-9: 16 notches, 44-45 mm / 42.7 mm; Enduro MR2437 24 x 37 x 7 bearing. Housing height and sleeve bore are typical."
+ },
+ {
+  "slug": "bike-qr-skewer-100",
+  "name": "Quick-release skewer, 100 mm front hub",
+  "family": "Bicycle quick-release skewers",
+  "standard": "5 mm QR, 100 mm over-locknut spacing",
+  "category": "Bicycle",
+  "key": "Ø5 mm rod · M5 x 0.8 x 22 mm thread · 138 mm rod · 100 mm hub",
+  "keywords": "quick release skewer qr 100mm front wheel 5mm m5 cam lever hub axle bicycle",
+  "summary": "External-cam quick-release skewer for a 100 mm front hub, shown closed: Ø5 mm steel rod with a helical M5 x 0.8 thread over 22 mm, fluted adjusting nut, the two conical springs (small end toward the hub) and an aluminium cam head with a curved lever.",
+  "specs": [
+   [
+    "Hub spacing (OLD)",
+    "100 mm"
+   ],
+   [
+    "Rod",
+    "Ø5 mm x 138 mm"
+   ],
+   [
+    "Thread",
+    "M5 x 0.8, 22 mm long (modelled helix)"
+   ],
+   [
+    "Clamp gap shown",
+    "110 mm (hub + 2 x 5 mm dropouts)"
+   ],
+   [
+    "Springs",
+    "2 x conical, 1 mm wire (typical)"
+   ],
+   [
+    "Nut / lever",
+    "Typical shapes, Ø17 mm nut, ~60 mm lever"
+   ],
+   [
+    "Origin",
+    "Rod tip, rod along +X, lever toward +Z"
+   ]
+  ],
+  "tris": 17042,
+  "glb": "models/bike-qr-skewer-100.glb",
+  "thumb": "thumbs/bike-qr-skewer-100.jpg",
+  "orbit": "-30deg 65deg auto",
+  "sources": [
+   {
+    "label": "DT Swiss RWS 5 mm - M5 x 0.8 thread, 22 mm thread length",
+    "url": "https://dtswiss.com/en/products/hubs-rws/rws/5-mm"
+   },
+   {
+    "label": "Rivendell - QR skewers (173 mm listed length for 135 mm spacing)",
+    "url": "https://rivbike.com/products/quick-release-skewers-shimano"
+   },
+   {
+    "label": "Chain Reaction Cycles - Quick release buying guide (5 mm, two springs)",
+    "url": "https://hub.chainreactioncycles.com/buying-guides/wheels-and-tyres/quick-releases-buying-guide/"
+   }
+  ],
+  "reference": "DT Swiss 5 mm QR: M5 x 0.8, 22 mm thread; Rivendell: 173 mm listed length for 135 mm spacing (front rod set 35 mm over 100 mm by the same allowance); CRC: 5 mm skewers with two springs. Nut, head and lever shapes are typical, not standardised."
+ },
+ {
+  "slug": "bike-qr-skewer-135",
+  "name": "Quick-release skewer, 135 mm rear hub",
+  "family": "Bicycle quick-release skewers",
+  "standard": "5 mm QR, 135 mm over-locknut spacing",
+  "category": "Bicycle",
+  "key": "Ø5 mm rod · M5 x 0.8 x 22 mm thread · 173 mm rod · 135 mm hub",
+  "keywords": "quick release skewer qr 135mm rear wheel 5mm m5 cam lever hub axle bicycle",
+  "summary": "External-cam quick-release skewer for a 135 mm rear hub, shown closed: Ø5 mm steel rod with a helical M5 x 0.8 thread over 22 mm, fluted adjusting nut, the two conical springs (small end toward the hub) and an aluminium cam head with a curved lever.",
+  "specs": [
+   [
+    "Hub spacing (OLD)",
+    "135 mm"
+   ],
+   [
+    "Rod",
+    "Ø5 mm x 173 mm"
+   ],
+   [
+    "Thread",
+    "M5 x 0.8, 22 mm long (modelled helix)"
+   ],
+   [
+    "Clamp gap shown",
+    "145 mm (hub + 2 x 5 mm dropouts)"
+   ],
+   [
+    "Springs",
+    "2 x conical, 1 mm wire (typical)"
+   ],
+   [
+    "Nut / lever",
+    "Typical shapes, Ø17 mm nut, ~60 mm lever"
+   ],
+   [
+    "Origin",
+    "Rod tip, rod along +X, lever toward +Z"
+   ]
+  ],
+  "tris": 17042,
+  "glb": "models/bike-qr-skewer-135.glb",
+  "thumb": "thumbs/bike-qr-skewer-135.jpg",
+  "orbit": "-30deg 65deg auto",
+  "sources": [
+   {
+    "label": "DT Swiss RWS 5 mm - M5 x 0.8 thread, 22 mm thread length",
+    "url": "https://dtswiss.com/en/products/hubs-rws/rws/5-mm"
+   },
+   {
+    "label": "Rivendell - QR skewers (173 mm listed length for 135 mm spacing)",
+    "url": "https://rivbike.com/products/quick-release-skewers-shimano"
+   },
+   {
+    "label": "Chain Reaction Cycles - Quick release buying guide (5 mm, two springs)",
+    "url": "https://hub.chainreactioncycles.com/buying-guides/wheels-and-tyres/quick-releases-buying-guide/"
+   }
+  ],
+  "reference": "DT Swiss 5 mm QR: M5 x 0.8, 22 mm thread; Rivendell: 173 mm listed length for 135 mm spacing (front rod set 35 mm over 100 mm by the same allowance); CRC: 5 mm skewers with two springs. Nut, head and lever shapes are typical, not standardised."
+ },
+ {
+  "slug": "bike-bar-flat-400-25_4",
+  "name": "Straight flat handlebar, 400 mm, 25.4 mm clamp",
+  "family": "Bicycle handlebars",
+  "standard": "25.4 mm (1\") ISO standard clamp, 22.2 mm grip",
+  "category": "Bicycle",
+  "key": "400 mm wide · Ø25.4 mm clamp · Ø22.2 mm grips · 0° rise/sweep",
+  "keywords": "handlebar flat bar straight 25.4mm clamp 22.2mm grip 400mm mtb city bmx kids bike bar",
+  "summary": "Zero-rise, zero-sweep straight handlebar 400 mm wide: Ø25.4 mm stem-clamp section 55 mm wide, tapering over 14 mm to the standard Ø22.2 mm grip/control diameter, hollow tube with open ends. Aluminium, no graphics.",
+  "specs": [
+   [
+    "Width",
+    "400 mm"
+   ],
+   [
+    "Clamp diameter",
+    "25.4 mm"
+   ],
+   [
+    "Grip diameter",
+    "22.2 mm (7/8\")"
+   ],
+   [
+    "Clamp section",
+    "55 mm (typical)"
+   ],
+   [
+    "Taper length",
+    "14 mm each side (typical)"
+   ],
+   [
+    "Wall",
+    "1.8 mm clamp / 1.8 mm grip (typical)"
+   ],
+   [
+    "Rise / sweep",
+    "0 / 0°"
+   ],
+   [
+    "Origin",
+    "Bar centre, bar along X"
+   ]
+  ],
+  "tris": 11008,
+  "glb": "models/bike-bar-flat-400-25_4.glb",
+  "thumb": "thumbs/bike-bar-flat-400-25_4.jpg",
+  "orbit": "-20deg 70deg auto",
+  "sources": [
+   {
+    "label": "Sheldon Brown - Handlebar & stem dimension crib sheet",
+    "url": "https://www.sheldonbrown.com/cribsheet-handlebars.html"
+   },
+   {
+    "label": "BikeGremlin - Bicycle handlebar dimension standards (25.4/31.8/35, 22.2 grip)",
+    "url": "https://bike.bikegremlin.com/3784/bicycle-handlebar-dimension-standards/"
+   }
+  ],
+  "reference": "Sheldon Brown / BikeGremlin: flat-bar grip area 22.2 mm; clamp 25.4 (ISO), 31.8 (oversized), 35 mm. Clamp-section width, taper and wall thickness are typical."
+ },
+ {
+  "slug": "bike-bar-flat-400-31_8",
+  "name": "Straight flat handlebar, 400 mm, 31.8 mm clamp",
+  "family": "Bicycle handlebars",
+  "standard": "31.8 mm (1-1/4\") oversized clamp, 22.2 mm grip",
+  "category": "Bicycle",
+  "key": "400 mm wide · Ø31.8 mm clamp · Ø22.2 mm grips · 0° rise/sweep",
+  "keywords": "handlebar flat bar straight 31.8mm clamp 22.2mm grip 400mm mtb city bmx kids bike bar",
+  "summary": "Zero-rise, zero-sweep straight handlebar 400 mm wide: Ø31.8 mm stem-clamp section 70 mm wide, tapering over 55 mm to the standard Ø22.2 mm grip/control diameter, hollow tube with open ends. Aluminium, no graphics.",
+  "specs": [
+   [
+    "Width",
+    "400 mm"
+   ],
+   [
+    "Clamp diameter",
+    "31.8 mm"
+   ],
+   [
+    "Grip diameter",
+    "22.2 mm (7/8\")"
+   ],
+   [
+    "Clamp section",
+    "70 mm (typical)"
+   ],
+   [
+    "Taper length",
+    "55 mm each side (typical)"
+   ],
+   [
+    "Wall",
+    "2.0 mm clamp / 1.8 mm grip (typical)"
+   ],
+   [
+    "Rise / sweep",
+    "0 / 0°"
+   ],
+   [
+    "Origin",
+    "Bar centre, bar along X"
+   ]
+  ],
+  "tris": 11008,
+  "glb": "models/bike-bar-flat-400-31_8.glb",
+  "thumb": "thumbs/bike-bar-flat-400-31_8.jpg",
+  "orbit": "-20deg 70deg auto",
+  "sources": [
+   {
+    "label": "Sheldon Brown - Handlebar & stem dimension crib sheet",
+    "url": "https://www.sheldonbrown.com/cribsheet-handlebars.html"
+   },
+   {
+    "label": "BikeGremlin - Bicycle handlebar dimension standards (25.4/31.8/35, 22.2 grip)",
+    "url": "https://bike.bikegremlin.com/3784/bicycle-handlebar-dimension-standards/"
+   }
+  ],
+  "reference": "Sheldon Brown / BikeGremlin: flat-bar grip area 22.2 mm; clamp 25.4 (ISO), 31.8 (oversized), 35 mm. Clamp-section width, taper and wall thickness are typical."
+ },
+ {
+  "slug": "bike-bar-flat-400-35",
+  "name": "Straight flat handlebar, 400 mm, 35 mm clamp",
+  "family": "Bicycle handlebars",
+  "standard": "35 mm (1-3/8\") clamp, 22.2 mm grip",
+  "category": "Bicycle",
+  "key": "400 mm wide · Ø35 mm clamp · Ø22.2 mm grips · 0° rise/sweep",
+  "keywords": "handlebar flat bar straight 35mm clamp 22.2mm grip 400mm mtb city bmx kids bike bar",
+  "summary": "Zero-rise, zero-sweep straight handlebar 400 mm wide: Ø35 mm stem-clamp section 80 mm wide, tapering over 60 mm to the standard Ø22.2 mm grip/control diameter, hollow tube with open ends. Aluminium, no graphics.",
+  "specs": [
+   [
+    "Width",
+    "400 mm"
+   ],
+   [
+    "Clamp diameter",
+    "35 mm"
+   ],
+   [
+    "Grip diameter",
+    "22.2 mm (7/8\")"
+   ],
+   [
+    "Clamp section",
+    "80 mm (typical)"
+   ],
+   [
+    "Taper length",
+    "60 mm each side (typical)"
+   ],
+   [
+    "Wall",
+    "2.0 mm clamp / 1.8 mm grip (typical)"
+   ],
+   [
+    "Rise / sweep",
+    "0 / 0°"
+   ],
+   [
+    "Origin",
+    "Bar centre, bar along X"
+   ]
+  ],
+  "tris": 11008,
+  "glb": "models/bike-bar-flat-400-35.glb",
+  "thumb": "thumbs/bike-bar-flat-400-35.jpg",
+  "orbit": "-20deg 70deg auto",
+  "sources": [
+   {
+    "label": "Sheldon Brown - Handlebar & stem dimension crib sheet",
+    "url": "https://www.sheldonbrown.com/cribsheet-handlebars.html"
+   },
+   {
+    "label": "BikeGremlin - Bicycle handlebar dimension standards (25.4/31.8/35, 22.2 grip)",
+    "url": "https://bike.bikegremlin.com/3784/bicycle-handlebar-dimension-standards/"
+   }
+  ],
+  "reference": "Sheldon Brown / BikeGremlin: flat-bar grip area 22.2 mm; clamp 25.4 (ISO), 31.8 (oversized), 35 mm. Clamp-section width, taper and wall thickness are typical."
+ }
+]
