@@ -1,0 +1,811 @@
+[
+ {
+  "slug": "safety-abc-2_5lb",
+  "name": "2.5 lb ABC dry chemical extinguisher",
+  "family": "Fire & life safety",
+  "standard": "Spec basis: manufacturer spec sheet (stored-pressure ABC)",
+  "category": "Safety",
+  "key": "2.5 lb ABC · H 362 mm · Ø82.5 mm cylinder",
+  "keywords": "fire extinguisher 2.5 lb abc dry chemical stored pressure monoammonium phosphate gauge pin hose nozzle",
+  "summary": "Stored-pressure multipurpose dry chemical extinguisher (2.5 lb class). Red cylinder with a blank instruction label, squeeze-grip valve with carry handle, lever, pivot pin, ring pin with tamper seal and a pressure gauge with green operable arc, with a short nozzle straight on the valve.",
+  "specs": [
+   [
+    "Agent",
+    "Monoammonium phosphate (ABC) dry chemical"
+   ],
+   [
+    "Capacity",
+    "2.5 lb"
+   ],
+   [
+    "Overall height",
+    "362.2 mm (14.26 in)"
+   ],
+   [
+    "Cylinder diameter",
+    "82.5 mm (3.25 in)"
+   ],
+   [
+    "Valve",
+    "Squeeze-grip, metal lever/handle, ring pin + tamper seal, pressure gauge"
+   ],
+   [
+    "Discharge",
+    "Nozzle on valve (no hose)"
+   ],
+   [
+    "Origin",
+    "Cylinder base at z=0; gauge/label face -Y"
+   ],
+   [
+    "Modelled size (X × Y × Z)",
+    "130.9 × 82.6 × 362.6 mm"
+   ]
+  ],
+  "tris": 7912,
+  "glb": "models/safety-abc-2_5lb.glb",
+  "thumb": "thumbs/safety-abc-2_5lb.jpg",
+  "orbit": "20deg 70deg auto",
+  "sources": [
+   {
+    "label": "Stored-pressure 2.5 lb ABC extinguisher spec sheet (14.26 in high, 3.25 in cylinder, 100 psi)",
+    "url": "https://argo.webstaurantstore.com/documents/specsheets/kidde_pro_25_specsheet.pdf"
+   }
+  ],
+  "reference": "Overall height, width and cylinder diameter from the cited spec sheet; valve parts proportioned to fit."
+ },
+ {
+  "slug": "safety-abc-5lb",
+  "name": "5 lb ABC dry chemical extinguisher",
+  "family": "Fire & life safety",
+  "standard": "Spec basis: manufacturer spec sheet (stored-pressure ABC)",
+  "category": "Safety",
+  "key": "5 lb ABC · H 416 mm · Ø108.0 mm cylinder",
+  "keywords": "fire extinguisher 5 lb abc dry chemical stored pressure monoammonium phosphate gauge pin hose nozzle",
+  "summary": "Stored-pressure multipurpose dry chemical extinguisher (5 lb class). Red cylinder with a blank instruction label, squeeze-grip valve with carry handle, lever, pivot pin, ring pin with tamper seal and a pressure gauge with green operable arc, plus discharge hose and nozzle held in a strap clip.",
+  "specs": [
+   [
+    "Agent",
+    "Monoammonium phosphate (ABC) dry chemical"
+   ],
+   [
+    "Capacity",
+    "5 lb"
+   ],
+   [
+    "Overall height",
+    "415.9 mm (16.38 in)"
+   ],
+   [
+    "Cylinder diameter",
+    "108.0 mm (4.25 in)"
+   ],
+   [
+    "Overall width (handle to hose)",
+    "184.2 mm (7.25 in)"
+   ],
+   [
+    "Valve",
+    "Squeeze-grip, metal lever/handle, ring pin + tamper seal, pressure gauge"
+   ],
+   [
+    "Discharge",
+    "Hose + nozzle, stored in a clip"
+   ],
+   [
+    "Origin",
+    "Cylinder base at z=0; gauge/label face -Y"
+   ],
+   [
+    "Modelled size (X × Y × Z)",
+    "187.0 × 110.4 × 416.5 mm"
+   ]
+  ],
+  "tris": 10832,
+  "glb": "models/safety-abc-5lb.glb",
+  "thumb": "thumbs/safety-abc-5lb.jpg",
+  "orbit": "20deg 70deg auto",
+  "sources": [
+   {
+    "label": "5 lb ABC stored-pressure extinguisher spec sheet (16 3/8 in H, 7 1/4 in W, 4 1/4 in dia)",
+    "url": "https://www.webstaurantstore.com/documents/specsheets/4725abc.pdf"
+   },
+   {
+    "label": "5 lb ABC extinguisher datasheet (16.375 in H, 7.25 in W, 4.25 in dia; anodized aluminium valve)",
+    "url": "https://www.qrfs.com/content/attachments/Datasheet_BFE5ABC.pdf"
+   }
+  ],
+  "reference": "Overall height, width and cylinder diameter from the cited spec sheet; valve parts proportioned to fit."
+ },
+ {
+  "slug": "safety-abc-10lb",
+  "name": "10 lb ABC dry chemical extinguisher",
+  "family": "Fire & life safety",
+  "standard": "Spec basis: manufacturer spec sheet (stored-pressure ABC)",
+  "category": "Safety",
+  "key": "10 lb ABC · H 533 mm · Ø130.2 mm cylinder",
+  "keywords": "fire extinguisher 10 lb abc dry chemical stored pressure monoammonium phosphate gauge pin hose nozzle",
+  "summary": "Stored-pressure multipurpose dry chemical extinguisher (10 lb class). Red cylinder with a blank instruction label, squeeze-grip valve with carry handle, lever, pivot pin, ring pin with tamper seal and a pressure gauge with green operable arc, plus discharge hose and nozzle held in a strap clip.",
+  "specs": [
+   [
+    "Agent",
+    "Monoammonium phosphate (ABC) dry chemical"
+   ],
+   [
+    "Capacity",
+    "10 lb"
+   ],
+   [
+    "Overall height",
+    "533.4 mm (21.00 in)"
+   ],
+   [
+    "Cylinder diameter",
+    "130.2 mm (5.13 in)"
+   ],
+   [
+    "Overall width (handle to hose)",
+    "196.8 mm (7.75 in)"
+   ],
+   [
+    "Valve",
+    "Squeeze-grip, metal lever/handle, ring pin + tamper seal, pressure gauge"
+   ],
+   [
+    "Discharge",
+    "Hose + nozzle, stored in a clip"
+   ],
+   [
+    "Origin",
+    "Cylinder base at z=0; gauge/label face -Y"
+   ],
+   [
+    "Modelled size (X × Y × Z)",
+    "199.7 × 132.6 × 533.9 mm"
+   ]
+  ],
+  "tris": 10832,
+  "glb": "models/safety-abc-10lb.glb",
+  "thumb": "thumbs/safety-abc-10lb.jpg",
+  "orbit": "20deg 70deg auto",
+  "sources": [
+   {
+    "label": "10 lb ABC tall stored-pressure extinguisher spec sheet (21 in H, 7 3/4 in W, 5 1/8 in dia)",
+    "url": "https://www.webstaurantstore.com/documents/specsheets/47210abc.pdf"
+   }
+  ],
+  "reference": "Overall height, width and cylinder diameter from the cited spec sheet; valve parts proportioned to fit."
+ },
+ {
+  "slug": "safety-co2-5lb",
+  "name": "5 lb CO2 extinguisher with horn",
+  "family": "Fire & life safety",
+  "standard": "Spec basis: 5 lb CO2 spec sheets",
+  "category": "Safety",
+  "key": "5 lb CO2 · H 451 mm · Ø133 mm · W 210 mm",
+  "keywords": "co2 carbon dioxide fire extinguisher 5 lb horn bc electrical",
+  "summary": "Carbon dioxide extinguisher, 5 lb class (850 psi). Red steel cylinder, chrome-plated brass squeeze-grip valve with ring pin and burst-disc nut, rigid discharge tube to a swivel horn stored upright beside the cylinder in a strap holder. No gauge (CO2 units are checked by weight).",
+  "specs": [
+   [
+    "Agent",
+    "Carbon dioxide, 5 lb"
+   ],
+   [
+    "Overall height",
+    "450.9 mm (17.75 in)"
+   ],
+   [
+    "Cylinder diameter",
+    "133.4 mm (5.25 in)"
+   ],
+   [
+    "Overall width (incl. horn)",
+    "209.6 mm (8.25 in)"
+   ],
+   [
+    "Operating pressure",
+    "850 psi"
+   ],
+   [
+    "Origin",
+    "Cylinder base at z=0; handle toward -Y, horn on -X"
+   ],
+   [
+    "Modelled size (X × Y × Z)",
+    "210.8 × 157.6 × 451.4 mm"
+   ]
+  ],
+  "tris": 10152,
+  "glb": "models/safety-co2-5lb.glb",
+  "thumb": "thumbs/safety-co2-5lb.jpg",
+  "orbit": "20deg 70deg auto",
+  "sources": [
+   {
+    "label": "5 lb CO2 extinguisher with tube and horn (17 3/4 in H, 8 1/4 in W, 5 1/4 in D)",
+    "url": "https://www.webstaurantstore.com/amerex-322-5-lb-carbon-dioxide-bc-fire-extinguisher-with-tube-and-horn-1712-ul-rating-5b-c/62B1712.html"
+   },
+   {
+    "label": "5 lb CO2 extinguisher product data sheet (17.0 in H, 5.25 in cylinder, 850 psi)",
+    "url": "https://firealarm.com/wp-content/uploads/2025/11/KL_PDS_Pro5CD-M-4_466180.pdf"
+   }
+  ],
+  "reference": "Height/width from the tube-and-horn 5 lb CO2 listing; cylinder diameter and pressure from the 5 lb CO2 data sheet."
+ },
+ {
+  "slug": "safety-ext-hook",
+  "name": "Extinguisher wall hook (5 lb)",
+  "family": "Fire & life safety",
+  "standard": "Spec basis: 5 lb standard wall bracket",
+  "category": "Safety",
+  "key": "50.8 × 50.8 mm · 14.3 mm hook · 19 mm throat",
+  "keywords": "fire extinguisher hook bracket wall mount j hook 5 lb",
+  "summary": "Stamped, powder-coated steel J-hook that the extinguisher valve neck hangs on: 2 in square back plate with two 1/4 in and one 3/8 in screw holes, 3/4 in throat and 9/16 in lip.",
+  "specs": [
+   [
+    "Overall",
+    "2 W × 1 D × 2 H in"
+   ],
+   [
+    "Hook height",
+    "14.3 mm (9/16 in)"
+   ],
+   [
+    "Throat depth",
+    "19.05 mm (3/4 in)"
+   ],
+   [
+    "Holes",
+    "2 × Ø6.35 mm, 1 × Ø9.53 mm"
+   ],
+   [
+    "Sheet",
+    "2.7 mm steel, black powder coat"
+   ],
+   [
+    "Origin",
+    "Wall plane y=0, bottom of hook at z=0"
+   ],
+   [
+    "Modelled size (X × Y × Z)",
+    "50.8 × 25.2 × 50.8 mm"
+   ]
+  ],
+  "tris": 508,
+  "glb": "models/safety-ext-hook.glb",
+  "thumb": "thumbs/safety-ext-hook.jpg",
+  "orbit": "20deg 70deg auto",
+  "sources": [
+   {
+    "label": "5 lb extinguisher wall bracket (2 x 1 x 2 in, 9/16 in hook, 3/4 in depth, 2x 1/4 + 1x 3/8 in holes)",
+    "url": "https://www.uline.com/Product/Detail/H-5932/Fire-Protection/Fire-Extinguisher-Bracket-5-lb-Standard-Wall-Mount"
+   }
+  ],
+  "reference": "Dimensions from the bracket listing."
+ },
+ {
+  "slug": "safety-ext-cabinet-semi",
+  "name": "Semi-recessed extinguisher cabinet (10 lb)",
+  "family": "Fire & life safety",
+  "standard": "Spec basis: 10 lb semi-recessed cabinet catalog",
+  "category": "Safety",
+  "key": "Tub 241 × 610 × 152 mm · trim 343 × 724 mm · 89 mm projection",
+  "keywords": "fire extinguisher cabinet semi recessed 10 lb full glass door rolled trim",
+  "summary": "Semi-recessed steel cabinet for a 10 lb extinguisher: 22 ga tub set 2 1/2 in into the wall, radius-corner rolled trim projecting 3 1/2 in, full-glass door with chrome pull and piano hinge. White powder coat; empty.",
+  "specs": [
+   [
+    "Tub (W × H × D)",
+    "9 1/2 × 24 × 6 in"
+   ],
+   [
+    "Outside trim",
+    "13 1/2 × 28 1/2 in"
+   ],
+   [
+    "Projection from wall",
+    "3 1/2 in (88.9 mm)"
+   ],
+   [
+    "Recess depth",
+    "2 1/2 in (63.5 mm)"
+   ],
+   [
+    "Door",
+    "Full glass, chrome pull, piano hinge"
+   ],
+   [
+    "Origin",
+    "Wall plane y=0, cabinet centre at z=0"
+   ],
+   [
+    "Modelled size (X × Y × Z)",
+    "342.9 × 174.2 × 723.9 mm"
+   ]
+  ],
+  "tris": 1404,
+  "glb": "models/safety-ext-cabinet-semi.glb",
+  "thumb": "thumbs/safety-ext-cabinet-semi.jpg",
+  "orbit": "20deg 70deg auto",
+  "sources": [
+   {
+    "label": "Semi-recessed cabinet catalog (10 lb tub 9 1/2 x 24 x 6 in, trim 13 1/2 x 28 1/2 in, 3 1/2 in depth)",
+    "url": "https://www.webstaurantstore.com/documents/specsheets/472a116.pdf"
+   },
+   {
+    "label": "Semi-recessed 10 lb cabinet (3 in projection, rolled-edge trim, piano hinge, acrylic window)",
+    "url": "https://www.uline.com/Product/Detail/H-5800/Fire-Protection/Fire-Extinguisher-Cabinet-Semi-Recessed-10-lb"
+   }
+  ],
+  "reference": "Tub, trim and depth from the 10 lb semi-recessed row of the cited catalog."
+ },
+ {
+  "slug": "safety-smoke-alarm",
+  "name": "Ceiling smoke alarm",
+  "family": "Fire & life safety",
+  "standard": "Spec basis: hard-wired residential smoke alarm",
+  "category": "Safety",
+  "key": "Ø141.7 × 50.5 mm",
+  "keywords": "smoke alarm detector ceiling ionization photoelectric hardwired test button",
+  "summary": "Round ceiling smoke alarm: mounting base, cover with seam line, slotted sensing-chamber cage, test/silence button and alarm LED. White ABS.",
+  "specs": [
+   [
+    "Diameter",
+    "141.7 mm (5.58 in)"
+   ],
+   [
+    "Height",
+    "50.5 mm (1.99 in)"
+   ],
+   [
+    "Origin",
+    "Mounting face at z=0, alarm faces +Z (rotate 180° for ceiling)"
+   ],
+   [
+    "Modelled size (X × Y × Z)",
+    "141.7 × 141.7 × 50.5 mm"
+   ]
+  ],
+  "tris": 5676,
+  "glb": "models/safety-smoke-alarm.glb",
+  "thumb": "thumbs/safety-smoke-alarm.jpg",
+  "orbit": "20deg 70deg auto",
+  "sources": [
+   {
+    "label": "Hard-wired smoke alarm spec sheet (5.58 in dia x 1.99 in high)",
+    "url": "https://cdn.shopify.com/s/files/1/0932/8060/files/SMI100-AC_SpecSheet.pdf"
+   }
+  ],
+  "reference": "Diameter and height from the cited spec sheet."
+ },
+ {
+  "slug": "safety-pull-station",
+  "name": "Fire alarm manual pull station",
+  "family": "Fire & life safety",
+  "standard": "Spec basis: dual-action manual station data sheet",
+  "category": "Safety",
+  "key": "139.7 × 101.6 × 36.5 mm",
+  "keywords": "fire alarm pull station manual call point dual action red",
+  "summary": "Dual-action manual pull station (push the upper panel, then pull the handle down) with reset key lock. Red polycarbonate; no printed legend.",
+  "specs": [
+   [
+    "Height",
+    "139.7 mm (5 1/2 in)"
+   ],
+   [
+    "Width",
+    "101.6 mm (4 in)"
+   ],
+   [
+    "Depth",
+    "36.5 mm (1 7/16 in)"
+   ],
+   [
+    "Mounting",
+    "Single-gang / surface back box"
+   ],
+   [
+    "Origin",
+    "Wall plane y=0, centre"
+   ],
+   [
+    "Modelled size (X × Y × Z)",
+    "101.6 × 36.5 × 139.7 mm"
+   ]
+  ],
+  "tris": 804,
+  "glb": "models/safety-pull-station.glb",
+  "thumb": "thumbs/safety-pull-station.jpg",
+  "orbit": "20deg 70deg auto",
+  "sources": [
+   {
+    "label": "Manual pull station data sheet (5 1/2 x 4 x 1 7/16 in, Lexan, single/dual action)",
+    "url": "https://s3.amazonaws.com/sdepot.com/lit/BRK001/PSDA_DS.pdf"
+   }
+  ],
+  "reference": "Overall size from the cited data sheet."
+ },
+ {
+  "slug": "safety-horn-strobe",
+  "name": "Wall horn/strobe",
+  "family": "Fire & life safety",
+  "standard": "Spec basis: wall horn/strobe data sheet",
+  "category": "Safety",
+  "key": "142 × 119 × 64 mm",
+  "keywords": "horn strobe fire alarm notification appliance wall red",
+  "summary": "Wall-mount fire alarm horn/strobe: red housing, clear prismatic strobe lens over a white reflector and xenon tube, and horn grille slots. Plain (unmarked) cover.",
+  "specs": [
+   [
+    "Height",
+    "142 mm (5.6 in)"
+   ],
+   [
+    "Width",
+    "119 mm (4.7 in)"
+   ],
+   [
+    "Depth incl. lens",
+    "64 mm (2.5 in)"
+   ],
+   [
+    "Mounting",
+    "4 × 4 in or double-gang box"
+   ],
+   [
+    "Origin",
+    "Wall plane y=0, centre"
+   ],
+   [
+    "Modelled size (X × Y × Z)",
+    "119.0 × 64.0 × 142.0 mm"
+   ]
+  ],
+  "tris": 1188,
+  "glb": "models/safety-horn-strobe.glb",
+  "thumb": "thumbs/safety-horn-strobe.jpg",
+  "orbit": "20deg 70deg auto",
+  "sources": [
+   {
+    "label": "Wall horn/strobe data sheet (5.6 x 4.7 x 2.5 in incl. lens; 4x4 / double-gang box)",
+    "url": "https://s3.amazonaws.com/s3-absupply-net/pdf/System-Sensor-P2R-Notification-Device-data-sheet.pdf"
+   }
+  ],
+  "reference": "Body including lens from the cited data sheet."
+ },
+ {
+  "slug": "safety-sprinkler-pendent",
+  "name": "K5.6 pendent sprinkler, 68 °C red bulb",
+  "family": "Fire & life safety",
+  "standard": "Spec basis: K5.6 standard-response sprinkler data sheets · ASME B1.20.1 1/2-14 NPT",
+  "category": "Safety",
+  "key": "K5.6 · 1/2 NPT · 57 mm · 5 mm red bulb",
+  "keywords": "fire sprinkler head pendent k5.6 1/2 npt 155f 68c red glass bulb standard response",
+  "summary": "Standard-response pendent spray sprinkler: bronze frame with two arms, 5 mm × 20 mm red (155 °F / 68 °C) glass bulb, load screw, 25 mm flat deflector with 16 tines and a true 1/2-14 NPT taper thread.",
+  "specs": [
+   [
+    "K-factor",
+    "5.6 gpm/psi½ (80 metric)"
+   ],
+   [
+    "Thread",
+    "1/2-14 NPT, 1:16 taper (modelled helix)"
+   ],
+   [
+    "Overall length",
+    "57 mm (2 1/4 in)"
+   ],
+   [
+    "Nominal make-in",
+    "11.1 mm (7/16 in)"
+   ],
+   [
+    "Bulb",
+    "5 mm, red = 155 °F / 68 °C"
+   ],
+   [
+    "Deflector",
+    "Ø25 mm"
+   ],
+   [
+    "Origin",
+    "Deflector at z=0, thread up"
+   ],
+   [
+    "Modelled size (X × Y × Z)",
+    "29.8 × 25.0 × 57.0 mm"
+   ]
+  ],
+  "tris": 7588,
+  "glb": "models/safety-sprinkler-pendent.glb",
+  "thumb": "thumbs/safety-sprinkler-pendent.jpg",
+  "orbit": "20deg 70deg auto",
+  "sources": [
+   {
+    "label": "K5.6 standard response upright/pendent data sheet (5 mm bulb, 2-1/4 in / 57.2 mm, 7/16 in make-in, 155 F/68 C = red)",
+    "url": "https://www.hedestoker.dk/files/TFP151-11-2021.pdf"
+   },
+   {
+    "label": "K5.6 glass-bulb upright/pendent data sheet (2 1/4 in length; 1 in pendent and 1 3/8 in upright figure callouts)",
+    "url": "https://irp.cdn-website.com/2e69e278/files/uploaded/Reliable+5.6k+QR+GB+Model+F1FR56.pdf"
+   },
+   {
+    "label": "ASME B1.20.1 NPT table: 1/2-14 NPT, OD 0.840 in, taper 1:16, L2 0.5337 in",
+    "url": "https://en.wikipedia.org/wiki/National_pipe_thread"
+   }
+  ],
+  "reference": "Length, make-in, bulb size and colour code from the TFP151-type data sheet; deflector diameter from the figure callouts; NPT per ASME B1.20.1."
+ },
+ {
+  "slug": "safety-sprinkler-upright",
+  "name": "K5.6 upright sprinkler, 68 °C red bulb",
+  "family": "Fire & life safety",
+  "standard": "Spec basis: K5.6 standard-response sprinkler data sheets · ASME B1.20.1 1/2-14 NPT",
+  "category": "Safety",
+  "key": "K5.6 · 1/2 NPT · 57 mm · 5 mm red bulb",
+  "keywords": "fire sprinkler head upright k5.6 1/2 npt 155f 68c red glass bulb standard response",
+  "summary": "Standard-response upright spray sprinkler: bronze frame with two arms, 5 mm × 20 mm red (155 °F / 68 °C) glass bulb, load screw, 33 mm umbrella deflector with 20 tines and a true 1/2-14 NPT taper thread.",
+  "specs": [
+   [
+    "K-factor",
+    "5.6 gpm/psi½ (80 metric)"
+   ],
+   [
+    "Thread",
+    "1/2-14 NPT, 1:16 taper (modelled helix)"
+   ],
+   [
+    "Overall length",
+    "57 mm (2 1/4 in)"
+   ],
+   [
+    "Nominal make-in",
+    "11.1 mm (7/16 in)"
+   ],
+   [
+    "Bulb",
+    "5 mm, red = 155 °F / 68 °C"
+   ],
+   [
+    "Deflector",
+    "Ø33 mm"
+   ],
+   [
+    "Origin",
+    "Thread end at z=0, deflector up"
+   ],
+   [
+    "Modelled size (X × Y × Z)",
+    "33.0 × 33.0 × 57.0 mm"
+   ]
+  ],
+  "tris": 8548,
+  "glb": "models/safety-sprinkler-upright.glb",
+  "thumb": "thumbs/safety-sprinkler-upright.jpg",
+  "orbit": "20deg 70deg auto",
+  "sources": [
+   {
+    "label": "K5.6 standard response upright/pendent data sheet (5 mm bulb, 2-1/4 in / 57.2 mm, 7/16 in make-in, 155 F/68 C = red)",
+    "url": "https://www.hedestoker.dk/files/TFP151-11-2021.pdf"
+   },
+   {
+    "label": "K5.6 glass-bulb upright/pendent data sheet (2 1/4 in length; 1 in pendent and 1 3/8 in upright figure callouts)",
+    "url": "https://irp.cdn-website.com/2e69e278/files/uploaded/Reliable+5.6k+QR+GB+Model+F1FR56.pdf"
+   },
+   {
+    "label": "ASME B1.20.1 NPT table: 1/2-14 NPT, OD 0.840 in, taper 1:16, L2 0.5337 in",
+    "url": "https://en.wikipedia.org/wiki/National_pipe_thread"
+   }
+  ],
+  "reference": "Length, make-in, bulb size and colour code from the TFP151-type data sheet; deflector diameter from the figure callouts; NPT per ASME B1.20.1."
+ },
+ {
+  "slug": "safety-exit-sign-edge-lit",
+  "name": "Edge-lit LED exit sign (red EXIT)",
+  "family": "Fire & life safety",
+  "standard": "Spec basis: edge-lit LED exit sign listings (6 in × 3/4 in legend)",
+  "category": "Safety",
+  "key": "330 × 283 mm · 6 in letters",
+  "keywords": "exit sign edge lit led red letters acrylic panel ceiling mount emergency",
+  "summary": "Ceiling-mount edge-lit LED exit sign: brushed aluminium canopy, stem and header housing holding a clear acrylic blade with red EXIT legend (6 in letters, 3/4 in stroke). Single face, no chevrons fitted.",
+  "specs": [
+   [
+    "Overall width",
+    "330.2 mm (13 in)"
+   ],
+   [
+    "Overall height",
+    "282.6 mm (11 1/8 in)"
+   ],
+   [
+    "Canopy depth",
+    "76.2 mm (3 in)"
+   ],
+   [
+    "Housing depth",
+    "44.5 mm (1 3/4 in)"
+   ],
+   [
+    "Panel",
+    "9.5 mm (3/8 in) clear acrylic"
+   ],
+   [
+    "Letters",
+    "152.4 mm high, 19.05 mm stroke"
+   ],
+   [
+    "Origin",
+    "Panel bottom at z=0, ceiling plane at z=282.6 mm"
+   ],
+   [
+    "Modelled size (X × Y × Z)",
+    "330.2 × 76.2 × 282.6 mm"
+   ]
+  ],
+  "tris": 616,
+  "glb": "models/safety-exit-sign-edge-lit.glb",
+  "thumb": "thumbs/safety-exit-sign-edge-lit.jpg",
+  "orbit": "20deg 70deg auto",
+  "sources": [
+   {
+    "label": "Edge-lit LED exit sign (13 in W x 11 1/8 in H, 3 in overall / 1 3/4 in depth, 6 in letters x 3/4 in stroke)",
+    "url": "https://www.zoro.com/lithonia-lighting-edge-lit-exit-sign-silver-1-faces-led-universal-mount-not-battery-powered-edg-1-r-m6/i/G1747961/"
+   },
+   {
+    "label": "Edge-lit exit sign spec sheet (6 in characters, 3/4 in stroke; extruded aluminium housing, steel canopy)",
+    "url": "https://lsicorp.com/lighting/wp-content/uploads/sites/2/CRELX-Specsheet-072026.pdf"
+   },
+   {
+    "label": "Edge-lit exit sign (UV-stabilised clear acrylic edge-lit panel, 3/8 in)",
+    "url": "https://www.webstaurantstore.com/lavex-industrial-single-face-aluminum-clear-recessed-led-exit-sign-with-edge-lighting-and-green-lettering-ac-only/6951REDGCB.html"
+   }
+  ],
+  "reference": "Overall size, depths and legend size from the cited listings."
+ },
+ {
+  "slug": "safety-emergency-light-twin",
+  "name": "Twin-head LED emergency light",
+  "family": "Fire & life safety",
+  "standard": "Spec basis: dual-head thermoplastic emergency light",
+  "category": "Safety",
+  "key": "236.5 × 115.9 × 73.0 mm",
+  "keywords": "emergency light twin head battery backup led egress wall",
+  "summary": "Wall/ceiling emergency light with two adjustable round LED heads (3 LEDs each), push-to-test switch and charge indicator. White 5VA thermoplastic.",
+  "specs": [
+   [
+    "Width",
+    "236.5 mm (9 5/16 in)"
+   ],
+   [
+    "Height",
+    "115.9 mm (4 9/16 in)"
+   ],
+   [
+    "Depth",
+    "73.0 mm (2 7/8 in)"
+   ],
+   [
+    "Battery",
+    "3.6 V NiCd, 90 min"
+   ],
+   [
+    "Origin",
+    "Wall plane y=0, centre"
+   ],
+   [
+    "Modelled size (X × Y × Z)",
+    "236.5 × 73.0 × 115.9 mm"
+   ]
+  ],
+  "tris": 3016,
+  "glb": "models/safety-emergency-light-twin.glb",
+  "thumb": "thumbs/safety-emergency-light-twin.jpg",
+  "orbit": "20deg 70deg auto",
+  "sources": [
+   {
+    "label": "Dual-head thermoplastic LED emergency light (9 5/16 W x 4 9/16 H x 2 7/8 D in)",
+    "url": "https://www.webstaurantstore.com/cls-white-low-profile-dual-head-thermoplastic-led-emergency-light-with-battery-backup-02-emw/69502EMW.html"
+   }
+  ],
+  "reference": "Overall size from the cited listing."
+ },
+ {
+  "slug": "safety-first-aid-cabinet",
+  "name": "Wall first-aid cabinet (25 person)",
+  "family": "Fire & life safety",
+  "standard": "Spec basis: 25-person metal cabinet · ISO 7010 E003 sign",
+  "category": "Safety",
+  "key": "247.7 × 304.8 × 82.6 mm",
+  "keywords": "first aid kit cabinet wall metal 25 person ansi green cross",
+  "summary": "Steel wall-mount first-aid cabinet with piano-hinged lid, snap latch and an ISO 7010 E003 first-aid sign (white cross on safety green).",
+  "specs": [
+   [
+    "Width",
+    "247.7 mm (9.75 in)"
+   ],
+   [
+    "Height",
+    "304.8 mm (12 in)"
+   ],
+   [
+    "Depth",
+    "82.6 mm (3.25 in)"
+   ],
+   [
+    "Material",
+    "Steel, white powder coat"
+   ],
+   [
+    "Origin",
+    "Wall plane y=0, centre"
+   ],
+   [
+    "Modelled size (X × Y × Z)",
+    "252.1 × 82.6 × 304.8 mm"
+   ]
+  ],
+  "tris": 596,
+  "glb": "models/safety-first-aid-cabinet.glb",
+  "thumb": "thumbs/safety-first-aid-cabinet.jpg",
+  "orbit": "20deg 70deg auto",
+  "sources": [
+   {
+    "label": "25-person metal first-aid cabinet (12 x 9.75 x 3.25 in, steel)",
+    "url": "https://www.lawsonproducts.com/products/25-person-medium-metal-smartcompliance-cabinet-without-medications-1690284"
+   },
+   {
+    "label": "ISO 7010 safe-condition signs (green square; E001 exit, E003 first aid)",
+    "url": "https://en.wikipedia.org/wiki/ISO_7010"
+   }
+  ],
+  "reference": "Cabinet size from the cited listing."
+ },
+ {
+  "slug": "safety-aed-cabinet",
+  "name": "AED wall cabinet",
+  "family": "Fire & life safety",
+  "standard": "Spec basis: standard surface-mount AED cabinet · AED safe-condition sign",
+  "category": "Safety",
+  "key": "406.4 × 371.5 × 212.7 mm",
+  "keywords": "aed cabinet defibrillator wall surface mount window",
+  "summary": "Surface-mount steel cabinet for an AED (not included): white powder coat, large clear window, recessed-style pull handle, barrel hinges and a green AED sign (heart, lightning bolt and cross).",
+  "specs": [
+   [
+    "Width",
+    "406.4 mm (16 in)"
+   ],
+   [
+    "Height",
+    "371.5 mm (14 5/8 in)"
+   ],
+   [
+    "Depth",
+    "212.7 mm (8 3/8 in)"
+   ],
+   [
+    "Window",
+    "330 × 230 mm acrylic"
+   ],
+   [
+    "Origin",
+    "Wall plane y=0, centre"
+   ],
+   [
+    "Modelled size (X × Y × Z)",
+    "412.9 × 221.7 × 371.5 mm"
+   ]
+  ],
+  "tris": 1240,
+  "glb": "models/safety-aed-cabinet.glb",
+  "thumb": "thumbs/safety-aed-cabinet.jpg",
+  "orbit": "20deg 70deg auto",
+  "sources": [
+   {
+    "label": "Standard surface-mount AED wall cabinet (16 W x 14 5/8 H x 8 3/8 D in, white powder coat, window, recessed handle)",
+    "url": "https://www.webstaurantstore.com/standard-surface-mount-aed-wall-cabinet/479AMP16SQB.html"
+   },
+   {
+    "label": "ISO 7010 safe-condition signs (green square; E001 exit, E003 first aid)",
+    "url": "https://en.wikipedia.org/wiki/ISO_7010"
+   }
+  ],
+  "reference": "Overall size from the cited listing; window and sign proportioned to the door."
+ }
+]
